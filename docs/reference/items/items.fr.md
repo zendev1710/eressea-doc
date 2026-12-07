@@ -20,7 +20,7 @@ Ainsi, un [tailleur de pierres T4][extraction-de-pierres]{title="Quarrying"} dan
 
 [](){ #production-d-armes-id }
 
-## Production d'armes
+## Fabrication d'armes
 
 La compétence de [fabrication d'armes][fabrication-darmes]{title="Weaponsmithing"} permet de produire les **armes** suivantes.
 
@@ -28,23 +28,23 @@ La compétence de [fabrication d'armes][fabrication-darmes]{title="Weaponsmithin
 
 <div class="sortable" markdown="1">
 
-| Arme                                                                 | Niv. |           Ressources | Poids |
-|----------------------------------------------------------------------|:----:|---------------------:|:-----:|
-| [Arbalète en mallorn][arbalete-en-mallorn]{title="Mallorn crossbow"} |  T5  |            1 mallorn | 1 lbs |
-| [Arbalète][arbalete]{title="Crossbow"}                               |  T3  |               1 bois | 1 lbs |
-| [Arc elfique][arc-elfique]{title="Elven bow"}[^2]                    |  T5  |            2 mallorn | 1 lbs |
-| [Arc en mallorn][arc-en-mallorn]{title="Mallorn bow"}                |  T5  |            1 mallorn | 1 lbs |
-| [Arc][arc]{title="Bow"}                                              |  T2  |               1 bois | 1 lbs |
-| [Claymore][claymore-fr-id]{title="Claymore"}                         |  T4  |               2 fers | 2 lbs |
-| [épée en laen][epee-en-laen]{title="Laen sword"}                     |  T8  |               1 laen | 1 lbs |
-| [Épée][epee]{title="Sword"}                                          |  T3  |               1  fer | 1 lbs |
-| [Hache de guerre][hache-de-guerre]{title="Axe"}                      |  T3  |        1 fer, 1 bois | 2 lbs |
-| [Hache en adamantium][hache-en-adamantium]{title="Adamantium axe"}   |  T8  | 1 adamantium, 1 bois | 1 lbs |
-| [Hallebarde][hallebarde]{title="Halberd"}                            |  T3  |        1 fer, 2 bois | 2 lbs |
-| [Javelot en mallorn][javelot-en-mallorn]{title="Mallorn spear"}      |  T5  |            1 mallorn | 1 lbs |
-| [Javelot][javelot]{title="Spear"}                                    |  T2  |               1 bois | 1 lbs |
-| [Lance en mallorn][lance-en-mallorn]{title="Mallorn lance"}          |  T5  |            2 mallorn | 1 lbs |
-| [Lance][lance-fr-id]{title="Lance"}                                  |  T2  |               2 bois | 2 lbs |
+| Arme                                                                 | Niv. | bois | fer | mallorn | laen | adamantium | Poids |
+|----------------------------------------------------------------------|:----:|:----:|:---:|:-------:|:----:|:----------:|:-----:|
+| [Arbalète en mallorn][arbalete-en-mallorn]{title="Mallorn crossbow"} |  T5  |      |     |    1    |      |            | 1 lbs |
+| [Arbalète][arbalete]{title="Crossbow"}                               |  T3  |  1   |     |         |      |            | 1 lbs |
+| [Arc elfique][arc-elfique]{title="Elven bow"}[^2]                    |  T5  |      |     |    2    |      |            | 1 lbs |
+| [Arc en mallorn][arc-en-mallorn]{title="Mallorn bow"}                |  T5  |      |     |    1    |      |            | 1 lbs |
+| [Arc][arc]{title="Bow"}                                              |  T2  |  1   |     |         |      |            | 1 lbs |
+| [Claymore][claymore-fr-id]{title="Claymore"}                         |  T4  |      |  2  |         |      |            | 2 lbs |
+| [épée en laen][epee-en-laen]{title="Laen sword"}                     |  T8  |      |     |         |  1   |            | 1 lbs |
+| [Épée][epee]{title="Sword"}                                          |  T3  |      |  1  |         |      |            | 1 lbs |
+| [Hache de guerre][hache-de-guerre]{title="Axe"}                      |  T3  |  1   |  1  |         |      |            | 2 lbs |
+| [Hache en adamantium][hache-en-adamantium]{title="Adamantium axe"}   |  T8  |  1   |     |         |      |     1      | 1 lbs |
+| [Hallebarde][hallebarde]{title="Halberd"}                            |  T3  |  2   |  1  |         |      |            | 2 lbs |
+| [Javelot en mallorn][javelot-en-mallorn]{title="Mallorn spear"}      |  T5  |      |     |    1    |      |            | 1 lbs |
+| [Javelot][javelot]{title="Spear"}                                    |  T2  |  1   |     |         |      |            | 1 lbs |
+| [Lance en mallorn][lance-en-mallorn]{title="Mallorn lance"}          |  T5  |      |     |    2    |      |            | 1 lbs |
+| [Lance][lance-fr-id]{title="Lance"}                                  |  T2  |  2   |     |         |      |            | 2 lbs |
 
 </div>
 
@@ -117,10 +117,10 @@ Aucune ressource n'est nécessaire pour cela.
 
 ## Production des autres objets
 
-| Objet                                                         | compétence requise                                | Niv. | ressources | Poids |
-|---------------------------------------------------------------|---------------------------------------------------|-----:|-----------:|------:|
-| [Silver]                                                      | -                                                 |    - |          - |  0,01 |
-| Potions                                                       | [Alchimie][alchimie]{title="Alchemy"}             |   T2 |    Plantes |     0 |
+| Objet    | compétence requise                    | Niv. | ressources | Poids |
+|----------|---------------------------------------|-----:|-----------:|------:|
+| [Silver] | -                                     |    - |          - |  0,01 |
+| Potions  | [Alchimie][alchimie]{title="Alchemy"} |   T2 |    Plantes |     0 |
 
 [](){ #production-des-objets-synthese-id }
 

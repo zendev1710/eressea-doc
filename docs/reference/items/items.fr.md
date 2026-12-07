@@ -118,9 +118,12 @@ Aucune ressource n'est nécessaire pour cela.
 ## Production des autres objets
 
 | Objet    | compétence requise                    | Niv. | ressources | Poids |
-|----------|---------------------------------------|-----:|-----------:|------:|
-| [Silver] | -                                     |    - |          - |  0,01 |
+|----------|:-------------------------------------:|-----:|-----------:|------:|
 | Potions  | [Alchimie][alchimie]{title="Alchemy"} |   T2 |    Plantes |     0 |
+
+!!! note
+
+    Dans Eressea, la frappe de la monnaie n'est pas gérée : les silvers (pièces d'argent) ne peuvent pas être produits par des artisans ou des ateliers.
 
 [](){ #production-des-objets-synthese-id }
 

@@ -6,12 +6,16 @@ Features to be taken into account (no due date):
 
 - [x] Configure markdown-link-check
 - [x] Configure cspell
-- [ ] Better pagge reorganization
+- [x] Better page reorganization
+- [ ] Translate quickstart.fr.md page from English to French
+- [ ] Translate quickstart.de.md page from English to German
 - [ ] Add redirect links
 - [ ] Add a visual sitemap page
 - [ ] Rewrite home page using tiles (something like [Atlantis web site](https://atlantis-pbem.com/))
 - [x] Make internal links mkardown page location-independent (using autorefs plugin?)
-- [x] Fix all dead links
+- [ ] Fix all dead links in FR
+- [ ] Fix all dead links in EN
+- [ ] Fix all dead links in DE
 - [x] Fix all warnings displayed on `properdocs build` commande
 - [x] Fix all markdown lint issues
 - [x] order keywords as top-level heading title are between backticks (\`...\`)

@@ -195,7 +195,7 @@ plugins:
             List: Liste
             Description: Description
             # Alchemy submenu
-            Herbs: Plantess
+            Herbs: Plantes
             # Orders submenu
             Sequence: Séquence
             Detailed orders: Ordres détaillés

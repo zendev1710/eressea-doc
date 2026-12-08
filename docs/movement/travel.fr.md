@@ -8,7 +8,7 @@ alias: deplacements
 Il existe plusieurs façons de se déplacer : à pied, à cheval, ou en bateau sur les océans.  
 
 <!-- TODO: précision : qui peut voler ? à quelle occasion ? -->
-Parfois vous pouvez même voler ou nager (capacité exclusive des [Aquariens][aquariens]{title="Aquarians"}).  
+Parfois vous pouvez même voler ou nager (capacité exclusive des [aquariens][aquariens]{title="Aquarians"}).  
 
 Un déplacement n'est possible que dans les six directions suivantes : nord-est (NE), nord-ouest (NW), est (E), ouest (W), sud-est (SE) et sud-ouest (SW).  
 
@@ -41,7 +41,7 @@ De même, un bateau en mer ne pourra se déplacer que si son chargement ne dépa
 | [Elfe][elfes]{title="Elves"}              |                   5,4 |
 | [Halfelins][halfelins]{title="Halflings"} |                   5,4 |
 | [Humain][humains]{title="Humans"}         |                   5,4 |
-| [Insecte][insectes]{title="nsects"}       |                   5,4 |
+| [Insecte][insectes]{title="Insects"}      |                   5,4 |
 | [Nain][nains]{title="Dwarves"}            |                   5,4 |
 | [Orc][orcs-fr-id]{title="Orcs"}           |                   5,4 |
 | [Troll][trolls-fr-id]{title="Trolls"}     |              **10,8** |
@@ -51,7 +51,7 @@ De même, un bateau en mer ne pourra se déplacer que si son chargement ne dépa
 Les trolls ont une capacité de transport supérieure aux autres peuples.
 Les Gobelins ont une capacité de transport moindre.  
 
-Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chariots].  
+Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chariots][horses-and-carriage-fr-id].  
 
 | Transporteur                     | Capacité de transport |
 |----------------------------------|----------------------:|
@@ -89,18 +89,16 @@ Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chari
 | [Elfe][elfes]{title="Elves"}             |    10 |
 | [Halfelin][halfelins]{title="Halflings"} |    10 |
 | [Humain][humains]{title="Humans"}        |    10 |
-| [Insecte][insectes]{title="nsects"}      |    10 |
+| [Insecte][insectes]{title="Insects"}     |    10 |
 | [Nain][nains]{title="Dwarves"}           |    10 |
 | [Orc][orcs-fr-id]{title="Orcs"}          |    10 |
 | [Troll][trolls-fr-id]{title="Trolls"}    |    20 |
 
 </div>
 
-<!-->
-| [Chariot][chariot]{title="ar"}  |    40 |
--->
+<!-- TODO: | [Chariot][chariot]{title="ar"}  |    40 | -->
 
-Le poids des objets les plus courants est répertorié dans le [tableau récapitulatif des objets].  
+Le poids des objets les plus courants est répertorié dans le [tableau récapitulatif des objets][production-des-objets-synthese-id].  
 
 !!! note "Note"
     Les [potions][potions-fr-id], [plantes][plantes-id]{title="Herbs"} et la plupart des objets magiques (anneaux, amulettes...) ne pèsent rien.
@@ -128,6 +126,8 @@ Ainsi, si l'on veut se rendre à pied à l'est deux régions plus loin (`MOVE E 
 Si l'une des routes à emprunter n'est pas praticable, l'unité s'arrêtera en chemin, sur la région intermédiaire.
 
 Plus d'information : [les routes][routes-id].
+
+[](){ horses-and-carriage-fr-id }
 
 ### Chevaux et chariots
 

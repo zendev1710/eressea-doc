@@ -8,7 +8,7 @@ alias: ressources
 Les matières premières peuvent être obtenues directement à partir des réserves des [régions][regions-fr-id] sans aucun autre ingrédient.  
 Les ressources sont toutefois limitées et ne se régénèrent que lentement, parfois pas du tout.  
 
-La compétence requise pour obtenir chacune des ressources d'une région est indiquée dans ce tableau de la section [objets].
+La compétence requise pour obtenir chacune des ressources d'une région est indiquée dans [ce tableau][production-des-objets-synthese-id].
 
 ## Matières premières
 
@@ -126,7 +126,7 @@ Le développement de la végétation d'Eressea est déterminé par les saisons.
 Dès que les premiers rayons du soleil frappent le sol au printemps, les graines cachées dans le sol germent et les pousses d'arbres de l'année passée se transforment en arbres adultes.  
 S'il n'y a pas assez de soleil (pas d'espace de travail libre), les graines restent dormantes dans le sol.  
 
-Pendant les mois d'été et d'automne, les arbres matures jettent leurs graines, qui peuvent être ramassées avec l'ordre [`MAKE seed` ou `MAKE mallorn seed`][cmd-make-fr] et la compétence [Herbalism] de niveau minimun 3 ou 4, puis replantées ailleurs avec l'ordre [`PLANT seed` ou `PLANT mallorn seed`][cmd-plant-fr] (niveau minimum de 6 ou 7).
+Pendant les mois d'été et d'automne, les arbres matures jettent leurs graines, qui peuvent être ramassées avec l'ordre [`MAKE seed` ou `MAKE mallorn seed`][cmd-make-fr] et la compétence [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} de niveau minimun 3 ou 4, puis replantées ailleurs avec l'ordre [`PLANT seed` ou `PLANT mallorn seed`][cmd-plant-fr] (niveau minimum de 6 ou 7).
 
 Si du bois ou du mallorn est abattu, la forêt se rétrécit et ne se reconstitue que très lentement.
 Tant qu'il y a suffisamment de bois, il peut être abattu en n'importe quelle quantité.  

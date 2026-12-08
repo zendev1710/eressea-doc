@@ -57,11 +57,11 @@ Apprendre dans une **[académie][academie]** coûte **deux fois plus cher**.
 Seuls les mages de la même école de magie que le professeur peuvent être formés.
 Un mage Draig ne peut donc pas enseigner à un mage Illaun.  
 
-Si une unité de mage n'a pas assez d'argent pour apprendre, elle n'apprendra que proportionnellement à la quantité d'argent qu'elle peut payer chaque semaine.
-<!-- TODO: clarify this not understable sentences -->
-La magie peut également, via [`Special:MyLanguage/Talente|Application (CAST)`].
-Peu importe que l'unité lance un ou plusieurs sorts par tour.
-Bien entendu, l’apprentissage par l’application ne coûte pas d’argent.
+Si une unité de mage n'a pas assez d'argent pour apprendre, elle n'apprendra que proportionnellement à la quantité d'argent qu'elle peut payer chaque semaine.  
+
+La magie peut également être [apprise par la pratique][skills-progression-by-use-fr-id] (avec l'ordre [`CAST`][cmd-cast-fr]).  
+Peu importe que l'unité lance un ou plusieurs sorts par tour.  
+Bien entendu, l’apprentissage par l’application ne coûte pas d’argent.  
 
 ## Dictons
 
@@ -203,7 +203,7 @@ Avec ces sorts variables, vous pouvez spécifier un niveau auquel le sort doit �
 Celui-ci doit être égal ou inférieur au niveau en magie de l'unité, mais il peut être supérieur ou inférieur au niveau normal du sort.  
 Cela vous permet de lancer le sort à un niveau inférieur à votre propre compétence.
 
-En utilisant un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"}, une [Tour des mages] ou un [Cercle de pierres bénies][cercle-de-pierres], la force peut être augmentée d'un point supplémentaire.  
+En utilisant un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"}, une [Tour de mage][magic-mage-tower-fr-id]{title="Magic Tower"} ou un [Cercle de pierres bénies][cercle-de-pierres], la force peut être augmentée d'un point supplémentaire.  
 Ce bonus est ajouté au niveau spécifié.
 
 Si le niveau n'est pas précisé, le sort est lancé au niveau maximum possible, c'est à dire le niveau de compétence de l'unité (les modifications comme les bonus raciaux ou les bonus spéciaux comme ceux des Insectes dans les déserts sont pris en compte).  
@@ -369,7 +369,7 @@ Les effets spéciaux affectent principalement Gwyrrd (des Ents enragés sont cr�
 La résistance à la magie d'une unité est la capacité inhérente de chaque personne à résister à un sort lancé contre elle et la gravité avec laquelle une personne est affectée par les dégâts de magie au combat.  
 La résistance à la magie d'une unité s'obtient par l'addition de :
 
-- La résistance naturelle à la magie des [peuples]
+- La résistance naturelle à la magie des [peuples][peuples]
 - +5 % par niveau de compétence en magie
 - *+10 % x Nombre de licornes* par personne
 - Éventuellement un bonus ou un malus dû au [sort][liste-des-sorts] sur l'unité ou la région
@@ -399,9 +399,11 @@ Si l'unité cible est composée de gobelins, les chances diminuent encore à 35 
 
 Par exemple, une boule de feu qui ferait 50 dégâts (5d10 + 15) ne fait que (90 % contre un elfe équipé d'une [épée en laen][war-table-resistance-a-la-magie-id] * 70 %) = 63 % de cela, soit environ 31 dégâts.  
 
-## Tour des Mages
+[](){ #magic-mage-tower-fr-id }
 
-Une [Tour de Mage][tour-de-mage] augmente la régénération de l'aura de 75 % et augmente le niveau effectif de tout sort lancé en son sein de 1, le cas échéant, en plus d'un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"} sans augmenter le coût.  
+## Tour de Mage
+
+Une [Tour de Mage][building-mage-tower-fr-id]{title="Mage Tower"} augmente la régénération de l'aura de 75 % et augmente le niveau effectif de tout sort lancé en son sein de 1, le cas échéant, en plus d'un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"} sans augmenter le coût.  
 De plus, la probabilité d’un échec du sort est considérablement réduite.  
 
 [](){ #magic-familiers-id }
@@ -455,7 +457,7 @@ Ce n'est que grâce à la magie que la réalité peut être modifiée de telle m
 De plus, vous ne pouvez pas emmener de pierres, de chevaux, de chars ou de catapultes dans le monde des Esprits.  
 Seulement les **Chevaux elfiques** semblent être capables de survivre en tant que montures magiques dans l'Astral.  
 
-En général, tout le monde devrait être mis en garde contre une traversée imprudente dans l'Astral, car celui-ci est habité par des [créatures monstrueuses][morts-vivants] qui ne peuvent être vaincus par des armes ordinaires et qui privent impitoyablement leurs victimes de leur volonté et de leur mémoire.  
+En général, tout le monde devrait être mis en garde contre une traversée imprudente dans l'Astral, car celui-ci est habité par des [créatures monstrueuses][morts-vivants-connus] qui ne peuvent être vaincus par des armes ordinaires et qui privent impitoyablement leurs victimes de leur volonté et de leur mémoire.  
 Seuls ceux qui portent avec eux des armes magiques puissantes  ou sont capables de se cacher extrêmement bien des regards hostiles seront immunisés contre ces horreurs de l'Astral.  
 Les autres devront compter sur leurs alliés !  
 

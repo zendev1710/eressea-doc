@@ -35,7 +35,7 @@ Partei 300:
 
 Règles restrictives :
 
-- **lorsqu'ils [nagent][nager]**, les [Aquariens][aquariens] ne peuvent pas transporter d'autres peuples, ni emmener de chevaux ni des chars avec eux
+- **lorsqu'ils [nagent][nager]**, les [aquariens][aquariens]{title="Aquarians"} ne peuvent pas transporter d'autres peuples, ni emmener de chevaux ni des chars avec eux
 - les [Insectes][insectes] peuvent être transportés grâce à l'ordre `CARRY`, mais ne peuvent pas être emmenés dans ou à travers un glacier
 
 ## Voir aussi

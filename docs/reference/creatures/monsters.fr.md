@@ -10,7 +10,7 @@ La Faction des Monstres est actuellement la seule faction de PNJ dans Eressea.
 Elle avait l'ID 0, mais a l'ID (ii) depuis le tour 572. Pourquoi (ii) ? Si l'on convertit ii de la base 36 au système décimal, on obtient 666.  
 
 Il existe de nombreux peuples de monstres avec des caractéristiques et des capacités différentes.  
-Les plus répandues sont les différents types de [Morts-Vivants][morts-vivants-connus], les [dragons][dragons-connus] et leur cortège.  
+Les plus répandues sont les différents types de [morts-vivants][morts-vivants-connus], les [dragons][dragons-connus] et leur cortège.  
 
 Certains types de monstres sont plutôt rares, voire uniques.  
 D'autres, tels que les [Braineaters][mangeurs-de-cerveau], ne se trouvent (presque) uniquement dans certaines régions.  
@@ -24,7 +24,7 @@ Ils éclosent d'œufs en tant que jeunes dragons, se transforment plus tard en d
 Des rumeurs courent selon lesquelles les dragons peuvent également atteindre Eressea depuis la Sphère du Chaos.  
 
 Les dragons sont particulièrement désagréables car ils chassent et dévorent les paysans.  
-Souvent, les paysans ainsi tués reviennent plus tard sous forme de [Morts-Vivants][morts-vivants-connus].  
+Souvent, les paysans ainsi tués reviennent plus tard sous forme de [morts-vivants][morts-vivants].  
 
 Les dragons peuvent acquérir différentes compétences et devenir ainsi encore plus dangereux.  
 

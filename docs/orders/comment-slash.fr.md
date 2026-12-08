@@ -11,7 +11,7 @@ Contrairement à un commentaire qui suit un [`;`][cmd-comment-fr], ce commentair
 
 ```text
 UNIT 123; Cent vingt-trois [20,450$]
-// Entretien de la Tour des mages
+// Entretien de la Tour de mage
 @GIVE 234 1000 silver
 // Apprendre de temps en temps le combat à l'arme d'hast
 TAX

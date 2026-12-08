@@ -9,7 +9,9 @@ Les compétences sont un élément essentiel qui définit une [unité][cmd-unit-
 Toutes les personnes d'une unité ont les mêmes compétences. Elles doivent d'abord les apprendre.  
 Pour être précis, avec l'ordre [`LEARN`][cmd-learn-fr], une unité peut faire une tentative par tour pour gagner un nouveau niveau.
 
-## Progression par usage
+[](){ #skills-progression-by-use-fr-id }
+
+## Progression à l'usage
 
 Certaines compétences s'améliorent également en les utilisant. Si l'unité utilise la compétence, il y a 1/3 de chances qu'elle gagne de l'expérience (et donc 2/3 de chances qu'elle n'en gagne pas).  
 Ainsi, en exerçant une compétence, une unité progresse statistiquement à environ 1/3 de la vitesse d'apprentissage (par `LEARN`).

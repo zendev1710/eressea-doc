@@ -7,9 +7,13 @@ alias: buildings
 
 # Buildings
 
-There are a number of different buildings in Eressea that offer different benefits. Apart from castles and monuments, all buildings have a recurring maintenance cost to keep them running.
+There are a number of different buildings in Eressea that offer different benefits.
+
+[](){ #buildings-maintenace-id }
 
 ## Maintenance
+
+Apart from castles and monuments, all buildings have a recurring maintenance cost to keep them running.  
 
 These maintenance costs are generally independent of the size of the building and must be paid at the start of the turn by the building owner, between the [`GIVE`][cmd-give] order and long orders (see [[orders-sequence]]).
 So a unit cannot collect taxes and then pay for its maintenance with the money collected.

@@ -32,7 +32,7 @@ La route terminée fonctionne même sans que l'entretien soit payé.
 Pour construire une route depuis la plaine en (0,0) jusqu'à la montagne en (1,1), en passant par le marais en (1,0), vous avez besoin de :
 
 - en (0,0) 50 pierre pour `MAKE Road E`
-- en (1,0) un [barrage] opérationnel pendant la construction et coûtant 1 000 silver et 3 bois par tour.
+- en (1,0) un [barrage][barrage]{title="Dam"} opérationnel pendant la construction et coûtant 1 000 silver et 3 bois par tour.
 - en (1,0) 75 pierre pour `MAKE Road W`
 - en (1,0) 75 pierre pour `MAKE Road NE`
 - en (1,1) 250 pierre pour `MAKE Road SW`

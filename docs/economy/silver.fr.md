@@ -68,7 +68,7 @@ Les unités de Morts-vivants ne se régénèrent pas
 
 La compétence de [voile][skill-voile-id]{title="Sailing"} n'est réduite que d'un niveau lorsque les unités sont affamées.  
 Néanmoins, la famine en mer est une situation critique.  
-D'une part, personne d'autre que les [aquariens] ne peut y travailler, on dépend donc d'un apport extérieur de Silvers.  
+D'une part, personne d'autre que les [aquariens][aquariens]{title="Aquarians"} ne peut y travailler, on dépend donc d'un apport extérieur de Silvers.  
 D'autre part, il peut arriver qu'en raison de la réduction de compétence, on n'ait plus assez de niveaux de [voile][skill-voile-id]{title="Sailing"} pour manœuvrer le [bateau][bateaux-id], ce qui fait que ce dernier subit des dommages et dérive.  
 
 La faim est presque mortelle au contact de l'ennemi, par exemple en cas de vol ou d'erreur de planification.  
@@ -89,7 +89,7 @@ Cela peut avoir plusieurs causes :
 - Les paysans gagnent suffisamment de silvers, mais les unités de joueurs [taxent][cmd-tax-fr] avant que les paysans n'aient pu subvenir à leurs besoins.
 - De plus, des rumeurs circulent sur des événements particuliers qui peuvent temporairement ou définitivement dégrader la fertilité d'une région, empêchant les paysans de subvenir à leurs besoins.
 
-Les paysans affamés peuvent ressusciter plus tard sous la forme de [morts-vivants].  
+Les paysans affamés peuvent ressusciter plus tard sous la forme de [morts-vivants][morts-vivants].  
 
 ## Revenus
 

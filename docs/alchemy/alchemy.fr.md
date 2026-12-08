@@ -237,7 +237,7 @@ Plantes nécessaires pour concocter cette potion :
 *Potion of nest warmth (EN), Nestwärme (DE)*.
 <!-- cspell:enable -->
 
-:   Permet aux **[Insectes][insectes]** de recruter **même en hiver**.
+:   Permet aux [**insectes**][insectes]{title="Insects"} de recruter **même en hiver**.
 
 *Objectif :* permettre le recrutement d'Insectes en hiver.  
 *Niveau :* **3**.  

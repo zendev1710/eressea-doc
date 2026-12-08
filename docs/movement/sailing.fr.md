@@ -92,7 +92,7 @@ Cela s'applique bien sûr aussi à [`RIDE`][cmd-ride-fr] et [`CARRY`][cmd-carry-
 
 ## Nager
 
-Les [aquariens][aquariens] peuvent nager jusqu'à terre à partir d'un bateau qui se trouve dans une région océanique à côté de régions terrestres, mais pas l'inverse.  
+Les [aquariens][aquariens]{title="Aquarians"} peuvent nager jusqu'à terre à partir d'un bateau qui se trouve dans une région océanique à côté de régions terrestres, mais pas l'inverse.  
 Cela fonctionne comme un mouvement normal avec [`MOVE`][cmd-move-fr] et seulement si l'unité n'est pas surchargée.  
 Ils peuvent emporter des objets, mais pas de chevaux, même si l'unité qui nage peut les porter.  
 De même [transporter][cmd-carry-fr] des personnes d'autres peuples n'est pas possible de cette manière, mais les aquariens peuvent se transporter mutuellement.  

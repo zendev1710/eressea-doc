@@ -261,6 +261,8 @@ Une unité peut fabriquer un chariot par personne et niveau de compétence.
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un charron.  
 
+[](){ #skill-herbalism-fr-id }
+
 ## Herboristerie
 
 <!-- cspell:disable -->

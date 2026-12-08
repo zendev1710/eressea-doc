@@ -19,7 +19,7 @@ alias: tableaux-potions-et-plantes
 |   2   | [Onguent de soin][onguent-de-soin]{title="Ointment"}                      | Soigne jusqu'à 400 points de vie                                                     |
 |   2   | [Sang de paysan][sang-de-paysan]{title="Peasant blood"}                   | Jusqu'à 100 démons peuvent se passer de tuer des paysans                             |
 |   3   | [Bien-être des chevaux][bien-etre-des-chevaux]{title="Horsepower potion"} | **50 chevaux** mettent au monde jusqu'à **4 poulains**                               |
-|   3   | [Chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"}           | Permet aux **[Insectes]** de recruter **même en hiver**                              |
+|   3   | [Chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"}           | Permet aux [**insectes**][insectes]{title="Insects"} de recruter **même en hiver**   |
 |   3   | [Huile de cervelle][huile-de-cervelle]{title="Brain wax"}                 | Augmente les chances **d'apprentissage pour 10 personnes                             |
 |   3   | [Pain d'andouille][pain-dandouille]{title="Duncebun"}                     | Freine l'apprentissage de 10 personnes                                               |
 |   3   | [Sang de berserker][sang-de-berserker]{title="Berserkers blood"}          | 10 personnes reçoivent un modificateur d'attaque de **+1** au combat.                |

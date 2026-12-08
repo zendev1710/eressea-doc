@@ -9,7 +9,7 @@ alias: plantes
 
 **Les plantes** se ramassent avec l'ordre [`MAKE HERBS`][cmd-make-fr].  
 
-Selon le niveau dans la compétence [Herboristerie], on ramasse plus ou moins de plantes dans une région.  
+Selon le niveau en [Herboristerie][herboristerie]{title="Herbalism"}, on ramasse plus ou moins de plantes dans une région.  
 Chaque région n'a qu'un seul type de plantes.  
 Les plantes repoussent comme les arbres;  
 si l'on ne fait pas attention, on peut très bien cueillir toutes les plantes d'une région et devoir alors en replanter grâce à l'ordre [`GROW HERBS`][cmd-grow-fr].  
@@ -74,7 +74,7 @@ Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Hig
 *Waterfinder (EN), Wasserfinder (DE)*.
 <!-- cspell:enable -->
 
-Cette plante indicatrice d’humidité en milieu aride pousse uniquement dans le [désert].  
+Cette plante indicatrice d’humidité en milieu aride pousse uniquement dans le [desert-fr-id]{title="Desert"}.  
 
 ### Cire fissurée
 
@@ -82,7 +82,7 @@ Cette plante indicatrice d’humidité en milieu aride pousse uniquement dans le
 *gapgrowth (EN), Spaltwachs (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [montagnes].  
+Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
 
 ### Gousse
 
@@ -90,7 +90,7 @@ Cette plante pousse uniquement dans les [montagnes].
 *Windbag (EN), Windbeutel (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement sur les [hauts-plateaux].  
+Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Highland"}.  
 
 ### Herbe de clairon
 
@@ -106,7 +106,7 @@ Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.
 *Rock weed (EN), Steinbeißer (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [montagnes].  
+Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
 
 ### Lichen des cavernes
 
@@ -114,7 +114,7 @@ Cette plante pousse uniquement dans les [montagnes].
 *Cave lichen (EN), Höhlenglimm (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [montagnes].  
+Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
 
 ### Lierre d'araignée
 
@@ -156,7 +156,7 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 *Peyote (EN), Kakteenschwitz (DE)*.
 <!-- cspell:enable -->
 
-Ce petit cactus sans épines qui pousse uniquement dans le [désert].  
+Ce petit cactus sans épines qui pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.  
 
 ### Pétale de cristal de neige
 
@@ -172,7 +172,7 @@ Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"
 *Sand reeker (EN), Sandfäule (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans le [désert].  
+Cette plante pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.  
 
 ### Racine de nœud
 

@@ -7,7 +7,7 @@ alias: cmd-leave-fr
 
 **`LEAVE`**  
 
-Avec cet ordre, L'unité abandonne le bateau ou le bâtiment dans lequel elle se trouve.  
+Avec cet ordre, l'unité abandonne le bateau ou le bâtiment qu'elle occupe.  
 
 En utilisant l'ordre [`ENTER`][cmd-enter-fr] ou [`MOVE`][cmd-move-fr], les unités quitteront parfois automatiquement leurs bateaux ou leurs bâtiments.
 Cependant, cela ne fonctionne pas toujours : si l'unité est le capitaine d'un bateau et utilise l'ordre `MOVE`, elle tentera de naviguer dans la direction voulue, même s'il y a une terre à cet endroit.  

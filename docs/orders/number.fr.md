@@ -4,10 +4,10 @@ alias: cmd-number-fr
 ---
 # `NUMBER`
 
-**`NUMBER UNIT`**` ``[`*`<nouvel identifiant>`*`]`  
-**`NUMBER FACTION`**` ``[`*`<nouvel identifiant>`*`]`  
-**`NUMBER SHIP`**` ``[`*`<nouvel identifiant>`*`]`  
-**`NUMBER BUILDING`**` ``[`*`<nouvel identifiant>`*`]`  
+**`NUMBER UNIT`**`[`*`<nouvel identifiant>`*`]`  
+**`NUMBER FACTION`**`[`*`<nouvel identifiant>`*`]`  
+**`NUMBER SHIP`**`[`*`<nouvel identifiant>`*`]`  
+**`NUMBER BUILDING`**`[`*`<nouvel identifiant>`*`]`  
 
 Cela vous permet d'attribuer un nouvel identifiant à une unité, un bateau, un bâtiment ou même votre propre faction.  
 

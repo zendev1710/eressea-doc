@@ -59,32 +59,31 @@ Ceci est utilisé avec avantage pour les **mages**.
 
 ## `COMBAT FLEE`
 
-Si une unité prête à [fuir][la-fuite] est impliquée dans un combat, elle tentera de fuir avant chaque round de combat.  
+Si une unité avec ce statut est impliquée dans un combat, elle tentera de [fuir][la-fuite] avant chaque tour de combat.  
 
-<!-- TODO: find escape section and combat chapter -->
-Pour plus d'informations sur le comportement de fuite, consultez la section [Échappement] du chapitre Combat.  
+Ce statut de combat devrait être mis à profit par presque tous les « civils » (sans arme ni compétence de combat).  
 
-Ce statut de combat est mis à profit par presque tous les « civils » (sans arme ni compétence de combat).  
-
-Si même une personne d'une unité réussit à s'échapper d'un combat, elle quitte automatiquement les bâtiments ou les bateaux terrestres dans lesquels elle se trouve.  
-Il est donc important de se demander si ce statut a du sens pour les occupants d'un bâtiment ou d'un bateau.  
+Dès qu'une personne d'une unité réussit à s'échapper d'un combat, l'unité complète prend la fuite.  
+Elle quitte alors automatiquement les bâtiments ou les bateaux terrestres qu'elle occupait.  
+Il est donc important de se demander si ce statut est pertinent pour les occupants d'un bâtiment ou d'un bateau.  
 
 Les unités avec ce statut de combat ne peuvent pas non plus [attaquer][cmd-attack-fr] ni [garder][cmd-guard-fr].  
-Si une unité de garde se place en `COMBAT FLEE`, la garde est immédiatement annulée, avec les conséquences correspondantes.  
+Si une unité de garde se place en `COMBAT FLEE`, la garde est **immédiatement** annulée, avec les conséquences correspondantes.  
+
 Les unités avec ce statut de combat peuvent toujours se déplacer après le combat (avec [`MOVE`][cmd-move-fr], [`ROUTE`][cmd-route-fr], [`FOLLOW`][cmd-follow-fr]).  
 
 !!! warning "Attention"
     Les unités avec `COMBAT FLEE` ou `COMBAT NOT` se battront si elles sont attaquées et que les deux premières lignes sont débordées.  
-    Cela signifie que les mage font aussi de la magie.  
-    Les sorts pré-combat et post-combat sont lancés même si les lignes de front ne sont pas débordées.  
-    Si vous souhaitez éviter cela, vous pouvez désactiver le [statut des sorts de combat][cmd-combatspell-fr].
+    Dans cette même situation de débordement, les mages avec l'un de ces statuts de combat lanceront leurs sorts de pré-combat et post-combat activés.  
+    Ces sorts de combat sont lancés même si les lignes de front ne sont pas débordées.  
+    Pour éviter cela, vous pouvez [désactiver les sorts de combat][cmd-combatspell-fr].
 
 Faire fonctionner des catapultes est une tâche qui demande beaucoup de préparation, donc une unité ayant le statut de combat `COMBAT NOT` ou `COMBAT FLEE` ne tirera pas de munitions, mais utilisera toute autre arme si elle en possède une et sait s'en servir.
 
-!!! warning "Attention"
-    Les personnes avec **peu de points de vie** qui ne sont pas en `COMBAT FLEE` fuiront dès qu’elles auront été touchées au combat.  
+!!! info "Fuite de dernier recours"
+    Les personnes **avec peu de points de vie** et qui ne sont pas en `COMBAT FLEE` tentent de fuir dès qu’elles sont touchées au combat.  
     Les coups dont les points de dégâts ont été complètement stoppés par l'armure et les tentatives de coup ratées comptent également.  
-    Bien entendu, les personnes ayant `COMBAT FLEE` fuient avant.
+    Pour rappel, les personnes avec le statut `COMBAT FLEE` fuient plus tôt.
 
 ## `COMBAT NOT`
 

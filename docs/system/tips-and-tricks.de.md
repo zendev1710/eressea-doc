@@ -56,7 +56,7 @@ Voraussetzung ist natürlich, dass man in der Region, in der man rekrutieren wil
 ## Bauern als Kundschafter
 
 [Umherwandernde Bauern][bauernwanderung] bringen aufschlußreiche Informationen aus Nachbarregionen mit.  
-Erhöht sich die Zahl der Bauern einer Region plötzlich deutlich schneller als dies durch die natürliche [Bauernvermehrung][bauernvermehrung] erklärbar ist, dann sind aus Nachbarregionen zugewanderte Bauern die Ursache.  
+Erhöht sich die Zahl der Bauern einer Region plötzlich deutlich schneller als dies durch die natürliche [Bauernvermehrung][population-growth-de-id] erklärbar ist, dann sind aus Nachbarregionen zugewanderte Bauern die Ursache.  
 Häufig sind dafür Monster verantwortlich, die sich in der Nachbarschaft eingenistet haben und dort Bauern verscheuchen.  
 Die zweite Alternative sind Bauern, die in ihrer Heimat keine Arbeit finden.
 

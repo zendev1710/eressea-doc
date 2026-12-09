@@ -60,7 +60,7 @@ La condition préalable est bien sûr de disposer de deux unités dans la régio
 ## Les paysans comme éclaireurs
 
 Les [paysans nomades][migration-paysanne] apportent des informations précieuses des régions voisines.  
-Si le nombre de paysans dans une région augmente soudainement et bien plus vite que ne le permettrait la croissance naturelle de la population rurale, la cause est la [migration de paysans][proliferation-des-paysans] venus des régions voisines.  
+Si le nombre de paysans dans une région augmente soudainement et bien plus vite que ne le permettrait la [croissance naturelle de la population rurale][population-growth-fr-id], la cause est la [migration de paysans][migration-paysanne] venus des régions voisines.  
 Souvent, des monstres ayant élu domicile dans les environs et chassant les paysans en sont responsables.  
 Une autre possibilité est que certains paysans ne trouvent pas de travail dans leur région d'origine.  
 

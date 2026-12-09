@@ -4,19 +4,19 @@ alias: cmd-name-fr
 ---
 # `NAME`
 
-**`NAME UNIT "<nouveau nom>"`*  
-**`NAME FOREIGN UNIT <unit-id> "<nouveau nom>"`**  
-**`NAME FOREIGNUNIT UNIT <unit-id> "<nouveau nom>"`**  
-**`NAME FACTION "<nouveau nom>"`**  
-**`NAME FOREIGN FACTION <faction-id> "<nouveau nom>"`**  
-**`NAME CASTLE "<nouveau nom>"`**  
-**`NAME FOREIGN CASTLE <building-id> "<nouveau nom>"`**  
-**`NAME BUILDING "<nouveau nom>"`**  
-**`NAME FOREIGN BUILDING <building-id> "<nouveau nom>"`**  
-**`NAME SHIP "<nouveau nom>"`**  
-**`NAME FOREIGN SHIP <ship-id> "<nouveau nom>"`**  
-**`NAME REGION "<nouveau nom>"`**  
-**`NAME GROUP "<nouveau nom>"`**  
+**`NAME UNIT "<nom>"`*  
+**`NAME FOREIGN UNIT <unit-id> "<nom>"`**  
+**`NAME FOREIGNUNIT UNIT <unit-id> "<nom>"`**  
+**`NAME FACTION "<nom>"`**  
+**`NAME FOREIGN FACTION <faction-id> "<nom>"`**  
+**`NAME CASTLE "<nom>"`**  
+**`NAME FOREIGN CASTLE <building-id> "<nom>"`**  
+**`NAME BUILDING "<nom>"`**  
+**`NAME FOREIGN BUILDING <building-id> "<nom>"`**  
+**`NAME SHIP "<nom>"`**  
+**`NAME FOREIGN SHIP <ship-id> "<nom>"`**  
+**`NAME REGION "<nom>"`**  
+**`NAME GROUP "<nom>"`**  
 
 Renomme l'élément spécifié.  
 

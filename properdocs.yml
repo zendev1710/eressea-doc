@@ -128,7 +128,6 @@ plugins:
             Magic: Magie
             Alchemy: Alchimie
             Orders: Ordres
-            Misc: Divers
             Reference: Références
             Tools: Outils
             Dev: Dév.
@@ -181,6 +180,7 @@ plugins:
             Faction pool: Réserve de faction
             Silver: Argent
             Items pool: Réserve d'objets
+            Population growth: Croissance de la population
             # War submenu
             #War: Guerre
             Alliances: Alliances
@@ -229,7 +229,6 @@ plugins:
             Magic: Magie
             Alchemy: Alchemie
             Orders: Befehle
-            Misc: Versch
             References: Referenzen
             Dev: Entwicklung
             Tools: Werkzeuge
@@ -328,6 +327,7 @@ plugins:
               - Ships: economy/ships.md
               - Faction pool: economy/faction-pool.md
               - Items pool: economy/items-pool.md
+              - Population growth: economy/population-growth.md
             - Combat:
               - War: combat/war.md
               - Armed unit: combat/armed.md
@@ -423,9 +423,7 @@ plugins:
                 - ZÜCHTE: orders/grow.md
             - Misc:
               - Events:
-                - reference/items/birthday-cake.md
                 - scenarios/christmas.md
-                - reference/items/christmas-tree.md
               # TODO: remove scenarios
               - Scenarios:
                 # - farmers-hike.md # TODO: farmers-hike.md does not exist in docs/
@@ -602,6 +600,7 @@ nav:
     - Ships: economy/ships.md
     - Faction pool: economy/faction-pool.md
     - Items pool: economy/items-pool.md
+    - Population growth: economy/population-growth.md
   - Combat:
     - War: combat/war.md
     - Armed unit: combat/armed.md
@@ -697,9 +696,7 @@ nav:
       - WORK: orders/work.md
   - Misc:
     - Events:
-      - reference/items/birthday-cake.md
       - scenarios/christmas.md
-      - reference/items/christmas-tree.md
     # TODO: begin
     - Scenarios:
       # - farmers-hike.md # TODO: farmers-hike.md does not exist in docs/

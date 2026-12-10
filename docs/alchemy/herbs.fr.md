@@ -74,7 +74,7 @@ Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Hig
 *Waterfinder (EN), Wasserfinder (DE)*.
 <!-- cspell:enable -->
 
-Cette plante indicatrice d’humidité en milieu aride pousse uniquement dans le [desert-fr-id]{title="Desert"}.  
+Cette plante indicatrice d’humidité en milieu aride pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.  
 
 ### Cire fissurée
 

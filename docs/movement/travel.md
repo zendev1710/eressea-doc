@@ -122,6 +122,8 @@ For example, a unit wants to walk two regions to the east:
 - the middle region needs to have roads to the east and west
 - the destination needs to have a road to the west - all of which must be completed, too
 
+[](){ #horse-and-carriage-id }
+
 ## Horse and Carriage
 
 The **movement speed** on foot without [road][roads-id] is one region per turn; with a road, it's two.  

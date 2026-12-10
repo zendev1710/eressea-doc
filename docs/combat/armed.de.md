@@ -3,6 +3,8 @@
 alias: bewaffnet
 ---
 
+[](){ #armed-de-id }
+
 # Bewaffnet
 
 Eine Einheit gilt als bewaffnet, wenn sie über ein [Kampftalent][liste-der-talente] (Hiebwaffen, Stangenwaffen, Bogenschießen, Armbrustschießen, Katapultbedienung) und mindestens eine Waffe des entsprechenden Typs verfügt.

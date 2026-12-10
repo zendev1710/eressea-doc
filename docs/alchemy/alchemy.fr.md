@@ -78,6 +78,8 @@ Vous trouverez ci-dessous la liste des potions par ordre croissant de niveau.
 
 ### Niveau 1
 
+[](){ #potions-goliath-water-fr-id }
+
 #### Eau de Goliath
 
 <!-- cspell:disable -->
@@ -94,6 +96,8 @@ Plantes nécessaires pour concocter cette potion :
 
 - [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}
 - [herbe de clairon][herbe-de-clairon]{title="Bugleweed"}
+
+[](){ #potions-water-of-life-fr-id }
 
 #### Eau de vie
 
@@ -112,6 +116,8 @@ Plantes nécessaires pour concocter cette potion :
 - [amour d'Elfes][amour-delfes]{title="Elvendear"}
 - [racine de nœud][racine-de-nud]{title="Knotroot"}
 
+[](){ #potions-potion-of-truth-fr-id }
+
 #### Potion de vérité
 
 <!-- cspell:disable -->
@@ -127,6 +133,8 @@ Plantes nécessaires pour concocter cette potion :
 
 - [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}
 - [racine plate][racine-plate]{title="Flatroot"}
+
+[](){ #potions-seven-mile-tea-fr-id }
 
 #### Thé des sept lieues
 
@@ -147,6 +155,8 @@ Plantes nécessaires pour concocter cette potion :
 
 ### Niveau 2
 
+[](){ #potions-busybeer-fr-id }
+
 #### Breuvage de labeur
 
 <!-- cspell:disable -->
@@ -165,6 +175,8 @@ Plantes nécessaires pour concocter cette potion :
 - [mandragore][mandragore]{title="Mandrake"}
 - [témérité piquante][temerite-piquante]{title="Tangy temerity"}
 
+[](){ #potions-ointment-fr-id }
+
 #### Onguent de soin
 
 <!-- cspell:disable -->
@@ -182,6 +194,8 @@ Plantes nécessaires pour concocter cette potion :
 - [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}
 - [témérité piquante][temerite-piquante]{title="Tangy temerity"}
 - [tsuga blanc][tsuga-blanc]{title="White hemlocks"}
+
+[](){ #potions-peasant-blood-fr-id }
 
 #### Sang de paysan
 
@@ -211,6 +225,8 @@ Plantes nécessaires pour concocter cette potion :
 
 ### Niveau 3
 
+[](){ #potions-horsepower-potion-fr-id }
+
 #### Bien-être des chevaux
 
 <!-- cspell:disable -->
@@ -231,6 +247,8 @@ Plantes nécessaires pour concocter cette potion :
 - [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}
 - [racine de nœud][racine-de-nud]{title="Knotroot"}
 
+[](){ #potions-potion-of-nest-warmth-fr-id }
+
 #### Chaleur du nid
 
 <!-- cspell:disable -->
@@ -250,6 +268,8 @@ Plantes nécessaires pour concocter cette potion :
 - [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
 - [peyote][peyote-fr-id]{title="Peyote"}
 
+[](){ #potions-brain-wax-fr-id }
+
 #### Huile de cervelle
 
 <!-- cspell:disable -->
@@ -268,6 +288,8 @@ Plantes nécessaires pour concocter cette potion :
 - [herbe de clairon][herbe-de-clairon]{title="Bugleweed"}
 - [herbe de roche][herbe-de-roche]{title="Rock weed"}
 - [tamaris][tamaris]{title="Waterfinder"}
+
+[](){ #potions-duncebun-fr-id }
 
 #### Pain d'andouille
 
@@ -295,6 +317,8 @@ Plantes nécessaires pour concocter cette potion :
     L'effet de la potion échoue si le niveau de [discrétion][skill-discretion-id]{title="Stealth"} de l'unité agissante est inférieur ou égal **au niveau de [perception][skill-perception-fr-id]{title="Perception"} + 2** de la victime.  
     Dans ce cas, vous obtenez un message d'erreur et le [pain d'andouille][pain-dandouille]{title="Duncebun"} n'est pas consommé (il reste à l'unité).
 
+[](){ #potions-berserkers-blood-fr-id }
+
 #### Sang de berserker
 
 <!-- cspell:disable -->
@@ -316,6 +340,8 @@ Plantes nécessaires pour concocter cette potion :
 
 ### Niveau 4
 
+[](){ #potions-peasant-love-potion-fr-id }
+
 #### Amour des paysans
 
 <!-- cspell:disable -->
@@ -335,6 +361,8 @@ Plantes nécessaires pour concocter cette potion :
 - [mandragore][mandragore]{title="Mandrake"}
 - [morille][morille]{title="Bubblemorel"}
 - [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"}
+
+[](){ #potions-elixir-of-power-fr-id }
 
 #### Élixir de pouvoir
 
@@ -356,6 +384,8 @@ Plantes nécessaires pour concocter cette potion :
 - [morille][morille]{title="Bubblemorel"}
 - [sang de dragon][sang-de-dragon]{title="Dragonblood"}
 - [tamaris][tamaris]{title="Waterfinder"}
+
+[](){ #potions-healing-potion-fr-id }
 
 #### Potion de guérison
 

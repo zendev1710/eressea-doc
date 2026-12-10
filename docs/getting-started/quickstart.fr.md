@@ -1,9 +1,9 @@
 ---
-# cSpell:locale en-GB
-alias: quickstart
+# cSpell:locale fr
+alias: quickstart-fr
 ---
 
-[](){ #quickstart-id }
+[](){ #quickstart-fr-id }
 
 # Quick start
 

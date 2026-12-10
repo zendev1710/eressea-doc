@@ -57,6 +57,8 @@ Durch den Bau von [Straßen][strassen-id] kann die Reisegeschwindigkeit um eine 
 Dabei müssen alle Regionen, durch die man reist, ein komplettes Straßennetz aufweisen.  
 Will man also zu Fuß in einer Woche zwei Regionen weit nach Osten reisen, benötigt die Startregion eine vollständige Straße nach Osten, die mittlere Region je eine vollständige Straßen nach Osten und Westen und die Zielregion eine vollständige Straße nach Westen.
 
+[](){ #horse-and-carriage-de-id }
+
 ## Pferd und Wagen
 
 Die **Bewegungsgeschwindigkeit** zu Fuß beträgt ohne [Straße][strassen-id] eine Region pro Runde; mit Straße sind es zwei.  

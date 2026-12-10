@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: arme-et-pret-au-combat
 ---
+
+[](){ #armed-fr-id }
 
 # Armé
 

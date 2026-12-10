@@ -3,6 +3,8 @@
 alias: armed
 ---
 
+[](){ #armed-id }
+
 # Armed
 
 A unit is considered armed if it possesses a [combat skill][combat-skills] and at least one weapon of the corresponding type.

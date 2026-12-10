@@ -73,6 +73,8 @@ Below you will find the list of potions in ascending order of level.
 
 ### Level 1
 
+[](){ #potions-goliath-water-id }
+
 #### Goliath water
 
 :   10 men can carry as much as 10 horses.
@@ -86,6 +88,8 @@ To prepare this potion, you will need the following herbs:
 - [bugleweed][bugleweed]
 - [fjord fungus][fjord-fungus]
 
+[](){ #potions-potion-of-truth-id }
+
 #### Potion of truth
 
 :   *This potion hasn't had a function for a long time*.
@@ -97,6 +101,8 @@ To prepare this potion, you will need the following herbs:
 
 - [fjord fungus][fjord-fungus]
 - [flatroot][flatroot]
+
+[](){ #potions-seven-mile-tea-id }
 
 #### Seven mile tea
 
@@ -110,6 +116,8 @@ To prepare this potion, you will need the following herbs:
 
 - [cobalt fungus][cobalt-fungus]
 - [windbag][windbag]
+
+[](){ #potions-water-of-life-id }
 
 #### Water of life
 
@@ -126,6 +134,8 @@ To prepare this potion, you will need the following herbs:
 
 ### Level 2
 
+[](){ #potions-busybeer-id }
+
 #### Busybeer
 
 :   **Doubles the productivity of 10 men** when using **`MAKE`** order.
@@ -140,6 +150,8 @@ To prepare this potion, you will need the following herbs:
 - [mandrake][mandrake]
 - [tangy temerity][tangy-temerity]
 
+[](){ #potions-ointment-id }
+
 #### Ointment
 
 :   Heals up to 400 hit points.
@@ -153,6 +165,8 @@ To prepare this potion, you will need the following herbs:
 - [cobalt fungus][cobalt-fungus]
 - [tangy temerity][tangy-temerity]
 - [white hemlocks][white-hemlocks]
+
+[](){ #potions-peasant-blood-id }
 
 #### Peasant blood
 
@@ -175,6 +189,8 @@ To prepare this potion, you will need the following ingredients:
 
 ### Level 3
 
+[](){ #potions-berserkers-blood-id }
+
 #### Berserkers blood
 
 :   10 men receive a **+1 attack** modifier in combat.
@@ -190,6 +206,8 @@ To prepare this potion, you will need the following herbs:
 - [sand reeker][sand-reeker]
 - [white hemlocks][white-hemlocks]
 
+[](){ #potions-brain-wax-id }
+
 #### Brain wax
 
 :   Increases the chances for up to **10 men** of **learning a skill**.
@@ -204,6 +222,8 @@ To prepare this potion, you will need the following herbs:
 - [rock weed][rock-weed]
 - [waterfinder][waterfinder]
 - [windbag][windbag]
+
+[](){ #potions-duncebun-id }
 
 #### Duncebun
 
@@ -225,6 +245,8 @@ To prepare this potion, you will need the following herbs:
     The application of the potion fails if the `Stealth` skill of the acting unit is less or equal to the victim's `Perception` level **+ 2**.  
     In this case, you get an error message and the duncebun is not used up (thus it remains to the unit).
 
+[](){ #potions-horsepower-potion-id }
+
 #### Horsepower potion
 
 :   50 horses give birth to up to **4 foals**.
@@ -239,6 +261,8 @@ To prepare this potion, you will need the following herbs:
 - [knotroot][knotroot]
 - [peyote][peyote-id]
 - [sand reeker][sand-reeker]
+
+[](){ #potions-potion-of-nest-warmth-id }
 
 #### Potion of nest warmth
 
@@ -257,6 +281,8 @@ To prepare this potion, you will need the following herbs:
 
 ### Level 4
 
+[](){ #potions-elixir-of-power-id }
+
 #### Elixir of power
 
 :   10 men get **5 times their normal hit points**.
@@ -274,6 +300,8 @@ To prepare this potion, you will need the following herbs:
 - [waterfinder][waterfinder]
 - [windbag][windbag]
 
+[](){ #potions-healing-potion-id }
+
 #### Healing potion
 
 :   one person survives otherwise fatal damage; only possible once per person per week.
@@ -289,6 +317,8 @@ To prepare this potion, you will need the following herbs:
 - [gapgrowth][gapgrowth]
 - [ice begonia][ice-begonia]
 - [windbag][windbag]
+
+[](){ #potions-peasant-love-potion-id }
 
 #### Peasant love potion
 

@@ -424,10 +424,7 @@ plugins:
             - Misc:
               - Events:
                 - scenarios/christmas.md
-              # TODO: remove scenarios
-              - Scenarios:
                 # - farmers-hike.md # TODO: farmers-hike.md does not exist in docs/
-                - scenarios/farmers-proliferation.md
               - Weekly reports: system/communication/weekly-report.md
               - blog/xontormia-express.md
             - References:
@@ -697,10 +694,7 @@ nav:
   - Misc:
     - Events:
       - scenarios/christmas.md
-    # TODO: begin
-    - Scenarios:
-      # - farmers-hike.md # TODO: farmers-hike.md does not exist in docs/
-      - scenarios/farmers-proliferation.md
+    # - farmers-hike.md # TODO: farmers-hike.md does not exist in docs/
     # - the-third-age.md
     - Weekly reports: system/communication/weekly-report.md
     - blog/xontormia-express.md

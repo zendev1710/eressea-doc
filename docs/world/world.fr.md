@@ -151,7 +151,7 @@ Il reste donc actuellement 306 emplois libres dans la région.
 
 36 chevaux sauvages vivent dans la région.  
 Les chevaux n'ont aucune influence sur le nombre d'emplois disponibles.  
-L'[apprivoisement][apprivoisement]{title="Taming"}  permet de capturer les chevaux et de les utiliser par exemple pour le [transport][chevaux-et-chariots] de marchandises ou d'en équiper des combattants.  
+L'[apprivoisement][apprivoisement]{title="Taming"}  permet de capturer les chevaux et de les utiliser par exemple pour le [transport][horse-and-carriage-fr-id] de marchandises ou d'en équiper des combattants.  
 Ces derniers peuvent alors recevoir le [bonus de cavalerie][bonus-et-malus] au combat s'ils sont au moins N2 en [équitation][equitation]{title="Riding"}.  
 
 De plus, il y a des pierres à Vîpot, ce qui n'est pas le cas de tous les déserts, mais cela arrive de temps en temps.  

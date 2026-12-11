@@ -51,7 +51,7 @@ De même, un bateau en mer ne pourra se déplacer que si son chargement ne dépa
 Les trolls ont une capacité de transport supérieure aux autres peuples.
 Les Gobelins ont une capacité de transport moindre.  
 
-Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chariots][horses-and-carriage-fr-id].  
+Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chariots][horse-and-carriage-fr-id].  
 
 | Transporteur                     | Capacité de transport |
 |----------------------------------|----------------------:|
@@ -127,9 +127,9 @@ Si l'une des routes à emprunter n'est pas praticable, l'unité s'arrêtera en c
 
 Plus d'information : [les routes][routes-id].
 
-[](){ horses-and-carriage-fr-id }
+[](){ #horse-and-carriage-fr-id }
 
-### Chevaux et chariots
+### Cheval et chariot
 
 La **vitesse de déplacement** à pied sans [route][routes-id] est de 1 région par tour; avec une route, c'est 2.  
 

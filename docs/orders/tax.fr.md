@@ -11,7 +11,7 @@ alias: cmd-tax-fr
 
 Avec cet ordre, une unité armée et entraînée collecte les impôts auprès des paysans.  
 Pour ce faire, elle a besoin d'une arme et de maîtriser la [compétence][liste-des-competences] correspondante, ainsi que de la compétence de [collecte des impôts][skill-taxation-fr-id].  
-Jusqu'à **20 Silver** sont collectées auprès des paysans par personne [armée et formée à l'arme portée][arme-et-pret-au-combat] et par niveau de compétence en matière de collecte des impôts.  
+Jusqu'à **20 Silver** sont collectées auprès des paysans par personne [armée et formée à l'arme portée][armed-fr-id] et par niveau de compétence en matière de collecte des impôts.  
 
 !!! note
     Les catapultes ne conviennent pas en tant qu'arme pour collecter des impôts.  

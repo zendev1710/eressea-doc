@@ -59,6 +59,8 @@ Nachfolgend finden Sie die Liste der Tränke in aufsteigender Reihenfolge ihrer 
 
 ### Stufe 1
 
+[](){ #potions-goliath-water-de-id }
+
 #### Goliathwasser
 
 :   10 Leute Tragkraft wie Pferde.  
@@ -70,6 +72,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 - [Fjordwuchs][fjordwuchs]
 - [Gurgelkraut][gurgelkraut]
+
+[](){ #potions-seven-mile-tea-de-id }
 
 #### Siebenmeilentee
 
@@ -83,6 +87,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Blauer Baumringel][blauer-baumringel]
 - [Windbeutel][windbeutel]
 
+[](){ #potions-potion-of-truth-de-id }
+
 #### Trank der Wahrheit
 
 :   ***Dieser Trank hat schon seit einiger Zeit keine Funktion mehr***.
@@ -94,6 +100,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 - [Fjordwuchs][fjordwuchs]
 - [Flachwurz][flachwurz]
+
+[](){ #potions-water-of-life-de-id }
 
 #### Wasser des Lebens
 
@@ -109,6 +117,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 ### Stufe 2
 
+[](){ #potions-peasant-blood-de-id }
+
 #### Bauernblut
 
 :   bis zu 100 Dämonen brauchen keinen Bauern zum Fraß.  
@@ -123,6 +133,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Zutaten:
 - [Fjordwuchs][fjordwuchs]
 - [Höhlenglimm][hohlenglimm]
 
+[](){ #potions-busybeer-de-id }
+
 #### Schaffenstrunk
 
 :   verdoppelt Produktivität von 10 Leuten (nur bei `MACHE`).  
@@ -135,6 +147,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Alraune][alraune]
 - [Spaltwachs][spaltwachs]
 - [Würziger Wagemut][wurziger-wagemut]
+
+[](){ #potions-ointment-de-id }
 
 #### Wundsalbe
 
@@ -151,6 +165,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 ### Stufe 3
 
+[](){ #potions-berserkers-blood-de-id }
+
 #### Berserkerblut
 
 :   10 Leute im Kampf Angriff +1.  
@@ -164,6 +180,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Flachwurz][flachwurz]
 - [Sandfäule][sandfaule]
 - [Weißer Wüterich][weier-wuterich]
+
+[](){ #potions-duncebun-de-id }
 
 #### Dumpfbackenbrot
 
@@ -179,6 +197,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Grüner Spinnerich][gruner-spinnerich]
 - [Höhlenglimm][hohlenglimm]
 
+[](){ #potions-brain-wax-de-id }
+
 #### Gehirnschmalz
 
 :   erhöhte Lernchance für 10 Personen.  
@@ -193,6 +213,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Wasserfinder][wasserfinder]
 - [Windbeutel][windbeutel]
 
+[](){ #potions-potion-of-nest-warmth-de-id }
+
 #### Nestwärme
 
 :   [Insekten][insekten] können auch im Winter rekrutieren.  
@@ -206,6 +228,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Grüner Spinnerich][gruner-spinnerich]
 - [Kakteenschwitz][kakteenschwitz]
 - [Spaltwachs][spaltwachs]
+
+[](){ #potions-horsepower-potion-de-id }
 
 #### Pferdeglück
 
@@ -223,6 +247,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 ### Stufe 4
 
+[](){ #potions-peasant-love-potion-de-id }
+
 #### Bauernlieb
 
 :   gibt bis zu 1000 Bauern in der Region die zehnfache Chance, sich zu vermehren.  
@@ -237,6 +263,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Elfenlieb][elfenlieb]
 - [Schneekristall][schneekristall]
 - [Steinbeißer][steinbeier]
+
+[](){ #potions-elixir-of-power-de-id }
 
 #### Elixier der Macht
 
@@ -253,6 +281,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 - [Grüner Spinnerich][gruner-spinnerich]
 - [Wasserfinder][wasserfinder]
 - [Windbeutel][windbeutel]
+
+[](){ #potions-healing-potion-de-id }
 
 #### Heiltrank
 

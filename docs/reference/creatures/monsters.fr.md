@@ -147,7 +147,7 @@ Les Morts-Vivants peuvent acquérir diverses [[competences]], ce qui les rend pl
 Ils peuvent également muter, ce qui les rend nettement plus forts.  
 Les Morts-Vivants (comme tous les monstres) peuvent attaquer les unités de faction.  
 Au combat, ils possèdent diverses attaques et immunités spéciales.  
-Ils peuvent attaquer à mains nues (et sont toujours considérés comme [armés][arme-et-pret-au-combat]), mais ils peuvent également porter des armes.  
+Ils peuvent attaquer à mains nues (et sont toujours considérés comme [armés][armed-fr-id]), mais ils peuvent également porter des armes.  
 
 !!! note "Note"
     Certains [mages][magie] sont capables de contrôler les Morts-Vivants.  

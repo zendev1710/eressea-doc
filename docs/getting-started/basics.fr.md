@@ -13,7 +13,7 @@ Pour bien débuter, chaque joueur devrait prendre connaissance des éléments de
 
 ## Rapport
 
-Chaque semaine deux rapports contenant les mêmes données sont envoyés.  
+Pour chaque tour (chaque semaine) deux rapports contenant les mêmes données sont envoyés.  
 Le rapport normal (NR) est un fichier texte lisible avec n'importe quel éditeur.  
 Le rapport informatique (CR) est un fichier compris par des outils tels que [Magellan][magellan-fr-id] et [CSMap][csmap-fr-id].  
 
@@ -25,7 +25,7 @@ Cela peut détourner l’attention des informations importantes, qui sont plus f
 
 ## Les ordres longs et courts
 
-Chaque unité ne peut effectuer qu'un seul [ordre long][ordres-courts-et-longs] par semaine, mais peut effectuer un nombre illimité d'ordres courts.  
+Chaque unité ne peut effectuer qu'un seul [ordre long][ordres-courts-et-longs] par tour, mais peut effectuer un nombre illimité d'ordres courts.  
 
 !!! warning "Danger"
     Le [combat][le-combat] peut être une action longue, même si vous n'avez pas vous-même attaqué.  
@@ -38,7 +38,7 @@ Vous devez donc vous assurer que vous gardez vos régions au plus tôt, dès que
 ## La famine
 
 Évitez la [famine][famine] à tout prix. Les effets sont catastrophiques.  
-Chaque personne a besoin de 10 silver par semaine pour ne pas avoir faim.
+Chaque personne a besoin de 10 silver par tour pour ne pas avoir faim.
 
 ## Les finances
 
@@ -71,9 +71,9 @@ Les unités qui ont de l'argent ou qui reçoivent de l'argent utilisent toujours
 
 <!-- TODO: add orders example otherwise it"s unclear  -->
 Par exemple, vous créez une nouvelle unité, recrutez un [Chat][chats]{"title=Cat"} (coûte 90 silver).  
-Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr]{title="LEARN"} le [divertissement][skill-divertissement-id]{title="Entertainment"} la semaine suivante (coûtera 10 silver de plus d'entretien).  
+Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr]{title="LEARN"} le [divertissement][skill-divertissement-id]{title="Entertainment"} le tour suivant (coûtera 10 silver de plus d'entretien).  
 
-Dans cette situation, il ne suffit pas de lui donner 20 silver pour le temps de trajet et la semaine d'apprentissage.  
+Dans cette situation, il ne suffit pas de lui donner 20 silver pour le temps de trajet et le tour d'apprentissage.  
 Il faudra en fait lui donner en plus 90 silver pour votre propre recrutement, sinon, l'unité arrivera [affamée][famine] dans la région voisine.  
 
 ## Scout

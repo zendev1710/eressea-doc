@@ -28,8 +28,8 @@ Ce n'est que pendant le transport que des « décisions » doivent être réel
 ## Condition supplémentaire importante : le transport
 
 Restons pour l'instant sur le cas simple de deux marchandises échangées et regardons maintenant le transport.  
-Comme nous ne pouvons pas traiter un nombre quelconque d'unités de transport - au contraire, ce nombre doit être minimisé (limite d'unités) - nous pouvons difficilement livrer tous les besoins chaque semaine "juste à temps".  
-Nous pouvons ainsi obtenir plus que ce dont nous avons besoin pour une semaine dans une région à la fois.  
+Comme nous ne pouvons pas traiter un nombre quelconque d'unités de transport - au contraire, ce nombre doit être minimisé (limite d'unités) - nous pouvons difficilement livrer tous les besoins à chaque tour "juste à temps".  
+Nous pouvons ainsi obtenir plus que ce dont nous avons besoin pour un tour dans une région à la fois.  
 
 Les approches permettant de déterminer les conditions de stockage optimales et la quantité transportée sont aussi différentes que similaires.  
 En fin de compte, vous essayez toujours de livrer au moins la quantité actuellement requise, tout en maintenant le transport à pleine capacité.

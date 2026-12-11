@@ -14,10 +14,12 @@ Ce système vise à améliorer l'équilibre du jeu pour les factions débutantes
 !!! info
     La durée exacte de la protection peut varier selon le moment où elle est accordée.
 
+<!-- TODO: remettre les messages anglais et allemands -->
+
 *Note : Auparavant, le message indiquait : « Votre faction est immunisée contre les attaques pendant X semaines ».*
 
 !!! warning "Attention"
-    Si votre rapport indique « Votre groupe est immunisé pendant 1 semaine », cela signifie que vous pouvez déjà être victime de vols et d’attaques pendant la semaine pour laquelle vous soumettez actuellement vos ordres !
+    Si votre rapport indique « Votre groupe est immunisé pendant 1 semaine », cela signifie que vous pouvez déjà être victime de vols et d’attaques le prochain tour !
 
 Poursuivre la lecture : [[sending-orders]].
 

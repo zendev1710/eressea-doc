@@ -18,7 +18,7 @@ La réserve de faction est gérée par le Maître de Jeu, pour donner au(x) joue
 L'ordre `CLAIM` est un ordre utilisé peu fréquemment.  
 
 Les objets réclamés vont à l'unité qui a passé l'ordre `CLAIM`.  
-L'objet peut être transmis directement au cours du même tour, mais il ne peut être [utilisé][cmd-use-fr] que la semaine suivante.  
+L'objet peut être transmis directement au cours du même tour, mais il ne peut être [utilisé][cmd-use-fr] que le tour suivant.  
 
 !!! warning "Attention"
     Ne pas confondre réserve de faction et [réserve d'objets][reserve-d-objets-id], à laquelle vous pouvez accéder avec l'ordre [`RESERVE`][cmd-reserve-fr] !

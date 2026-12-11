@@ -36,12 +36,12 @@ Voir aussi : [Construction d'un château][chateaux].
 
 | Coûts par point de taille             | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |---------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 5 bois, 1 fers, 500 silver |       3       |     1000 silver      |     25      | *taille du bâtiment*     |
+| 5 pierres, 5 bois, 1 fer, 500 silvers |      T3       |    1 000 silvers     |     25      | *taille du bâtiment*     |
 
-Le coût **total** d'una académie (de taille 25) est de : 125 pierres, 125 bois, 12500 silvers.  
+Le coût **total** d'una académie (de taille 25) est de 125 pierres, 125 bois, 12500 silvers.  
 
-- Les unités qui apprennent dans une académie ont 1/3 de chance d'apprendre une fois de plus cette semaine, et si elles ont un professeur, elles ont 2/3 de chance.
-- Apprendre dans une académie coûte 50 silver par personne pour les compétences qui peuvent normalement être apprises sans aucun frais et le double de la somme d'argent pour les compétences qui coûtent quelque chose pour les apprendre.
+- Les unités qui apprennent dans une académie ont 1/3 de chance d'apprendre une fois de plus dans le tour, et si elles ont un professeur, elles ont 2/3 de chance.
+- Apprendre dans une académie coûte 50 silvers par personne pour les compétences qui peuvent normalement être apprises sans aucun frais et le double de la somme d'argent pour les compétences qui coûtent quelque chose pour les apprendre.
 - Les enseignants qui enseignent aux élèves d'une académie ont également une chance d'apprendre, qui peut aller jusqu'à 1/3 en fonction du nombre de leurs élèves.
   Ils n’ont pas besoin d’être eux-mêmes dans une académie pour cela.
 - Une académie ne fonctionnera que si elle est entièrement construite !
@@ -52,12 +52,12 @@ Le coût **total** d'una académie (de taille 25) est de : 125 pierres, 125 bois
 *Inn (EN), Taverne (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille            | Niveau requis |     Maintenance par tour     | Taille max. | Capacité (nb. personnes) |
-|--------------------------------------|:-------------:|:----------------------------:|:-----------:|--------------------------|
-| 4 pierres, 3 bois, 1 fer, 200 silver |       2       | 5 silver par point de taille |     --      | *taille du bâtiment*     |
+| Coûts par point de taille             | Niveau requis |     Maintenance par tour      | Taille max. | Capacité (nb. personnes) |
+|---------------------------------------|:-------------:|:-----------------------------:|:-----------:|--------------------------|
+| 4 pierres, 3 bois, 1 fer, 200 silvers |      T2       | 5 silvers par point de taille |     --      | *taille du bâtiment*     |
 
 - Les unités à l'intérieur d'une auberge se régénèrent 50 % plus rapidement.
-- Toutes les personnes à l'intérieur d'une auberge ont besoin de 14 silver par semaine pour vivre au lieu des 10 normales.
+- Toutes les personnes à l'intérieur d'une auberge ont besoin de 14 silvers par tour pour vivre au lieu des 10 silvers habituels.
 
 ### Barrage
 
@@ -65,11 +65,11 @@ Le coût **total** d'una académie (de taille 25) est de : 125 pierres, 125 bois
 *Dam (EN), Damm (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille             | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
-|---------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 10 bois, 1 fer, 500 silver |       4       | 1000 silver, 3 bois  |     50      | *taille du bâtiment*     |
+| Coûts par point de taille              | Niveau requis | Maintenance par tour  | Taille max. | Capacité (nb. personnes) |
+|----------------------------------------|:-------------:|:---------------------:|:-----------:|--------------------------|
+| 5 pierres, 10 bois, 1 fer, 500 silvers |      T4       | 1 000 silvers, 3 bois |     50      | *taille du bâtiment*     |
 
-Le coût **total** d'un barrage (de taille 50) est de : 250 pierres, 500 bois, 50 fers, 25000 silver.  
+Le coût **total** d'un barrage (de taille 50) est de 250 pierres, 500 bois, 50 fers, 25 000 silvers.  
 
 - Un barrage vous permet de construire des routes dans les marécages.
   Si le barrage est détruit, la moitié des routes seront également détruites.
@@ -82,9 +82,9 @@ Le coût **total** d'un barrage (de taille 50) est de : 250 pierres, 500 bois, 5
 *Caravanserai (EN), Karawanserei (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille           | Niveau requis |  Maintenance par tour   | Taille max. | Capacité (nb. personnes) |
-|-------------------------------------|:-------------:|:-----------------------:|:-----------:|--------------------------|
-| 1 pierre, 5 bois, 1 fer, 500 silver |       2       | 3 000 silver, 2 chevaux |     10      | *taille du bâtiment*     |
+| Coûts par point de taille            | Niveau requis |   Maintenance par tour   | Taille max. | Capacité (nb. personnes) |
+|--------------------------------------|:-------------:|:------------------------:|:-----------:|--------------------------|
+| 1 pierre, 5 bois, 1 fer, 500 silvers |      T2       | 3 000 silvers, 2 chevaux |     10      | *taille du bâtiment*     |
 
 Le coût **total** d'un caravansérail (de taille maximale 10) est de 10 pierres, 50 bois, 10 fers, 5 000 silvers.  
 
@@ -101,9 +101,9 @@ Le coût **total** d'un caravansérail (de taille maximale 10) est de 10 pierres
 *Quarry (EN), Steinbruch (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille           | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
-|-------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 1 pierre, 5 bois, 1 fer, 250 silver |       2       |      250 silver      |     --      | *taille du bâtiment*     |
+| Coûts par point de taille            | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
+|--------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
+| 1 pierre, 5 bois, 1 fer, 250 silvers |      T2       |     250 silvers      |     --      | *taille du bâtiment*     |
 
 - Seule la moitié de la pierre extraite par les unités situées à l'intérieur de la carrière est déduite des ressources de la région.
   Cet effet fonctionne de manière cumulative avec tous les avantages raciaux correspondants.
@@ -126,9 +126,9 @@ S'il ne reste que 7 pierres dans la région, les trolls ne peuvent produire que 
 
 | Coûts par point de taille | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |---------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 5 bois         |       2       |          --          |     --      | 3                        |
+| 5 pierres, 5 bois         |      T2       |          --          |     --      | 3                        |
 
-Le coût **total** d'un Cercle de Pierres (de taille 100) est de : 500 pierres, 500 bois.  
+Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 500 bois.  
 
 - Un Cercle de Pierres peut être béni grâce à [ce puissant sort][g-benediction-du-cercle-de-pierres-id]{title="Bless Stone Circle"} (Gwyrrd).
   Cela développe alors des effets étranges.
@@ -147,7 +147,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de : 500 pierres, 
 
 | Coûts par point de taille             | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |---------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 5 bois, 2 fers, 200 silver |       3       |  300 silver, 1 bois  |     --      | *taille du bâtiment*     |
+| 5 pierres, 5 bois, 2 fers, 200 silver |      T3       |  300 silver, 1 bois  |     --      | *taille du bâtiment*     |
 
 - Les unités à l'intérieur n’ont besoin que de la moitié de la quantité normale de fers pour fabriquer des armes et des armures en fers.
   Le Laen n'est pas économisé.
@@ -161,7 +161,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de : 500 pierres, 
 
 | Coûts par point de taille            | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |--------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 2 pierres, 4 bois, 1 fer, 100 silver |       2       |      150 silver      |     --      | *taille du bâtiment*     |
+| 2 pierres, 4 bois, 1 fer, 100 silver |      T2       |      150 silver      |     --      | *taille du bâtiment*     |
 
 - Les unités à l'intérieur d'un haras peuvent reproduire des chevaux en utilisant l'ordre [`GROW HORSES`][cmd-grow-fr].
   Pour cela l'unité doit maîtriser l'[apprivoisement][apprivoisement]{title="Taming"} et d'au moins 2 chevaux (en sa possession).
@@ -182,7 +182,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de : 500 pierres, 
 
 | Coûts par point de taille             | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |---------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 10 bois, 1 fer, 250 silver |       4       |      500 silver      |     --      | *taille du bâtiment*     |
+| 5 pierres, 10 bois, 1 fer, 250 silver |      T4       |      500 silver      |     --      | *taille du bâtiment*     |
 
 - Seule la moitié du fer extrait par les unités situées à l'intérieur de la mine est déduite des ressources de la région.
   Cet effet fonctionne de manière cumulative avec tous les avantages raciaux correspondants.
@@ -193,10 +193,10 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de : 500 pierres, 
 
 - Dans une mine, un humain T2 en [extraction minière][extraction-miniere]{title="Mining"} peut extraire 3 fers à la couche 1 ou 2.
   Cependant, en raison de l'arrondi, 2 fers sont déduits de la réserve de la région.
-- 1 unité d'humain de 2 personnes niveau 4.
+- 1 unité d'humain de 2 personnes T4.
   Elle produit 8 fers et prélève 8 fers des ressources de la région.
   Dans une mine la même unité produit 10 fers (4+1x2) et prélève seulement 5 fers (10/2).
-- 1 unité de 2 nains niveau 4.
+- 1 unité de 2 nains T4.
   Elle produit 8 fers et prélève 5 fers des ressources de la région (don spécial des nains 60 %).
   Dans une mine la même unité de nains produit 10 fers (4+1x2) et prélève seulement 3 fers (10 x 60 % / 2).
 
@@ -210,7 +210,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de : 500 pierres, 
 
 | Coûts par point de taille           | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |-------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 1 pierre, 1 bois, 1 fer, 400 silver |       4       |          --          |     --      | *taille du bâtiment*     |
+| 1 pierre, 1 bois, 1 fer, 400 silver |      T4       |          --          |     --      | *taille du bâtiment*     |
 
 - Le nom et la description du monument ne peuvent être renseignés qu'une seule fois. Cela ne pourra plus jamais être modifié.
 - Un monument n'a aucune fonctionnalité.
@@ -223,7 +223,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de : 500 pierres, 
 
 | Coûts par point de taille            | Niveau requis | Maintenance par tour | Taille max. | Capacité     |
 |--------------------------------------|:-------------:|:--------------------:|:-----------:|--------------|
-| 2 pierres, 1 bois, 1 fer, 100 silver |       3       |      100 silver      |     --      | 4 **unités** |
+| 2 pierres, 1 bois, 1 fer, 100 silver |      T3       |      100 silver      |     --      | 4 **unités** |
 
 <div class="sortable" markdown="1">
 
@@ -253,9 +253,9 @@ Les avantages d'un phare :
 
 | Coûts par point de taille     | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |-------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 5 bois, 250 silver |       3       |      250 silver      |     25      | *taille du bâtiment*     |
+| 5 pierres, 5 bois, 250 silver |      T3       |      250 silver      |     25      | *taille du bâtiment*     |
 
-Le coût **total** d'un port (de taille 25) est de : 125 pierres, 125 bois, 6250 silvers.  
+Le coût **total** d'un port (de taille 25) est de 125 pierres, 125 bois, 6250 silvers.  
 
 - Permet aux bateaux plus gros qu'une [barque][barque]{title="Boat"} d'accoster dans des régions qui ne sont ni des plaines ni des forêts.
 - Une région avec un port peut être utilisée comme une « région canal », c'est-à-dire qu'un bateau dans le port peut naviguer dans n'importe quelle autre direction maritime.
@@ -278,7 +278,7 @@ Le nombre de bateaux dans un port est illimité.
 
 | Coûts par point de taille             | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |---------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 5 bois, 3 fers, 200 silver |       3       |      250 silver      |     --      | *taille du bâtiment*     |
+| 5 pierres, 5 bois, 3 fers, 200 silver |      T3       |      250 silver      |     --      | *taille du bâtiment*     |
 
 - Seule la moitié du bois (des [pousses][jeunes-arbres-ou-pousses]{title="Saplings"}, des mallorns) produit par les unités dans une scierie est déduite des ressources de la région.
   Ce nombre est arrondi au supérieur : quand une unité produit 11 bois dans une scierie, 6 arbres sont abattus.
@@ -300,9 +300,9 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.
 
 | Coûts par point de taille                               | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
 |---------------------------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 3 bois, 3 fer, 2 mallorn, 2 laen, 500 silver |       5       |     1000 silver      |     50      | 2                        |
+| 5 pierres, 3 bois, 3 fer, 2 mallorn, 2 laen, 500 silver |      T5       |     1000 silver      |     50      | 2                        |
 
-Le coût **total** d'una académie (de taille 25) est de : 250 pierres, 150 bois, 150 fer, 100 mallorn, 100 laen, 25000 silver.  
+Le coût **total** d'una académie (de taille 25) est de 250 pierres, 150 bois, 150 fers, 100 mallorn, 100 laen, 25000 silvers.  
 
 - Dans une tour de mage, un mage régénère 75 % d'aura en plus.
 - La puissance de chaque sort lancé à l’intérieur d’une tour de mage est augmentée comme si le sort était lancé d’un niveau supérieur.
@@ -320,9 +320,9 @@ Le coût **total** d'una académie (de taille 25) est de : 250 pierres, 150 bois
 
 | Coûts par point de taille             | Niveau requis | Maintenance par tour  | Taille max. | Capacité (nb. personnes) |
 |---------------------------------------|:-------------:|:---------------------:|:-----------:|--------------------------|
-| 10 pierres, 5 bois, 1 fer, 300 silver |       6       | 100 silver, 2 pierres |     100     | *taille du bâtiment*     |
+| 10 pierres, 5 bois, 1 fer, 300 silver |      T6       | 100 silver, 2 pierres |     100     | *taille du bâtiment*     |
 
-Le coût **total** d'un tunnel (de taille 100) est de : 1000 pierres, 500 bois, 100 fers, 30000 silver.  
+Le coût **total** d'un tunnel (de taille 100) est de 1 000 pierres, 500 bois, 100 fers, 30 000 silvers.  
 
 - Un tunnel permet de construire des routes sur des glaciers.
   Si le tunnel est détruit, la moitié des routes seront également détruites.

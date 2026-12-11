@@ -92,7 +92,7 @@ Ce capital de départ est généralement épuisé après 4 à 6 tours.
 Le moyen le plus rapide de générer des revenus est de travailler comme percepteur d'impôts et artiste, et le [commerce][le-commerce] de produits de luxe promet des profits importants à long terme.  
 
 Planifiez soigneusement les premières semaines.  
-Vous pourrez ainsi calculer précisément le nombre d'artistes, de percepteurs d'impôts, d'armuriers, de bûcherons, etc., que ous pouvez et devez recruter.  
+Vous pourrez ainsi calculer précisément le nombre d'artistes, de collecteurs d'impôts, d'armuriers, de bûcherons, etc., que vous pouvez et devez recruter.  
 
 Au début de la partie, les unités de plusieurs factions sont parfois positionnées à proximité les unes des autres.  
 Coordonnez-vous et répartissez les tâches afin d'optimiser votre expansion.  
@@ -122,7 +122,7 @@ Il n'est pas nécessaire d'être allié à des partenaires commerciaux.
 Utilisez l'ordre [`CONTACT`][cmd-contact-fr] pour échanger des marchandises et de l'argent avec d'autres factions sans être allié.  
 
 L'un des tableaux les plus importants de ce guide est la [séquence des ordres][sequence-des-ordres], qui indique l'ordre de traitement des ordres par le serveur.  
-Il illustre, par exemple, que vous pouvez tout à fait donner des matières premières à un forgeron la semaine précédant le début de sa production ([`GIVE`][cmd-give-fr] est en position 14, [`MAKE`][cmd-make-fr] en position 22), mais vous ne pouvez pas lui donner de potions ni les utiliser immédiatement ([`USE`][cmd-use-fr] est en position 7).
+Il illustre, par exemple, que vous pouvez tout à fait donner des matières premières à un forgeron le tour précédant le début de sa production ([`GIVE`][cmd-give-fr] est en position 14, [`MAKE`][cmd-make-fr] en position 22), mais vous ne pouvez pas lui donner de potions ni les utiliser immédiatement ([`USE`][cmd-use-fr] est en position 7).
 
 Il n'y a pas de gagnants dans ce jeu.  
 La partie dure jusqu'à ce que vous perdiez espoir ou que vos ennemis vous aient anéantis.  

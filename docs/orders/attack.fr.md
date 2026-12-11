@@ -14,7 +14,7 @@ Un ordre `ATTACK` doit être donné pour chaque unité à attaquer.
 
 Les unités qui ne [combattent][cmd-combat-fr] ni à l'avant (`COMBAT` ou `COMBAT AGGRESSIVE`) ni à l'arrière (`COMBAT REAR` ou `COMBAT DEFENSIVE`) ne peuvent pas attaquer.  
 
-Au cours des premières semaines, une faction est [immunisée][puppy-protection] contre les attaques.  
+Au cours des premiers tours, une faction est [immunisée][puppy-protection] contre les attaques.  
 
 ## Voir aussi
 

@@ -7,14 +7,16 @@ alias: cmd-default-fr
 
 **`DEFAULT`**`"`*`order`*`"`  
 
-L'ordre `DEFAULT` définit [l'ordre][ordres] par défaut qu'une unité exécutera **la semaine suivante**.  
+L'ordre `DEFAULT` définit [l'ordre][ordres] par défaut qu'une unité exécutera **le tour suivant**.  
 
 ## Modèle d'ordres et ordres par défaut
 
 Une fois que vous avez envoyé vos ordres et que le serveur a créé l'évaluation, des ordres spécifiques sont définis pour chaque unité.  
 Ce sont les ordres par défaut.
-Ils seront exécutés la semaine suivantes si vous n'envoyez pas d'ordre **pour une unité donnée**.  
+Ils seront exécutés le tour suivant si vous n'envoyez pas d'ordre **pour une unité donnée**.  
+
 <!-- TODO: clarify (bad from german translation) -->
+
 Vous recevrez les ordres par défaut avec le rapport sous forme de fichier texte (également appelé modèle d'ordres), si vous ne les utilisez pas avec l'ordre [`OPTION ZUGVORLAGE NOT`][cmd-option-fr] désactivé.  
 Ils sont également inclus dans le rapport informatique (CR).
 Le rapport normal (NR) ne contient toujours que le premier ordre long par défaut.  
@@ -30,22 +32,22 @@ Ordres envoyés :
 
 ```text
 UNIT abc
-    ; seulement 10 cette semaine
+    ; seulement 10 à ce tour
     BUY 10 Balm
     SELL 100 Oil
-    // acheter plus de baume la semaine prochaine
+    // acheter plus de baume le tour suivant
     @GIVE xyz ALL Balm ; transporteur
     GIVE abc 100 Silver
     RECRUIT 1
 ```
 
-Ordres par défaut pour la semaine suivante :
+Ordres par défaut pour le tour suivant :
 
 ```text
 UNIT abc
     BUY 10 Balm
     SELL 100 Oil
-    // acheter plus de baume la semaine prochaine
+    // acheter plus de baume le tour suivant
     @GIVE xyz ALL Balm ; Transporter
 ```
 
@@ -67,10 +69,10 @@ Ordres envoyés :
 
 ```text
 UNIT abc
-    ; cette semaine seulement 10
+    ; à ce tour seulement 10
     BUY 10 Balm
     SELL 100 Öl
-    // apprendre la semaine prochaine
+    // apprendre le tour suivant
     @GIVE xyz ALL Balm ; Transporter
     GIVE abc 100 Silver
     RECRUIT 1
@@ -79,13 +81,13 @@ UNIT abc
     DEFAULT "XXX" ; aucun ordre, ce ne sera pas accepté
 ```
 
-Ordres par défaut pour la semaine suivante :
+Ordres par défaut pour le tour suivant :
 
 ```text
 UNIT abc
     GIVE 123 50 Silver; don't forget
     LEARN Trade
-    // apprendre la semaine prochaine
+    // apprendre le tour suivant
     @GIVE xyz ALL Balm ; Transporter
 ```
 
@@ -101,7 +103,7 @@ DEFAULT "MAKE 1 'Water of life'"
 ## L'ordre `MOVE`
 
 L'ordre `MOVE` joue un rôle particulier : il n'est pas inclus dans le modèle.  
-Au lieu de cela, les ordres longs que l'unité avait dans le modèle la semaine précédente sont adoptés (mais uniquement les ordres longs).
+Au lieu de cela, les ordres longs que l'unité avait dans le modèle le tour précédent sont adoptés (mais uniquement les ordres longs).
 
 Ordres par défaut :
 
@@ -117,7 +119,7 @@ Ordres envoyés :
 MOVE e
 ```
 
-Ordres par défaut pour la semaine suivante :
+Ordres par défaut pour le tour suivant :
 
 ```text
 LEARN Ride
@@ -140,7 +142,7 @@ DEFAULT "LEARN Endurance"
 MOVE w
 ```
 
-Ordres par défaut pour la semaine suivante :
+Ordres par défaut pour le tour suivant :
 
 ```text
 LEARN Endurance
@@ -166,14 +168,14 @@ WORK
 @GIVE 0 2 Silver
 ```
 
-Ordres par défaut pour la semaine suivante :
+Ordres par défaut pour le tour suivant :
 
 ```text
 MOVE e
 @GIVE 0 2 Silver
 ```
 
-Les ordres par défaut pour la semaine encore d'après, si aucun autre ordre n'est envoyé pour l'unité :
+Les ordres par défaut pour lle tour d'après, si aucun autre ordre n'est envoyé pour l'unité :
 
 ```text
 @GIVE 0 2 Silver
@@ -188,7 +190,7 @@ Expérience de jeu (Solthar) :
 
 `DEFAULT DEFAULT` ???
 
-Est-il possible d'imbriquer des ordres `DEFAULT` pour passer des ordres plusieurs semaines à l'avance ?
+Est-il possible d'imbriquer des ordres `DEFAULT` pour passer des ordres plusieurs tours à l'avance ?
 
 Eh bien, quelque chose comme `DEFAULT "DEFAULT 'LEARN Endurance'"` fonctionne apparemment comme prévu, mais la Direction du Jeu préfère ne donner aucune garantie à ce sujet.  
 Veuillez ne pas soumettre de rapports de bogues si quelque chose comme ceci ne fonctionne pas comme prévu.

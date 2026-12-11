@@ -31,7 +31,7 @@ Diriger un peuple n'est pas tâche facile. Beaucoup d'éléments sont à prendre
 Il faut trouver des accords, il se peut qu'il y ait des querelles, pouvant aller jusqu'à la [guerre][guerre].  
 
 Même si tout se passe bien, gérer sa faction dans Eressea prendra beaucoup de temps.  
-Alors qu'au début, une heure par semaine devrait suffire, cela peut monter à dix heures et plus par semaine.  
+Alors qu'au début, une heure par tour (donc sur une semaine) devrait suffire, cela peut monter à dix heures et plus par tour.  
 
 <!-- TODO: NR report 160X160 - should be to the left or right part of the page -->
 ![Eressea report](../assets/images/nr-report.jpg "An NR report")

@@ -28,7 +28,7 @@ La chose la plus importante est la fonction de coût ou de profit, puis la fonct
 L’apprentissage a un coût, je pense que c’est clair pour tout le monde.
 Dans Eressea c'est l'argent pour l'entretien ou pour les compétences coûteuses.
 Si l'on vous instruit, les coûts restent absolument les mêmes, mais l'effet d'apprentissage est plus grand.
-On peut donc dire que les coûts par semaine d'apprentissage sont réduits de moitié, mais pas complètement, car l'enseignant veut aussi être payé.
+On peut donc dire que les coûts d'apprentissage par tour sont réduits de moitié, mais pas complètement, car l'enseignant veut aussi être payé.
 
 Vous pouvez également aborder les choses dans l'autre sens et maximiser le gain d'apprentissage et supposer que les coûts sont constants (ce qui est généralement vrai).
 Ce cas nous convient car enseigner ne signifie plus des coûts infinis (puisqu'on n'apprend rien).
@@ -167,24 +167,31 @@ En contrepartie, un enseignant enseigne toujours 2 unités et dispose ainsi de 1
 
 ### Analyse de la chaîne d'apprentissage
 
-Quatre facteurs jouent un rôle lors de l’évaluation d’une chaîne d’apprentissage : Lequel*Vitesse*est-ce qu'elle apprend (mesurée en tentatives d'apprentissage/semaine) ? Comme*efficace*est-ce vrai, c'est-à-dire de combien de temps les gens disposent-ils pour faire autre chose que étudier ? Combien*Unités*as-tu besoin ? Combien*les gens*as-tu besoin ?  
-Les jeunes partis, par exemple, ne peuvent pas construire de pyramides à cinq niveaux parce qu'ils n'ont pas beaucoup de monde.  
-Les partis plus âgés doivent simplifier leurs chaînes en raison de la limite d'unités.  
+Quatre facteurs jouent un rôle lors de l’évaluation d’une chaîne d’apprentissage :
+
+- À quelle **vitesse** une unité apprend-elle (mesurée en tentatives d'apprentissage par tour) ?
+- À quel point est-ce **efficace**, c'est-à-dire de combien de temps les personnes disposent-elles effectivement pour faire autre chose qu'étudier ?
+- De combien d'unités as-tu besoin ?
+- De combien de personnes as-tu besoin ?
+
+Les jeunes factions, par exemple, ne peuvent pas construire de pyramides à 5 niveaux parce qu'elles n'ont pas beaucoup de personnes.  
+Les factions plus âgées doivent simplifier leurs chaînes en raison de la limite d'unités.  
 Les unités de production veulent avoir beaucoup de temps pour travailler et n'apprendre que lorsque cela en vaut vraiment la peine, etc.  
+
 Avec quelques simplifications et un peu de mathématiques, vous pouvez facilement analyser les chaînes d'apprentissage concernant ces quatre facteurs.
 
  **Simplifications :**
 
 1. Toutes les unités mettent le même temps pour atteindre le niveau suivant.
   En fait, il y a des fluctuations aléatoires dans le temps d'apprentissage jusqu'au niveau suivant et les enseignants doivent apprendre un peu plus que les étudiants car ils ont un niveau de compétence plus élevé.
-2. Le temps peut être divisé en petits détails.
-  En fait, vous ne pouvez enseigner que chaque semaine.
+1. Le temps peut être divisé en petits détails.
+  En fait, vous ne pouvez enseigner que chaque tour.
   En pratique, cette division est également assez fine.
-3. « Enseigner » et « être enseigné » n’interfèrent pas l’un avec l’autre.  
+1. « Enseigner » et « être enseigné » n’interfèrent pas l’un avec l’autre.  
   Des situations telles que : S2 pourrait apprendre de S1, mais aussi enseigner à S3 ; S1 ne peut pas apprendre de L et S3 ne peut pas enseigner S4.
   Puisque S2 ne peut pas faire les deux en même temps, S1 ou S3 doivent apprendre sans professeur, ce qui leur fait perdre du temps.
   En fait, de telles situations ne peuvent (presque) se produire que dans la phase de démarrage.
-  Pour qu'une telle constellation naisse "d'elle-même", il faudrait que S1 ait gravi deux niveaux de compétence en une semaine, ce qui est plutôt improbable.
+  Pour qu'une telle constellation naisse "d'elle-même", il faudrait que S1 ait gravi 2 niveaux de compétence en un tour, ce qui est plutôt improbable.
 
 **Exemple de calcul**  
 pour une pyramide à trois niveaux (L,S1,S2) : pour chaque unité, il est indiqué quelle proportion de son temps elle passe à enseigner/apprendre sans professeur/enseigner/faire autre chose.

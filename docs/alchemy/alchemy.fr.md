@@ -70,7 +70,7 @@ Cela n'est pas possible avec le [sang de berserker][sang-de-berserker]{title="Be
 Ici, il est nécessaire que toutes les personnes de l'unité aient l'effet de la potion avant le combat, sinon cela ne fonctionnera pas !  
 
 L'effet "résiduel" des potions n'expire pas pour toutes les potions.  
-Par exemple, une personne peut bénéficier de l'effet de l'[huile de cervelle][huile-de-cervelle]{title="Brain wax"} ou du [breuvage de labeur][breuvage-de-labeur]{title="Busybeer"} pendant dix semaines après l'avoir utilisé.  
+Par exemple, une personne peut bénéficier de l'effet de l'[huile de cervelle][huile-de-cervelle]{title="Brain wax"} ou du [breuvage de labeur][breuvage-de-labeur]{title="Busybeer"} pendant 10 tours après l'avoir utilisé.  
 
 ## Liste des potions
 
@@ -275,7 +275,7 @@ Plantes nécessaires pour concocter cette potion :
 *Duncebun (EN), Dumpfbackenbrot (DE)*.
 <!-- cspell:enable -->
 
-:   Bloque l'apprentissage, l'enseignement, ou provoque l'oubli de la meilleure compétence pendant uen semaine.
+:   Bloque l'apprentissage, l'enseignement, ou provoque l'oubli de la meilleure compétence pendant un tour.
 
 *Objectif :* ralentir l'apprentissage d'une unité.  
 *Niveau :* **3**.  
@@ -288,7 +288,7 @@ Plantes nécessaires pour concocter cette potion :
 - [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
 - [œil de chouette][il-de-chouette]{title="Owlsgaze"}
 
-[À l'utilisation][cmd-use-fr], l'effet de la potion peut durer jusqu'à **10 semaines** par personne.
+[À l'utilisation][cmd-use-fr], l'effet de la potion peut durer jusqu'à **10 tours** par personne.
 
 !!! note
     Vous pouvez l'appliquer à une unité avec l'ordre `USE "Duncebun" <id unité cible>`.  

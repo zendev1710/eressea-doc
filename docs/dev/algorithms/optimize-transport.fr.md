@@ -133,7 +133,7 @@ Mais bien sûr, il existe une telle limite.
 ### Points de transbordement
 
 Cependant, la recherche de chemins multiples peut également être beaucoup plus facile.  
-Si vous définissez suffisamment de points de transbordement, vous pouvez attribuer les transports comme points intermédiaires pour les itinéraires de plus d'une semaine **toujours** se rendre aux points de transbordement, ou du moins le faire lorsqu'une limite de capacité est dépassée ou que le point de transbordement ne nécessite pas de détour.  
+Si vous définissez suffisamment de points de transbordement, vous pouvez attribuer les transports comme points intermédiaires pour les itinéraires de plus d'un tour **toujours** se rendre aux points de transbordement, ou du moins le faire lorsqu'une limite de capacité est dépassée ou que le point de transbordement ne nécessite pas de détour.  
 
 Le système de transport de l'ancienne CEE reconnaissait implicitement ce fait en étant organisé hiérarchiquement.  
 Les points de transbordement sont des régions qui ont des régions subordonnées.  
@@ -169,7 +169,7 @@ Règles d'évaluation plus compliquées :
   Des objets de même valeur mais de poids différent supposent des approches différentes selon l'environnement.  
   Si le transport ne peut pas être utilisé à pleine capacité avec l'objet léger et qu'il n'y a pas d'autres marchandises à transporter, l'objet le plus lourd est préférable.  
 - Les demandes groupées (colis) doivent arriver à destination en même temps (ou le plus tôt possible)
-- Il est préférable d'apporter quelque chose dans un centre de transbordement plutôt que de le laisser traîner, mais seulement si le centre de transbordement n'est pas plus éloigné et peut être atteint en une semaine.
+- Il est préférable d'apporter quelque chose dans un centre de transbordement plutôt que de le laisser traîner, mais seulement si le centre de transbordement n'est pas plus éloigné et peut être atteint en un tour.
 - La priorité peut également être comprise selon deux dimensions : urgence et importance.  
   Il faut cependant pouvoir comparer deux de ces points bidimensionnels.
 - Il est préférable de laisser un transport se diriger à vide vers une région ayant un besoin urgent de ravitaillement plutôt que vers une région de transbordement.  

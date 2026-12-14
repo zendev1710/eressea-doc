@@ -5,6 +5,8 @@ alias: quickstart-de
 
 [](){ #quickstart-de-id }
 
+<!-- cspell:disable -->
+
 # Quick start
 
 This page gives you the minimum to play your first weeks in Eressea.  
@@ -63,6 +65,8 @@ See [Long and short orders][short-and-long-orders] and the [orders list][command
 - [Beginner tips][beginner-tips] — what to do (and avoid) in the first weeks.
 - [Orders sequence][orders-sequence] — the fixed order in which the server evaluates your orders.
 - [Skills][skills] — how learning and teaching work.
+
+<!-- cspell:enable -->
 
 [races]: races.md "Races"
 [factions]: factions.md "Factions and units"

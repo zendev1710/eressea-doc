@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://zendev1710.github.io/eressea-doc/combat/war/">
       
       
-        <link rel="prev" href="../../economy/items-pool/">
+        <link rel="prev" href="../../economy/population-growth/">
       
       
         <link rel="next" href="../armed/">
@@ -511,7 +511,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../reference/items/birthday-cake/" class="md-tabs__link">
+        <a href="../../scenarios/christmas/" class="md-tabs__link">
           
   
   
@@ -1626,6 +1626,8 @@
       
         
       
+        
+      
     
     
     
@@ -1938,6 +1940,34 @@
     
   
     Items pool
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../economy/population-growth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Population growth
   
 
     
@@ -5165,8 +5195,6 @@
       
         
       
-        
-      
     
     
     
@@ -5223,10 +5251,6 @@
       
         
       
-        
-      
-        
-      
     
     
     
@@ -5279,34 +5303,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../reference/items/birthday-cake/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Birthday Cake
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../scenarios/christmas/" class="md-nav__link">
         
   
@@ -5315,126 +5311,6 @@
     
   
     Christmas
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/items/christmas-tree/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Christmas Tree
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_2" >
-        
-          
-          <label class="md-nav__link" for="__nav_11_2" id="__nav_11_2_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scenarios
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_11_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Scenarios
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../scenarios/farmers-proliferation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Farmers proliferation
   
 
     
@@ -8593,12 +8469,15 @@ This is also displayed in the report.<br />
 Injured units will recover over time.<br />
 Units normally regenerate 5% (some <a class="autorefs autorefs-internal" href="../../skills/skills-modifiers/#skills-modifiers">races</a> more) of their maximum hit points per round, but at least one point per person in the unit.<br />
 Undead units do not regenerate.</p>
-<p>If the region being fought in was <a class="autorefs autorefs-internal" href="../alliances/#alliances">guarded</a> <strong>at the beginning of the battle</strong> by a friendly unit or by a unit that has set a <a href="../../orders/help/"><code>HELP GUARD</code></a> to its own faction ‘'at the start of the battle’', all units participating in the battle (i.e. appearing in the battle report) can still execute a long order.<br />
+<p>If the region being fought in was <a class="autorefs autorefs-internal" href="../alliances/#alliances">guarded</a> <strong>at the beginning of the battle</strong> by a friendly unit or by a unit that has set a <a href="../../orders/help/"><code>HELP GUARD</code></a> to its own faction, all units participating in the battle (i.e. appearing in the battle report) can still execute a long order.<br />
 This works even if enemy troops are also guarding the region.<br />
 It also works if you have attacked yourself (i.e. you have set the <code>ATTACK</code> order yourself).</p>
 <p>If you have no own or allied units guarding the region at the beginning of the battle, the units participating in the battle can no longer execute long orders after the battle.</p>
-<p>The only exception are units with the combat status <a href="../../orders/combat/"><code>COMBAT FLEE</code></a> and units at sea.<br />
-Units with the status <code>COMBAT FLEE</code> can move after a battle if the have set one of the following orders: <a href="../../orders/move/"><code>MOVE</code></a>, <a href="../../orders/route/"><code>ROUTE</code></a> or <a href="../../orders/follow/"><code>FOLLOW SHIP</code></a>.<br />
+<p>The <a href="../../orders/guard/"><code>GUARD</code></a> order is <a class="autorefs autorefs-internal" href="../../orders/sequence/#orders-sequence" title="order sequence">treated after</a> <a href="../../orders/attack/"><code>ATTACK</code></a>, so a region that is guarded for the first time during the same turn does not count: the guard must already be active when the battle begins.
+Guarding also ends as soon as the guarding unit moves.</p>
+<p>The only exceptions are units with the combat status <a href="../../orders/combat/"><code>COMBAT FLEE</code></a>, units from which at least one person has fled during the battle, and units at sea.<br />
+Units with the status <code>COMBAT FLEE</code> can move after a battle if they have set one of the following orders: <a href="../../orders/move/"><code>MOVE</code></a>, <a href="../../orders/route/"><code>ROUTE</code></a> or <a href="../../orders/follow/"><code>FOLLOW</code></a>.<br />
+Other units can move in the same way only if at least one of their members has successfully fled during the battle.<br />
 After sea battles on oceans you can always execute long orders.</p>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
 <ul>
@@ -8647,7 +8526,7 @@ After sea battles on oceans you can always execute long orders.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../../economy/items-pool/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Items pool">
+          <a href="../../economy/population-growth/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Population growth">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -8657,7 +8536,7 @@ After sea battles on oceans you can always execute long orders.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                Items pool
+                Population growth
               </div>
             </div>
           </a>

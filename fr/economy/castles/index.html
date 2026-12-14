@@ -511,13 +511,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../reference/items/birthday-cake/" class="md-tabs__link">
+        <a href="../../scenarios/christmas/" class="md-tabs__link">
           
   
   
     
   
-  Divers
+  Misc
 
         </a>
       </li>
@@ -1628,6 +1628,8 @@
       
         
       
+        
+      
     
     
     
@@ -2113,6 +2115,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../population-growth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Croissance de la population
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2312,7 +2342,7 @@
   <span class="md-ellipsis">
     
   
-    Armour
+    Armures et boucliers
   
 
     
@@ -2935,7 +2965,7 @@
   <span class="md-ellipsis">
     
   
-    Plantess
+    Plantes
   
 
     
@@ -5087,8 +5117,6 @@
       
         
       
-        
-      
     
     
     
@@ -5112,7 +5140,7 @@
   <span class="md-ellipsis">
     
   
-    Divers
+    Misc
   
 
     
@@ -5128,7 +5156,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Divers
+    Misc
   
 
           </label>
@@ -5142,10 +5170,6 @@
   
     
     
-      
-        
-      
-        
       
         
       
@@ -5201,34 +5225,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../reference/items/birthday-cake/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Birthday cake
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../scenarios/christmas/" class="md-nav__link">
         
   
@@ -5237,126 +5233,6 @@
     
   
     Christmas
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/items/christmas-tree/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Christmas tree
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_2" >
-        
-          
-          <label class="md-nav__link" for="__nav_11_2" id="__nav_11_2_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scenarios
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_11_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Scenarios
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../scenarios/farmers-proliferation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prolifération des paysans
   
 
     
@@ -8034,9 +7910,9 @@ Un château entre dans une nouvelle catégorie selon sa taille :</p>
 <p>Plus le château est grand, plus il est difficile de l'agrandir.<br />
 Pour continuer à construire un château, vous devez avoir au moins la compétence Maçonnerie au niveau requis.<br />
 Chaque unité dispose de points de production (PP) à chaque tour : (niveau de compétence) x (nombre de personnes).<br />
-Chaque semaine, l'unité agrandit le bâtiment de PP/(niveau de compétence requis) pierres.<br />
+À chaque tour, l'unité agrandit le bâtiment de PP/(niveau de compétence requis) pierres.<br />
 Les pierres nécessaires doivent également être disponibles.<br />
-Vous pouvez facilement construire une tour en une semaine avec une unité suffisamment grande et compétente et suffisamment de pierres.  </p>
+Vous pouvez facilement construire une tour en un tour avec une unité suffisamment grande et compétente et suffisamment de pierres.  </p>
 <p>Un château a aussi un identifiant (ID), utilisé pour les ordres.  </p>
 <p>Premier exemple de château :</p>
 <div class="highlight"><pre><span></span><code>Grand temple du chat aux yeux d'or (58), taille 58, tour;
@@ -8063,7 +7939,7 @@ Il reste alors 10 points de production, mais ils sont perdus parce que le niveau
 <p>Si l'unité a un niveau 2 en maçonnerie, elle commence avec 40 points de production, dont 10 sont nécessaires pour une fortification.<br />
 Elle peut alors utiliser les 30 points de production restants pour améliorer la fortification dans le même tour.<br />
 Cependant, un niveau minimum de 2 signifie également que 2 points de production doivent être dépensés par pierre.<br />
-Ainsi, la fortification augmente de 15 pierres et une fortification de taille 25 est construite à la fin de la semaine.  </p>
+Ainsi, la fortification augmente de 15 pierres et une fortification de taille 25 est construite à la fin du tour.  </p>
 <p>Avec le niveau de compétence 2, les bâtisseurs vont, en l'espace de 2 tours supplémentaires, agrandir la fortification jusqu'à la taille 50, créant ainsi une tour (Tower) qu'ils ne pourront pas agrandir en raison du niveau minimal de 3 requis.  </p>
 <h2 id="fondation">Fondation<a class="headerlink" href="#fondation" title="Permanent link">&para;</a></h2>
 <!-- cspell:disable -->

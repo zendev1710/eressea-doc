@@ -511,13 +511,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../reference/items/birthday-cake/" class="md-tabs__link">
+        <a href="../../scenarios/christmas/" class="md-tabs__link">
           
   
   
     
   
-  Divers
+  Misc
 
         </a>
       </li>
@@ -1626,6 +1626,8 @@
       
         
       
+        
+      
     
     
     
@@ -1951,6 +1953,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../economy/population-growth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Croissance de la population
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2150,7 +2180,7 @@
   <span class="md-ellipsis">
     
   
-    Armour
+    Armures et boucliers
   
 
     
@@ -2773,7 +2803,7 @@
   <span class="md-ellipsis">
     
   
-    Plantess
+    Plantes
   
 
     
@@ -5026,8 +5056,6 @@
       
         
       
-        
-      
     
     
     
@@ -5051,7 +5079,7 @@
   <span class="md-ellipsis">
     
   
-    Divers
+    Misc
   
 
     
@@ -5067,7 +5095,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Divers
+    Misc
   
 
           </label>
@@ -5081,10 +5109,6 @@
   
     
     
-      
-        
-      
-        
       
         
       
@@ -5140,34 +5164,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../reference/items/birthday-cake/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Birthday cake
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../scenarios/christmas/" class="md-nav__link">
         
   
@@ -5176,126 +5172,6 @@
     
   
     Christmas
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/items/christmas-tree/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Christmas tree
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_2" >
-        
-          
-          <label class="md-nav__link" for="__nav_11_2" id="__nav_11_2_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scenarios
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_11_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Scenarios
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../scenarios/farmers-proliferation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prolifération des paysans
   
 
     
@@ -7894,12 +7770,13 @@
 
 <h1 id="default"><code>DEFAULT</code><a class="headerlink" href="#default" title="Permanent link">&para;</a></h1>
 <p><strong><code>DEFAULT</code></strong><code>"</code><em><code>order</code></em><code>"</code>  </p>
-<p>L'ordre <code>DEFAULT</code> définit <a class="autorefs autorefs-internal" href="../#ordres">l'ordre</a> par défaut qu'une unité exécutera <strong>la semaine suivante</strong>.  </p>
+<p>L'ordre <code>DEFAULT</code> définit <a class="autorefs autorefs-internal" href="../#ordres">l'ordre</a> par défaut qu'une unité exécutera <strong>le tour suivant</strong>.  </p>
 <h2 id="modele-dordres-et-ordres-par-defaut">Modèle d'ordres et ordres par défaut<a class="headerlink" href="#modele-dordres-et-ordres-par-defaut" title="Permanent link">&para;</a></h2>
 <p>Une fois que vous avez envoyé vos ordres et que le serveur a créé l'évaluation, des ordres spécifiques sont définis pour chaque unité.<br />
 Ce sont les ordres par défaut.
-Ils seront exécutés la semaine suivantes si vous n'envoyez pas d'ordre <strong>pour une unité donnée</strong>.  </p>
+Ils seront exécutés le tour suivant si vous n'envoyez pas d'ordre <strong>pour une unité donnée</strong>.  </p>
 <!-- TODO: clarify (bad from german translation) -->
+
 <p>Vous recevrez les ordres par défaut avec le rapport sous forme de fichier texte (également appelé modèle d'ordres), si vous ne les utilisez pas avec l'ordre <a href="../option/"><code>OPTION ZUGVORLAGE NOT</code></a> désactivé.<br />
 Ils sont également inclus dans le rapport informatique (CR).
 Le rapport normal (NR) ne contient toujours que le premier ordre long par défaut.<br />
@@ -7910,19 +7787,19 @@ Les exceptions sont <code>ATTACK</code>, <code>FOLLOW</code> et <code>MOVE</code
 L'orthographe peut être standardisée.  </p>
 <p>Ordres envoyés :</p>
 <div class="highlight"><pre><span></span><code>UNIT abc
-    ; seulement 10 cette semaine
+    ; seulement 10 à ce tour
     BUY 10 Balm
     SELL 100 Oil
-    // acheter plus de baume la semaine prochaine
+    // acheter plus de baume le tour suivant
     @GIVE xyz ALL Balm ; transporteur
     GIVE abc 100 Silver
     RECRUIT 1
 </code></pre></div>
-<p>Ordres par défaut pour la semaine suivante :</p>
+<p>Ordres par défaut pour le tour suivant :</p>
 <div class="highlight"><pre><span></span><code>UNIT abc
     BUY 10 Balm
     SELL 100 Oil
-    // acheter plus de baume la semaine prochaine
+    // acheter plus de baume le tour suivant
     @GIVE xyz ALL Balm ; Transporter
 </code></pre></div>
 <p>D'ailleurs, si l'unité passe à tort plusieurs ordres longs (par exemple <code>LEARN</code> et <code>WORK</code>), il est difficile de prévoir ce qui en résultera.<br />
@@ -7937,10 +7814,10 @@ Cependant, ce test a des limites, il vaut mieux ne pas s’y fier.</p>
 <p>Vous pouvez également insérer des ordres courts en utilisant l'ordre <code>DEFAULT</code>.</p>
 <p>Ordres envoyés :</p>
 <div class="highlight"><pre><span></span><code>UNIT abc
-    ; cette semaine seulement 10
+    ; à ce tour seulement 10
     BUY 10 Balm
     SELL 100 Öl
-    // apprendre la semaine prochaine
+    // apprendre le tour suivant
     @GIVE xyz ALL Balm ; Transporter
     GIVE abc 100 Silver
     RECRUIT 1
@@ -7948,11 +7825,11 @@ Cependant, ce test a des limites, il vaut mieux ne pas s’y fier.</p>
     DEFAULT "LEARN Trade" ; Supprime BUY et SELL
     DEFAULT "XXX" ; aucun ordre, ce ne sera pas accepté
 </code></pre></div>
-<p>Ordres par défaut pour la semaine suivante :</p>
+<p>Ordres par défaut pour le tour suivant :</p>
 <div class="highlight"><pre><span></span><code>UNIT abc
     GIVE 123 50 Silver; don't forget
     LEARN Trade
-    // apprendre la semaine prochaine
+    // apprendre le tour suivant
     @GIVE xyz ALL Balm ; Transporter
 </code></pre></div>
 <p>Si vos ordres par défaut doivent contenir des guillemets, il existe actuellement plusieurs façons d'y parvenir :</p>
@@ -7963,7 +7840,7 @@ DEFAULT "MAKE 1 'Water of life'"
 </code></pre></div>
 <h2 id="lordre-move">L'ordre <code>MOVE</code><a class="headerlink" href="#lordre-move" title="Permanent link">&para;</a></h2>
 <p>L'ordre <code>MOVE</code> joue un rôle particulier : il n'est pas inclus dans le modèle.<br />
-Au lieu de cela, les ordres longs que l'unité avait dans le modèle la semaine précédente sont adoptés (mais uniquement les ordres longs).</p>
+Au lieu de cela, les ordres longs que l'unité avait dans le modèle le tour précédent sont adoptés (mais uniquement les ordres longs).</p>
 <p>Ordres par défaut :</p>
 <div class="highlight"><pre><span></span><code>LEARN Ride
 @GIVE 0 10 Silver
@@ -7972,7 +7849,7 @@ Au lieu de cela, les ordres longs que l'unité avait dans le modèle la semaine 
 <p>Ordres envoyés :</p>
 <div class="highlight"><pre><span></span><code>MOVE e
 </code></pre></div>
-<p>Ordres par défaut pour la semaine suivante :</p>
+<p>Ordres par défaut pour le tour suivant :</p>
 <div class="highlight"><pre><span></span><code>LEARN Ride
 </code></pre></div>
 <p>Que se passe-t-il si les deux ordres <code>MOVE</code> et <code>DEFAULT</code> sont en jeu ?</p>
@@ -7985,7 +7862,7 @@ Au lieu de cela, les ordres longs que l'unité avait dans le modèle la semaine 
 // maintenant, apprendre
 MOVE w
 </code></pre></div>
-<p>Ordres par défaut pour la semaine suivante :</p>
+<p>Ordres par défaut pour le tour suivant :</p>
 <div class="highlight"><pre><span></span><code>LEARN Endurance
 // now learn
 </code></pre></div>
@@ -8000,11 +7877,11 @@ MOVE w
 WORK
 @GIVE 0 2 Silver
 </code></pre></div>
-<p>Ordres par défaut pour la semaine suivante :</p>
+<p>Ordres par défaut pour le tour suivant :</p>
 <div class="highlight"><pre><span></span><code>MOVE e
 @GIVE 0 2 Silver
 </code></pre></div>
-<p>Les ordres par défaut pour la semaine encore d'après, si aucun autre ordre n'est envoyé pour l'unité :</p>
+<p>Les ordres par défaut pour lle tour d'après, si aucun autre ordre n'est envoyé pour l'unité :</p>
 <div class="highlight"><pre><span></span><code>@GIVE 0 2 Silver
 </code></pre></div>
 <p>Ici aussi, l'unité n'effectuerait pas d'ordre long.</p>
@@ -8014,7 +7891,7 @@ WORK
 </div>
 <p>Expérience de jeu (Solthar) :</p>
 <p><code>DEFAULT DEFAULT</code> ???</p>
-<p>Est-il possible d'imbriquer des ordres <code>DEFAULT</code> pour passer des ordres plusieurs semaines à l'avance ?</p>
+<p>Est-il possible d'imbriquer des ordres <code>DEFAULT</code> pour passer des ordres plusieurs tours à l'avance ?</p>
 <p>Eh bien, quelque chose comme <code>DEFAULT "DEFAULT 'LEARN Endurance'"</code> fonctionne apparemment comme prévu, mais la Direction du Jeu préfère ne donner aucune garantie à ce sujet.<br />
 Veuillez ne pas soumettre de rapports de bogues si quelque chose comme ceci ne fonctionne pas comme prévu.
 Les langages de script tels que <a class="autorefs autorefs-internal" href="../../tools/cli/vorlage/#vorlage">Vorlage</a>, <a class="autorefs autorefs-internal" href="../../dev/extensions/extended-commands/#extended-commands">ExtendedCommands</a> ou <a class="autorefs autorefs-internal" href="../../dev/extensions/fftools/#fftools2">fftools</a> sont plus adaptés à de tels projets.</p>

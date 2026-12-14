@@ -509,13 +509,13 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../reference/items/birthday-cake/" class="md-tabs__link">
+        <a href="../../../scenarios/christmas/" class="md-tabs__link">
           
   
   
     
   
-  Divers
+  Misc
 
         </a>
       </li>
@@ -1626,6 +1626,8 @@
       
         
       
+        
+      
     
     
     
@@ -1951,6 +1953,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../economy/population-growth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Croissance de la population
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2150,7 +2180,7 @@
   <span class="md-ellipsis">
     
   
-    Armour
+    Armures et boucliers
   
 
     
@@ -2773,7 +2803,7 @@
   <span class="md-ellipsis">
     
   
-    Plantess
+    Plantes
   
 
     
@@ -4925,8 +4955,6 @@
       
         
       
-        
-      
     
     
     
@@ -4950,7 +4978,7 @@
   <span class="md-ellipsis">
     
   
-    Divers
+    Misc
   
 
     
@@ -4966,7 +4994,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Divers
+    Misc
   
 
           </label>
@@ -4980,10 +5008,6 @@
   
     
     
-      
-        
-      
-        
       
         
       
@@ -5039,34 +5063,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../reference/items/birthday-cake/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Birthday cake
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../../scenarios/christmas/" class="md-nav__link">
         
   
@@ -5075,126 +5071,6 @@
     
   
     Christmas
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../reference/items/christmas-tree/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Christmas tree
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    
-    
-      
-        
-      
-    
-    
-    
-      
-      
-        
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_2" >
-        
-          
-          <label class="md-nav__link" for="__nav_11_2" id="__nav_11_2_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Scenarios
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_11_2">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Scenarios
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../scenarios/farmers-proliferation/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prolifération des paysans
   
 
     
@@ -8089,7 +7965,7 @@ La chose la plus importante est la fonction de coût ou de profit, puis la fonct
 <p>L’apprentissage a un coût, je pense que c’est clair pour tout le monde.
 Dans Eressea c'est l'argent pour l'entretien ou pour les compétences coûteuses.
 Si l'on vous instruit, les coûts restent absolument les mêmes, mais l'effet d'apprentissage est plus grand.
-On peut donc dire que les coûts par semaine d'apprentissage sont réduits de moitié, mais pas complètement, car l'enseignant veut aussi être payé.</p>
+On peut donc dire que les coûts d'apprentissage par tour sont réduits de moitié, mais pas complètement, car l'enseignant veut aussi être payé.</p>
 <p>Vous pouvez également aborder les choses dans l'autre sens et maximiser le gain d'apprentissage et supposer que les coûts sont constants (ce qui est généralement vrai).
 Ce cas nous convient car enseigner ne signifie plus des coûts infinis (puisqu'on n'apprend rien).</p>
 <p>Ainsi, une simple fonction de profit pourrait renvoyer les valeurs suivantes par personne (exemple 1) :</p>
@@ -8202,23 +8078,29 @@ En contrepartie, un enseignant enseigne toujours 2 unités et dispose ainsi de 1
   Bien entendu, cela nécessite également de nombreuses unités.</li>
 </ul>
 <h3 id="analyse-de-la-chaine-dapprentissage">Analyse de la chaîne d'apprentissage<a class="headerlink" href="#analyse-de-la-chaine-dapprentissage" title="Permanent link">&para;</a></h3>
-<p>Quatre facteurs jouent un rôle lors de l’évaluation d’une chaîne d’apprentissage : Lequel*Vitesse*est-ce qu'elle apprend (mesurée en tentatives d'apprentissage/semaine) ? Comme*efficace*est-ce vrai, c'est-à-dire de combien de temps les gens disposent-ils pour faire autre chose que étudier ? Combien*Unités*as-tu besoin ? Combien*les gens*as-tu besoin ?<br />
-Les jeunes partis, par exemple, ne peuvent pas construire de pyramides à cinq niveaux parce qu'ils n'ont pas beaucoup de monde.<br />
-Les partis plus âgés doivent simplifier leurs chaînes en raison de la limite d'unités.<br />
-Les unités de production veulent avoir beaucoup de temps pour travailler et n'apprendre que lorsque cela en vaut vraiment la peine, etc.<br />
-Avec quelques simplifications et un peu de mathématiques, vous pouvez facilement analyser les chaînes d'apprentissage concernant ces quatre facteurs.</p>
+<p>Quatre facteurs jouent un rôle lors de l’évaluation d’une chaîne d’apprentissage :</p>
+<ul>
+<li>À quelle <strong>vitesse</strong> une unité apprend-elle (mesurée en tentatives d'apprentissage par tour) ?</li>
+<li>À quel point est-ce <strong>efficace</strong>, c'est-à-dire de combien de temps les personnes disposent-elles effectivement pour faire autre chose qu'étudier ?</li>
+<li>De combien d'unités as-tu besoin ?</li>
+<li>De combien de personnes as-tu besoin ?</li>
+</ul>
+<p>Les jeunes factions, par exemple, ne peuvent pas construire de pyramides à 5 niveaux parce qu'elles n'ont pas beaucoup de personnes.<br />
+Les factions plus âgées doivent simplifier leurs chaînes en raison de la limite d'unités.<br />
+Les unités de production veulent avoir beaucoup de temps pour travailler et n'apprendre que lorsque cela en vaut vraiment la peine, etc.  </p>
+<p>Avec quelques simplifications et un peu de mathématiques, vous pouvez facilement analyser les chaînes d'apprentissage concernant ces quatre facteurs.</p>
 <p><strong>Simplifications :</strong></p>
 <ol>
 <li>Toutes les unités mettent le même temps pour atteindre le niveau suivant.
   En fait, il y a des fluctuations aléatoires dans le temps d'apprentissage jusqu'au niveau suivant et les enseignants doivent apprendre un peu plus que les étudiants car ils ont un niveau de compétence plus élevé.</li>
 <li>Le temps peut être divisé en petits détails.
-  En fait, vous ne pouvez enseigner que chaque semaine.
+  En fait, vous ne pouvez enseigner que chaque tour.
   En pratique, cette division est également assez fine.</li>
 <li>« Enseigner » et « être enseigné » n’interfèrent pas l’un avec l’autre.<br />
   Des situations telles que : S2 pourrait apprendre de S1, mais aussi enseigner à S3 ; S1 ne peut pas apprendre de L et S3 ne peut pas enseigner S4.
   Puisque S2 ne peut pas faire les deux en même temps, S1 ou S3 doivent apprendre sans professeur, ce qui leur fait perdre du temps.
   En fait, de telles situations ne peuvent (presque) se produire que dans la phase de démarrage.
-  Pour qu'une telle constellation naisse "d'elle-même", il faudrait que S1 ait gravi deux niveaux de compétence en une semaine, ce qui est plutôt improbable.</li>
+  Pour qu'une telle constellation naisse "d'elle-même", il faudrait que S1 ait gravi 2 niveaux de compétence en un tour, ce qui est plutôt improbable.</li>
 </ol>
 <p><strong>Exemple de calcul</strong><br />
 pour une pyramide à trois niveaux (L,S1,S2) : pour chaque unité, il est indiqué quelle proportion de son temps elle passe à enseigner/apprendre sans professeur/enseigner/faire autre chose.</p>

@@ -36,6 +36,8 @@ Une plante ne pèse rien.
 
 ## Liste des plantes
 
+[](){ #herbs-elvendear-fr-id }
+
 ### Amour d'Elfes
 
 <!-- cspell:disable -->
@@ -43,6 +45,8 @@ Une plante ne pèse rien.
 <!-- cspell:enable -->
 
 Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine]{title="Plain"}.  
+
+[](){ #herbs-ice-begonia-fr-id }
 
 ### Bégonia des glaces
 
@@ -52,6 +56,8 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 
 Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"}.  
 
+[](){ #herbs-cobalt-fungus-fr-id }
+
 ### Champignon cobalt
 
 <!-- cspell:disable -->
@@ -59,6 +65,8 @@ Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"
 <!-- cspell:enable -->
 
 Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
+
+[](){ #herbs-fjord-fungus-fr-id }
 
 ### Champignon des fjords
 
@@ -68,6 +76,8 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 
 Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Highland"}.  
 
+[](){ #herbs-waterfinder-fr-id }
+
 ### Tamaris
 
 <!-- cspell:disable -->
@@ -76,13 +86,17 @@ Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Hig
 
 Cette plante indicatrice d’humidité en milieu aride pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.  
 
+[](){ #herbs-gapgrowth-fr-id }
+
 ### Cire fissurée
 
 <!-- cspell:disable -->
-*gapgrowth (EN), Spaltwachs (DE)*.
+*Gapgrowth (EN), Spaltwachs (DE)*.
 <!-- cspell:enable -->
 
 Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
+
+[](){ #herbs-windbag-fr-id }
 
 ### Gousse
 
@@ -92,6 +106,8 @@ Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.
 
 Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Highland"}.  
 
+[](){ #herbs-bugleweed-fr-id }
+
 ### Herbe de clairon
 
 <!-- cspell:disable -->
@@ -99,6 +115,8 @@ Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Hig
 <!-- cspell:enable -->
 
 Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.  
+
+[](){ #herbs-rock-weed-fr-id }
 
 ### Herbe de roche
 
@@ -108,6 +126,8 @@ Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.
 
 Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
 
+[](){ #herbs-cave-lichen-fr-id }
+
 ### Lichen des cavernes
 
 <!-- cspell:disable -->
@@ -115,6 +135,8 @@ Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.
 <!-- cspell:enable -->
 
 Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
+
+[](){ #herbs-spider-ivy-fr-id }
 
 ### Lierre d'araignée
 
@@ -124,6 +146,8 @@ Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.
 
 Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
 
+[](){ #herbs-mandrake-fr-id }
+
 ### Mandragore
 
 <!-- cspell:disable -->
@@ -131,6 +155,8 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 <!-- cspell:enable -->
 
 Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Highland"}.  
+
+[](){ #herbs-bubblemorel-fr-id }
 
 ### Morille
 
@@ -140,15 +166,17 @@ Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Hig
 
 Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.  
 
+[](){ #herbs-owlsgaze-fr-id }
+
 ### Œil de chouette
 
 <!-- cspell:disable -->
-*owlsgaze (EN), Eulenauge (DE)*.
+*Owlsgaze (EN), Eulenauge (DE)*.
 <!-- cspell:enable -->
 
 Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
 
-[](){ #peyote-fr-id }
+[](){ #herbs-peyote-fr-id }
 
 ### Peyote
 
@@ -158,6 +186,8 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 
 Ce petit cactus sans épines qui pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.  
 
+[](){ #herbs-snowcrystal-petal-fr-id }
+
 ### Pétale de cristal de neige
 
 <!-- cspell:disable -->
@@ -165,6 +195,8 @@ Ce petit cactus sans épines qui pousse uniquement dans le [désert][desert-fr-i
 <!-- cspell:enable -->
 
 Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"}.  
+
+[](){ #herbs-sand-reeker-fr-id }
 
 ### Pourriture de sable
 
@@ -174,6 +206,8 @@ Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"
 
 Cette plante pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.  
 
+[](){ #herbs-knotroot-fr-id }
+
 ### Racine de nœud
 
 <!-- cspell:disable -->
@@ -181,6 +215,8 @@ Cette plante pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.
 <!-- cspell:enable -->
 
 Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.  
+
+[](){ #herbs-flatroot-fr-id }
 
 ### Racine plate
 
@@ -190,6 +226,8 @@ Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.
 
 Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
 
+[](){ #herbs-tangy-temerity-fr-id }
+
 ### Témérité piquante
 
 <!-- cspell:disable -->
@@ -197,6 +235,8 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 <!-- cspell:enable -->
 
 Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
+
+[](){ #herbs-white-hemlocks-fr-id }
 
 ### Tsuga blanc
 
@@ -216,7 +256,7 @@ Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"
 
 | Région                                         | Plantes                                                                                                                                                                                                                                                                                                                                         |
 |------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [Désert][desert-fr-id]{title="Desert"}         | [tamaris][tamaris]{title="Waterfinder"}, [peyote][peyote-fr-id]{title="Peyote"}, [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}                                                                                                                                                                                                |
+| [Désert][desert-fr-id]{title="Desert"}         | [tamaris][tamaris]{title="Waterfinder"}, [peyote][herbs-peyote-fr-id]{title="Peyote"}, [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}                                                                                                                                                                                          |
 | [Forêt][foret]{title="Forest"}                 | [amour d'Elfes][amour-delfes]{title="Elvendear"}, [champignon-cobalt][champignon-cobalt]{title="Cobalt fungus"}, [œil de chouette][il-de-chouette]{title="Owlsgaze"}, [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, [racine plate][racine-plate]{title="Flatroot"}, [témérité piquante][temerite-piquante]{title="Tangy temerity"} |
 | [Glacier][glacier-fr-id]{title="Glacier"}      | [bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}, [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"}, [tsuga blanc][tsuga-blanc]{title="White hemlocks"}                                                                                                                                          |
 | [Haut-plateau][haut-plateau]{title="Highland"} | [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}, [mandragore][mandragore]{title="Mandrake"}, [gousse][gousse]{title="Windbag"}                                                                                                                                                                                             |

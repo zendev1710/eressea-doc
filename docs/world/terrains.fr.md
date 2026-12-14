@@ -20,7 +20,7 @@ Dans ce milieu hostile, les déplacements et le commerce sont par nature limité
 Pour y construire des [routes][routes-id] et ainsi faciliter les déplacements, un [caravansérail][caravanserail]{title="Caravanserai"} doit y être au préalable érigé et fonctionnel.  
 Un caravansérail permet également d'y doubler le volume de commerce.  
 
-Les plantes qui poussent dans le désert sont le [tamaris][tamaris]{title="Waterfinder"}, le [peyote][peyote-fr-id]{title="Peyote"}, et la [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}.  
+Les plantes qui poussent dans le désert sont le [tamaris][tamaris]{title="Waterfinder"}, le [peyote][herbs-peyote-fr-id]{title="Peyote"}, et la [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}.  
 
 ## Forêt
 

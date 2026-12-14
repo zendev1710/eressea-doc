@@ -63,6 +63,14 @@ tasks:
     cmds:
       - properdocs build
 
+  version:
+    vars:
+      RAW_VERSION:
+        sh: git describe --tags --always 2>/dev/null || echo dev
+      VERSION: '{{ regexReplaceAll "-([0-9]+)-g[0-9a-f]+$" (trim .RAW_VERSION) ".$1" }}'
+    cmds:
+      - echo "{{ .VERSION }}"
+
   # into a git bash or WSL shell
   deploy:
     desc: Lint, publish the documentation on GitHub Pages and refresh the version shown in the header
@@ -99,6 +107,7 @@ tasks:
         # commit id. Keep tag and count only, to display a clean 0.9.24.
         VERSION="$(git describe --tags --always || echo dev)"
         VERSION="$(printf '%s' "${VERSION}" | sed -E 's/-([0-9]+)-g[0-9a-f]+$/.\1/')"
+        # VERSION="$(printf '%s' "${VERSION}" | sd -- '-([0-9]+)-g[0-9a-f]+$' '.$1')"
         SHA="$(git rev-parse --short HEAD)"
         properdocs gh-deploy -m "Deployed ${SHA} - version ${VERSION}"
         # Material shows `tag_name` of releases/latest in the header (repository facts),

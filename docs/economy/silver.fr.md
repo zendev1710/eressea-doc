@@ -56,7 +56,7 @@ Les unités affamées subissent des dégâts, et perdent donc des points de vie.
 Les [Halfelins][halfelins] affamés en perdent proportionnellement plus que les autres peuples.  
 
 [L'état de santé][etat-de-sante] d'une unité affamée apparaît dans le rapport.  
-Cependant, une unité non déjà affaiblie ne mourra pas au cours de la première semaine de famine.  
+Cependant, une unité non déjà affaiblie ne mourra pas au cours du premier tour de famine.  
 
 Une unité affamée ne peut pas donner de personnes à d'autres unités.  
 De plus, les unités affamées voient leur niveau de compétence chuter de moitié, ne régénèrent pas de points de vie et apprennent beaucoup plus lentement que d'habitude.  
@@ -215,7 +215,7 @@ Le prix revient à la normale au tour suivant, les produits étant à nouveau di
 </div>
 
 Le prix de vente d'un produit de luxe est un multiple du prix de base et est indiqué dans le rapport de la région.  
-Dès que plus de 1 % des paysans ont acheté un produit au cours d'un tour, le prix de vente diminue du prix de base et n'augmente à nouveau que lentement au cours des semaines suivantes.  
+Dès que plus de 1 % des paysans ont acheté un produit au cours d'un tour, le prix de vente diminue du prix de base et n'augmente à nouveau que lentement au cours des tours suivants.  
 Chaque tour, il y a 10 % de chances que le prix de vente de chaque produit de luxe augmente du prix de base.  
 Dans les régions où se trouve un [port][port], cette chance est de 20 %.  
 Si le prix de vente est déjà de 25 fois le prix de base, il n'augmentera pas davantage.  
@@ -231,11 +231,11 @@ Exemple :
 - Supposons une région comptant 8 000 paysans.
   Elle propose de l'[encens][encens]{title="Incense"} à 4 Silver et demande des [épices][epice]{title="Spice"} à 15 Silver.
   1 % des paysans correspond à 80.
-  Si un commerçant vend 200 épices, les 80 premières épices seront vendues à 15 Silver, les 80 suivantes à 10 Silver et les 40 restantes à 5 Silver.
-  La semaine suivante, les épices ne pourront plus être vendues qu'à 5 Silver.
+  Si un commerçant vend 200 épices, les 80 premières épices seront vendues à 15 silver, les 80 suivantes à 10 Silver et les 40 restantes à 5 Silver.
+  Le tour suivant, les épices ne pourront plus être vendues qu'à 5 silver.
   Sauf si le prix est remonté à 10 (10 % de probabilité, 20 % dans un [port][port]).
 - Si 100 encens sont achetés dans cette région, les 80 premiers encens coûtent 4 silver chacun, et les 20 suivants 8 silver chacun.
-  La semaine suivante, le prix de l'encens est à nouveau de 4 Silver et on peut à nouveau acheter les 80 premiers encens à ce prix.
+  Le tour suivant, le prix de l'encens est à nouveau de 4 Silver et on peut à nouveau acheter les 80 premiers encens à ce prix.
   Si les 100 encens ont été achetés par des unités de deux factions différentes, les deux paieront (aux effets d'arrondi près) 4,8 Silver par produit de luxe.
 
 L'argent dépensé par les commerçants pour acheter le bien de luxe disponible dans la région bénéficie aux vendeurs.  

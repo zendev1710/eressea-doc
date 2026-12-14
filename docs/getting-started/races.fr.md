@@ -44,7 +44,7 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
     Les démons ne sont pas conseillés aux joueurs inexpérimentés !
 
 - Volatilité : toutes les compétences ayant au moins un point de compétence (avant malus racial) ont 25 % de chances de changer de niveau.
-  La compétence peut perdre jusqu'à 3 semaines d'apprentissage (40 %) ou augmenter jusqu'à 3 semaines d'apprentissage (60 %).
+  La compétence peut perdre jusqu'à 3 tours d'apprentissage (40 %) ou augmenter jusqu'à 3 tours d'apprentissage (60 %).
   Il n'en résulte pas de valeurs négatives; aucune compétence ne peut descendre en dessous du niveau 0.
 - Les démons dévorent des paysans à chaque tour.
   Un paysan nourrit 10 démons. Les démons qui ne reçoivent pas de nourriture (pas assez de paysans) perdent des points de vie et sont soumis à la réduction de compétences selon la règle normale de la [famine][famine].
@@ -215,11 +215,12 @@ Connus pour leurs sens développés, les chats font des espions excellents et de
 |:------:|:--------:|
 | 10 lbs | 5,4 lbs  |
 
-Les Aquariens sont chez eux dans l’eau, mais sont plutôt mal à l’aise en montagne. Ils construisent et dirigent des bateaux de main de maître, alors que d'autres tâches leur sont plus compliquées.
+Les Aquariens sont chez eux dans l’eau, mais sont plutôt mal à l’aise en montagne.
+Ils construisent et dirigent des bateaux de main de maître, alors que d'autres tâches leur sont plus compliquées.
 
-- Tous les bateaux commandés par un capitaine Aquarien appartenant à une faction d'aquariens se [déplacent][deplacements] d'une région supplémentaire chaque semaine.
+- Tous les bateaux commandés par un capitaine Aquarien appartenant à une faction d'aquariens peuvent se [déplacent][deplacements] d'une région supplémentaire.
 - Les aquariens peuvent exécuter des [ordres longs][ordres-courts-et-longs] sur les bateaux. Attention, cela a quelques conséquences implicites : Les aquariens peuvent par exemple se déplacer d'une région océanique adjacente à une région terrestre vers la région terrestre, voir [nager][nager].
-- Sur une case d'océan (type de région océan) jusqu'à 100 aquariens embarqués peuvent gagner 10 Silver chacun avec l'ordre [`WORK`][cmd-work-fr].
+- Sur une région océanique, jusqu'à 100 aquariens embarqués peuvent gagner 10 silver chacun avec l'ordre [`WORK`][cmd-work-fr].
 
 ## Humains
 

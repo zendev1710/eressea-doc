@@ -14,7 +14,7 @@ C’est le lieu de la propagande et des fantasmes en tout genre.
 Il est apparu par intermittence dans divers médias et a été temporairement interrompu en 2008 en raison d'une participation insuffisante.  
 Il a été réintroduit en 2015.
 
-Il est envoyé avec le rapport et paraît chaque semaine tant que les articles sont soumis.  
+Il est envoyé avec le rapport et paraît chaque tour tant que les articles sont soumis.  
 Chaque numéro est stocké dans les [archives] après publication.
 
 ## Structure des articles
@@ -38,7 +38,7 @@ Cela aidera à insérer le texte dans l'archive.
 
 Un article doit se terminer par le nom de l'auteur.
 
-Jeudi 14h00 est la date limite pour la publication des articles dans la même semaine.
+Jeudi 14h00 est la date limite pour la publication des articles pour le prochain tour.
 
 L'adresse email à laquelle chaque joueur peut envoyer des articles est [[express@eressea.de](mailto:express@eressea.de)].
 

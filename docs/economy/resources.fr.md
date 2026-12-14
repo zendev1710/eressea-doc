@@ -194,7 +194,7 @@ Dans une plaine relativement vide, leur croissance est de 4 %.
 À mesure qu’ils approchent de la limite supérieure, la croissance ralentit.  
 La plupart des nouveaux chevaux naissent dans environ la moitié de la population maximale.
 
-Dans une plaine de 25 chevaux, il y a 1 mise bas par semaine.  
+Dans une plaine de 25 chevaux, il y a 1 mise bas par tour.  
 Avec 500 chevaux, il y a 10 nouveaux chevaux par tour.  
 Avec 1000 chevaux il n'y a plus de croissance.  
 

@@ -20,9 +20,9 @@ Bien sûr, vous ne devez pas vous souvenir de tous les détails dès le début.
 Vous ferez des erreurs qui auront bien sûr un impact négatif sur votre faction, mais ce n'est pas grave !  
 D'autres font aussi des erreurs et, avec l'aide des autres joueurs, votre faction aura quand même une chance de survivre.  
 
-Eressea n'est pas un jeu rapide.  
+Eressea n'est pas un jeu de progression rapide.  
 Les événements se mesurent **en mois et en années** (en temps réel) plutôt qu'en jours ou en semaines.  
-Néanmoins, de nombreux joueurs attendent chaque semaine avec impatience le prochain tour, et certains sont là depuis des décennies.  
+Néanmoins, de nombreux joueurs attendent chaque semaine avec impatience le prochain tour, et certains sont présents depuis des décennies.  
 
 !!! note "À l'attention des joueurs francophones"
     Les règles et explications sont en français, **MAIS pas le jeu**.  

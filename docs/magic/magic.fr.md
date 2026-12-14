@@ -29,7 +29,7 @@ Seules les factions **elfes** sont autorisées à avoir **6 mages**.
 Les unités de mages ne peuvent être composées que d’une seule personne.
 Vous ne pouvez pas remettre des personnes, même à des unités `TEMP` vides.  
 
-L'apprentissage de la magie coûte `50 + 25 * (1 + Niveau) * Niveau` Silver par personne et par tour.  
+L'apprentissage de la magie coûte `50 + 25 * (1 + Niveau) * Niveau` silver par personne et par tour.  
 
 Coûts d'apprentissage.
 
@@ -37,13 +37,13 @@ Coûts d'apprentissage.
 |----------------|-----|-----|-----|-----|-----|------|------|------|------|------|------|------|------|------|------|-----|-------|-----|-------|-----|-------|
 | Coût           | 100 | 200 | 350 | 550 | 800 | 1100 | 1450 | 1850 | 2300 | 2800 | 3350 | 3950 | 4600 | 5300 | 6050 | ... | 10550 | ... | 23300 | ... | 41050 |
 
-Ainsi, un mage non formé paie 100 Silver pour ses premiers apprentissages;
-S’il est déjà au niveau 5 en magie, il doit payer 1 100 Silver par semaine d’apprentissage.  
+Ainsi, un mage non formé paie 100 silver pour ses premiers apprentissages;
+S’il est déjà T5 en magie, il doit payer 1 100 silver par tour d’apprentissage.  
 
 !!! warning "Attention"
     Le coût d'apprentissage fait toujours référence au niveau appris avant que les bonus ou pénalités raciales ne soient appliqués.  
-    Ainsi un elfe paie 100 et non 200 Silver pour sa première tentative d'apprentissage qui l'amène à T2.  
-    Un gobelin avec son -1 paie 200 Silver pour la deuxième tentative d'apprentissage même s'il est encore au niveau 0 (le système l'évalue comme T1 -1 = 0).  
+    Ainsi un elfe paie 100 et non 200 silver pour sa première tentative d'apprentissage qui l'amène à T2.  
+    Un gobelin avec son -1 paie 200 silver pour la deuxième tentative d'apprentissage même s'il est encore au niveau 0 (le système l'évalue comme T1 -1 = 0).  
 
 !!! info "message à destination des Nains"
     Les nains ont un malus de **-2** en **magie**.  
@@ -57,7 +57,7 @@ Apprendre dans une **[académie][academie]** coûte **deux fois plus cher**.
 Seuls les mages de la même école de magie que le professeur peuvent être formés.
 Un mage Draig ne peut donc pas enseigner à un mage Illaun.  
 
-Si une unité de mage n'a pas assez d'argent pour apprendre, elle n'apprendra que proportionnellement à la quantité d'argent qu'elle peut payer chaque semaine.  
+Si une unité de mage n'a pas assez d'argent pour apprendre, elle n'apprendra que proportionnellement à la quantité d'argent qu'elle peut payer chaque tour.  
 
 La magie peut également être [apprise par la pratique][skills-progression-by-use-fr-id] (avec l'ordre [`CAST`][cmd-cast-fr]).  
 Peu importe que l'unité lance un ou plusieurs sorts par tour.  
@@ -161,7 +161,7 @@ L'aura est le pouvoir magique que les mages utilisent pour accomplir leur magie.
 L'aura est consommée en lançant des sorts et se régénère au fil du temps.  
 Un mage peut absorber une quantité maximale d’aura, déterminée par son niveau de compétence en magie.  
 
-Les détails pour chaque unité de mage sont présents dans le rapport, mais, en règle générale, le maximum d'aura absorbée est d'au maximum *niveau magie* puissance 2, et en moyenne environ *niveau de magie* de l'aura est régénérée par semaine.  
+Les détails pour chaque unité de mage sont présents dans le rapport, mais, en règle générale, le maximum d'aura absorbée est d'au maximum *niveau magie* puissance 2, et en moyenne environ *niveau de magie* de l'aura est régénérée par tour.  
 Mais cela peut varier entre presque rien et le niveau en magie.  
 Les peuples magiques régénèrent l'aura plus rapidement, les peuples non magiques beaucoup plus lentement.  
 
@@ -306,6 +306,8 @@ Les téléportations et autres enchantements peuvent être bien intentionnés, m
 
 ### Rang
 
+<!-- TODO réécrire plus clairement (tour round, semaine...) -->
+
 L'ordre des sorts normaux est déterminé par le rang du sort.  
 Au cours d'un round, les sorts de rang inférieur sont toujours exécutés avant ceux de rang supérieur.  
 Le rang 1 est le plus bas et le rang 9 est le plus élevé.  
@@ -329,7 +331,7 @@ CAST "Aaaa"
 ```
 
 `Beee` est lancé en premier, car le sort est de rang 2.  
-C'est le premier sort de l'unité cette semaine, il coûte donc 20 aura.  
+C'est le premier sort de l'unité pour le tour, il coûte donc 20 aura.  
 Ensuite, `Ceee` est lancé, car `Aaaa` et `Ceee` ont le même rang et `Ceee` vient avant `Aaaa`.  
 `Ceee` est le deuxième sort, il coûte donc 5 X 2^1 = 10 aura. Vient ensuite `Aaaa`.  
 `Aaaa` est le troisième sort, il coûte donc  10 X 2^2 = 40 aura.
@@ -357,7 +359,7 @@ Conséquences possibles (par ordre décroissant de fréquence) :
 
 - Le sort fonctionne, mais les sorts suivants deviennent beaucoup plus chers
 - Toute aura est perdue, le sort fonctionne ou non
-- Le sort ne fonctionne pas et vous devenez un [crapaud][crapaud] pendant 2 semaines ou plus
+- Le sort ne fonctionne pas et vous devenez un [crapaud][crapaud] pendant 2 tours ou plus
 - Le sort ne fonctionne pas et il y a un effet spécial
 
 Les effets spéciaux affectent principalement Gwyrrd (des Ents enragés sont créés) et Draig (des foules de paysans ou d'autres conséquences).
@@ -418,7 +420,7 @@ Plus d'information sur ces créatures : les [familiers][familiers-id].
 ## L'Astral
 
 !!! note
-    Vous pouvez également ignorer cette section si vous lisez les instructions pour la première fois - car il faut plusieurs semaines avant qu'un groupe puisse voyager dans l'Astral - ou si vous préférez comprendre vous-même les règles compliquées de l'Astral.
+    Vous pouvez également ignorer cette section si vous lisez les instructions pour la première fois - car de nombreux tours devront avoir été joués avant qu'un groupe ne puisse voyager dans l'Astral - ou si vous préférez comprendre vous-même les règles compliquées de l'Astral.
 
 Les opinions sur ce qu'est réellement ce deuxième plan d'existence varient aussi largement que les noms qui lui sont donnés : certains l'appellent le **monde des Esprits** , d'autres le **Monde astral**, mais le terme le plus connu est **plan de l'Astral**.  
 Des lois de la nature complètement différentes prévalent dans cet autre monde.  

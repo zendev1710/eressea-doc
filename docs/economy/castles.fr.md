@@ -20,9 +20,9 @@ Un château entre dans une nouvelle catégorie selon sa taille :
 Plus le château est grand, plus il est difficile de l'agrandir.  
 Pour continuer à construire un château, vous devez avoir au moins la compétence Maçonnerie au niveau requis.  
 Chaque unité dispose de points de production (PP) à chaque tour : (niveau de compétence) x (nombre de personnes).  
-Chaque semaine, l'unité agrandit le bâtiment de PP/(niveau de compétence requis) pierres.  
+À chaque tour, l'unité agrandit le bâtiment de PP/(niveau de compétence requis) pierres.  
 Les pierres nécessaires doivent également être disponibles.  
-Vous pouvez facilement construire une tour en une semaine avec une unité suffisamment grande et compétente et suffisamment de pierres.  
+Vous pouvez facilement construire une tour en un tour avec une unité suffisamment grande et compétente et suffisamment de pierres.  
 
 Un château a aussi un identifiant (ID), utilisé pour les ordres.  
 
@@ -59,7 +59,7 @@ Il reste alors 10 points de production, mais ils sont perdus parce que le niveau
 Si l'unité a un niveau 2 en maçonnerie, elle commence avec 40 points de production, dont 10 sont nécessaires pour une fortification.  
 Elle peut alors utiliser les 30 points de production restants pour améliorer la fortification dans le même tour.  
 Cependant, un niveau minimum de 2 signifie également que 2 points de production doivent être dépensés par pierre.  
-Ainsi, la fortification augmente de 15 pierres et une fortification de taille 25 est construite à la fin de la semaine.  
+Ainsi, la fortification augmente de 15 pierres et une fortification de taille 25 est construite à la fin du tour.  
 
 Avec le niveau de compétence 2, les bâtisseurs vont, en l'espace de 2 tours supplémentaires, agrandir la fortification jusqu'à la taille 50, créant ainsi une tour (Tower) qu'ils ne pourront pas agrandir en raison du niveau minimal de 3 requis.  
 

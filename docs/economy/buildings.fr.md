@@ -20,10 +20,10 @@ Une unité ne peut donc pas collecter des impôts puis ensuite s'acquitter des c
 S'il n'y a pas suffisamment d'argent avant la collecte des impôts, le bâtiment ne fonctionnera pas.  
 
 La maintenance est entièrement dûe dès que le bâtiment est construit; mais pas au tour où il est commencé avec l'ordre [`MAKE`` `*`type bâtiment`*][cmd-make-fr].  
-Cela a pour conséquence que les bâtiments qui sont achevés en un seul tour ne fonctionnent pas pendant la semaine de construction, car aucune maintenance n'a été payée au début de la semaine.  
+Cela a pour conséquence que les bâtiments qui sont achevés en un seul tour ne fonctionnent pas pendant le tour de construction, car aucune maintenance n'a été payée au début du tour.  
 
-Si l'on manque de Silver, ou si l'on n'utilise pas un certain bâtiment au cours d'une semaine et que l'on souhaite économiser sa maintenance, l'unité commandant le bâtiment (voir section suivante) peut faire en sorte que la maintenance ne soit pas payée ce tour en utilisant l'ordre [`PAY-NOT`][cmd-pay-not-fr].  
-Le bâtiment n'a alors bien sûr aucune utilité pendant cette semaine.  
+Si l'on manque de silver, ou si l'on n'utilise pas un certain bâtiment au cours d'un tour et que l'on souhaite économiser sa maintenance, l'unité commandant le bâtiment (voir section suivante) peut faire en sorte que la maintenance ne soit pas payée ce tour en utilisant l'ordre [`PAY-NOT`][cmd-pay-not-fr].  
+Le bâtiment n'a alors bien sûr aucune utilité pendant ce tour.  
 
 ## Unités et bâtiments
 

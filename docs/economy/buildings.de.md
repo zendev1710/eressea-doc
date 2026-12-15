@@ -3,12 +3,14 @@
 alias: gebaeude
 ---
 
-[](){ #gebaude-id }
+[](){ #buildings-de-id }
 
 # Gebäude
 
 Es gibt verschiedene Gebäude in Eressea, die unterschiedliche Vorteile bieten.  
 Außer Burgen und Monumente brauchen alle Gebäude einen laufenden Unterhalt, der die Funktion sicherstellt.
+
+[](){ #buildings-maintenance-de-id }
 
 ## Unterhalt
 

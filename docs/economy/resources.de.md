@@ -101,7 +101,7 @@ Zur Zuordnung siehe die [Kräuterliste][krauterliste].
 - [Produktion][produktion]
 - [Waren][waren]
 - [Straßen][strassen-id]
-- [Gebäude][gebaude-id]
+- [Gebäude][buildings-de-id]
 
 Weiterlesen: [Waren][waren].
 

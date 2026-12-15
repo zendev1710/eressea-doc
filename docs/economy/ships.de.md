@@ -146,7 +146,7 @@ GIB 123 ALLES PERSONEN
 - [Schiffsreise][reisen]
 - [GIB][bef-gib]
 
-Weiterlesen: [Gebäude][gebaude-id].
+Weiterlesen: [Gebäude][buildings-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiff&oldid=16111] -->
 

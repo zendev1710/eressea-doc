@@ -129,7 +129,7 @@ Boote können keine Konvois bilden und die Schiffe müssen an der gleichen Küst
 - [`RESERVIERE`][bef-reserviere]
 - [Materialpool][materialpool]
 - [Schiff][schiff]
-- [Gebäude][gebaude-id]
+- [Gebäude][buildings-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=GIB&oldid=16897] -->
 

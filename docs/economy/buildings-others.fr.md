@@ -21,12 +21,14 @@ Exemple : `MAKE`&nbsp;[Lighthouse] (création) ou `MAKE`&nbsp;[Harbour]&nbsp;`xy
 
     **Un bâtiment est actif uniquement** si :
 
-    - Ses [coûts de maintenance][buildings-maintenace-fr-id] ont été **payés** en début de tour
+    - Ses [coûts de maintenance][buildings-maintenacce-fr-id] ont été **payés** en début de tour
     - Le nombre de personnes qui l'occupent est **inférieur ou égal** à sa taille (cette règle ne s'applique pas à certains bâtiments, comme le [phare][phare]{title="Lighthouse"})
 
 Voir aussi : [Construction d'un château][chateaux].
 
 ## Les bâtiments
+
+[](){ #buildings-academy-fr-id }
 
 ### Académie
 
@@ -46,6 +48,8 @@ Le coût **total** d'una académie (de taille 25) est de 125 pierres, 125 bois, 
   Ils n’ont pas besoin d’être eux-mêmes dans une académie pour cela.
 - Une académie ne fonctionnera que si elle est entièrement construite !
 
+[](){ #buildings-inn-fr-id }
+
 ### Auberge
 
 <!-- cspell:disable -->
@@ -58,6 +62,8 @@ Le coût **total** d'una académie (de taille 25) est de 125 pierres, 125 bois, 
 
 - Les unités à l'intérieur d'une auberge se régénèrent 50 % plus rapidement.
 - Toutes les personnes à l'intérieur d'une auberge ont besoin de 14 silvers par tour pour vivre au lieu des 10 silvers habituels.
+
+[](){ #buildings-dam-fr-id }
 
 ### Barrage
 
@@ -75,6 +81,8 @@ Le coût **total** d'un barrage (de taille 50) est de 250 pierres, 500 bois, 50 
   Si le barrage est détruit, la moitié des routes seront également détruites.
   Une route achevée demeure si l'entretien du bâtiment n'est pas payé.
 - Le barrage ne fonctionnera que s’il est entièrement construit !
+
+[](){ #buildings-caravanserai-fr-id }
 
 ### Caravansérail
 
@@ -94,6 +102,8 @@ Le coût **total** d'un caravansérail (de taille maximale 10) est de 10 pierres
 - Dans les déserts, double le volume du commerce possible.
   Le propriétaire reçoit une part des recettes des ventes, à l'image d'un [propriétaire de château][chateaux-tableau-synthese-fr-id].
 - Un caravansérail ne fonctionnera que s’il est entièrement construit !
+
+[](){ #buildings-quarry-fr-id }
 
 ### Carrière
 
@@ -118,6 +128,8 @@ Si les trolls sont à l'intérieur d'une carrière, la réserve sera réduite de
 
 S'il ne reste que 7 pierres dans la région, les trolls ne peuvent produire que 9 pierres mais 18 dans une carrière.  
 
+[](){ #buildings-stonecircle-fr-id }
+
 ### Cercle de Pierres
 
 <!-- cspell:disable -->
@@ -139,6 +151,8 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
 - Les occupants ont 30 % de résistance à la magie supplémentaire.
 - Un Cercle de Pierres ne fonctionnera que s’il est entièrement construit et béni !
 
+[](){ #buildings-smithy-fr-id }
+
 ### Forge
 
 <!-- cspell:disable -->
@@ -152,6 +166,8 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
 - Les unités à l'intérieur n’ont besoin que de la moitié de la quantité normale de fers pour fabriquer des armes et des armures en fers.
   Le Laen n'est pas économisé.
 - Les unités à l'intérieur d'une forge bénéficient d'un bonus de +1 à leur compétence weaponsmithing et armoursmithing.
+
+[](){ #buildings-stable-fr-id }
 
 ### Haras
 
@@ -172,7 +188,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
   Si le nombre de chevaux disponibles est insuffisant, les tentatives sont annulées.
   5 chevaux sont nécessaires dans l'exemple précédent.
 
-[](){ #mine-fr-id }
+[](){ #buildings-mine-fr-id }
 
 ### Mine
 
@@ -200,7 +216,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
   Elle produit 8 fers et prélève 5 fers des ressources de la région (don spécial des nains 60 %).
   Dans une mine la même unité de nains produit 10 fers (4+1x2) et prélève seulement 3 fers (10 x 60 % / 2).
 
-[](){ #monument-fr-id }
+[](){ #buildings-monument-fr-id }
 
 ### Monument
 
@@ -214,6 +230,8 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
 
 - Le nom et la description du monument ne peuvent être renseignés qu'une seule fois. Cela ne pourra plus jamais être modifié.
 - Un monument n'a aucune fonctionnalité.
+
+[](){ #buildings-lighthouse-fr-id }
 
 ### Phare
 
@@ -245,6 +263,8 @@ Les avantages d'un phare :
   L'unité doit avoir une perception d'au moins distance × 3.
   Un rapport provenant d'une région océanique située à trois hexagones de distance ne peut être obtenu que si le phare est d'au moins une taille de 100 et que l'unité a au moins une perception de 9.
 
+[](){ #buildings-harbour-fr-id }
+
 ### Port
 
 <!-- cspell:disable -->
@@ -270,6 +290,8 @@ Le coût **total** d'un port (de taille 25) est de 125 pierres, 125 bois, 6250 s
 
 Le nombre de bateaux dans un port est illimité.  
 
+[](){ #buildings-sawmill-fr-id }
+
 ### Scierie
 
 <!-- cspell:disable -->
@@ -290,7 +312,7 @@ Avec une potion d'[eau de vie][eau-de-vie]{title="Water of life"} et 10 bois vou
 Avec l'ordre [`USE 1 water~of~life`][cmd-use-fr] vous créez 10 [pousses][jeunes-arbres-ou-pousses]{title="Saplings"} en utilisant 10 bois.  
 Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.
 
-[](){ #building-mage-tower-fr-id }
+[](){ #buildings-mage-tower-fr-id }
 
 ### Tour de mage
 
@@ -310,7 +332,7 @@ Le coût **total** d'una académie (de taille 25) est de 250 pierres, 150 bois, 
 - Le bâtiment lui-même a une résistance à la magie augmentée de 40 %.
 - Une tour de mage ne fonctionnera que si elle est entièrement construite !
 
-[](){ #tunnel-fr-id }
+[](){ #buildings-tunnel-fr-id }
 
 ### Tunnel
 
@@ -329,6 +351,8 @@ Le coût **total** d'un tunnel (de taille 100) est de 1 000 pierres, 500 bois, 1
   Une route achevée demeure si l'entretien du bâtiment n'est pas payé.
 - Un tunnel ne fonctionnera que s’il est entièrement construit !
 
+[](){ #buildings-table-building-fr-id }
+
 ## Construction
 
 Le tableau récapitulatif ci-dessous définit pour chaque type de bâtiment :
@@ -340,25 +364,27 @@ Le tableau récapitulatif ci-dessous définit pour chaque type de bâtiment :
 
 <div class="sortable" markdown="1">
 
-| Bâtiment                                                          | Niv. | Pierres | Bois | Fers | Silver | Taille max. | Nb pers. max. |
-|-------------------------------------------------------------------|-----:|--------:|-----:|:----:|-------:|------------:|:-------------:|
-| [Académie][academie]{title="Academy"}                             |   T3 |       5 |    5 |  1   |    500 |          25 |       -       |
-| [Auberge][auberge]{title="Inn"}                                   |   T2 |       4 |    3 |  1   |    200 |           - |       -       |
-| [Barrage][barrage]{title="Dam"}                                   |   T4 |       5 |   10 |  1   |    500 |          50 |       -       |
-| [Caravansérail][caravanserail]{title="Caravanserai"}              |   T2 |       1 |    5 |  1   |    500 |          10 |       -       |
-| [Carrière][carriere]{title="Quarry"}                              |   T2 |       1 |    5 |  1   |    250 |           - |       -       |
-| [Cercle de Pierres][cercle-de-pierres]{title="Stonecircle"}       |   T2 |       5 |    5 |  -   |      - |         100 |       3       |
-| [Forge][forge]{title="Smithy"}                                    |   T3 |       5 |    5 |  2   |    200 |           - |       -       |
-| [Haras][haras]{title="Stable"}                                    |   T2 |       2 |    4 |  1   |    100 |           - |       -       |
-| [Mine][mine-fr-id]{title="Mine"}                                  |   T4 |       5 |   10 |  1   |    250 |           - |       -       |
-| [Monument][monument-fr-id]{title="Monument"}                      |   T4 |       1 |    1 |  1   |    400 |           - |       -       |
-| [Phare][phare]{title="Lighthouse"}                                |   T3 |       2 |    1 |  1   |    100 |           - |       4       |
-| [Port][port]{title="Harbour"}                                     |   T3 |       5 |    5 |  -   |    250 |          25 |       -       |
-| [Scierie][scierie]{title="Sawmill"}                               |   T3 |       5 |    5 |  3   |    200 |           - |       -       |
-| [Tour de mage][building-mage-tower-fr-id]{title="Mage Tower"}[^1] |   T5 |       5 |    3 |  3   |    500 |          50 |       2       |
-| [Tunnel][tunnel-fr-id]{title="Tunnel"}                            |   T6 |      10 |    5 |  1   |    300 |         100 |       -       |
+| Bâtiment                                                              | Niv. | Pierres | Bois | Fers | Silver | Taille max. | Nb pers. max. |
+|-----------------------------------------------------------------------|-----:|--------:|-----:|:----:|-------:|------------:|:-------------:|
+| [Académie][buildings-academy-fr-id]{title="Academy"}                  |   T3 |       5 |    5 |  1   |    500 |          25 |       -       |
+| [Auberge][buildings-inn-fr-id]{title="Inn"}                           |   T2 |       4 |    3 |  1   |    200 |           - |       -       |
+| [Barrage][buildings-dam-fr-id]{title="Dam"}                           |   T4 |       5 |   10 |  1   |    500 |          50 |       -       |
+| [Caravansérail][buildings-caravanserai-fr-id]{title="Caravanserai"}   |   T2 |       1 |    5 |  1   |    500 |          10 |       -       |
+| [Carrière][buildings-quarry-fr-id]{title="Quarry"}                    |   T2 |       1 |    5 |  1   |    250 |           - |       -       |
+| [Cercle de Pierres][buildings-stonecircle-fr-id]{title="Stonecircle"} |   T2 |       5 |    5 |  -   |      - |         100 |       3       |
+| [Forge][buildings-smithy-fr-id]{title="Smithy"}                       |   T3 |       5 |    5 |  2   |    200 |           - |       -       |
+| [Haras][buildings-stable-fr-id]{title="Stable"}                       |   T2 |       2 |    4 |  1   |    100 |           - |       -       |
+| [Mine][buildings-mine-fr-id]{title="Mine"}                            |   T4 |       5 |   10 |  1   |    250 |           - |       -       |
+| [Monument][buildings-monument-fr-id]{title="Monument"}                |   T4 |       1 |    1 |  1   |    400 |           - |       -       |
+| [Phare][buildings-lighthouse-fr-id]{title="Lighthouse"}               |   T3 |       2 |    1 |  1   |    100 |           - |       4       |
+| [Port][buildings-harbour-fr-id]{title="Harbour"}                      |   T3 |       5 |    5 |  -   |    250 |          25 |       -       |
+| [Scierie][buildings-sawmill-fr-id]{title="Sawmill"}                   |   T3 |       5 |    5 |  3   |    200 |           - |       -       |
+| [Tour de mage][buildings-mage-tower-fr-id]{title="Mage Tower"}[^1]    |   T5 |       5 |    3 |  3   |    500 |          50 |       2       |
+| [Tunnel][buildings-tunnel-fr-id]{title="Tunnel"}                      |   T6 |      10 |    5 |  1   |    300 |         100 |       -       |
 
 </div>
+
+[](){ #buildings-table-maintenance-fr-id }
 
 ## Coûts de maintenance
 
@@ -366,23 +392,23 @@ Le tableau récapitulatif ci-dessous définit les **coûts de maintenance par to
 
 <div class="sortable" markdown="1">
 
-| Bâtiment                                                           |    Silvers | Bois | Pierres | Chevaux |
-|--------------------------------------------------------------------|-----------:|:----:|:-------:|:-------:|
-| [Académie][academie]{title="Academy"}                              |      1 000 |  -   |    -    |    -    |
-| [Auberge][auberge]{title="Inn"}                                    | 5 X taille |  -   |    -    |    -    |
-| [Barrage][barrage]{title="Dam"}                                    |      1 000 |  3   |    -    |    -    |
-| [Caravansérail][caravanserail]{title="Caravanserai"}               |      3 000 |  -   |    -    |    2    |
-| [Carrière][carriere]{title="Quarry"}                               |        250 |  -   |    -    |    -    |
-| [Cercle de Pierres][cercle-de-pierres]{title="Stonecircle"}        |          - |  -   |    -    |    -    |
-| [Forge][forge]{title="Smithy"}                                     |        300 |  1   |    -    |    -    |
-| [Haras][haras]{title="Stable"}                                     |        150 |  -   |    -    |    -    |
-| [Mine][mine-fr-id]{title="Mine"}                                   |        500 |  -   |    -    |    -    |
-| [Monument][monument-fr-id]{title="Monument"}                       |          - |  -   |    -    |    -    |
-| [Phare][phare]{title="Lighthouse"}                                 |        100 |  -   |    -    |    -    |
-| [Port][port]{title="Harbour"}                                      |        250 |  -   |    -    |    -    |
-| [Scierie][scierie]{title="Sawmill"}                                |        250 |  -   |    -    |    -    |
-| [Tour de mage][building-mage-tower-fr-id]]{title="Mage Tower"}[^1] |      1 000 |  -   |    -    |    -    |
-| [Tunnel][tunnel-fr-id]{title="Tunnel"}                             |        100 |  -   |    2    |    -    |
+| Bâtiment                                                              |    Silvers | Bois | Pierres | Chevaux |
+|-----------------------------------------------------------------------|-----------:|:----:|:-------:|:-------:|
+| [Académie][buildings-academy-fr-id]{title="Academy"}                  |      1 000 |  -   |    -    |    -    |
+| [Auberge][buildings-inn-fr-id]{title="Inn"}                           | 5 X taille |  -   |    -    |    -    |
+| [Barrage][buildings-dam-fr-id]{title="Dam"}                           |      1 000 |  3   |    -    |    -    |
+| [Caravansérail][buildings-caravanserai-fr-id]]{title="Caravanserai"}  |      3 000 |  -   |    -    |    2    |
+| [Carrière][buildings-quarry-fr-id]{title="Quarry"}                    |        250 |  -   |    -    |    -    |
+| [Cercle de Pierres][buildings-stonecircle-fr-id]{title="Stonecircle"} |          - |  -   |    -    |    -    |
+| [Forge][buildings-smithy-fr-id]{title="Smithy"}                       |        300 |  1   |    -    |    -    |
+| [Haras][buildings-stable-fr-id]{title="Stable"}                       |        150 |  -   |    -    |    -    |
+| [Mine][buildings-mine-fr-id]{title="Mine"}                            |        500 |  -   |    -    |    -    |
+| [Monument][buildings-monument-fr-id]{title="Monument"}                |          - |  -   |    -    |    -    |
+| [Phare][buildings-lighthouse-fr-id]{title="Lighthouse"}               |        100 |  -   |    -    |    -    |
+| [Port][buildings-harbour-fr-id]{title="Harbour"}                      |        250 |  -   |    -    |    -    |
+| [Scierie][buildings-sawmill-fr-id]{title="Sawmill"}                   |        250 |  -   |    -    |    -    |
+| [Tour de mage][buildings-mage-tower-fr-id]]{title="Mage Tower"}[^1]   |      1 000 |  -   |    -    |    -    |
+| [Tunnel][buildings-tunnel-fr-id]{title="Tunnel"}                      |        100 |  -   |    2    |    -    |
 
 </div>
 

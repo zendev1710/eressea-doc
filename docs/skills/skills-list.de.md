@@ -35,7 +35,7 @@ Zusammen mit einem Bogen: kämpfen. Mit Talent Steuereintreiben: Steuern eintrei
 
 ## Burgenbau
 
-Mit diesem Talent können [Gebäude und Burgen][gebaude-id] gebaut werden.
+Mit diesem Talent können [Gebäude und Burgen][buildings-de-id] gebaut werden.
 
 ## Handeln
 

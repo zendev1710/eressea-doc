@@ -79,7 +79,7 @@ Burgenbau - Baumaterial, Mindesttalent, Bonus und Erlösanteil
 ## Siehe auch
 
 - [Andere Gebäude][andere-gebaude-id]
-- [Gebäude][gebaude-id]
+- [Gebäude][buildings-de-id]
 - [Boni und Mali][boni-und-mali]
 - [Einnahmen][einnahmen]
 

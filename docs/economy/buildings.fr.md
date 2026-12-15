@@ -3,13 +3,13 @@
 alias: batiments
 ---
 
-[](){ #batiments-id }
+[](){ #buildings-fr-id }
 
 # Bâtiments
 
 Il existe différents types de bâtiments dans Eressea qui offrent de multiples avantages.  
 
-[](){ #buildings-maintenace-fr-id }
+[](){ #buildings-maintenance-fr-id }
 
 ## Maintenance
 

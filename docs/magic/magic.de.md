@@ -362,7 +362,7 @@ Ein Feuerball, der zum Beispiel 50 Schaden verursachen würde (5d10 + 15), macht
 
 ## Magierturm
 
-Ein [Magierturm][magierturm-id] erhöht die Aura-Regeneration um 75% und erhöht die effektive Stufe jedes Zaubers, der in ihnen gezaubert wird, um 1 — gegebenenfalls zusätzlich zu einem Ring der Macht — ohne die Kosten zu erhöhen.  
+Ein [Magierturm][buildings-mage-tower-de-id] erhöht die Aura-Regeneration um 75% und erhöht die effektive Stufe jedes Zaubers, der in ihnen gezaubert wird, um 1 — gegebenenfalls zusätzlich zu einem Ring der Macht — ohne die Kosten zu erhöhen.  
 Außerdem wird die Wahrscheinlichkeit eines Zauberpatzers deutlich verringert.
 
 ## Vertraute

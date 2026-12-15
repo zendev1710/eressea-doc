@@ -17,16 +17,16 @@ Straßenbau
 
 <div class="sortable" markdown="1">
 
-| Gelände   | Steine | Gebäude                      |
-|-----------|--------|------------------------------|
-| Ebene     | 50     | --                           |
-| Wald      | 50     | --                           |
-| Hochland  | 100    | --                           |
-| Gebirge   | 250    | --                           |
-| Vulkan    | 250    |                              |
-| Sumpf     | 75     | [Damm][damm]                 |
-| Wüste     | 100    | [Karawanserei][karawanserei] |
-| Gletscher | 250    | [Tunnel][tunnel-de-id]       |
+| Gelände   | Steine | Gebäude                          |
+|-----------|--------|----------------------------------|
+| Ebene     | 50     | --                               |
+| Wald      | 50     | --                               |
+| Hochland  | 100    | --                               |
+| Gebirge   | 250    | --                               |
+| Vulkan    | 250    |                                  |
+| Sumpf     | 75     | [Damm][damm]                     |
+| Wüste     | 100    | [Karawanserei][karawanserei]     |
+| Gletscher | 250    | [Tunnel][buildings-tunnel-de-id] |
 
 </div>
 

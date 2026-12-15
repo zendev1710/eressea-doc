@@ -72,7 +72,7 @@ Gewicht, Talente und Materialbedarf
 - [Produktion][produktion]
 - [Rohstoffe][rohstoffe]
 - [Straßen][strassen-id]
-- [Gebäude][gebaude-id]
+- [Gebäude][buildings-de-id]
 - [Kriegstabellen][kriegstabellen]
 
 Weiterlesen: [Straße][strassen-id].

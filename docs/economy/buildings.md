@@ -9,7 +9,7 @@ alias: buildings
 
 There are a number of different buildings in Eressea that offer different benefits.
 
-[](){ #buildings-maintenace-id }
+[](){ #buildings-maintenance-id }
 
 ## Maintenance
 

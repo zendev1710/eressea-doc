@@ -13,7 +13,7 @@ Der Silberpool übernimmt beim Spielen das Verteilen von Geld, so dass z.B. bei 
 Trotzdem wird überall in der Anleitung darauf hingewiesen, dass Einheiten genug Geld dabei haben müssen.
 Dies ist nur, um zu vermeiden, dass es vergessen wird.
 
-Ebenso werden [Gebäude][gebaude-id] aus dem Pool versorgt, sofern das Silber am Rundenanfang in der Region vorhanden ist.
+Ebenso werden [Gebäude][buildings-de-id] aus dem Pool versorgt, sofern das Silber am Rundenanfang in der Region vorhanden ist.
 Kann die Einheit, der das Gebäude gehört, dieses nicht aus eigener Tasche oder aus dem Pool bezahlen, kann das Gebäude nicht funktionieren.
 Am Ende der Runde wird die Einheit erneut versuchen, aus den eigenen Silbervorräten oder aus dem Pool der eigenen Partei das Gebäude zu bezahlen.
 

@@ -7928,8 +7928,8 @@ Vous pouvez également attribuer un nom à la nouvelle unité.  </p>
 <p>peut être raccourci à :</p>
 <div class="highlight"><pre><span></span><code>MAKE TEMP funy "Clowns"
 </code></pre></div>
-<p>Un maximum de 2 500 unités est autorisé par faction.
-Si le groupe compte 2 500 unités ou plus, aucune nouvelle unité ne peut plus être créée avec l'ordre <code>MAKE TEMP</code>;<br />
+<p>Un maximum de 2xyz500 unités est autorisé par faction.
+Si le groupe compte 2xyz500 unités ou plus, aucune nouvelle unité ne peut plus être créée avec l'ordre <code>MAKE TEMP</code>;<br />
 d'autres unités doivent d'abord être supprimées, par exemple en les fusionnant.<br />
 La suppression des unités vides intervenant en fin de séquence des ordres, de nouvelles unités <code>TEMP</code> ne pourront être créées que la semaine suivante.  </p>
 <p>Les ordres qui suivent l'ordre <code>MAKE TEMP</code> sont affectés à la nouvelle unité jusqu'à la prochaine instruction <code>END</code> rencontrée.  </p>
@@ -7939,14 +7939,14 @@ Si la nouvelle unité veut recruter de nouveaux membres, elle doit également re
 Si elle ne reçoit pas cette information, l'unité ne pourra recruter personne et sera silencieusement retirée à la fin de la semaine.<br />
 Si l'unité reçoit de l'argent mais ne recrute aucun membre, elle est également dissoute et l'argent revient aux <a class="autorefs autorefs-internal" href="../../getting-started/factions/#dissolution-des-unites">autres unités de leur propre faction</a>.  </p>
 <div class="highlight"><pre><span></span><code>UNIT 17;   Combattants [15,700$]
-    MAKE TEMP 1
+    MAKE TEMP abc
         NAME UNIT "dragon riders"
         LEARN melee
     END
-    GIVE TEMP 1 5 MEN
+    GIVE TEMP abc 5 MEN
      
-    GIVE TEMP 2 100 silver
-    MAKE TEMP 2
+    GIVE TEMP def 100 silver
+    MAKE TEMP def
         RECRUIT 1
         NAME UNIT "scouts"
         DEFAULT "LEARN perception"

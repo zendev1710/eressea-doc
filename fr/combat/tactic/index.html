@@ -7758,13 +7758,16 @@ Le tour de tactique permet également une tentative de fuite supplémentaire.  <
 <p>Un tacticien qui <a href="../../orders/combat/">combat</a> au premier rang reçoit un bonus de +1 à son niveau de compétence en <a class="autorefs autorefs-internal" href="#tactique">Tactique</a>.<br />
 S'il se trouve en 3e ou 4e ligne, sa compétence est réduite de 1.</p>
 <p>La compétence en <a class="autorefs autorefs-internal" href="#tactique">Tactique</a> bénéficie également de quelques bonus raciaux qui dépendent du terrain :</p>
+<!-- TODO: vérifier dans les règles pour la dernière ligne (autres peuples ?) -->
+<!-- TODO: adapter la table pour pouvoir trier sur le type de terrain -->
+
 <div class="sortable">
 <table>
 <thead>
 <tr>
 <th>Peuple</th>
 <th>Terrain</th>
-<th style="text-align: center;">Bonus/Malus</th>
+<th style="text-align: center;">&plusmn;Tactique</th>
 </tr>
 </thead>
 <tbody>
@@ -7797,7 +7800,6 @@ Cela peut aussi donner un malus si le nombre de combattants est très faible !<
 <p>Important : seuls les combattants de l'armée comptent réellement.<br />
 Il faut donc éviter de faire des groupes différents.<br />
 Les troupes des alliés ne comptent pas.  </p>
-<div class="sortable">
 <table>
 <thead>
 <tr>
@@ -7805,25 +7807,16 @@ Les troupes des alliés ne comptent pas.  </p>
 <th style="text-align: center;">1-9</th>
 <th style="text-align: center;">10-99</th>
 <th style="text-align: center;">100-999</th>
-<th style="text-align: center;">1000-9999</th>
-<th style="text-align: center;">10000-99999</th>
-<th style="text-align: center;">100000-999999</th>
+<th style="text-align: center;">1&nbsp;000-9&nbsp;999</th>
+<th style="text-align: center;">10&nbsp;000-99&nbsp;999</th>
+<th style="text-align: center;">100&nbsp;000-999&nbsp;999</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Bonus</td>
 <td style="text-align: center;">-1</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">+1</td>
-<td style="text-align: center;">+2</td>
-<td style="text-align: center;">+3</td>
-<td style="text-align: center;">+4</td>
-</tr>
-<tr>
-<td>Bonus</td>
-<td style="text-align: center;">-1</td>
-<td style="text-align: center;">0</td>
+<td style="text-align: center;">-</td>
 <td style="text-align: center;">+1</td>
 <td style="text-align: center;">+2</td>
 <td style="text-align: center;">+3</td>
@@ -7831,7 +7824,8 @@ Les troupes des alliés ne comptent pas.  </p>
 </tr>
 </tbody>
 </table>
-</div>
+<!-- TODO :formule -->
+
 <h2 id="inspiration">Inspiration<a class="headerlink" href="#inspiration" title="Permanent link">&para;</a></h2>
 <p>Afin d'introduire un peu "d'inspiration" et de chance, chaque tacticien reçoit un bonus aléatoire qui commence à 0 et peut devenir très important, avec une probabilité de plus en plus faible au fur et à mesure que le bonus augmente.<br />
 Si une unité de tacticiens est composée de plusieurs personnes, le dé est lancé une fois pour chaque personne.</p>
@@ -7840,33 +7834,33 @@ Si une unité de tacticiens est composée de plusieurs personnes, le dé est lan
 <thead>
 <tr>
 <th style="text-align: right;">Probabilité</th>
-<th style="text-align: center;">Bonus</th>
+<th style="text-align: center;">+Tactique</th>
 <th>Autre</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: right;">40 %</td>
+<td style="text-align: right;">40&nbsp;%</td>
 <td style="text-align: center;">+0</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: right;">30 %</td>
+<td style="text-align: right;">30&nbsp;%</td>
 <td style="text-align: center;">+1</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: right;">20 %</td>
+<td style="text-align: right;">20&nbsp;%</td>
 <td style="text-align: center;">+2</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: right;">7 %</td>
+<td style="text-align: right;">7&nbsp;%</td>
 <td style="text-align: center;">+3</td>
 <td></td>
 </tr>
 <tr>
-<td style="text-align: right;">3 %</td>
+<td style="text-align: right;">3&nbsp;%</td>
 <td style="text-align: center;">+3</td>
 <td>nouveau lancé de dés</td>
 </tr>
@@ -7884,7 +7878,7 @@ Si une unité de tacticiens est composée de plusieurs personnes, le dé est lan
 <th>44</th>
 <th>129</th>
 <th>410</th>
-<th>1480</th>
+<th>1&nbsp;480</th>
 </tr>
 </thead>
 <tbody>

@@ -7847,19 +7847,19 @@ GIVE TEMP 3 7 MEN
 mais celle-ci <strong>n'a pas d'argent</strong>.</p>
 </div>
 <p>Par exemple, ce qui suit <strong>ne marche pas</strong> :</p>
-<div class="highlight"><pre><span></span><code>MAKE TEMP 1
-    GIVE TEMP 1 200 Silver ; Inutile!
+<div class="highlight"><pre><span></span><code>MAKE TEMP xyz
+    GIVE TEMP xyz 200 Silver ; Inutile!
     RECRUIT 2
     MOVE WEST
 END
 </code></pre></div>
 <p>Au lieu de cela, il faut écrire :</p>
-<div class="highlight"><pre><span></span><code>GIVE TEMP 1 200 Silver
-MAKE TEMP 1
+<div class="highlight"><pre><span></span><code>GIVE TEMP xyz 200 Silver
+MAKE TEMP xyz
     RECRUIT 2
     MOVE WEST
 END
-; GIVE TEMP 1 200 Silver  ;  ou ici !
+; GIVE TEMP xyz 200 Silver  ;  ou ici !
 </code></pre></div>
 <h2 id="transfert-dunites">Transfert d'unités<a class="headerlink" href="#transfert-dunites" title="Permanent link">&para;</a></h2>
 <p>Pour réunir des personnes de différentes unités, il faut utiliser l'ordre <code>GIVE</code><em><code>unit-id</code></em><code>&lt;quantité&gt; MEN</code>.<br />

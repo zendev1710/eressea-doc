@@ -8090,7 +8090,7 @@
 <h1 id="batiments-speciaux">Bâtiments spéciaux<a class="headerlink" href="#batiments-speciaux" title="Permanent link">&para;</a></h1>
 <p>Les bâtiments construits dans une région <strong>procurent des avantages</strong> importants aux unités qui les occupent.</p>
 <p>Ils sont construits avec l'ordre <a href="../../orders/make/"><code>MAKE &lt;type de bâtiment&gt;</code></a> et peuvent être agrandis avec l'ordre <a href="../../orders/make/"><code>MAKE &lt;type de bâtiment&gt; &lt;id bâtiment&gt;</code></a>.</p>
-<p>Exemple : <code>MAKE</code>&nbsp;[Lighthouse] (création) ou <code>MAKE</code>&nbsp;[Harbour]&nbsp;<code>xyz</code> (agrandissement).</p>
+<p>Exemple : <code>MAKE Lighthouse</code> (création) ou <code>MAKE [Harbour] xyz</code> (agrandissement).  </p>
 <div class="admonition info">
 <p class="admonition-title">Info</p>
 <p>La construction d'un bâtiment nécessite un niveau de compétence minimal en <a class="autorefs autorefs-internal" href="../../skills/skills-list/#maconnerie" title="Masonry">maçonnerie</a>.</p>
@@ -8107,8 +8107,9 @@
 <li>Le nombre de personnes qui l'occupent est <strong>inférieur ou égal</strong> à sa taille (cette règle ne s'applique pas à certains bâtiments, comme le <a class="autorefs autorefs-internal" href="#phare" title="Lighthouse">phare</a>)</li>
 </ul>
 </div>
-<p>Voir aussi : <a class="autorefs autorefs-internal" href="../castles/#chateaux">Construction d'un château</a>.</p>
+<p>Voir aussi : <a class="autorefs autorefs-internal" href="../castles/#chateaux">construction d'un château</a>.</p>
 <h2 id="les-batiments">Les bâtiments<a class="headerlink" href="#les-batiments" title="Permanent link">&para;</a></h2>
+<p><a href="" id="buildings-academy-fr-id"></a></p>
 <h3 id="academie">Académie<a class="headerlink" href="#academie" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Academy (EN), Akademie (DE)</em>.</p>
@@ -8126,22 +8127,23 @@
 </thead>
 <tbody>
 <tr>
-<td>5 pierres, 5 bois, 1 fer, 500 silvers</td>
+<td>5 pierres, 5 bois, 1 fer, 500 S</td>
 <td style="text-align: center;">T3</td>
-<td style="text-align: center;">1 000 silvers</td>
+<td style="text-align: center;">1&nbsp;000 S</td>
 <td style="text-align: center;">25</td>
 <td><em>taille du bâtiment</em></td>
 </tr>
 </tbody>
 </table>
-<p>Le coût <strong>total</strong> d'una académie (de taille 25) est de 125 pierres, 125 bois, 12500 silvers.  </p>
+<p>Le coût <strong>total</strong> d'una académie (de taille 25) est de 125 pierres, 125 bois, 12&nbsp;500 silver.  </p>
 <ul>
 <li>Les unités qui apprennent dans une académie ont &#8531; de chance d'apprendre une fois de plus dans le tour, et si elles ont un professeur, elles ont &#8532; de chance.</li>
-<li>Apprendre dans une académie coûte 50 silvers par personne pour les compétences qui peuvent normalement être apprises sans aucun frais et le double de la somme d'argent pour les compétences qui coûtent quelque chose pour les apprendre.</li>
+<li>Apprendre dans une académie coûte 50 silver par personne pour les compétences qui peuvent normalement être apprises sans aucun frais et le double de la somme d'argent pour les compétences qui coûtent quelque chose pour les apprendre.</li>
 <li>Les enseignants qui enseignent aux élèves d'une académie ont également une chance d'apprendre, qui peut aller jusqu'à &#8531; en fonction du nombre de leurs élèves.
   Ils n’ont pas besoin d’être eux-mêmes dans une académie pour cela.</li>
 <li>Une académie ne fonctionnera que si elle est entièrement construite !</li>
 </ul>
+<p><a href="" id="buildings-inn-fr-id"></a></p>
 <h3 id="auberge">Auberge<a class="headerlink" href="#auberge" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Inn (EN), Taverne (DE)</em>.</p>
@@ -8159,9 +8161,9 @@
 </thead>
 <tbody>
 <tr>
-<td>4 pierres, 3 bois, 1 fer, 200 silvers</td>
+<td>4 pierres, 3 bois, 1 fer, 200 S</td>
 <td style="text-align: center;">T2</td>
-<td style="text-align: center;">5 silvers par point de taille</td>
+<td style="text-align: center;">5 S par point de taille</td>
 <td style="text-align: center;">--</td>
 <td><em>taille du bâtiment</em></td>
 </tr>
@@ -8169,8 +8171,9 @@
 </table>
 <ul>
 <li>Les unités à l'intérieur d'une auberge se régénèrent 50 % plus rapidement.</li>
-<li>Toutes les personnes à l'intérieur d'une auberge ont besoin de 14 silvers par tour pour vivre au lieu des 10 silvers habituels.</li>
+<li>Toutes les personnes à l'intérieur d'une auberge ont besoin de 14 silver par tour pour vivre au lieu des 10 silver habituels.</li>
 </ul>
+<p><a href="" id="buildings-dam-fr-id"></a></p>
 <h3 id="barrage">Barrage<a class="headerlink" href="#barrage" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Dam (EN), Damm (DE)</em>.</p>
@@ -8188,21 +8191,22 @@
 </thead>
 <tbody>
 <tr>
-<td>5 pierres, 10 bois, 1 fer, 500 silvers</td>
+<td>5 pierres, 10 bois, 1 fer, 500 S</td>
 <td style="text-align: center;">T4</td>
-<td style="text-align: center;">1 000 silvers, 3 bois</td>
+<td style="text-align: center;">1&nbsp;000 S, 3 bois</td>
 <td style="text-align: center;">50</td>
 <td><em>taille du bâtiment</em></td>
 </tr>
 </tbody>
 </table>
-<p>Le coût <strong>total</strong> d'un barrage (de taille 50) est de 250 pierres, 500 bois, 50 fers, 25 000 silvers.  </p>
+<p>Le coût <strong>total</strong> d'un barrage (de taille 50) est de 250 pierres, 500 bois, 50 fers, 25&nbsp;000 silver.  </p>
 <ul>
 <li>Un barrage vous permet de construire des routes dans les marécages.
   Si le barrage est détruit, la moitié des routes seront également détruites.
   Une route achevée demeure si l'entretien du bâtiment n'est pas payé.</li>
 <li>Le barrage ne fonctionnera que s’il est entièrement construit !</li>
 </ul>
+<p><a href="" id="buildings-caravanserai-fr-id"></a></p>
 <h3 id="caravanserail">Caravansérail<a class="headerlink" href="#caravanserail" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Caravanserai (EN), Karawanserei (DE)</em>.</p>
@@ -8220,15 +8224,15 @@
 </thead>
 <tbody>
 <tr>
-<td>1 pierre, 5 bois, 1 fer, 500 silvers</td>
+<td>1 pierre, 5 bois, 1 fer, 500 S</td>
 <td style="text-align: center;">T2</td>
-<td style="text-align: center;">3 000 silvers, 2 chevaux</td>
+<td style="text-align: center;">3&nbsp;000 S, 2 chevaux</td>
 <td style="text-align: center;">10</td>
 <td><em>taille du bâtiment</em></td>
 </tr>
 </tbody>
 </table>
-<p>Le coût <strong>total</strong> d'un caravansérail (de taille maximale 10) est de 10 pierres, 50 bois, 10 fers, 5 000 silvers.  </p>
+<p>Le coût <strong>total</strong> d'un caravansérail (de taille maximale 10) est de 10 pierres, 50 bois, 10 fers, 5&nbsp;000 silver.  </p>
 <ul>
 <li>Un caravansérail permet de construire des routes dans les <a class="autorefs autorefs-internal" href="../../world/terrains/#desert" title="Desert">déserts</a>.
   Si le caravansérail est détruit, la moitié des routes seront également détruites.
@@ -8237,6 +8241,7 @@
   Le propriétaire reçoit une part des recettes des ventes, à l'image d'un <a class="autorefs autorefs-internal" href="../castles/#chateaux-tableau-de-synthese">propriétaire de château</a>.</li>
 <li>Un caravansérail ne fonctionnera que s’il est entièrement construit !</li>
 </ul>
+<p><a href="" id="buildings-quarry-fr-id"></a></p>
 <h3 id="carriere">Carrière<a class="headerlink" href="#carriere" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Quarry (EN), Steinbruch (DE)</em>.</p>
@@ -8254,9 +8259,9 @@
 </thead>
 <tbody>
 <tr>
-<td>1 pierre, 5 bois, 1 fer, 250 silvers</td>
+<td>1 pierre, 5 bois, 1 fer, 250 S</td>
 <td style="text-align: center;">T2</td>
-<td style="text-align: center;">250 silvers</td>
+<td style="text-align: center;">250 S</td>
 <td style="text-align: center;">--</td>
 <td><em>taille du bâtiment</em></td>
 </tr>
@@ -8272,6 +8277,7 @@
 En raison des capacités spéciales des trolls, la réserve de la région n'est réduite que de 30 pierres.  </p>
 <p>Si les trolls sont à l'intérieur d'une carrière, la réserve sera réduite de 15 pierres.  </p>
 <p>S'il ne reste que 7 pierres dans la région, les trolls ne peuvent produire que 9 pierres mais 18 dans une carrière.  </p>
+<p><a href="" id="buildings-stonecircle-fr-id"></a></p>
 <h3 id="cercle-de-pierres">Cercle de Pierres<a class="headerlink" href="#cercle-de-pierres" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Stonecircle (EN), Steinkreis (DE)</em>.</p>
@@ -8308,6 +8314,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
 <li>Les occupants ont 30 % de résistance à la magie supplémentaire.</li>
 <li>Un Cercle de Pierres ne fonctionnera que s’il est entièrement construit et béni !</li>
 </ul>
+<p><a href="" id="buildings-smithy-fr-id"></a></p>
 <h3 id="forge">Forge<a class="headerlink" href="#forge" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Smithy (EN), Schmiede (DE)</em>.</p>
@@ -8338,6 +8345,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
   Le Laen n'est pas économisé.</li>
 <li>Les unités à l'intérieur d'une forge bénéficient d'un bonus de +1 à leur compétence weaponsmithing et armoursmithing.</li>
 </ul>
+<p><a href="" id="buildings-stable-fr-id"></a></p>
 <h3 id="haras">Haras<a class="headerlink" href="#haras" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Stable (EN), Pferdezucht (DE)</em>.</p>
@@ -8373,7 +8381,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
   Si le nombre de chevaux disponibles est insuffisant, les tentatives sont annulées.
   5 chevaux sont nécessaires dans l'exemple précédent.</li>
 </ul>
-<p><a href="" id="mine-fr-id"></a></p>
+<p><a href="" id="buildings-mine-fr-id"></a></p>
 <h3 id="mine">Mine<a class="headerlink" href="#mine" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Mine (EN), Bergwerk (DE)</em>.</p>
@@ -8416,7 +8424,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
   Elle produit 8 fers et prélève 5 fers des ressources de la région (don spécial des nains 60 %).
   Dans une mine la même unité de nains produit 10 fers (4+1x2) et prélève seulement 3 fers (10 x 60 % / 2).</li>
 </ul>
-<p><a href="" id="monument-fr-id"></a></p>
+<p><a href="" id="buildings-monument-fr-id"></a></p>
 <h3 id="monument">Monument<a class="headerlink" href="#monument" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Monument (EN), Monument (DE)</em>.</p>
@@ -8446,6 +8454,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
 <li>Le nom et la description du monument ne peuvent être renseignés qu'une seule fois. Cela ne pourra plus jamais être modifié.</li>
 <li>Un monument n'a aucune fonctionnalité.</li>
 </ul>
+<p><a href="" id="buildings-lighthouse-fr-id"></a></p>
 <h3 id="phare">Phare<a class="headerlink" href="#phare" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Lighthouse (EN), Leuchtturm (DE)</em>.</p>
@@ -8463,9 +8472,9 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
 </thead>
 <tbody>
 <tr>
-<td>2 pierres, 1 bois, 1 fer, 100 silver</td>
+<td>2 pierres, 1 bois, 1 fer, 100 S</td>
 <td style="text-align: center;">T3</td>
-<td style="text-align: center;">100 silver</td>
+<td style="text-align: center;">100 S</td>
 <td style="text-align: center;">--</td>
 <td>4 <strong>unités</strong></td>
 </tr>
@@ -8497,7 +8506,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
 <td style="text-align: center;">3</td>
 </tr>
 <tr>
-<td style="text-align: right;">1000</td>
+<td style="text-align: right;">1&nbsp;000</td>
 <td style="text-align: right;">12</td>
 <td style="text-align: center;">4</td>
 </tr>
@@ -8517,6 +8526,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
   L'unité doit avoir une perception d'au moins distance × 3.
   Un rapport provenant d'une région océanique située à trois hexagones de distance ne peut être obtenu que si le phare est d'au moins une taille de 100 et que l'unité a au moins une perception de 9.</li>
 </ul>
+<p><a href="" id="buildings-harbour-fr-id"></a></p>
 <h3 id="port">Port<a class="headerlink" href="#port" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Harbour (EN), Hafen (DE)</em>.</p>
@@ -8534,15 +8544,15 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
 </thead>
 <tbody>
 <tr>
-<td>5 pierres, 5 bois, 250 silver</td>
+<td>5 pierres, 5 bois, 250 S</td>
 <td style="text-align: center;">T3</td>
-<td style="text-align: center;">250 silver</td>
+<td style="text-align: center;">250 S</td>
 <td style="text-align: center;">25</td>
 <td><em>taille du bâtiment</em></td>
 </tr>
 </tbody>
 </table>
-<p>Le coût <strong>total</strong> d'un port (de taille 25) est de 125 pierres, 125 bois, 6250 silvers.  </p>
+<p>Le coût <strong>total</strong> d'un port (de taille 25) est de 125 pierres, 125 bois, 6&nbsp;250 silver.  </p>
 <ul>
 <li>Permet aux bateaux plus gros qu'une <a class="autorefs autorefs-internal" href="../ships/#barque" title="Boat">barque</a> d'accoster dans des régions qui ne sont ni des plaines ni des forêts.</li>
 <li>Une région avec un port peut être utilisée comme une « région canal », c'est-à-dire qu'un bateau dans le port peut naviguer dans n'importe quelle autre direction maritime.</li>
@@ -8556,6 +8566,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
   Un port à moitié terminé peut être détruit avec l'ordre <a href="../../orders/destroy/"><code>DESTROY</code></a>.</li>
 </ul>
 <p>Le nombre de bateaux dans un port est illimité.  </p>
+<p><a href="" id="buildings-sawmill-fr-id"></a></p>
 <h3 id="scierie">Scierie<a class="headerlink" href="#scierie" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Sawmill (EN), Sägewerk (DE)</em>.</p>
@@ -8590,7 +8601,7 @@ En raison des capacités spéciales des trolls, la réserve de la région n'est 
 <p>Avec une potion d'<a class="autorefs autorefs-internal" href="../../alchemy/alchemy/#eau-de-vie" title="Water of life">eau de vie</a> et 10 bois vous pouvez créer du bois dans une scierie.<br />
 Avec l'ordre <a href="../../orders/use/"><code>USE 1 water~of~life</code></a> vous créez 10 <a class="autorefs autorefs-internal" href="../resources/#jeunes-arbres-ou-pousses" title="Saplings">pousses</a> en utilisant 10 bois.<br />
 Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
-<p><a href="" id="building-mage-tower-fr-id"></a></p>
+<p><a href="" id="buildings-mage-tower-fr-id"></a></p>
 <h3 id="tour-de-mage">Tour de mage<a class="headerlink" href="#tour-de-mage" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Mage Tower (EN), Magierturm (DE)</em>.</p>
@@ -8608,15 +8619,15 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 </thead>
 <tbody>
 <tr>
-<td>5 pierres, 3 bois, 3 fer, 2 mallorn, 2 laen, 500 silver</td>
+<td>5 pierres, 3 bois, 3 fer, 2 mallorn, 2 laen, 500 S</td>
 <td style="text-align: center;">T5</td>
-<td style="text-align: center;">1000 silver</td>
+<td style="text-align: center;">1&nbsp;000 S</td>
 <td style="text-align: center;">50</td>
 <td>2</td>
 </tr>
 </tbody>
 </table>
-<p>Le coût <strong>total</strong> d'una académie (de taille 25) est de 250 pierres, 150 bois, 150 fers, 100 mallorn, 100 laen, 25000 silvers.  </p>
+<p>Le coût <strong>total</strong> d'una académie (de taille 25) est de 250 pierres, 150 bois, 150 fers, 100 mallorn, 100 laen, 25&nbsp;000 silver.  </p>
 <ul>
 <li>Dans une tour de mage, un mage régénère 75 % d'aura en plus.</li>
 <li>La puissance de chaque sort lancé à l’intérieur d’une tour de mage est augmentée comme si le sort était lancé d’un niveau supérieur.</li>
@@ -8624,7 +8635,7 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 <li>Le bâtiment lui-même a une résistance à la magie augmentée de 40 %.</li>
 <li>Une tour de mage ne fonctionnera que si elle est entièrement construite !</li>
 </ul>
-<p><a href="" id="tunnel-fr-id"></a></p>
+<p><a href="" id="buildings-tunnel-fr-id"></a></p>
 <h3 id="tunnel">Tunnel<a class="headerlink" href="#tunnel" title="Permanent link">&para;</a></h3>
 <!-- cspell:disable -->
 <p><em>Tunnel (EN), Tunnel (DE)</em>.</p>
@@ -8650,18 +8661,19 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 </tr>
 </tbody>
 </table>
-<p>Le coût <strong>total</strong> d'un tunnel (de taille 100) est de 1 000 pierres, 500 bois, 100 fers, 30 000 silvers.  </p>
+<p>Le coût <strong>total</strong> d'un tunnel (de taille 100) est de 1&nbsp;000 pierres, 500 bois, 100 fers, 30&nbsp;000 silver.  </p>
 <ul>
 <li>Un tunnel permet de construire des routes sur des glaciers.
   Si le tunnel est détruit, la moitié des routes seront également détruites.
   Une route achevée demeure si l'entretien du bâtiment n'est pas payé.</li>
 <li>Un tunnel ne fonctionnera que s’il est entièrement construit !</li>
 </ul>
+<p><a href="" id="buildings-table-building-fr-id"></a></p>
 <h2 id="construction">Construction<a class="headerlink" href="#construction" title="Permanent link">&para;</a></h2>
 <p>Le tableau récapitulatif ci-dessous définit pour chaque type de bâtiment :</p>
 <ul>
 <li>Le niveau requis en maçonnerie pour la construction</li>
-<li>Les coûts de construction par unité de taille : nombre de pierres, bois, fers et silvers</li>
+<li>Les coûts de construction par unité de taille : nombre de pierres, bois, fers et silver</li>
 <li>Sa taille maximale</li>
 <li>Sa capacité : elle se rapporte uniquement aux personnes pouvant bénéficier du bâtiment</li>
 </ul>
@@ -8833,6 +8845,7 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 </tbody>
 </table>
 </div>
+<p><a href="" id="buildings-table-maintenance-fr-id"></a></p>
 <h2 id="couts-de-maintenance">Coûts de maintenance<a class="headerlink" href="#couts-de-maintenance" title="Permanent link">&para;</a></h2>
 <p>Le tableau récapitulatif ci-dessous définit les <strong>coûts de maintenance par tour</strong> pour chaque type de bâtiment.</p>
 <div class="sortable">
@@ -8840,7 +8853,7 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 <thead>
 <tr>
 <th>Bâtiment</th>
-<th style="text-align: right;">Silvers</th>
+<th style="text-align: right;">S</th>
 <th style="text-align: center;">Bois</th>
 <th style="text-align: center;">Pierres</th>
 <th style="text-align: center;">Chevaux</th>
@@ -8849,7 +8862,7 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 <tbody>
 <tr>
 <td><a class="autorefs autorefs-internal" href="#academie" title="Academy">Académie</a></td>
-<td style="text-align: right;">1 000</td>
+<td style="text-align: right;">1&nbsp;000</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">-</td>
@@ -8863,14 +8876,14 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 </tr>
 <tr>
 <td><a class="autorefs autorefs-internal" href="#barrage" title="Dam">Barrage</a></td>
-<td style="text-align: right;">1 000</td>
+<td style="text-align: right;">1&nbsp;000</td>
 <td style="text-align: center;">3</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">-</td>
 </tr>
 <tr>
-<td><a class="autorefs autorefs-internal" href="#caravanserail" title="Caravanserai">Caravansérail</a></td>
-<td style="text-align: right;">3 000</td>
+<td><a class="autorefs autorefs-internal" href="#caravanserail">Caravansérail</a>]{title="Caravanserai"}</td>
+<td style="text-align: right;">3&nbsp;000</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">2</td>
@@ -8940,7 +8953,7 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.</p>
 </tr>
 <tr>
 <td><a class="autorefs autorefs-internal" href="#tour-de-mage">Tour de mage</a>]{title="Mage Tower"}<sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup></td>
-<td style="text-align: right;">1 000</td>
+<td style="text-align: right;">1&nbsp;000</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">-</td>
 <td style="text-align: center;">-</td>

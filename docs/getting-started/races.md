@@ -149,7 +149,7 @@ These walking boulders are among the strongest creatures of Eressea. They love t
 
 Their homes are the mountains, their weapons are famous, and their fortresses are known for their strength. However, they treat magic and horses with equal scepticism, and their sailing skills are among the worst in the world.
 
-- Efficient Miners: Dwarves are efficient miners. Fore every 5 iron mined by them, only 3 are subtracted in a region, or only 60%. This effect can be combined with that of a mine, dramatically increasing the output of a mountain (see [mine][mine-id] and [mining][about-mining]).
+- Efficient Miners: Dwarves are efficient miners. Fore every 5 iron mined by them, only 3 are subtracted in a region, or only 60%. This effect can be combined with that of a mine, dramatically increasing the output of a mountain (see [mine][buildings-mine-id] and [mining][about-mining]).
 - Mountain Dwellers: In mountains, glaciers and ice bergs, dwarves get +1 to their [tactics][skill-tactics-id] skill.
 - Dwarves [mages][magic-id] regenerate aura 50% slower.
 

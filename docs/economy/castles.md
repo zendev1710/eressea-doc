@@ -37,21 +37,37 @@ Each size unit of the castle requires a stone.
 
 A larger castle improves the population's income: all workers and peasants receive a bonus when they work, which depends on the size of the largest castle in a region (see also the [summary table][castles-summary-table-id]), and the owner of the largest castle receives a share of the profit when other players sell trade goods.  
 
-## Foundation
+## Castle types
 
-## Tradepost
+[](){ #castles-foundation-id }
 
-## Fortification
+### Foundation
 
-## Tower
+[](){ #castles-tradepost-id }
 
-## Stronghold
+### Tradepost
 
-## Fortress
+[](){ #castles-fortification-id }
 
-## Citadel
+### Fortification
 
-## Examples
+[](){ #castles-tower-id }
+
+### Tower
+
+[](){ #castles-stronghold-id }
+
+### Stronghold
+
+[](){ #castles-fortress-id }
+
+### Fortress
+
+[](){ #castles-citadel-id }
+
+### Citadel
+
+### Examples
 
 The unit "Thor's Builders" has 20 persons with masonry level 1 and 100 stones.  
 Due to its skill level and the number of people in the unit, it has 20 production points (PP).  
@@ -73,19 +89,19 @@ They will not be able to enlarge the tower, though, due to the new required mini
 
 ## Castles - Summary table
 
-Building castles: building material, required Masonry skill level, wage bonus (in silvers), trade share and defence bonus.  
+Building castles: building material, required Masonry skill level, wage bonus (in silver), trade share and defence bonus.  
 
 <div class="sortable" markdown="1">
 
-| Type          | Lvl | Wage bonus | Trade share | Def. bonus |
-|---------------|:---:|:----------:|------------:|:----------:|
-| Foundation    | T1  |     -      |           - |     -      |
-| Tradepost     | T1  |     -      |          6% |     -      |
-| Fortification | T2  | +1 silver  |         12% |     +1     |
-| Tower         | T3  | +2 silvers |         18% |     +2     |
-| Stronghold    | T4  | +3 silvers |         24% |     +3     |
-| Fortress      | T5  | +4 silvers |         30% |     +4     |
-| Citadel       | T6  | +5 silvers |         36% |     +5     |
+| Type          |   Sz | Lvl | +Wage | Trade share | +Def |
+|---------------|-----:|:---:|:-----:|------------:|:----:|
+| Foundation    |    1 | T1  |   -   |           - |  -   |
+| Tradepost     |    2 | T1  |   -   |          6% |  -   |
+| Fortification |   10 | T2  | +1 S  |         12% |  +1  |
+| Tower         |   50 | T3  | +2 S  |         18% |  +2  |
+| Stronghold    |  250 | T4  | +3 S  |         24% |  +3  |
+| Fortress      | 1250 | T5  | +4 S  |         30% |  +4  |
+| Citadel       | 6250 | T6  | +5 S  |         36% |  +5  |
 
 </div>
 

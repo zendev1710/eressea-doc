@@ -19,16 +19,16 @@ Building Roads
 
 <div class="sortable" markdown="1">
 
-| Terrain  | Stones | Building                     |
-|----------|-------:|------------------------------|
-| Plain    |     50 | --                           |
-| Forest   |     50 | --                           |
-| Highland |    100 | --                           |
-| Mountain |    250 | --                           |
-| Volcano  |    250 | --                           |
-| Swamp    |     75 | [Dam][dam]                   |
-| Desert   |    100 | [Caravanserai][caravanserai] |
-| Glacier  |    250 | [Tunnel][tunnel-id]          |
+| Terrain  | Stones | Building                                  |
+|----------|-------:|-------------------------------------------|
+| Plain    |     50 | --                                        |
+| Forest   |     50 | --                                        |
+| Highland |    100 | --                                        |
+| Mountain |    250 | --                                        |
+| Volcano  |    250 | --                                        |
+| Swamp    |     75 | [Dam][buildings-dam-id]                   |
+| Desert   |    100 | [Caravanserai][buildings-caravanserai-id] |
+| Glacier  |    250 | [Tunnel][buildings-tunnel-id]             |
 
 </div>
 

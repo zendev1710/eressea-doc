@@ -199,7 +199,7 @@ With these variable spells you can specify a level at which the spell should be 
 This must be equal to or lower than the unit's magic skill, but it can be higher or lower than the spell's normal level.  
 This allows you to cast the spell at a lower level than your own skill.
 
-Using a [Ring of Power][ring-of-power-id], [Mage Tower][mage-tower-id] or [Bless Stone Circle][g-bless-stone-circle-id] spell, the strength can be increased by an additional point.  
+Using a [Ring of Power][ring-of-power-id], [Mage Tower][buildings-mage-tower-id] or [Bless Stone Circle][g-bless-stone-circle-id] spell, the strength can be increased by an additional point.  
 This bonus is added to the specified level.
 
 If the level is omitted, the spell is cast at the maximum possible level, i.e. the unit's skill value (modifications such as racial bonuses or special bonuses such as those for insects in deserts are taken into account).  
@@ -382,7 +382,7 @@ For example, a fireball that would do 50 damage (5d10 + 15) only does 90% agains
 
 ## Mage Tower
 
-A [Mage Tower][mage-tower-id] increases aura regeneration by 75% and increases the effective level of any spell cast within them by 1, if applicable, in addition to a Ring of Power without increasing the cost.  
+A [Mage Tower][buildings-mage-tower-id] increases aura regeneration by 75% and increases the effective level of any spell cast within them by 1, if applicable, in addition to a Ring of Power without increasing the cost.  
 In addition, the likelihood of a spell failure is significantly reduced.
 
 ## Familiar

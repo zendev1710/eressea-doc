@@ -32,7 +32,7 @@ The capacity refers only to the persons who can benefit from the building.
 | [Harbour][buildings-harbour-id]           | 5              | 5    | --   | 250    | 3     | 250     | --       | 25   | size       |
 | [Caravanserai][buildings-caravanserai-id] | 1              | 5    | 1    | 500    | 2     | 3000    | 2 horses | 10   | size       |
 | [Academy][buildings-academy-id]           | 5              | 5    | 1    | 500    | 3     | 1000    | --       | 25   | size       |
-| [Mage Tower][mage-tower-id][^1]           | 5              | 3    | 3    | 500    | 5     | 1000    | --       | 50   | 2 Personen |
+| [Mage Tower][buildings-mage-tower-id][^1] | 5              | 3    | 3    | 500    | 5     | 1000    | --       | 50   | 2 Personen |
 | [Dam][buildings-dam-id]                   | 5              | 10   | 1    | 500    | 4     | 1000    | 3 wood   | 50   | size       |
 | [Tunnel][buildings-tunnel-id]             | 10             | 5    | 1    | 300    | 6     | 100     | 2 stones | 100  | size       |
 | [Inn][buildings-inn-id]                   | 4              | 3    | 1    | 200    | 2     | 5\*size | --       | --   | size       |

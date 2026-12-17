@@ -144,7 +144,7 @@ NEXT
 La première ligne avec ECHECK est destinée au vérificateur de syntaxe.  
 Il reconnaît cette ligne et utilise les paramètres qui y sont spécifiés.  
 Avec l'option `-z`, les personnes et leurs actifs en commentaire derrière l'ordre [`UNIT`][cmd-unit-fr] sont interprétés.  
-Les revenus avec [`WORK`][cmd-work-fr] (généralement 11 silvers par personne), les [taxes][cmd-tax-fr] et le [divertissement][cmd-entertain-fr] (20 silver par personne) sont également pris en compte.  
+Les revenus avec [`WORK`][cmd-work-fr] (généralement 11 silver par personne), les [taxes][cmd-tax-fr] et le [divertissement][cmd-entertain-fr] (20 silver par personne) sont également pris en compte.  
 Les compétences coûteuses telles que l'apprentissage de la magie avec l'ordre[`LEARN MAGIC`][cmd-learn-fr] et le déplacement d'unités transportant de l'argent (avec [`MOVE`][cmd-move-fr]) sont ensuite évalués et des avertissements sont émis s'il y a trop peu d'argent.  
 `-w4` est le « niveau d'avertissement », 4 étant le niveau le plus verbeux.  
 Et enfin, `-r100` indique que le coût de recrutement de cette faction est de 100 silver par personne.  

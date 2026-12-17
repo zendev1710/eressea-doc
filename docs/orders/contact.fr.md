@@ -31,7 +31,7 @@ PARTEI 300 "BarFoo"
         CONTACT UNIT a ; autoriser le paiement
 ```
 
-L'unité *a* peut donner à l'unité *x* les 1000 Silver.  
+L'unité *a* peut donner à l'unité *x* les 1&nbsp;000 silver.  
 Si *x*est la seule unité de garde dans la région, *a* est également autorisé à recruter et à collecter des impôts.  
 
 L'unité *b* de la faction *ff* n'est pas autorisée à faire quoi que ce soit de tout cela.  

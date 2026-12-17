@@ -62,8 +62,8 @@ peut être raccourci à :
 MAKE TEMP funy "Clowns"
 ```
 
-Un maximum de 2 500 unités est autorisé par faction.
-Si le groupe compte 2 500 unités ou plus, aucune nouvelle unité ne peut plus être créée avec l'ordre `MAKE TEMP`;  
+Un maximum de 2xyz500 unités est autorisé par faction.
+Si le groupe compte 2xyz500 unités ou plus, aucune nouvelle unité ne peut plus être créée avec l'ordre `MAKE TEMP`;  
 d'autres unités doivent d'abord être supprimées, par exemple en les fusionnant.  
 La suppression des unités vides intervenant en fin de séquence des ordres, de nouvelles unités `TEMP` ne pourront être créées que la semaine suivante.  
 
@@ -77,14 +77,14 @@ Si l'unité reçoit de l'argent mais ne recrute aucun membre, elle est égalemen
 
 ```text
 UNIT 17;   Combattants [15,700$]
-    MAKE TEMP 1
+    MAKE TEMP abc
         NAME UNIT "dragon riders"
         LEARN melee
     END
-    GIVE TEMP 1 5 MEN
+    GIVE TEMP abc 5 MEN
      
-    GIVE TEMP 2 100 silver
-    MAKE TEMP 2
+    GIVE TEMP def 100 silver
+    MAKE TEMP def
         RECRUIT 1
         NAME UNIT "scouts"
         DEFAULT "LEARN perception"
@@ -94,7 +94,7 @@ UNIT 17;   Combattants [15,700$]
 
 ## Bâtiments
 
-Pour ériger un nouveau bâtiment, utilisez l'ordre `MAKE [`*`niveau`*`]`*`<type bâtiment>`* (voir [bâtiments][batiments-id]).  
+Pour ériger un nouveau bâtiment, utilisez l'ordre `MAKE [`*`niveau`*`]`*`<type bâtiment>`* (voir [bâtiments][buildings-fr-id]).  
 Pour continuer à construire (agrandir un bâtiment), l'ordre est `MAKE [levels]`*`<type bâtiment>`*` `*`building_id`*.  
 Le type de bâtiment peut être remplacé par `CASTLE` lors de la poursuite de la construction, même s'il s'agit d'un type de bâtiment différent.  
 
@@ -123,7 +123,7 @@ Avec les bâtiments ainsi que les bateaux, vous pouvez spécifier avec *niveau* 
 
 Pour faciliter les déplacements dans une région comportant des routes et des ponts, utilisez l'ordre `MAKE ROAD`*`direction`*.  
 Pour construire des [routes][routes-id], l'unité a besoin de la compétence [construction de routes][construction-de-routes]{title="Roadwork"} et des [pierres][objets].  
-Dans les glaciers, il faut au préalable un [tunnel][tunnel-fr-id], dans les déserts un [caravansérail][caravanserail] et dans les marais un [barrage][barrage]{title="Dam"}.  
+Dans les glaciers, il faut au préalable un [tunnel][buildings-tunnel-fr-id], dans les déserts un [caravansérail][caravanserail] et dans les marais un [barrage][barrage]{title="Dam"}.  
 Une pierre est utilisée par point de compétence en construction de route.
 Entre 50 et 250 pierres sont nécessaires pour chaque direction souhaitée, selon les [[terrain-types]].  
 Les routes ne fonctionnent que si elles sont complètes.

@@ -250,9 +250,9 @@ Le nombre d'immigrants se calcule ainsi :
 
 *Nombre d'immigrants selon la taille de la faction.*
 
-| Taille de la faction | 1 | 60 | 80 | 160 | 500 | 1 000 | 5 000 | 50 000 | 500 000 | 5 000 000 |
-|----------------------|:-:|:--:|:--:|:---:|:---:|:-----:|:-----:|:------:|:-------:|:---------:|
-| Nombre d'immigrants  | 0 | 1  | 4  | 10  | 20  |  26   |  40   |   60   |   80    |    100    |
+| Taille de la faction | 1 | 60 | 80 | 160 | 500 | 1&nbsp;000 | 5&nbsp;000 | 50&nbsp;000 | 500&nbsp;000 | 5&nbsp;000&nbsp;000 |
+|----------------------|:-:|:--:|:--:|:---:|:---:|:----------:|:----------:|:-----------:|:------------:|:-------------------:|
+| Nombre d'immigrants  | 0 | 1  | 4  | 10  | 20  |     26     |     40     |     60      |      80      |         100         |
 
 ??? tip "Calcul du nombre d'immigrants"
     <div class="md-typeset" style="margin-top: 1em;">
@@ -335,7 +335,7 @@ Les Nains vivent dans les montagnes, leurs armes sont réputées et leurs forter
 En revanche, ils sont tout aussi sceptiques à l'égard de la magie que des chevaux, et leurs compétences en matière de navigation sont parmi les plus mauvaises au monde.
 
 - Le fer extrait par les nains n'est déduit qu'à 60 % de la "réserve de la région".  
-  Cet effet est cumulatif avec une [mine][mine-fr-id]{title="Mine"} (voir également : [les ressources minières][ressources-minieres]).
+  Cet effet est cumulatif avec une [mine][buildings-mine-fr-id]{title="Mine"} (voir également : [les ressources minières][ressources-minieres]).
 - Dans les montagnes et les glaciers, les nains obtiennent un bonus de +1 en [tactique][tactique]{title="Tactics"}.
 - Les [mages][magie] nains régénèrent leur aura beaucoup plus lentement que les autres.
 

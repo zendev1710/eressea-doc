@@ -236,7 +236,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
+| 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create An Amulet of True Sight"`  
 
@@ -252,7 +252,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
+| 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create A Ring of Invisibility"`  
 
@@ -495,7 +495,7 @@ Un dernier mot d'avertissement : cela prend beaucoup de temps, et si vous souhai
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 20 aura, 1 000 silver, 1 aura permanent |  11  | Normal |  5   | :material-check:{ .success } |   |
+| 20 aura, 1&nbsp;000 S, 1 aura permanent |  11  | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Quick Fingers"`  
 

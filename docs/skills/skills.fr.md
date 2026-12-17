@@ -158,7 +158,7 @@ Plus d'information :
 
 ### Compétences de gain d'argent
 
-Le [commerce][commerce]{title="Trade"}, la [taxation][skill-taxation-fr-id]{title="Taxation"}, et le [divertissement][skill-divertissement-id]{title="Entertainment"} permettent de gagner de l'argent (des silvers).
+Le [commerce][commerce]{title="Trade"}, la [taxation][skill-taxation-fr-id]{title="Taxation"}, et le [divertissement][skill-divertissement-id]{title="Entertainment"} permettent de gagner de l'argent (des silver).
 
 Plus d'information : [l'argent][argent].
 

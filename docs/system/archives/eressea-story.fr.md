@@ -102,7 +102,7 @@ Un jour
 
 30.04.1999
 
-- Une limite unitaire est introduite; à partir de 2000, il sera réduit de 200 chaque mois jusqu'à atteindre 1 000.
+- Une limite unitaire est introduite; à partir de 2&nbsp;000, il sera réduit de 200 chaque mois jusqu'à atteindre 1 000.
 - Au moment de l'activation de la fonctionnalité, 9 factions dépassent la limite
 
 09.05.1999

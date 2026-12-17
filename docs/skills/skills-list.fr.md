@@ -221,8 +221,8 @@ On ne voit que la quantité de fer qui se trouve sur la couche supérieure.
 Pour la prospection, on ne voit pas plus que la couche (niveau en extraction minière X 2). Si la couche est plus profonde on ne verra rien.
 
 !!! note
-    L'extraction de [laen][laen-fr-id]{title="Laen"} nécessite une [mine][mine-fr-id]{title="Mine"} et une compétence de **niveau 7**.  
-    L'extraction d'[adamantium][adamantium-fr-id] nécessite une [mine][mine-fr-id]{title="Mine"} et une compétence de **niveau 7**.
+    L'extraction de [laen][laen-fr-id]{title="Laen"} nécessite une [mine][buildings-mine-fr-id]{title="Mine"} et une compétence de **niveau 7**.  
+    L'extraction d'[adamantium][adamantium-fr-id] nécessite une [mine][buildings-mine-fr-id]{title="Mine"} et une compétence de **niveau 7**.
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un mineur.  
 

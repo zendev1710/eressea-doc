@@ -9,7 +9,7 @@ alias: production-fr
 
 Diverses choses peuvent être produites dans Eressea.  
 
-Il existe des [ressources][ressources] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][bateaux-id], des chariots, des [bâtiments][batiments-id], des [routes][routes-id] et des [potions][alchimie].  
+Il existe des [ressources][ressources] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][bateaux-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][routes-id] et des [potions][alchimie].  
 Pour pouvoir produire, il faut posséder les compétences appropriées.  
 
 La plupart des productions s"effectuent avec l'ordre [`MAKE`*`<number>`*` `*`item`*][cmd-make-fr], par exemple `MAKE Iron`, `MAKE Sword` ou `MAKE 15 Elvenbow`.  
@@ -20,7 +20,7 @@ Pour les objets avec des valeurs de compétence minimales élevées, vous ne pou
 Dans tous les cas, **par unité et sur un tour**, vous ne pouvez produire qu’un seul type d’objet ou de ressource et travailler sur un seul bâtiment ou bateau.  
 
 À l'exception du [laen][laen-fr-id]{title="Laen"} et de l'[adamantium][adamantium-fr-id], deux métaux particulièrement précieux et rares, et du [mallorn][mallorn-fr-id]{title="Mallorn"} (un bois magique), toutes les matières premières peuvent être produites avec une valeur de compétence de 1, tout comme les chevaux et les plantes.  
-Pour obtenir du laen et de l'adamantium, vous avez besoin d'une [mine][mine-fr-id]{title="Mine"} et d'une compétence d'[extraction minière][extraction-miniere]{title="Mining"} de **7 pour le laen**, de **8 pour l'adamantium**, et d'une compétence de niveau 2 en [sylviculture][sylviculture]{title="Forestry"} pour le mallorn.
+Pour obtenir du laen et de l'adamantium, vous avez besoin d'une [mine][buildings-mine-fr-id]{title="Mine"} et d'une compétence d'[extraction minière][extraction-miniere]{title="Mining"} de **7 pour le laen**, de **8 pour l'adamantium**, et d'une compétence de niveau 2 en [sylviculture][sylviculture]{title="Forestry"} pour le mallorn.
 
 Pour les objets ainsi que pour les bâtiments et les bateaux, les niveaux de compétence de toutes les personnes de l'unité sont additionnés et divisés par la compétence minimale requise en construction.  
 Pour chaque point ainsi calculé, un bâtiment ou un bateau peut être construit ou agrandi d'un point, ou un objet peut être produit.
@@ -74,7 +74,7 @@ Pour faciliter la collecte, il existe une [réserve d'objets][reserve-d-objets-i
 - [Goods][items-id]
 - [Routes][routes-id]
 - [Bateaux][bateaux-id]
-- [Bâtiments][batiments-id]
+- [Bâtiments][buildings-fr-id]
 - [Réserve de faction][reserve-de-faction]
 
 Poursuivre la lecture : [ressources][ressources].

@@ -196,7 +196,7 @@ La plupart des nouveaux chevaux naissent dans environ la moitié de la populatio
 
 Dans une plaine de 25 chevaux, il y a 1 mise bas par tour.  
 Avec 500 chevaux, il y a 10 nouveaux chevaux par tour.  
-Avec 1000 chevaux il n'y a plus de croissance.  
+Avec 1&nbsp;000 chevaux il n'y a plus de croissance.  
 
 [](){ #resources-plantes-id }
 
@@ -216,7 +216,7 @@ Plus d'information : [liste des plantes][liste-des-plantes].
 - [Production][production-fr-id]
 - [Objets][objets]
 - [Routes][routes-id]
-- [Bâtiments][batiments-id]
+- [Bâtiments][buildings-fr-id]
 
 Poursuivre la lecture : [objets][objets].
 

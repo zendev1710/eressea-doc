@@ -13,8 +13,8 @@ Eressea est un jeu de stratégie au tour par tour joué par courrier électroniq
 Le nom du jeu est dérivé de Tol Eressëa, une île fictive tirée des histoires de J. R. R. Tolkien.
 
 Le jeu propose des tours d'ordres hebdomadaires depuis le 27 août 1996, à quelques exceptions près.  
-Eressea existe depuis plus de 1 200 tours. En mars 2002, le magazine Bravo Screenfun a fait un reportage sur Eressea.  
-Le nombre de joueurs a alors explosé. Eressea a connu son apogée en termes de joueurs avec plus de 2000 factions, mais depuis lors, la tendance est à la baisse.  
+Eressea existe depuis plus de 1&nbsp;200 tours. En mars 2002, le magazine Bravo Screenfun a fait un reportage sur Eressea.  
+Le nombre de joueurs a alors explosé. Eressea a connu son apogée en termes de joueurs avec plus de 2&nbsp;000 factions, mais depuis lors, la tendance est à la baisse.  
 En avril 2009, le jeu principal Eressea comptait près de 600 factions.  
 En avril 2015, il y en avait encore 220.  
 

@@ -50,7 +50,7 @@ c'est une opportunité à ne surtout pas manquer.
 
 ## Nombre maximal d'unités dans une faction
 
-**Une faction peut compter au plus 2 500 unités**.  
+**Une faction peut compter au plus 2&nbsp;500 unités**.  
 Pour en créer de nouvelles lorsque la limite est atteinte, il faut d’abord dissoudre certaines unités en fusionnant plusieurs unités (les laisser mourir de faim, perdre des batailles ou utiliser l'ordre `GIVE 0` sont également possibles).  
 Cependant, comme les unités vides ne sont dissoutes que peu de temps avant la fin de la séquence d'ordres, il est impossible de créer de nouvelles unités de cette manière avant la semaine suivante.  
 

@@ -32,7 +32,7 @@ La route terminée fonctionne même sans que l'entretien soit payé.
 Pour construire une route depuis la plaine en (0,0) jusqu'à la montagne en (1,1), en passant par le marais en (1,0), vous avez besoin de :
 
 - en (0,0) 50 pierre pour `MAKE Road E`
-- en (1,0) un [barrage][barrage]{title="Dam"} opérationnel pendant la construction et coûtant 1 000 silver et 3 bois par tour.
+- en (1,0) un [barrage][barrage]{title="Dam"} opérationnel pendant la construction et coûtant 1&nbsp;000 silver et 3 bois par tour.
 - en (1,0) 75 pierre pour `MAKE Road W`
 - en (1,0) 75 pierre pour `MAKE Road NE`
 - en (1,1) 250 pierre pour `MAKE Road SW`
@@ -41,16 +41,16 @@ Ensuite, une unité peut voyager à pied de (0,0) à (1,1) en un tour avec `MOVE
 
 *Construction de routes.*
 
-| Terrain                                        | Pierres | Bâtiment                        |
-|------------------------------------------------|--------:|---------------------------------|
-| [Désert][desert-fr-id]{title="Desert"}         |     100 | [Caravansérail][caravanserail]  |
-| [Forêt][foret]{title="Forest"}                 |      50 | --                              |
-| [Glacier][glacier-fr-id]{title="Glacier"}      |     250 | [Tunnel][tunnel-fr-id]          |
-| [Haut-plateau][haut-plateau]{title="Highland"} |     100 | --                              |
-| [Marais][marais]{title="Swamp"}                |      75 | [Barrage][barrage]{title="Dam"} |
-| [Montagne][montagne]{title="Mountain"}         |     250 | --                              |
-| [Plaine][plaine]{title="Plain"}                |      50 | --                              |
-| [Volcan][volcan]{title="Volcano"}              |     250 | --                              |
+| Terrain                                        | Pierres | Bâtiment                                                            |
+|------------------------------------------------|--------:|---------------------------------------------------------------------|
+| [Désert][desert-fr-id]{title="Desert"}         |     100 | [Caravansérail][buildings-caravanserai-fr-id]{title="Caravanserai"} |
+| [Forêt][foret]{title="Forest"}                 |      50 | -                                                                   |
+| [Glacier][glacier-fr-id]{title="Glacier"}      |     250 | [Tunnel][buildings-tunnel-fr-id]{title="Tunnel"}                    |
+| [Haut-plateau][haut-plateau]{title="Highland"} |     100 | -                                                                   |
+| [Marais][marais]{title="Swamp"}                |      75 | [Barrage][buildings-dam-fr-id]{title="Dam"}                         |
+| [Montagne][montagne]{title="Mountain"}         |     250 | -                                                                   |
+| [Plaine][plaine]{title="Plain"}                |      50 | -                                                                   |
+| [Volcan][volcan]{title="Volcano"}              |     250 | -                                                                   |
 
 Poursuivre la lecture : [bateaux][bateaux-id].
 

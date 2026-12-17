@@ -64,7 +64,7 @@ Bien que les arbres puissent pousser à l'infini sur n'importe quel type de terr
 Dans un glacier, très peu d'arbres suffisent à occuper presque tous les emplois, dans une plaine, il peut y avoir quelques centaines d'arbres et quelques milliers de paysans travaillant dans les champs.  
 Mais même une région très densément boisée produit encore suffisamment de fruits, de racines ou de champignons pour que quelques paysans puissent en vivre.  
 Ainsi, une petite partie des paysans trouve toujours un emploi dans la région : 10 % du nombre maximal d'emplois dans une région, mais pas plus de 200, ne sont donc jamais bloqués par des arbres ou des pousses d'arbres.  
-Par exemple, dans une montagne où il y a 150 arbres, 100 paysans trouvent encore un emploi (10 % du nombre maximal d'emplois), bien qu'il n'y ait plus d'emplois disponibles en raison des nombreux arbres (150 arbres x 8 emplois occupés = 1200 emplois occupés &gt; 1000 emplois disponibles au maximum).  
+Par exemple, dans une montagne où il y a 150 arbres, 100 paysans trouvent encore un emploi (10 % du nombre maximal d'emplois), bien qu'il n'y ait plus d'emplois disponibles en raison des nombreux arbres (150 arbres x 8 emplois occupés = 1&nbsp;200 emplois occupés &gt; 1&nbsp;000 emplois disponibles au maximum).  
 
 La seule différence entre une plaine et une forêt est le nombre d'arbres et de pousses d'arbres dans la région.  
 À partir d'un total de 600 arbres et/ou pousses, une plaine est considérée comme une forêt.  
@@ -74,13 +74,13 @@ Ainsi, il est possible de transformer une forêt en plaine en coupant du bois ou
 
 | Terrain                                        | max. travailleurs | min. travailleurs [^1] | Pierres pour routes | Plantes                                                                                               |
 |------------------------------------------------|------------------:|-----------------------:|--------------------:|-------------------------------------------------------------------------------------------------------|
-| [Désert][desert-fr-id]{title="Desert"}         |               500 |                     50 |                 100 | tamaris, peyote, pourriture de sable                                                                  |
-| [Forêt][foret]{title="Forest"}                 |            10 000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
+| [Montagne][montagne]{title="Mountain"}         |        1&nbsp;000 |                    100 |                 250 | cire fissurée, herbe de roche, lichen des cavernes                                                    |
+| [Forêt][foret]{title="Forest"}                 |       10&nbsp;000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
+| [Plaine][plaine]{title="Plain"}                |       10&nbsp;000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
 | [Glacier][glacier-fr-id]{title="Glacier"}      |               100 |                     10 |                 250 | bégonia des glaces, pétale de cristal de neige tsuga blanc                                            |
-| [Haut-plateau][haut-plateau]{title="Highland"} |             4 000 |                    200 |                 100 | champignon des fjords, mandragore, gousse                                                             |
-| [Marais][marais]{title="Swamp"}                |             2 000 |                    200 |                  75 | herbe de clairon, morille, racine de nœud                                                             |
-| [Montagne][montagne]{title="Mountain"}         |             1 000 |                    100 |                 250 | cire fissurée, herbe de roche, lichen des cavernes                                                    |
-| [Plaine][plaine]{title="Plain"}                |            10 000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
+| [Marais][marais]{title="Swamp"}                |        2&nbsp;000 |                    200 |                  75 | herbe de clairon, morille, racine de nœud                                                             |
+| [Haut-plateau][haut-plateau]{title="Highland"} |        4&nbsp;000 |                    200 |                 100 | champignon des fjords, mandragore, gousse                                                             |
+| [Désert][desert-fr-id]{title="Desert"}         |               500 |                     50 |                 100 | tamaris, peyote, pourriture de sable                                                                  |
 | [Volcan][volcan]{title="Volcano"}              |               500 |                     50 |                 250 | --                                                                                                    |
 
 </div>
@@ -122,7 +122,7 @@ Outre le fer et les pierres, il y a aussi le laen, un métal nettement plus rare
 Si une montagne, un glacier ou un volcan abrite du laen, on en trouve à partir de la profondeur d'extraction 7.  
 Dans d'autres types de régions, on peut aussi avoir de la chance de trouver du laen, mais alors éventuellement seulement au niveau d'extraction 7 à 10.  
 Il faut donc un mineur de niveau 5 pour pouvoir exclure le laen dans chaque région.  
-Si on a de la chance d'avoir trouvé une région avec du Laen, on a besoin d'une [mine][mine-fr-id]{title="Mine"} pour l'exploiter.  
+Si on a de la chance d'avoir trouvé une région avec du Laen, on a besoin d'une [mine][buildings-mine-fr-id]{title="Mine"} pour l'exploiter.  
 
 <div class="lore-dialogue">
 Selen regarda la jeune chatte Rahel, qui s'efforçait visiblement de mémoriser tous les chiffres et les dates.
@@ -137,7 +137,7 @@ Mais avec ce métal, les meilleurs forgerons peuvent aussi fabriquer les meilleu
 
 Pour la région suivante, les informations sont expliquées en détail :
 
-`Vîpot (3,-4), Desert, 0/1 Trees, 22 Stones/3, 190 Peasants, 5765 Silvers, 36 Horses.`
+`Vîpot (3,-4), Desert, 0/1 Trees, 22 Stones/3, 190 Peasants, 5765 Silver, 36 Horses.`
 
 La région porte le nom de "Vîpot" et a les coordonnées (3,-4) vues depuis les coordonnées d'[origine][cmd-origin-fr] de la faction.  
 Un autre joueur - avec une autre origine - connaît la même région sous le même nom mais avec des coordonnées différentes.  
@@ -165,7 +165,7 @@ De plus, la région voisine doit également avoir une route aménagée en direct
 Mais comme Vîpot est un désert, il faut en plus un [caravanserail][caravanserail] entièrement construit.  
 Un désert n'est donc pas forcément le premier choix pour construire un réseau routier, mais peut être un investissement rentable selon la géographie de l'île.  
 
-La ligne contient également le montant actuel de silvers dans la région (la réserve).  
+La ligne contient également le montant actuel de silver dans la région (la réserve).  
 Ce montant est important pour estimer l'état de l'approvisionnement des paysans et combien les unités de joueurs peuvent avoir de [revenus][revenus] en divertissant ou en collectant des impôts.  
 
 [](){ #regions-fr-id }

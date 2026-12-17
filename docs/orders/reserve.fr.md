@@ -20,7 +20,7 @@ Avec l'ordre `RESERVE EACH <quantité> <Item>`, le nombre d'items spécifié est
 RESERVE EACH 100 Silver
 ```
 
-Pour une unité de 10 personnes, 100 Silver sont réservés pour chaque personne, soit 1000 Silver réservés au total pour l'unité.  
+Pour une unité de 10 personnes, 100 silver sont réservés pour chaque personne, soit 1&nbsp;000 silver réservés au total pour l'unité.  
 
 ## Sources d'erreur
 

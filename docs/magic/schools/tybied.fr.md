@@ -237,7 +237,7 @@ Les sorts de l'École de magie **Tybied** sont décrits ci-dessous par ordre de 
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
+| 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create An Amulet of True Sight"`  
 
@@ -253,7 +253,7 @@ Les sorts de l'École de magie **Tybied** sont décrits ci-dessous par ordre de 
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
+| 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create A Ring of Invisibility"`  
 
@@ -315,7 +315,7 @@ Les sorts de l'École de magie **Tybied** sont décrits ci-dessous par ordre de 
 
 |      Composants       | Niv. |  Type  | Rang |              B               | D |
 |:---------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 50 aura, 3 000 silver |  7   | Normal |  5   | :material-check:{ .success } |   |
+| 50 aura, 3&nbsp;000 S |  7   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create An Antimagic Crystal"`  
 
@@ -410,7 +410,7 @@ Les sorts de l'École de magie **Tybied** sont décrits ci-dessous par ordre de 
 
 |                Composants                | Niv. |  Type  | Rang |              B               | D |
 |:----------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 100 aura, 1 aura permanent, 4 000 silver |  9   | Normal |  5   | :material-check:{ .success } |   |
+| 100 aura, 1 aura permanent, 4&nbsp;000 S |  9   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create A Ring of Power"`  
 
@@ -442,7 +442,7 @@ Les sorts de l'École de magie **Tybied** sont décrits ci-dessous par ordre de 
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 30 aura, 1 aura permanent, 5 000 silver |  10  | Normal |  5   | :material-check:{ .success } |   |
+| 30 aura, 1 aura permanent, 5&nbsp;000 S |  10  | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create A Bag of Holding"`
 

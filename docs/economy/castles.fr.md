@@ -13,9 +13,9 @@ Un château entre dans une nouvelle catégorie selon sa taille :
 
 *Taille d'un château selon son type.*
 
-| Fondation | Comptoir commercial | Fortification | Tower | Bastion | Forteresse | Citadelle |
-|:---------:|:-------------------:|:-------------:|:-----:|:-------:|:----------:|:---------:|
-|     1     |          2          |      10       |  50   |   250   |   1 250    |  6 250+   |
+| Fondation | Comptoir commercial | Fortification | Tower | Bastion | Forteresse |  Citadelle  |
+|:---------:|:-------------------:|:-------------:|:-----:|:-------:|:----------:|:-----------:|
+|     1     |          2          |      10       |  50   |   250   | 1&nbsp;250 | 6&nbsp;250+ |
 
 Plus le château est grand, plus il est difficile de l'agrandir.  
 Pour continuer à construire un château, vous devez avoir au moins la compétence Maçonnerie au niveau requis.  
@@ -44,7 +44,8 @@ Plus d'informations :
 
 Chaque unité de taille du château nécessite une pierre.  
 
-Un plus grand château améliore le revenu de la population : tous les ouvriers et paysans bénéficient d'un bonus lorsqu'ils travaillent, qui dépend de la taille du plus grand château dans une région (voir aussi [tableau du bas][chateaux-tableau-synthese-fr-id]), de plus le propriétaire du plus grand château reçoit une part du produit des ventes des autres joueurs.  
+Un plus grand château améliore le revenu de la population : tous les ouvriers et paysans bénéficient d'un bonus lorsqu'ils travaillent, qui dépend de la taille du plus grand château dans une région (voir aussi [tableau du bas][castles-summary-table-fr-id]).
+De plus, le propriétaire du plus grand château reçoit une part du produit des ventes des autres joueurs.  
 
 ## Construction - Exemples
 
@@ -63,7 +64,11 @@ Ainsi, la fortification augmente de 15 pierres et une fortification de taille 25
 
 Avec le niveau de compétence 2, les bâtisseurs vont, en l'espace de 2 tours supplémentaires, agrandir la fortification jusqu'à la taille 50, créant ainsi une tour (Tower) qu'ils ne pourront pas agrandir en raison du niveau minimal de 3 requis.  
 
-## Fondation
+## Types de châteaux
+
+[](){ #castles-foundation-fr-id }
+
+### Fondation
 
 <!-- cspell:disable -->
 *Foundation (EN), Grundmauern (DE)*.
@@ -74,7 +79,9 @@ Il faut être maçon T1 pour débuter la construction d'une fondation.
 
 Une fondation ne procure aucun avantage réel. Il est conseillé d'augmenter la taille du château dès que possible.  
 
-## Comptoir commercial
+[](){ #castles-tradepost-fr-id }
+
+### Comptoir commercial
 
 <!-- cspell:disable -->
 *Tradepost (EN), Handelsposten (DE)*.
@@ -84,9 +91,11 @@ Château de taille 2 à 9.
 Il faut être maçon T1 pour bâtir un poste de commerce.  
 
 Les [marchands][skill-commerce-id] peuvent pratiquer le [négoce][commerce-des-biens-de-luxe-id] dans la région.  
-Les marchands bénéficient d'une part de commerce de 6 %.  
+Les marchands bénéficient d'une part de commerce de 6&nbsp;%.  
 
-## Fortification
+[](){ #castles-fortification-fr-id }
+
+### Fortification
 
 <!-- cspell:disable -->
 *Fortification (EN), Befestigung (DE)*.
@@ -97,9 +106,11 @@ Il faut être maçon T2 pour bâtir une fortification.
 
 Les unités occupant la fortification bénéficient d'un bonus de défense de +1.  
 Le salaire de base des unités et paysans de la région est augmenté d'1 silver.  
-Les marchands bénéficient d'une part de commerce de 12 %.  
+Les marchands bénéficient d'une part de commerce de 12&nbsp;%.  
 
-## Tour
+[](){ #castles-tower-fr-id }
+
+### Tour
 
 <!-- cspell:disable -->
 *Tower (EN), Turm (DE)*.
@@ -109,77 +120,83 @@ Château de taille 50 à 249.
 Il faut être maçon T3 pour bâtir une tour.  
 
 Les unités occupant la tour bénéficient d'un bonus de défense de +2.  
-Le salaire de base des unités et paysans de la région est augmenté de 2 silvers.  
-Les marchands bénéficient d'une part de commerce de 18 %.  
+Le salaire de base des unités et paysans de la région est augmenté de 2 silver.  
+Les marchands bénéficient d'une part de commerce de 18&nbsp;%.  
 
-## Bastion
+[](){ #castles-stronghold-fr-id }
+
+### Bastion
 
 <!-- cspell:disable -->
 *Stronghold (EN), Burg (DE)*.
 <!-- cspell:enable -->
 
-Château de taille 250 à 1249.  
+Château de taille 250 à 1&nbsp;249.  
 Il faut être maçon T4 pour bâtir un bastion.  
 
 Les unités occupant le bastion bénéficient d'un bonus de défense de +3.  
-Le salaire de base des unités et paysans de la région est augmenté de 3 silvers.  
-Les marchands bénéficient d'une part de commerce de 24 %.  
+Le salaire de base des unités et paysans de la région est augmenté de 3 silver.  
+Les marchands bénéficient d'une part de commerce de 24&nbsp;%.  
 
-## Forteresse
+[](){ #castles-fortress-fr-id }
+
+### Forteresse
 
 <!-- cspell:disable -->
 *Fortress (EN), Festung (DE)*.
 <!-- cspell:enable -->
 
-Château de taille 1250 à 6249.  
+Château de taille 1&nbsp;250 à 6&nbsp;249.  
 Il faut être maçon T5 pour bâtir une forteresse.  
 
 Les unités occupant la forteresse bénéficient d'un bonus de défense de +4.  
-Le salaire de base des unités et paysans de la région est augmenté de 4 silvers.  
-Les marchands bénéficient d'une part de commerce de 30 %.  
+Le salaire de base des unités et paysans de la région est augmenté de 4 silver.  
+Les marchands bénéficient d'une part de commerce de 30&nbsp;%.  
 
-## Citadelle
+[](){ #castles-citadel-fr-id }
+
+### Citadelle
 
 <!-- cspell:disable -->
 *Citadel (EN), Zitadelle (DE)*.
 <!-- cspell:enable -->
 
-Château de taille 6250 ou plus.  
+Château de taille 6&nbsp;250 ou plus.  
 Il faut être maçon T6 pour bâtir une citadelle.  
 
 Les unités occupant la citadelle bénéficient d'un bonus de défense de +5.  
-Le salaire de base des unités et paysans de la région est augmenté de 5 silvers.  
-Les marchands bénéficient d'une part de commerce de 36 %.  
+Le salaire de base des unités et paysans de la région est augmenté de 5 silver.  
+Les marchands bénéficient d'une part de commerce de 36&nbsp;%.  
 
-[](){ #chateaux-tableau-synthese-fr-id }
+[](){ #castles-summary-table-fr-id }
 
 ## Châteaux - Tableau de synthèse
 
 Le tableau ci-dessous définit pour chaque type de château :
 
-- Le niveau minimum de compétence en maçonnerie pour le bâtir
+- Le niveau requis en maçonnerie pour le bâtir
 - Le bonus de salaire
 - La part du commerce
 - Le bonus de défense
 
 <div class="sortable" markdown="1">
 
-| Type                | Niv. | Bonus salaire | Part commerce | Bonus Défense |
-|---------------------|:----:|:-------------:|--------------:|:-------------:|
-| Fondation           |  T1  |       -       |             - |       -       |
-| Comptoir commercial |  T1  |       -       |           6 % |       -       |
-| Fortification       |  T2  |  +1 silver    |          12 % |      +1       |
-| Tour                |  T3  |  +2 silvers   |          18 % |      +2       |
-| Bastion             |  T4  |  +3 silvers   |          24 % |      +3       |
-| Forteresse          |  T5  |  +4 silvers   |          30 % |      +4       |
-| Citadelle           |  T6  |  +5 silvers   |          36 % |      +5       |
+| Type                |         Sz | Niv | +Salaire | Part commerce | +Défense |
+|---------------------|-----------:|:---:|:--------:|--------------:|:--------:|
+| Fondation           |          1 | T1  |    -     |             - |    -     |
+| Comptoir commercial |          2 | T1  |    -     |      6&nbsp;% |    -     |
+| Fortification       |         10 | T2  |   +1 S   |     12&nbsp;% |    +1    |
+| Tour                |         50 | T3  |   +2 S   |     18&nbsp;% |    +2    |
+| Bastion             |        250 | T4  |   +3 S   |     24&nbsp;% |    +3    |
+| Forteresse          | 1&nbsp;250 | T5  |   +4 S   |     30&nbsp;% |    +4    |
+| Citadelle           | 6&nbsp;250 | T6  |   +5 S   |     36&nbsp;% |    +5    |
 
 </div>
 
 ## Voir aussi
 
 - [Bâtiments spéciaux][batiments-speciaux]
-- [Bâtiments][batiments-id]
+- [Bâtiments][buildings-fr-id]
 - [bonus et malus][bonus-et-malus]
 - [revenus][revenus]
 

@@ -305,7 +305,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
+| 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create An Amulet of True Sight"`  
 
@@ -321,7 +321,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
 |:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
+| 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create A Ring of Invisibility"`  
 

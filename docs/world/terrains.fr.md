@@ -92,11 +92,11 @@ Ces mêmes plantes poussent dans les forêts.
 | [Glacier][glacier-fr-id]{title="Glacier"}      |               100 |                     10 |          13 |                 250 |
 | [Désert][desert-fr-id]{title="Desert"}         |               500 |                     50 |          63 |                 100 |
 | [Volcan][volcan]{title="Volcano"}              |               500 |                     50 |          63 |                 250 |
-| [Montagne][montagne]{title="Mountain"}         |             1 000 |                    100 |         125 |                 250 |
-| [Marais][marais]{title="Swamp"}                |             2 000 |                    200 |         250 |                  75 |
-| [Haut-plateau][haut-plateau]{title="Highland"} |             4 000 |                    200 |         500 |                 100 |
-| [Forêt][foret]{title="Forest"}[^2]             |            10 000 |                    200 |       1 250 |                  50 |
-| [Plaine][plaine]{title="Plain"}[^2]            |            10 000 |                    200 |       1 250 |                  50 |
+| [Montagne][montagne]{title="Mountain"}         |        1&nbsp;000 |                    100 |         125 |                 250 |
+| [Marais][marais]{title="Swamp"}                |        2&nbsp;000 |                    200 |         250 |                  75 |
+| [Haut-plateau][haut-plateau]{title="Highland"} |        4&nbsp;000 |                    200 |         500 |                 100 |
+| [Forêt][foret]{title="Forest"}[^2]             |       10&nbsp;000 |                    200 |  1&nbsp;250 |                  50 |
+| [Plaine][plaine]{title="Plain"}[^2]            |       10&nbsp;000 |                    200 |  1&nbsp;250 |                  50 |
 
 </div>
 

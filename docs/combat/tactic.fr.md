@@ -22,9 +22,12 @@ S'il se trouve en 3e ou 4e ligne, sa compétence est réduite de 1.
 
 La compétence en [Tactique][tactique] bénéficie également de quelques bonus raciaux qui dépendent du terrain :
 
+<!-- TODO: vérifier dans les règles pour la dernière ligne (autres peuples ?) -->
+<!-- TODO: adapter la table pour pouvoir trier sur le type de terrain -->
+
 <div class="sortable" markdown="1">
 
-| Peuple  | Terrain           | Bonus/Malus |
+| Peuple  | Terrain           | +/-Tactique |
 |---------|-------------------|:-----------:|
 | Elfe    | Forêt             |     +2      |
 | Nain    | Montagne, Glacier |     +1      |
@@ -41,14 +44,11 @@ Important : seuls les combattants de l'armée comptent réellement.
 Il faut donc éviter de faire des groupes différents.  
 Les troupes des alliés ne comptent pas.  
 
-<div class="sortable" markdown="1">
+| Nombre de combattants | 1-9 | 10-99 | 100-999 | 1&nbsp;000-9&nbsp;999 | 10&nbsp;000-99&nbsp;999 | 100&nbsp;000-999&nbsp;999 |
+|-----------------------|:---:|:-----:|:-------:|:---------------------:|:-----------------------:|:-------------------------:|
+| Bonus                 | -1  |   -   |   +1    |          +2           |           +3            |            +4             |
 
-| Nombre de combattants | 1-9 | 10-99 | 100-999 | 1000-9999 | 10000-99999 | 100000-999999 |
-|-----------------------|:---:|:-----:|:-------:|:---------:|:-----------:|:-------------:|
-| Bonus                 | -1  |   0   |   +1    |    +2     |     +3      |      +4       |
-| Bonus                 | -1  |   0   |   +1    |    +2     |     +3      |      +4       |
-
-</div>
+<!-- TODO :formule -->
 
 ## Inspiration
 
@@ -57,21 +57,21 @@ Si une unité de tacticiens est composée de plusieurs personnes, le dé est lan
 
 <div class="sortable" markdown="1">
 
-| Probabilité | Bonus | Autre                |
-|------------:|:-----:|----------------------|
-|        40 % |  +0   |                      |
-|        30 % |  +1   |                      |
-|        20 % |  +2   |                      |
-|         7 % |  +3   |                      |
-|         3 % |  +3   | nouveau lancé de dés |
+| Probabilité | +Tactique | Autre                |
+|------------:|:---------:|----------------------|
+|   40&nbsp;% |    +0     |                      |
+|   30&nbsp;% |    +1     |                      |
+|   20&nbsp;% |    +2     |                      |
+|    7&nbsp;% |    +3     |                      |
+|    3&nbsp;% |    +3     | nouveau lancé de dés |
 
 </div>
 
 Il en résulte, selon le nombre de tacticiens, les bonus d'inspiration moyens suivants :
 
-| Nombre de tacticiens | 1    | 3    | 12   | 44   | 129  | 410  | 1480 |
-|----------------------|------|------|------|------|------|------|------|
-| Bonus  moyen         | 1,03 | 1,96 | 3,05 | 4,03 | 5,03 | 6,03 | 7,03 |
+| Nombre de tacticiens | 1    | 3    | 12   | 44   | 129  | 410  | 1&nbsp;480 |
+|----------------------|------|------|------|------|------|------|------------|
+| Bonus  moyen         | 1,03 | 1,96 | 3,05 | 4,03 | 5,03 | 6,03 | 7,03       |
 
 Cela signifie que 12 tacticiens de niveau N atteignent en moyenne le même niveau qu'un tacticien de niveau N+2.  
 On peut donc (aussi) remplacer le manque de niveau des tacticiens par la masse, mais cela devient relativement vite très cher.

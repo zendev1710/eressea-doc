@@ -7,7 +7,7 @@ alias: cmd-work-fr
 
 **`WORK`**  
 
-Avec cet ordre, une unité travaille dans l'agriculture et gagne entre 10 et 15 Silvers par personne et par tour (voir aussi [ce tableau][exemples-de-possibilites-de-remuneration]).  
+Avec cet ordre, une unité travaille dans l'agriculture et gagne entre 10 et 15 silver par personne et par tour (voir aussi [ce tableau][exemples-de-possibilites-de-remuneration]).  
 
 Salaire en fonction du type de château.
 
@@ -33,12 +33,12 @@ Le nombre d’arbres pouvant se trouver dans une région n'a pas de limite.
 | Terrain                                        | max. jobs de paysans | max. arbres | min. jobs de paysans |
 |------------------------------------------------|---------------------:|------------:|---------------------:|
 | [Désert][desert-fr-id]{title="Desert"}         |                  500 |          63 |                   50 |
-| [Forêt][foret]{title="Forest"}                 |               10 000 |       1 250 |                  200 |
+| [Forêt][foret]{title="Forest"}                 |          10&nbsp;000 |  1&nbsp;250 |                  200 |
 | [Glacier][glacier-fr-id]{title="Glacier"}      |                  100 |          13 |                   10 |
-| [Haut-plateau][haut-plateau]{title="Highland"} |                4 000 |         500 |                  200 |
-| [Marais][marais]{title="Swamp"}                |                2 000 |         250 |                  200 |
-| [Montagne][montagne]{title="Mountain"}         |                1 000 |         125 |                  100 |
-| [Plaine][plaine]{title="Plain"}                |               10 000 |       1 250 |                  200 |
+| [Haut-plateau][haut-plateau]{title="Highland"} |           4&nbsp;000 |         500 |                  200 |
+| [Marais][marais]{title="Swamp"}                |           2&nbsp;000 |         250 |                  200 |
+| [Montagne][montagne]{title="Mountain"}         |           1&nbsp;000 |         125 |                  100 |
+| [Plaine][plaine]{title="Plain"}                |          10&nbsp;000 |  1&nbsp;250 |                  200 |
 | [Volcan][volcan]{title="Volcano"}              |                  500 |          63 |                   50 |
 
 </div>

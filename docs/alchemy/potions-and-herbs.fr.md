@@ -23,7 +23,7 @@ alias: tableaux-potions-et-plantes
 |   3   | [Huile de cervelle][huile-de-cervelle]{title="Brain wax"}                 | Augmente les chances **d'apprentissage pour 10 personnes                             |
 |   3   | [Pain d'andouille][pain-dandouille]{title="Duncebun"}                     | Freine l'apprentissage de 10 personnes                                               |
 |   3   | [Sang de berserker][sang-de-berserker]{title="Berserkers blood"}          | 10 personnes reçoivent un modificateur d'attaque de **+1** au combat.                |
-|   4   | [Amour des paysans][amour-des-paysans]{title="Peasant love potion"}       | 1 000 paysans **croissent deux fois plus vite** que la normale                       |
+|   4   | [Amour des paysans][amour-des-paysans]{title="Peasant love potion"}       | 1&nbsp;000 paysans **croissent deux fois plus vite** que la normale                  |
 |   4   | [Élixir de pouvoir][elixir-de-pouvoir]{title="Elixir of power"}           | 10 personnes ont leurs **points de vie multipliés par 5**                            |
 |   4   | [Potion de guérison][potion-de-guerison]{title="Healing potion"}          | une personne survit à des dommages mortels (une seule fois par personne et par tour) |
 

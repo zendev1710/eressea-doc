@@ -21,11 +21,11 @@ Un exemple simple :
 
 Vous devez transporter 10 pierres (60 lbs chacune) et 100 bijoux (1 lbs chacun).  
 Cependant, seule une capacité de 500 lbs est disponible.  
-Une pierre vaut 1 200, un bijou une valeur de 50.  
+Une pierre vaut 1&nbsp;200, un bijou une valeur de 50.  
 Comme les bijoux offrent plus de valeur au lbs (50 par lbs), nous chargeons d'abord tous les bijoux :
 
 ```text
-Value  = 100 * 50 = 5000
+Value  = 100 * 50 = 5 000
 Charge = 100 * 1 lbs = 100 lbs
 Free   = 400 lbs
 ```
@@ -177,10 +177,10 @@ Règles d'évaluation plus compliquées :
 - S'il n'y a pas de transport dans une source proche, qu'il y en a dans une source plus éloignée et que l'itinéraire passe par la source proche, le transport doit alors être arrêté si la source éloignée après le chargement aurait moins de marchandises que la source proche après le chargement.  
   - Exemple :
     - A a besoin de 100 pierres
-    - En B, à un tour de A, il y a 1000 pierres. Il n'y a pas de transport disponible en B.
+    - En B, à un tour de A, il y a 1&nbsp;000 pierres. Il n'y a pas de transport disponible en B.
     - En C, à deux tours de A et un de B, il y a 500 pierres. Transport disponible --> Le transport doit voyager à vide de C à B si nécessaire
-    - S'il y a 2000 pierres en C, les pierres sont enlevées
-    - S'il y a 1050 pierres en C, 75 pierres sont prises. Après avoir chargé pour le transport, les deux sources disposent encore de 975 pierres
+    - S'il y a 2&nbsp;000 pierres en C, les pierres sont enlevées
+    - S'il y a 1&nbsp;050 pierres en C, 75 pierres sont prises. Après avoir chargé pour le transport, les deux sources disposent encore de 975 pierres
 
 ### Base d'évaluation de la valeur des marchandises
 
@@ -213,7 +213,7 @@ f(un jour)=5 % * Valeur sous-jacente
 
 Ce seraient des valeurs que j'ai en tête en ce moment et qui sont soit stockées dans une table de recherche, soit modélisées par une fonction.  
 L'étendue de cette formule dépend essentiellement de la gamme d'actifs sous-jacents utilisée.  
-Une épée flamboyante nécessaire à un moment donné peut avoir une valeur de base de 10 000, mais les 10 silver nécessaires de toute urgence pour l'entretien dans une autre région doivent toujours donner lieu à une valeur totale plus élevée.  
+Une épée flamboyante nécessaire à un moment donné peut avoir une valeur de base de 10&nbsp;000, mais les 10 silver nécessaires de toute urgence pour l'entretien dans une autre région doivent toujours donner lieu à une valeur totale plus élevée.  
 Avec la formule ci-dessus, l’épée flamboyante vaudrait 500 et les 10 silver en vaudraient 100 – trop peu pour être livrés.  
 Par conséquent, les paramètres de la fonction d'urgence doivent être calculés sur la base des valeurs min et max des valeurs de base.  
 

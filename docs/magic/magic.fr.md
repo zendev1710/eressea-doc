@@ -33,12 +33,14 @@ L'apprentissage de la magie coûte `50 + 25 * (1 + Niveau) * Niveau` silver par 
 
 Coûts d'apprentissage.
 
-| Niveau suivant | 1   | 2   | 3   | 4   | 5   | 6    | 7    | 8    | 9    | 10   | 11   | 12   | 13   | 14   | 15   | ... | 20    | ... | 30    | ... | 40    |
-|----------------|-----|-----|-----|-----|-----|------|------|------|------|------|------|------|------|------|------|-----|-------|-----|-------|-----|-------|
-| Coût           | 100 | 200 | 350 | 550 | 800 | 1100 | 1450 | 1850 | 2300 | 2800 | 3350 | 3950 | 4600 | 5300 | 6050 | ... | 10550 | ... | 23300 | ... | 41050 |
+| Niveau suivant | 1     | 2     | 3     | 4     | 5     | 6            | 7            | 8            | 9            | 10           | 11           | 12           | 13           | 14           | 15           | ... | 20            | ... | 30            | ... | 40            |
+|----------------|-------|-------|-------|-------|-------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|-----|---------------|-----|---------------|-----|---------------|
+| Coût           | 100 S | 200 S | 350 S | 550 S | 800 S | 1&nbsp;100 S | 1&nbsp;450 S | 1&nbsp;850 S | 2&nbsp;300 S | 2&nbsp;800 S | 3&nbsp;350 S | 3&nbsp;950 S | 4&nbsp;600 S | 5&nbsp;300 S | 6&nbsp;050 S | ... | 10&nbsp;550 S | ... | 23&nbsp;300 S | ... | 41&nbsp;050 S |
+
+<!-- TODO: formule -->
 
 Ainsi, un mage non formé paie 100 silver pour ses premiers apprentissages;
-S’il est déjà T5 en magie, il doit payer 1 100 silver par tour d’apprentissage.  
+S’il est déjà Magie T5, il doit payer 1&nbsp;100 silver par tour d’apprentissage.  
 
 !!! warning "Attention"
     Le coût d'apprentissage fait toujours référence au niveau appris avant que les bonus ou pénalités raciales ne soient appliqués.  

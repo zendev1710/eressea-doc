@@ -19,9 +19,9 @@ Surtout au début de votre aventure, le commerce peut être la plus grande sourc
 L'argent a son propre poids : 100 silver équivalent à une unité de poids.  
 Lors du calcul du poids, il est courant d'arrondir à l'unité supérieure; un seul silver peut surcharger une unité.  
 
-Comme les personnes (de la plupart des [peuples][peuples]) peuvent porter 5,4 lbs, elles peuvent transporter jusqu'à 540 silvers;  
+Comme les personnes (de la plupart des [peuples][peuples]) peuvent porter 5,4 lbs, elles peuvent transporter jusqu'à 540 silver;  
 lorsqu'elles en portent 541 une seule personne est surchargée.  
-Un bateau (capacité de 50 lbs) par exemple, peut transporter une personne (10 lbs dans la plupart des cas) avec 4000 silvers; 4001 pièces serait une surcharge.  
+Un bateau (capacité de 50 lbs) par exemple, peut transporter une personne (10 lbs dans la plupart des cas) avec 4&nbsp;000 silver; 4&nbsp;001 pièces serait une surcharge.  
 
 ## Dépenses
 
@@ -36,17 +36,17 @@ Garder empêche le recrutement (sauf en cas d'utilisation de `HELP`).
 ### Frais d'entretien
 
 Chaque joueur et chaque paysan a besoin de 10 Silver à chaque tour pour pouvoir acheter sa nourriture.  
-Les unités d'une même faction dans la même région s'aident cependant mutuellement, c'est-à-dire qu'il suffit en principe qu'une unité ait assez de Silver pour toutes les personnes présentes (ce qui peut toutefois être fatal en cas d'erreur, si personne d'autre n'a de silvers !)  
+Les unités d'une même faction dans la même région s'aident cependant mutuellement, c'est-à-dire qu'il suffit en principe qu'une unité ait assez de Silver pour toutes les personnes présentes (ce qui peut toutefois être fatal en cas d'erreur, si personne d'autre n'a de silver !)  
 Si votre propre faction n'a pas assez d'argent, d'autres factions qui ont mis [`HELP SILVER`][cmd-help-fr] avec votre faction aident aussi (voir [Alliances][alliances-fr-id]).  
 Les unités qui se déplacent doivent être ravitaillées là où elles arrivent.  
 Pour l'entretien des unités, on utilise aussi des silver, qui a été préalablement [réservé][cmd-reserve-fr].  
-Sans suffisamment de silvers, les gens souffrent de la faim (voir ci-dessous).  
+Sans suffisamment de silver, les gens souffrent de la faim (voir ci-dessous).  
 
 Certains bâtiments ont également besoin de frais d'entretien hebdomadaires pour fonctionner.  
 Ces frais d'entretien sont dûs dès le début du tour, ils doivent donc être perçus dès le premier tour et sont dûs dès que le bâtiment a été commencé (donc également pour les bâtiments à moitié construits).  
 S'il n'y a pas assez d'argent disponible, la fonction du bâtiment ne peut pas être utilisée.  
 
-En savoir plus : les [bâtiments][batiments-id].  
+En savoir plus : les [bâtiments][buildings-fr-id].  
 
 ## Famine
 
@@ -68,7 +68,7 @@ Les unités de Morts-vivants ne se régénèrent pas
 
 La compétence de [voile][skill-voile-id]{title="Sailing"} n'est réduite que d'un niveau lorsque les unités sont affamées.  
 Néanmoins, la famine en mer est une situation critique.  
-D'une part, personne d'autre que les [aquariens][aquariens]{title="Aquarians"} ne peut y travailler, on dépend donc d'un apport extérieur de Silvers.  
+D'une part, personne d'autre que les [aquariens][aquariens]{title="Aquarians"} ne peut y travailler, on dépend donc d'un apport extérieur de silver.  
 D'autre part, il peut arriver qu'en raison de la réduction de compétence, on n'ait plus assez de niveaux de [voile][skill-voile-id]{title="Sailing"} pour manœuvrer le [bateau][bateaux-id], ce qui fait que ce dernier subit des dommages et dérive.  
 
 La faim est presque mortelle au contact de l'ennemi, par exemple en cas de vol ou d'erreur de planification.  
@@ -83,10 +83,10 @@ Les paysans ont eux aussi besoin de subsistance, qu'ils gagnent généralement e
 Lorsque les réserves de la région sont épuisées, les paysans meurent de faim.  
 Cela peut avoir plusieurs causes :
 
-- La région est surpeuplée. Dans une plaine sans arbres, où chaque paysan gagne 12 silvers, seuls 12 000 paysans peuvent survivre à long terme, car seuls 10 000 paysans travaillent tout en gagnant 1 200 00$, ce qui ne suffit que pour 12 000 paysans.
+- La région est surpeuplée. Dans une plaine sans arbres, où chaque paysan gagne 12 silver, seuls 12&nbsp;000 paysans peuvent survivre à long terme, car seuls 10&nbsp;000 paysans travaillent tout en gagnant 120&nbsp;000 silver, ce qui ne suffit que pour 12&nbsp;000 paysans.
   À court terme, le nombre de paysans peut être plus élevé tant qu'il reste suffisamment de Silver dans les réserves de la région.
 - La région n'est pas surpeuplée, mais les unités des joueurs [travaillent][cmd-work-fr] et occupent donc une partie des emplois.
-- Les paysans gagnent suffisamment de silvers, mais les unités de joueurs [taxent][cmd-tax-fr] avant que les paysans n'aient pu subvenir à leurs besoins.
+- Les paysans gagnent suffisamment de silver, mais les unités de joueurs [taxent][cmd-tax-fr] avant que les paysans n'aient pu subvenir à leurs besoins.
 - De plus, des rumeurs circulent sur des événements particuliers qui peuvent temporairement ou définitivement dégrader la fertilité d'une région, empêchant les paysans de subvenir à leurs besoins.
 
 Les paysans affamés peuvent ressusciter plus tard sous la forme de [morts-vivants][morts-vivants].  
@@ -99,9 +99,9 @@ Une unité peut gagner de l'argent en travaillant dans l'agriculture (voir l'ord
 Cependant, plus les forêts sont denses dans une région, moins il y a de surface cultivable, et moins les paysans (et aussi les unités de joueurs) peuvent travailler : par arbre, huit paysans ou joueurs ne peuvent plus travailler et chaque pousse d'arbre occupe 4 emplois.  
 Le nombre maximal de personnes pouvant travailler (et non pas habiter) dans une région dépend également du type terrain (voir le tableau de la commande [`WORK`][cmd-work-fr]).  
 
-Un paysan gagne normalement 11 silvers par tour.  
-Ce salaire peut augmenter jusqu'à 16 silvers par paysan et par tour grâce au bonus d'une citadelle (voir aussi [ce tableau][chateaux-tableau-synthese-fr-id]).  
-Par exemple, si une citadelle est construite dans une plaine et que la forêt est coupée, 10000 paysans peuvent se nourrir en un tour et 60000 Silver supplémentaires sont ajoutés aux réserves de la région.  
+Un paysan gagne normalement 11 silver par tour.  
+Ce salaire peut augmenter jusqu'à 16 silver par paysan et par tour grâce au bonus d'une citadelle (voir aussi [ce tableau][castles-summary-table-fr-id]).  
+Par exemple, si une citadelle est construite dans une plaine et que la forêt est coupée, 10&nbsp;000 paysans peuvent se nourrir en un tour et 60&nbsp;000 silver supplémentaires sont ajoutés aux réserves de la région.  
 
 Les unités des joueurs travaillant gagnent cependant moins - après tout, ce ne sont que des ouvriers auxiliaires.  
 Le montant qu'elles peuvent gagner (1 silver de moins que les paysans) est indiqué d'une part dans le rapport, d'autre part dans le tableau de l'ordre [`WORK`][cmd-work-fr].  
@@ -115,7 +115,7 @@ Pour cela, il faut bien sûr la compétence Taxation, mais aussi une arme par pe
 
 Si le nombre de paysans est près du maximum de population, presque toutes les réserves de silver de la région seront utilisées par les paysans, de sorte qu'ils n'auront plus de Silver "à disposition" pour les impôts.  
 Les impôts pourront tout de même être collectés (à hauteur de la réserve de la région), mais les paysans non approvisionnés mourront de faim (et donc les gains n'augmenteront pas non plus ...).  
-C'est pour cela qu'il est judicieux de construire un château, car cela permet d'augmenter le salaire de base : avec 12 Silver au lieu de 11, 2000 paysans gagnent 2000 Silver de plus par tour !  
+C'est pour cela qu'il est judicieux de construire un château, car cela permet d'augmenter le salaire de base : avec 12 Silver au lieu de 11, 2&nbsp;000 paysans gagnent 2&nbsp;000 silver de plus par tour !  
 
 Garder empêche la collecte des taxes (sauf en cas d'utilisation de `HELP`).  
 
@@ -134,12 +134,12 @@ Chaque personne peut gagner jusqu'à 20 Silver par tour et niveau de compétence
 
 <div class="sortable" markdown="1">
 
-| Région | Arbres | Paysans | Max. travailleurs | Salaire | Revenu | Entretien | Surplus | [Divertissement][skill-divertissement-id]{title="Entertainment"} |
-|--------|:------:|:-------:|:-----------------:|:-------:|--------|:---------:|--------:|-----------------------------------------------------------------:|
-| Plaine |  200   |  3 742  |       8 400       |   11    | 41 162 |  37 420   |   3 742 |                                                              187 |
-| Plaine |  200   |  3 742  |       8 400       |   14    | 52 388 |  37 420   |  14 968 |                                                              748 |
-| Forêt  |  818   |  3 742  |       3 456       |   11    | 38 016 |  37 420   |     596 |                                                               29 |
-| Forêt  |  818   |  3 742  |       3 456       |   12    | 41 472 |  37 420   |   4 052 |                                                              202 |
+| Région | Arbres |  Paysans   | Max. travailleurs | Salaire | Revenu      |  Entretien  |     Surplus | [Divertissement][skill-divertissement-id]{title="Entertainment"} |
+|--------|:------:|:----------:|:-----------------:|:-------:|-------------|:-----------:|------------:|-----------------------------------------------------------------:|
+| Plaine |  200   | 3&nbsp;742 |    8&nbsp;400     |   11    | 41&nbsp;162 | 37&nbsp;420 |  3&nbsp;742 |                                                              187 |
+| Plaine |  200   | 3&nbsp;742 |    8&nbsp;400     |   14    | 52&nbsp;388 | 37&nbsp;420 | 14&nbsp;968 |                                                              748 |
+| Forêt  |  818   | 3&nbsp;742 |    3&nbsp;456     |   11    | 38&nbsp;016 | 37&nbsp;420 |         596 |                                                               29 |
+| Forêt  |  818   | 3&nbsp;742 |    3&nbsp;456     |   12    | 41&nbsp;472 | 37&nbsp;420 |  4&nbsp;052 |                                                              202 |
 
 </div>
 
@@ -148,7 +148,7 @@ Pour chaque arbre, le nombre maximum de paysans pouvant travailler est diminué 
 Dans cet exemple, le revenu total est plus faible parce que tous les paysans ne peuvent pas travailler.  
 En effet, trop d'arbres les empêchent de cultiver.  
 
-Cela ne tient pas compte non plus de l'épargne des paysans (la réserve en silvers de la région).  
+Cela ne tient pas compte non plus de l'épargne des paysans (la réserve en silver de la région).  
 Ils vivront sur cette réserve en cas de surpopulation.  
 L'argent disponible pour le divertissement est également influencé par le montant de cette réserve.  
 En règle générale, il est donc possible de gagner plus grâce au divertissement (5 % de la réserve).  
@@ -195,7 +195,7 @@ Chaque marchandise a un prix de base fixe (voir le tableau ci-dessous).
 Il indique les prix de base des produits de luxe.  
 Le nombre d'unités de produits de luxe qui peuvent être achetées sans que leur prix n'augmente est égal à 1 % du nombre de paysans de la région.  
 Chaque fois que cette quantité est achetée (le total acheté par toutes les factions), le prix augmente du prix de base.  
-Une région de 2 000 paysans permet d'acheter 20 objets de luxe sans en augmenter le prix d'achat.  
+Une région de 2&nbsp;000 paysans permet d'acheter 20 objets de luxe sans en augmenter le prix d'achat.  
 Le prix revient à la normale au tour suivant, les produits étant à nouveau disponibles.  
 
 *Prix de base des biens de luxe.*
@@ -228,7 +228,7 @@ La hausse ou la baisse des prix affecte donc de manière égale tous ceux qui ac
 
 Exemple :
 
-- Supposons une région comptant 8 000 paysans.
+- Supposons une région comptant 8&nbsp;000 paysans.
   Elle propose de l'[encens][encens]{title="Incense"} à 4 Silver et demande des [épices][epice]{title="Spice"} à 15 Silver.
   1 % des paysans correspond à 80.
   Si un commerçant vend 200 épices, les 80 premières épices seront vendues à 15 silver, les 80 suivantes à 10 Silver et les 40 restantes à 5 Silver.

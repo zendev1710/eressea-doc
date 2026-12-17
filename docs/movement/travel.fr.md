@@ -67,10 +67,10 @@ Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chari
 |-------------------------------------------|----------------------:|
 | [Barque][barque]{title="Boat"}            |                    50 |
 | [Chaloupe][chaloupe]{title="Longboat"}    |                   500 |
-| [Drakkar][drakkar]{title="Dragonship"}    |                 1 000 |
-| [Trirème][trireme-fr-id]{title="Trireme"} |                 2 000 |
-| [Caravelle][caravelle]{title="Caravelle"} |                 3 000 |
-| [Galion][galion]{title="Galleon"}         |                20 000 |
+| [Drakkar][drakkar]{title="Dragonship"}    |            1&nbsp;000 |
+| [Trirème][trireme-fr-id]{title="Trireme"} |            2&nbsp;000 |
+| [Caravelle][caravelle]{title="Caravelle"} |            3&nbsp;000 |
+| [Galion][galion]{title="Galleon"}         |           20&nbsp;000 |
 
 </div>
 
@@ -185,7 +185,7 @@ L'unité qui suit doit porter son propre poids.
 Les unités en déplacement peuvent être stoppées par des unités en garde dans une région (voir [`GUARD`][cmd-guard-fr]).  
 
 Si une unité ou un bateau est trop lourdement chargé, il ne peut pas se déplacer.  
-Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les *silvers* qu'elle transporte, est comparé à sa capacité de transport.  
+Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les **silver** qu'elle transporte, est comparé à sa capacité de transport.  
 
 Voir aussi : [poids des marchandises][objets].
 
@@ -201,7 +201,7 @@ L'unité qui suit doit porter son propre poids.
 Les unités en déplacement peuvent être stoppées par des unités en garde dans une région (voir [`GUARD`][cmd-guard-fr]).  
 
 Si une unité ou un bateau est trop lourdement chargé, il ne peut pas se déplacer.  
-Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les *silvers* qu'elle transporte, est comparé à sa capacité de transport.  
+Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les **silver** qu'elle transporte, est comparé à sa capacité de transport.  
 
 Voir aussi : [poids des marchandises][objets].
 

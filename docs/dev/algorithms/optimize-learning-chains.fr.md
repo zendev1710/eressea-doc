@@ -281,8 +281,8 @@ Un à deux niveaux intermédiaires supplémentaires sont possibles, chacun multi
 
 Si vous commencez avec deux unités au sommet, elles rempliront la moitié d’une académie – mais elles nécessitent également beaucoup de puissance cérébrale.  
 Le premier niveau intermédiaire comprend alors 3 unités de 10 personnes chacune, le deuxième comporte 3 unités de 50 personnes chacune.  
-Le troisième et sans doute dernier niveau intermédiaire compte 250 personnes par unité et peut donc former 2500 personnes d'un coup -à 200 %, c'est à dire que les étudiants rattrapent leur retard.  
-Sinon, il y en aurait 3750 qui pourraient être enseignés jusqu'à 133 %.  
-c'est-à-dire qu'après avoir déduit quelques pourcentages pour les différences de niveaux, 4000 étudiants devraient être possibles.  
+Le troisième et sans doute dernier niveau intermédiaire compte 250 personnes par unité et peut donc former 2&nbsp;500 personnes d'un coup -à 200 %, c'est à dire que les étudiants rattrapent leur retard.  
+Sinon, il y en aurait 3&nbsp;750 qui pourraient être enseignés jusqu'à 133 %.  
+c'est-à-dire qu'après avoir déduit quelques pourcentages pour les différences de niveaux, 4&nbsp;000 étudiants devraient être possibles.  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Optimierung\_Lernketten&oldid=3553] -->

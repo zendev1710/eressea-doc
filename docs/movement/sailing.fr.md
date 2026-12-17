@@ -32,7 +32,7 @@ Les bateaux pilotés par une unité d'aquariens d'une faction d'aquariens (les a
 **Exemple :**
 
 - Une trirème peut être pilotée par une unité de 30 personnes avec voile T4 ou par une unité d'une personne de niveau 4 et une unité de 58 personnes de niveau 2.
-  Dans tous les cas, elle navigue sur 7 régions par tour (8 pour les aquariens) et peut emporter 2 000 lbs, dont le poids de l'équipage est bien sûr déduit.
+  Dans tous les cas, elle navigue sur 7 régions par tour (8 pour les aquariens) et peut emporter 2&nbsp;000 lbs, dont le poids de l'équipage est bien sûr déduit.
 - Un dragonship avec une unité de 25 personnes de niveau 2 se déplace 5 régions.
   Cependant, avec 3 personnes de niveau 20, il peut se déplacer de 7 régions.
 
@@ -40,14 +40,14 @@ Bateau - Portée, Capacité, Compétence
 
 <div class="sortable" markdown="1">
 
-| Type      | Portée | Capacité | Capitaine/Équipage | Niveau en Shipcraft | Qté de bois |
-|-----------|:------:|---------:|-------------------:|:-------------------:|------------:|
-| Barque    |   2    |       50 |            1 /   2 |          1          |           5 |
-| Chaloupe  |   3    |      500 |            1 /  10 |          1          |          50 |
-| Drakkar   | 5[^1]  |    1 000 |            2 /  50 |          2          |         100 |
-| Caravelle |   5    |    3 000 |            3 /  30 |          3          |         250 |
-| Trirème   |   7    |    2 000 |            4 / 120 |          4          |         200 |
-| Galion    |   5    |   20 000 |        5 / 250[^2] |          5          |       2 000 |
+| Type      | Portée |    Capacité | Capitaine/Équipage | Niveau en Shipcraft | Qté de bois |
+|-----------|:------:|------------:|-------------------:|:-------------------:|------------:|
+| Barque    |   2    |          50 |            1 /   2 |          1          |           5 |
+| Chaloupe  |   3    |         500 |            1 /  10 |          1          |          50 |
+| Drakkar   | 5[^1]  |  1&nbsp;000 |            2 /  50 |          2          |         100 |
+| Caravelle |   5    |  3&nbsp;000 |            3 /  30 |          3          |         250 |
+| Trirème   |   7    |  2&nbsp;000 |            4 / 120 |          4          |         200 |
+| Galion    |   5    | 20&nbsp;000 |        5 / 250[^2] |          5          |  2&nbsp;000 |
 
 </div>
 

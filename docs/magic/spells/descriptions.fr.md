@@ -749,7 +749,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 |  Éc.   |               Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:------:|:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-| \*[^1] | 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |       |
+| \*[^1] | 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create A Ring of Invisibility"`  
 
@@ -766,7 +766,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 | Éc. |                Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:---:|:----------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  T  | 100 aura, 1 aura permanent, 4 000 silver |  9   | Normal |  5   | :material-check:{ .success } |       |
+|  T  | 100 aura, 1 aura permanent, 4&nbsp;000 S |  9   | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create A Ring of Power"`  
 
@@ -783,7 +783,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 | Éc. |      Composants       | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:---:|:---------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  T  | 50 aura, 3 000 silver |  7   | Normal |  5   | :material-check:{ .success } |       |
+|  T  | 50 aura, 3&nbsp;000 S |  7   | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create An Antimagic Crystal"`  
 
@@ -838,7 +838,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 | Éc. |               Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:---:|:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  T  | 30 aura, 1 aura permanent, 5 000 silver |  10  | Normal |  5   | :material-check:{ .success } |       |
+|  T  | 30 aura, 1 aura permanent, 5&nbsp;000 S |  10  | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create A Bag of Holding"`
 
@@ -856,7 +856,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 |  Éc.   |               Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:------:|:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-| \*[^1] | 50 aura, 3 000 silver, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |       |
+| \*[^1] | 50 aura, 3&nbsp;000 S, 1 aura permanent |  6   | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create An Amulet of True Sight"`  
 
@@ -909,7 +909,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 | Éc. |                 Composants                 | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:---:|:------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  I  | 150 aura, 30 000 silver, 3 aura permanents |  13  | Normal |  5   | :material-check:{ .success } |       |
+|  I  | 150 aura, 30&nbsp;000 S, 3 aura permanents |  13  | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create A Sphere of Invisibility"`  
 
@@ -1119,7 +1119,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 | Éc. |               Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:---:|:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  C  | 20 aura, 1 000 silver, 1 aura permanent |  11  | Normal |  5   | :material-check:{ .success } |       |
+|  C  | 20 aura, 1&nbsp;000 S, 1 aura permanent |  11  | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Quick Fingers"`  
 

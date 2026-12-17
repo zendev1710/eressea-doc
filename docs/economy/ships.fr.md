@@ -88,14 +88,14 @@ Bateaux - Type, portée, capacité, compétence de [voile][voile]{title="Sailing
 
 <div class="sortable" markdown="1">
 
-| Type      | Portée | Capacité | Capitaine/Équipage | Niv. construction |  Bois |
-|-----------|:------:|---------:|-------------------:|:-----------------:|------:|
-| Barque    |   2    |       50 |                1/2 |         1         |     5 |
-| Chaloupe  |   3    |      500 |               1/10 |         1         |    50 |
-| Drakkar   | 5[^1]  |    1 000 |               2/50 |         2         |   100 |
-| Caravelle |   5    |    3 000 |               3/30 |         3         |   250 |
-| Trirème   |   7    |    2 000 |              4/120 |         4         |   200 |
-| Galion    |   5    |   20 000 |          5/250[^2] |         5         | 2 000 |
+| Type      | Portée |    Capacité | Capitaine/Équipage | Niv. construction |       Bois |
+|-----------|:------:|------------:|-------------------:|:-----------------:|-----------:|
+| Barque    |   2    |          50 |                1/2 |         1         |          5 |
+| Chaloupe  |   3    |         500 |               1/10 |         1         |         50 |
+| Drakkar   | 5[^1]  |  1&nbsp;000 |               2/50 |         2         |        100 |
+| Caravelle |   5    |  3&nbsp;000 |               3/30 |         3         |        250 |
+| Trirème   |   7    |  2&nbsp;000 |              4/120 |         4         |        200 |
+| Galion    |   5    | 20&nbsp;000 |          5/250[^2] |         5         | 2&nbsp;000 |
 
 </div>
 
@@ -130,7 +130,7 @@ La portée du convoi correspond à celle du type de bateau; les dégâts maximum
 **Exemple :**
 
 Un convoi de 3 caravelles nécessite un capitaine d'au moins 3 personnes T3 en [voile][voile]{title="Sailing"}, et un équipage avec 90 niveaux de compétence au total.  
-Comme précédemment, elles ont une portée de 5 régions océaniques, mais une capacité de 9 000 lbs.  
+Comme précédemment, elles ont une portée de 5 régions océaniques, mais une capacité de 9&nbsp;000 lbs.  
 La configuration suivante, par exemple, est donc autorisée et en état de naviguer :
 
 ```text
@@ -180,7 +180,7 @@ GIVE 123 ALL MEN
 - [Déplacements][deplacements]
 - [`GIVE`][cmd-give-fr]
 
-Poursuivre la lecture : [bâtiments][batiments-id].
+Poursuivre la lecture : [bâtiments][buildings-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiff/fr&oldid=16676] -->
 

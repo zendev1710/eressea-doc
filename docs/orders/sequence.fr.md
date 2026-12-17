@@ -60,8 +60,8 @@ Les ordres ne doivent toutefois pas nécessairement être saisis dans cet ordre.
 Il est tout à fait permis d'écrire :
 
 ```text
-GIVE TEMP 5 300 Silver
-MAKE TEMP 5
+GIVE TEMP xyz 300 Silver
+MAKE TEMP xyz
     RECRUIT 1
     COMBAT NOT
     LEARN FORESTRY

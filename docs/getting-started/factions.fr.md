@@ -18,21 +18,21 @@ Vous êtes éliminé du jeu lorsque votre faction n'a plus aucun membre, c'est-�
 
 ## Unités
 
-La faction commence la partie avec une **unité**, composée d'une personne avec 2 500 Silver, 10 Bois, 4 Pierres et un [cadeau de bienvenue spécifique au peuple choisi][debut-du-6eme-monde].
+La faction commence la partie avec une **unité**, composée d'une personne avec 2&nbsp;500 Silver, 10 Bois, 4 Pierres et un [cadeau de bienvenue spécifique au peuple choisi][debut-du-6eme-monde].
 
 !!! Tip "Astuce"
     Si vous ne savez pas à quoi sert l'objet cadeau, essayez l'ordre [`SHOW <Item>`][cmd-show-fr].
 
 Cette première personne n'est en aucun cas spéciale;  
 il s'agit simplement de la première personne appartenant à votre nouvelle faction.  
-Vous pouvez [recruter][recruter] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][batiments-id] ou des [bateaux][bateaux-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][armes-id] et ainsi de suite.  
+Vous pouvez [recruter][recruter] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][buildings-fr-id] ou des [bateaux][bateaux-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][armes-id] et ainsi de suite.  
 
 Les nouvelles unités sont créées en les générant avec une unité existante à l'aide de l'ordre [`MAKE TEMP`][cmd-make-fr].  
 Une nouvelle unité n'a pas encore de personnes : vous devez d'abord y [transférer][cmd-give-fr] les personnes d'une autre unité ou en recruter, ce qui nécessite de [l'argent][depenses].  
 Les unités créées par des unités sur des bateaux ou dans des bâtiments commenceront à l'intérieur du même bateau ou bâtiment.  
 
 Une faction ne peut pas avoir plus d'un certain nombre d'unités, connu sous le nom de **limite d'unités**.  
-Celle-ci est actuellement de 2500 unités et est également affichée dans le rapport.  
+Celle-ci est actuellement de 2&nbsp;500 unités et est également affichée dans le rapport.  
 La limite d'unités empêche la création de nouvelles unités.  
 Cela n'a pas d'importance si des unités sont dissoutes plus tard dans le tour.  
 Dans certaines circonstances, il est possible qu'une faction ait plus d'unités que la limite d'unités.  
@@ -88,8 +88,8 @@ Cela sera noté par "guards the region" dans le rapport.
 Enfin, une unité peut [perdre en vitalité][etat-de-sante] lors d'un [combat][guerre] ou d'une [famine][famine].  
 
 L'unité suivante porte l'identifiant ***2ow***, est composée d'un nain, d'un cheval et d'une [bourse d'argent][bourse-d-argent-id]{title="Silverbag"}.  
-Cela signifie qu'elle possède au moins 500 Silver.  
-Si elle avait plus de 5 000 Silver, vous verriez un coffre d'argent.  
+Cela signifie qu'elle possède au moins 500 silver.  
+Si elle avait plus de 5&nbsp;000 silver, vous verriez un coffre d'argent.  
 Vous ne pouvez pas voir à quelle faction appartient l'unité car elle est [masquée][cmd-hide-fr], c'est-à-dire qu'elle ne révèle pas la faction à laquelle elle appartient.  
 Ce n'est probablement pas un choix très judicieux pour un "Botschafter" (ambassadeur), car vous n'avez même pas l'adresse e-mail de la faction.  
 La seule chose que vous pouvez faire est de lui envoyer un [`MESSAGE`][cmd-message-fr].

@@ -9,12 +9,12 @@ Les alliances **`Pentagramm`** et **`Eternal Fire of Tirawon` / `Green Hand of S
 Au cours du tour 381 (la dernière semaine du mois de la Lune des Tempêtes de l'An 8 du Deuxième Âge), elles se sont rencontrées...
 
 La bataille entre Pentagramm et Tirawon est considérée comme l'une des plus grandes jamais livrées dans Eressea.  
-Au total, 182 686 personnes se sont rencontrées dans le plan Astral au-dessus du 6ème Monde, 82 398 de Pentagramm et 100 288 de Tirawon.  
+Au total, 182&nbsp;686 personnes se sont rencontrées dans le plan Astral au-dessus du 6ème Monde, 82&nbsp;398 de Pentagramm et 100&nbsp;288 de Tirawon.  
 Cela représentait à l’époque près de 2 % de la population totale d’Eressea.  
 
 Les armées étaient principalement composées d'elfes, de nains et de halfelins (ensemble plus de 80 %).  
 La plus grande armée composée de 32 554 elfes était celle des elfes Garan, qui étaient pratiquement tous armés d'[arcs elfiques][arc-elfique], certainement un facteur décisif dans la victoire de Tirawon.  
-Il convient également de mentionner les près de 6 000 démons qui ont combattu aux côtés de Tirawon, et aucun d'entre eux n'est tombé au combat.  
+Il convient également de mentionner les près de 6&nbsp;000 démons qui ont combattu aux côtés de Tirawon, et aucun d'entre eux n'est tombé au combat.  
 
 Ce qui est peut-être unique, c'est le fait que [Igjarjuk][igjarjuk-fr-id] personnellement – ​​ressuscité sous le nom de [Wyrm Mort-Vivant][igjarjuk-fr-id] – a daigné soutenir Pentagramm.
 Les rivières de sang qui lui étaient promises en retour ont coulé.  

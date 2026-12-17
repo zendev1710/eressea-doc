@@ -9,7 +9,7 @@ Les bâtiments construits dans une région **procurent des avantages** important
 
 Ils sont construits avec l'ordre [`MAKE <type de bâtiment>`][cmd-make-fr] et peuvent être agrandis avec l'ordre [`MAKE <type de bâtiment> <id bâtiment>`][cmd-make-fr].
 
-Exemple : `MAKE`&nbsp;[Lighthouse] (création) ou `MAKE`&nbsp;[Harbour]&nbsp;`xyz` (agrandissement).
+Exemple : `MAKE Lighthouse` (création) ou `MAKE [Harbour] xyz` (agrandissement).  
 
 !!! info
     La construction d'un bâtiment nécessite un niveau de compétence minimal en [maçonnerie][maconnerie]{title="Masonry"}.
@@ -21,10 +21,10 @@ Exemple : `MAKE`&nbsp;[Lighthouse] (création) ou `MAKE`&nbsp;[Harbour]&nbsp;`xy
 
     **Un bâtiment est actif uniquement** si :
 
-    - Ses [coûts de maintenance][buildings-maintenacce-fr-id] ont été **payés** en début de tour
+    - Ses [coûts de maintenance][buildings-maintenance-fr-id] ont été **payés** en début de tour
     - Le nombre de personnes qui l'occupent est **inférieur ou égal** à sa taille (cette règle ne s'applique pas à certains bâtiments, comme le [phare][phare]{title="Lighthouse"})
 
-Voir aussi : [Construction d'un château][chateaux].
+Voir aussi : [construction d'un château][chateaux].
 
 ## Les bâtiments
 
@@ -36,14 +36,14 @@ Voir aussi : [Construction d'un château][chateaux].
 *Academy (EN), Akademie (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille             | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
-|---------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 5 bois, 1 fer, 500 silvers |      T3       |    1 000 silvers     |     25      | *taille du bâtiment*     |
+| Coûts par point de taille       | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
+|---------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
+| 5 pierres, 5 bois, 1 fer, 500 S |      T3       |     1&nbsp;000 S     |     25      | *taille du bâtiment*     |
 
-Le coût **total** d'una académie (de taille 25) est de 125 pierres, 125 bois, 12500 silvers.  
+Le coût **total** d'una académie (de taille 25) est de 125 pierres, 125 bois, 12&nbsp;500 silver.  
 
 - Les unités qui apprennent dans une académie ont 1/3 de chance d'apprendre une fois de plus dans le tour, et si elles ont un professeur, elles ont 2/3 de chance.
-- Apprendre dans une académie coûte 50 silvers par personne pour les compétences qui peuvent normalement être apprises sans aucun frais et le double de la somme d'argent pour les compétences qui coûtent quelque chose pour les apprendre.
+- Apprendre dans une académie coûte 50 silver par personne pour les compétences qui peuvent normalement être apprises sans aucun frais et le double de la somme d'argent pour les compétences qui coûtent quelque chose pour les apprendre.
 - Les enseignants qui enseignent aux élèves d'une académie ont également une chance d'apprendre, qui peut aller jusqu'à 1/3 en fonction du nombre de leurs élèves.
   Ils n’ont pas besoin d’être eux-mêmes dans une académie pour cela.
 - Une académie ne fonctionnera que si elle est entièrement construite !
@@ -56,12 +56,12 @@ Le coût **total** d'una académie (de taille 25) est de 125 pierres, 125 bois, 
 *Inn (EN), Taverne (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille             | Niveau requis |     Maintenance par tour      | Taille max. | Capacité (nb. personnes) |
-|---------------------------------------|:-------------:|:-----------------------------:|:-----------:|--------------------------|
-| 4 pierres, 3 bois, 1 fer, 200 silvers |      T2       | 5 silvers par point de taille |     --      | *taille du bâtiment*     |
+| Coûts par point de taille       | Niveau requis |  Maintenance par tour   | Taille max. | Capacité (nb. personnes) |
+|---------------------------------|:-------------:|:-----------------------:|:-----------:|--------------------------|
+| 4 pierres, 3 bois, 1 fer, 200 S |      T2       | 5 S par point de taille |     --      | *taille du bâtiment*     |
 
 - Les unités à l'intérieur d'une auberge se régénèrent 50 % plus rapidement.
-- Toutes les personnes à l'intérieur d'une auberge ont besoin de 14 silvers par tour pour vivre au lieu des 10 silvers habituels.
+- Toutes les personnes à l'intérieur d'une auberge ont besoin de 14 silver par tour pour vivre au lieu des 10 silver habituels.
 
 [](){ #buildings-dam-fr-id }
 
@@ -71,11 +71,11 @@ Le coût **total** d'una académie (de taille 25) est de 125 pierres, 125 bois, 
 *Dam (EN), Damm (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille              | Niveau requis | Maintenance par tour  | Taille max. | Capacité (nb. personnes) |
-|----------------------------------------|:-------------:|:---------------------:|:-----------:|--------------------------|
-| 5 pierres, 10 bois, 1 fer, 500 silvers |      T4       | 1 000 silvers, 3 bois |     50      | *taille du bâtiment*     |
+| Coûts par point de taille        | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
+|----------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
+| 5 pierres, 10 bois, 1 fer, 500 S |      T4       | 1&nbsp;000 S, 3 bois |     50      | *taille du bâtiment*     |
 
-Le coût **total** d'un barrage (de taille 50) est de 250 pierres, 500 bois, 50 fers, 25 000 silvers.  
+Le coût **total** d'un barrage (de taille 50) est de 250 pierres, 500 bois, 50 fers, 25&nbsp;000 silver.  
 
 - Un barrage vous permet de construire des routes dans les marécages.
   Si le barrage est détruit, la moitié des routes seront également détruites.
@@ -90,17 +90,17 @@ Le coût **total** d'un barrage (de taille 50) est de 250 pierres, 500 bois, 50 
 *Caravanserai (EN), Karawanserei (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille            | Niveau requis |   Maintenance par tour   | Taille max. | Capacité (nb. personnes) |
-|--------------------------------------|:-------------:|:------------------------:|:-----------:|--------------------------|
-| 1 pierre, 5 bois, 1 fer, 500 silvers |      T2       | 3 000 silvers, 2 chevaux |     10      | *taille du bâtiment*     |
+| Coûts par point de taille      | Niveau requis |  Maintenance par tour   | Taille max. | Capacité (nb. personnes) |
+|--------------------------------|:-------------:|:-----------------------:|:-----------:|--------------------------|
+| 1 pierre, 5 bois, 1 fer, 500 S |      T2       | 3&nbsp;000 S, 2 chevaux |     10      | *taille du bâtiment*     |
 
-Le coût **total** d'un caravansérail (de taille maximale 10) est de 10 pierres, 50 bois, 10 fers, 5 000 silvers.  
+Le coût **total** d'un caravansérail (de taille maximale 10) est de 10 pierres, 50 bois, 10 fers, 5&nbsp;000 silver.  
 
 - Un caravansérail permet de construire des routes dans les [déserts][desert-fr-id]{title="Desert"}.
   Si le caravansérail est détruit, la moitié des routes seront également détruites.
   Une route achevée demeure si l'entretien du bâtiment n'est pas payé.
 - Dans les déserts, double le volume du commerce possible.
-  Le propriétaire reçoit une part des recettes des ventes, à l'image d'un [propriétaire de château][chateaux-tableau-synthese-fr-id].
+  Le propriétaire reçoit une part des recettes des ventes, à l'image d'un [propriétaire de château][castles-summary-table-fr-id].
 - Un caravansérail ne fonctionnera que s’il est entièrement construit !
 
 [](){ #buildings-quarry-fr-id }
@@ -111,9 +111,9 @@ Le coût **total** d'un caravansérail (de taille maximale 10) est de 10 pierres
 *Quarry (EN), Steinbruch (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille            | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
-|--------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 1 pierre, 5 bois, 1 fer, 250 silvers |      T2       |     250 silvers      |     --      | *taille du bâtiment*     |
+| Coûts par point de taille      | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
+|--------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
+| 1 pierre, 5 bois, 1 fer, 250 S |      T2       |        250 S         |     --      | *taille du bâtiment*     |
 
 - Seule la moitié de la pierre extraite par les unités situées à l'intérieur de la carrière est déduite des ressources de la région.
   Cet effet fonctionne de manière cumulative avec tous les avantages raciaux correspondants.
@@ -239,19 +239,19 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
 *Lighthouse (EN), Leuchtturm (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille            | Niveau requis | Maintenance par tour | Taille max. | Capacité     |
-|--------------------------------------|:-------------:|:--------------------:|:-----------:|--------------|
-| 2 pierres, 1 bois, 1 fer, 100 silver |      T3       |      100 silver      |     --      | 4 **unités** |
+| Coûts par point de taille       | Niveau requis | Maintenance par tour | Taille max. | Capacité     |
+|---------------------------------|:-------------:|:--------------------:|:-----------:|--------------|
+| 2 pierres, 1 bois, 1 fer, 100 S |      T3       |        100 S         |     --      | 4 **unités** |
 
 <div class="sortable" markdown="1">
 
-| Taille | Perception | Visibilité |
-|-------:|-----------:|:----------:|
-|     10 |          3 |     1      |
-|     10 |          6 |     2      |
-|    100 |          9 |     3      |
-|   1000 |         12 |     4      |
-|    ... |            |            |
+|     Taille | Perception | Visibilité |
+|-----------:|-----------:|:----------:|
+|         10 |          3 |     1      |
+|         10 |          6 |     2      |
+|        100 |          9 |     3      |
+| 1&nbsp;000 |         12 |     4      |
+|        ... |            |            |
 
 </div>
 
@@ -271,11 +271,11 @@ Les avantages d'un phare :
 *Harbour (EN), Hafen (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille     | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
-|-------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 5 bois, 250 silver |      T3       |      250 silver      |     25      | *taille du bâtiment*     |
+| Coûts par point de taille | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
+|---------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
+| 5 pierres, 5 bois, 250 S  |      T3       |        250 S         |     25      | *taille du bâtiment*     |
 
-Le coût **total** d'un port (de taille 25) est de 125 pierres, 125 bois, 6250 silvers.  
+Le coût **total** d'un port (de taille 25) est de 125 pierres, 125 bois, 6&nbsp;250 silver.  
 
 - Permet aux bateaux plus gros qu'une [barque][barque]{title="Boat"} d'accoster dans des régions qui ne sont ni des plaines ni des forêts.
 - Une région avec un port peut être utilisée comme une « région canal », c'est-à-dire qu'un bateau dans le port peut naviguer dans n'importe quelle autre direction maritime.
@@ -320,11 +320,11 @@ Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.
 *Mage Tower (EN), Magierturm (DE)*.
 <!-- cspell:enable -->
 
-| Coûts par point de taille                               | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
-|---------------------------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
-| 5 pierres, 3 bois, 3 fer, 2 mallorn, 2 laen, 500 silver |      T5       |     1000 silver      |     50      | 2                        |
+| Coûts par point de taille                          | Niveau requis | Maintenance par tour | Taille max. | Capacité (nb. personnes) |
+|----------------------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
+| 5 pierres, 3 bois, 3 fer, 2 mallorn, 2 laen, 500 S |      T5       |     1&nbsp;000 S     |     50      | 2                        |
 
-Le coût **total** d'una académie (de taille 25) est de 250 pierres, 150 bois, 150 fers, 100 mallorn, 100 laen, 25000 silvers.  
+Le coût **total** d'una académie (de taille 25) est de 250 pierres, 150 bois, 150 fers, 100 mallorn, 100 laen, 25&nbsp;000 silver.  
 
 - Dans une tour de mage, un mage régénère 75 % d'aura en plus.
 - La puissance de chaque sort lancé à l’intérieur d’une tour de mage est augmentée comme si le sort était lancé d’un niveau supérieur.
@@ -344,7 +344,7 @@ Le coût **total** d'una académie (de taille 25) est de 250 pierres, 150 bois, 
 |---------------------------------------|:-------------:|:---------------------:|:-----------:|--------------------------|
 | 10 pierres, 5 bois, 1 fer, 300 silver |      T6       | 100 silver, 2 pierres |     100     | *taille du bâtiment*     |
 
-Le coût **total** d'un tunnel (de taille 100) est de 1 000 pierres, 500 bois, 100 fers, 30 000 silvers.  
+Le coût **total** d'un tunnel (de taille 100) est de 1&nbsp;000 pierres, 500 bois, 100 fers, 30&nbsp;000 silver.  
 
 - Un tunnel permet de construire des routes sur des glaciers.
   Si le tunnel est détruit, la moitié des routes seront également détruites.
@@ -358,7 +358,7 @@ Le coût **total** d'un tunnel (de taille 100) est de 1 000 pierres, 500 bois, 1
 Le tableau récapitulatif ci-dessous définit pour chaque type de bâtiment :
 
 - Le niveau requis en maçonnerie pour la construction
-- Les coûts de construction par unité de taille : nombre de pierres, bois, fers et silvers
+- Les coûts de construction par unité de taille : nombre de pierres, bois, fers et silver
 - Sa taille maximale
 - Sa capacité : elle se rapporte uniquement aux personnes pouvant bénéficier du bâtiment
 
@@ -392,12 +392,12 @@ Le tableau récapitulatif ci-dessous définit les **coûts de maintenance par to
 
 <div class="sortable" markdown="1">
 
-| Bâtiment                                                              |    Silvers | Bois | Pierres | Chevaux |
+| Bâtiment                                                              |          S | Bois | Pierres | Chevaux |
 |-----------------------------------------------------------------------|-----------:|:----:|:-------:|:-------:|
-| [Académie][buildings-academy-fr-id]{title="Academy"}                  |      1 000 |  -   |    -    |    -    |
+| [Académie][buildings-academy-fr-id]{title="Academy"}                  | 1&nbsp;000 |  -   |    -    |    -    |
 | [Auberge][buildings-inn-fr-id]{title="Inn"}                           | 5 X taille |  -   |    -    |    -    |
-| [Barrage][buildings-dam-fr-id]{title="Dam"}                           |      1 000 |  3   |    -    |    -    |
-| [Caravansérail][buildings-caravanserai-fr-id]]{title="Caravanserai"}  |      3 000 |  -   |    -    |    2    |
+| [Barrage][buildings-dam-fr-id]{title="Dam"}                           | 1&nbsp;000 |  3   |    -    |    -    |
+| [Caravansérail][buildings-caravanserai-fr-id]]{title="Caravanserai"}  | 3&nbsp;000 |  -   |    -    |    2    |
 | [Carrière][buildings-quarry-fr-id]{title="Quarry"}                    |        250 |  -   |    -    |    -    |
 | [Cercle de Pierres][buildings-stonecircle-fr-id]{title="Stonecircle"} |          - |  -   |    -    |    -    |
 | [Forge][buildings-smithy-fr-id]{title="Smithy"}                       |        300 |  1   |    -    |    -    |
@@ -407,14 +407,14 @@ Le tableau récapitulatif ci-dessous définit les **coûts de maintenance par to
 | [Phare][buildings-lighthouse-fr-id]{title="Lighthouse"}               |        100 |  -   |    -    |    -    |
 | [Port][buildings-harbour-fr-id]{title="Harbour"}                      |        250 |  -   |    -    |    -    |
 | [Scierie][buildings-sawmill-fr-id]{title="Sawmill"}                   |        250 |  -   |    -    |    -    |
-| [Tour de mage][buildings-mage-tower-fr-id]]{title="Mage Tower"}[^1]   |      1 000 |  -   |    -    |    -    |
+| [Tour de mage][buildings-mage-tower-fr-id]]{title="Mage Tower"}[^1]   | 1&nbsp;000 |  -   |    -    |    -    |
 | [Tunnel][buildings-tunnel-fr-id]{title="Tunnel"}                      |        100 |  -   |    2    |    -    |
 
 </div>
 
 ## Voir aussi
 
-- [Bâtiments][batiments-id]
+- [Bâtiments][buildings-fr-id]
 - [Châteaux][chateaux]{title="Castle"}
 - [Production][production-fr-id]
 

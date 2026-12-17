@@ -123,7 +123,7 @@ Aucune ressource n'est nécessaire pour cela.
 
 !!! note
 
-    Dans Eressea, la frappe de la monnaie n'est pas gérée : les silvers (pièces d'argent) ne peuvent pas être produits par des artisans ou des ateliers.
+    Dans Eressea, la frappe de la monnaie n'est pas gérée : les silver (pièces d'argent) ne peuvent pas être produits par des artisans ou des ateliers.
 
 [](){ #production-des-objets-synthese-id }
 
@@ -181,7 +181,7 @@ Aucune ressource n'est nécessaire pour cela.
 
 </div>
 
-[^1]: l'extraction du laen et de l'adamantium nécessitent une [mine][mine-fr-id]{title="Mine"}.
+[^1]: l'extraction du laen et de l'adamantium nécessitent une [mine][buildings-mine-fr-id]{title="Mine"}.
 [^2]: les Elven bows peuvent uniquement être fabriqués par des [elfes][elfes]{title="Elves"}.
 
 ## Voir aussi
@@ -189,7 +189,7 @@ Aucune ressource n'est nécessaire pour cela.
 - [Production][production-fr-id]
 - [Ressources][ressources]
 - [Routes][routes-id]
-- [Bâtiments][batiments-id]
+- [Bâtiments][buildings-fr-id]
 - [Tableaux de combat][tableaux-combat-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Waren/fr&oldid=16666] -->

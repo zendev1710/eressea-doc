@@ -348,7 +348,7 @@ Plantes nécessaires pour concocter cette potion :
 *Peasant love potion (EN), Bauernlieb (DE)*.
 <!-- cspell:enable -->
 
-:   1 000 paysans **croissent deux fois plus vite** que la normale.
+:   1&nbsp;000 paysans **croissent deux fois plus vite** que la normale.
 
 *Objectif :* augmenter les ressources d'une région (paysans).  
 *Niveau*: **4**.  

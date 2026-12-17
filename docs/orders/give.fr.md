@@ -70,8 +70,8 @@ GIVE TEMP 3 7 MEN
 Par exemple, ce qui suit **ne marche pas** :
 
 ```text
-MAKE TEMP 1
-    GIVE TEMP 1 200 Silver ; Inutile!
+MAKE TEMP xyz
+    GIVE TEMP xyz 200 Silver ; Inutile!
     RECRUIT 2
     MOVE WEST
 END
@@ -80,12 +80,12 @@ END
 Au lieu de cela, il faut écrire :
 
 ```text
-GIVE TEMP 1 200 Silver
-MAKE TEMP 1
+GIVE TEMP xyz 200 Silver
+MAKE TEMP xyz
     RECRUIT 2
     MOVE WEST
 END
-; GIVE TEMP 1 200 Silver  ;  ou ici !
+; GIVE TEMP xyz 200 Silver  ;  ou ici !
 ```
 
 ## Transfert d'unités

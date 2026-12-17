@@ -11,7 +11,7 @@ alias: cmd-describe-fr
 **`DESCRIBE PRIVATE`**`"`*`text`*`"`  
 
 La description de l'objet spécifiée est modifiée.
-Cette description est spécifiée par objet et peut contenir jusqu'à **8 191** caractères.  
+Cette description est spécifiée par objet et peut contenir jusqu'à **8&nbsp;191** caractères.  
 
 L'ordinateur n'attribue pas de descriptions lors de la création d'objets.  
 

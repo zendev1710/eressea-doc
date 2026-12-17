@@ -21,7 +21,7 @@ alias: vous-jouez-trop-a-eressea-si
 - Vous surveillez de près les gens qui déciment la population en dévorant les paysans
 - Vous voyez un triton dans chaque pieuvre
 - Vous cherchez quelqu'un qui offre un bonus pour tout ce que vous voulez faire
-- Vous comptez pour voir si votre famille possède déjà plus de 1 000 unités (note : l'ancienne limite)
+- Vous comptez pour voir si votre famille possède déjà plus de 1&nbsp;000 unités (note : l'ancienne limite)
 - Vous considérez le « fromage » comme un ultime recours
 - Vous vous demandez pourquoi le chat de votre voisin ne porte pas d'armure
 - Vous commencez à manger des pièces de 2 euros

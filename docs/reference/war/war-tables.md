@@ -5,7 +5,7 @@ alias: war-tables
 
 # War tables
 
-Aggregate combat values only. Rules and formulas are in [War][war].
+Aggregate combat values only. Rules and formulas are in [War][war-id].
 
 ## Weapons - Summary table
 
@@ -57,7 +57,7 @@ Aggregate combat values only. Rules and formulas are in [War][war].
 
 ## Endurance
 
-*HP bonus per [endurance][skill-endurance-id] level. See [War][war] for the formula and calculator.*
+*HP bonus per [endurance][skill-endurance-id] level. See [War][war-id] for the formula and calculator.*
 
 <div class="sortable" markdown="1">
 
@@ -94,7 +94,7 @@ Aggregate combat values only. Rules and formulas are in [War][war].
 
 ## Armour - Summary table
 
-*Relative, multiplicative changes. See [War][war] for the formula.*
+*Relative, multiplicative changes. See [War][war-id] for the formula.*
 
 <div class="sortable" markdown="1">
 
@@ -114,7 +114,7 @@ Aggregate combat values only. Rules and formulas are in [War][war].
 
 ## Races and their characteristics
 
-*See [War][war] for the natural armour rules.*
+*See [War][war-id] for the natural armour rules.*
 
 <div class="sortable" markdown="1">
 

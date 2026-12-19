@@ -156,9 +156,9 @@ alias: illaunzauber
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
     Einheiten allerdings, die sich mit ihrem Tarnungs-Talent verstecken, bleiben weiterhin unentdeckt.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
@@ -168,9 +168,9 @@ alias: illaunzauber
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  
     In einer unsichtbaren Einheit muss jede Person einen Ring tragen.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Ring der Unsichtbarkeit'`  
 
@@ -290,9 +290,9 @@ alias: illaunzauber
 :   Mit diesem Spruch kann der Zauberer eine Sphäre der Unsichtbarkeit erschaffen.  
     Die Sphäre macht ihren Träger sowie neunundneunzig weitere Personen in derselben Einheit unsichtbar.  
 
-|                Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:-----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 150 aura, 30000 silber, 3 permanente aura |  13   | Normal |  5   | :material-check:{ .success } |       |
+|                   Komponenten                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:-----------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 150 aura, 30&nbsp;000 silber, 3 permanente aura |  13   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe eine Sphäre der Unsichtbarkeit'`  
 

@@ -8,8 +8,8 @@ alias: geschichte-von-eressea
 Laut [Wikipedia] startete Eressea am 27. August 1996.
 Es wurde als Ableger von [Atlantis][atlantis-de-id] entwickelt.
 Die Popularität war relativ starken Schwankungen unterlegen.
-Der Rekord lag bei über 2000 Parteien Anfang des Jahres 2002.
-Ende 2005 waren es erstmals unter 1000 Parteien.
+Der Rekord lag bei über 2&nbsp;000 Parteien Anfang des Jahres 2002.
+Ende 2005 waren es erstmals unter 1&nbsp;000 Parteien.
 Ende 2008 wurde die Neuanmeldung zeitweilig geschlossen.
 Zu diesem Zeitpunkt gab es unter 700 Parteien.
 Das Spiel geht aber immer noch weiter.
@@ -60,7 +60,7 @@ Irgendwann
 
 13.12.1998
 
-- Schiffe, die ohne ausreichende Besatzung auf dem Meer treiben, sinken mit 33% Wahrscheinlichkeit.
+- Schiffe, die ohne ausreichende Besatzung auf dem Meer treiben, sinken mit 33&nbsp;% Wahrscheinlichkeit.
 - Unbemannte Monumente zerfallen langsam.
 
 18.12.1998
@@ -99,7 +99,7 @@ Irgendwann
 
 30.04.1999
 
-- Ein Einheitenlimit wird eingeführt; beginnend bei 2000 wird es jeden Monat um 200 reduziert bis es bei 1000 angelangt ist. Zum Zeitpunkt der Einführung liegen 9 Parteien über dem Limit.
+- Ein Einheitenlimit wird eingeführt; beginnend bei 2&nbsp;000 wird es jeden Monat um 200 reduziert bis es bei 1&nbsp;000 angelangt ist. Zum Zeitpunkt der Einführung liegen 9 Parteien über dem Limit.
 
 09.05.1999
 
@@ -194,9 +194,9 @@ Mit diesen Worten beginnt am 8. April. 2000 das zweite Zeitalter. Einhergehend d
 - Nur Magier gleichen Magiegebiets können sich unterrichten.
 - Beim erstmaligem Lernen von Magie muss man sich nun mit LERNE MAGIE "Magiegebiet" für ein Gebiet entscheiden.
 - Die Hitpoints aller Einheiten werden verdoppelt.
-- Der Waffenschaden normaler Waffen wird um etwa 25% angehoben. Mehrkomponentenwaffen und solche die aus seltenen Rohstoffen gefertigt werden steigen stärker im Schaden an.
-- Die Rüstungswirkungen werden ebenfalls um ca. 25% angehoben.
-- Fernkämpfer suchen sich mit einer Wahrscheinlichkeit von 33% ein Ziel aus der ersten und der zweiten Reihe, mit einer Wahrscheinlichkeit von 67% nur aus der ersten Reihe. Früher wurde immer nur die erste Reihe attackiert.
+- Der Waffenschaden normaler Waffen wird um etwa 25&nbsp;% angehoben. Mehrkomponentenwaffen und solche die aus seltenen Rohstoffen gefertigt werden steigen stärker im Schaden an.
+- Die Rüstungswirkungen werden ebenfalls um ca. 25&nbsp;% angehoben.
+- Fernkämpfer suchen sich mit einer Wahrscheinlichkeit von 33&nbsp;% ein Ziel aus der ersten und der zweiten Reihe, mit einer Wahrscheinlichkeit von 67&nbsp;% nur aus der ersten Reihe. Früher wurde immer nur die erste Reihe attackiert.
 - Monster können mehrere Angriffe pro Runde haben, d.h. gegebenenfalls mehrmals zaubern oder mehrmals konventionell attackieren.
 - Monster können neben Zaubern auch andere Spezialangriffe besitzen.
 - Drachenodem kann durch Antimagiezauber nicht mehr aufgehalten werden, da Drachen sonst kaum noch eine Gefahr darstellen.
@@ -228,17 +228,17 @@ Viele weitere grössere und kleinere Änderungen danach bewiesen jedoch das Gege
   Hatte man hingegen gerade sein Heer auf dem Ozean war man fein raus.
   Die Bauernglättung wurde kurzfristig angekündigt, die genaue Formel jedoch nicht.
   Auch diese Änderung sorgt für viel Tumult unter der Spielerschaft, da sich viele (alle die Bauern verloren) ungerecht behandelt fühlen.
-- Einhergehend mit der Bauernglättung verloren Orks ihre Vermehrungsrate von 5%.
+- Einhergehend mit der Bauernglättung verloren Orks ihre Vermehrungsrate von 5&nbsp;%.
   Alle vorhandenen Ork Einheiten wurden in Snootlinge umgewandelt, diese können Kampfrelevante Talente nur noch bis t7 lernen.
   Orks werden seit der Änderung nur noch 1 zu 2 von den Bauern abgezogen beim Rekrutieren und 2 zu 1 an die Bauern übergeben, Snootlinge bringen keine Bauern bei der Übergabe an 0 (stimmt das so?).
   Die übergabe der alten Orks an die Bauern erfolgte in der Befehlsreihenfolge VOR der Bauernglättung um zu verhindern, dass sich Orks einen Vorteil erschummeln.
   Viele Spieler überlasen diese Ankündigung natürlich und auch hier gab es viel Streit.
   Die andauernden Beschwerden der Spielerschaft bei Regeländerungen gelten allgemein als Grund für den Ausstieg von Corwin aus Eressea und für die Ankündigung des, nie eingehaltenen, Entwicklungststopp.
-  Um die Talentverwässerung, die bei der Orkvermehrung der Fall war, in geringem Maße beizubehalten, lernen Orks ab diesem Zeitpunkt mit einer 5% Wahrscheinlichkeit ein Nicht-Kampftalent einfach nicht.
+  Um die Talentverwässerung, die bei der Orkvermehrung der Fall war, in geringem Maße beizubehalten, lernen Orks ab diesem Zeitpunkt mit einer 5&nbsp;% Wahrscheinlichkeit ein Nicht-Kampftalent einfach nicht.
   Der Taktikbonus von +1 für Orks bleibt trotz der fehlenden Verwässerung erhalten (Meiner Meinung nach ein grosses Versäumniss der Spielleitung, aber mich hat damals ja noch keiner gefragt [Xolgrim] ;)
 - Lerntage werden durch Lernwahrscheinlichkeiten ersetzt, Verwässern von Talenten hat nun drastisch schlechtere Auswirkungen auf die Talente der Einheiten (Der Teil hier muss wesentlich ausführlicher geschrieben werden, hab ich aber gerade keine Zeit für [Xolgrim])
 - Das Holzwachstum wird zur Gänze umgeworfen und drastisch reduziert.
-  Anstelle einer wöchentlichen Baumvermehrung um 5% (das waren in einem 600er Wald immerhin 30 Holz, mit Sägewerk 60 Holz Pro Woche die man das ganze Jahr hindurch abbauen konnte) Werden Bäume in Samen, Schösslinge und Bäume aufgeteilt.
+  Anstelle einer wöchentlichen Baumvermehrung um 5&nbsp;% (das waren in einem 600er Wald immerhin 30 Holz, mit Sägewerk 60 Holz Pro Woche die man das ganze Jahr hindurch abbauen konnte) Werden Bäume in Samen, Schösslinge und Bäume aufgeteilt.
   Bäume werfen im Frühjahr und Sommer Samen, diese wachsen, im Frühjahr das nächsten Jahres, zu Schösslingen heran und werden dann, im folgenden Frühjahr, zu Bäumen.
 - Steine, Eisen und Laen können nun in allen Regionstypen vorkommen, nicht mehr nur in Bergen und Gletschern.
 - Steine müssen auf 'Schichten' abgebaut werden, die Höhe der Schicht die man abbauen kann entspricht dem Talent der abbauenden Einheit.
@@ -278,7 +278,7 @@ Welt jedoch nur wenige Wochen erhalten.
 
 <!-- -->
 
-- Der Anteil an den Bauern, der pro Runde rekrutiert werden kann, wird von 20% auf 5% der Bauernbevölkerung gesenkt.
+- Der Anteil an den Bauern, der pro Runde rekrutiert werden kann, wird von 20&nbsp;% auf 5&nbsp;% der Bauernbevölkerung gesenkt.
   Damit wird die Treiberameisenstrategie weniger attraktiv.
 
 <!-- -->
@@ -333,7 +333,7 @@ Oktober 2003 -- Anmeldung geschlossen
 
 11.7.2004 -- Kampfregelreform (ab ca. Runde 390)
 
-- Die Auswirkungen von Talentunterschieden werden halbiert (Trefferchance +-5% statt +-10%, +1 Schadenspunkt statt +2).
+- Die Auswirkungen von Talentunterschieden werden halbiert (Trefferchance +-5&nbsp;% statt +-10&nbsp;%, +1 Schadenspunkt statt +2).
 - Die Kosten für einige mächtige Waffen werden angehoben. Elfenbögen kosten nun 2 statt 1 Mallorn, Hellebarden 2 Holz und 1 Eisen statt 1 Holz und 1 Eisen.
 - Dämonen hungern ab jetzt wie andere Rassen (Talentreduktion und Lebenspunkte).
 - Die 1. Reihe wird im Kampf leichter zu überrennen. Dies geschieht nun schon bei einem Verhältnis von 3:1 (statt bisher 10:1).
@@ -411,7 +411,7 @@ Dezember 2008 -- Anmeldung (endgültig) geschlossen
 
 02.12.2017 - Warteliste wird erstmals wieder abgearbeitet
 
-- neue Spieler werden ab 24.12.2017 (letzte Woche des Monats Sturmmond im Jahre 33 des zweiten Zeitalters - 1056) ausgesetzt
+- neue Spieler werden ab 24.12.2017 (letzte Woche des Monats Sturmmond im Jahre 33 des zweiten Zeitalters - 1&nbsp;056) ausgesetzt
 - die 18. Welt entsteht
 
 ## Eressea das Dritte Zeitalter

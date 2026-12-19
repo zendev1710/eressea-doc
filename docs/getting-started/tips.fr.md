@@ -39,7 +39,7 @@ Créez davantage d'unités et apprenez certaines compétences dont vous pensez a
 Le [divertissement][cmd-entertain-fr] est essentiel pour gagner de l'argent.  
 Sans suffisamment d'argent, votre faction ne pourra pas se développer.  
 Les [collecteurs d'impôts][cmd-tax-fr] constituent également une bonne source de revenus;  
-pour cela, il te faut, par exemple, des métaux ([exploitation minière][ressources-minieres]) ou du bois ([exploitation forestière][ressources-forestieres]) pour fabriquer des armes comme des épées ou des lances;  
+pour cela, il vous faut, par exemple, des métaux ([exploitation minière][ressources-minieres]) ou du bois ([exploitation forestière][ressources-forestieres]) pour fabriquer des armes comme des épées ou des lances;  
 et bien sûr, les collecteurs d'impôts doivent posséder les compétences d'armes appropriées ([collecte d'impôts][collecter-les-impots], [compétences d'armes][competences-de-combat]).  
 
 La [perception][skill-perception-fr-id]{title="Perception"} est une compétence essentielle, souvent sous-estimée par les débutants.  

@@ -86,12 +86,12 @@ Spielererfahrung (Solthar):
 
 Die maximale Anzahl Pferde in einer Region entspricht der Anzahl der [Arbeitsplätze] / 10.
 
-In einer relativ leeren Region vermehren sie sich mit ca. 4%.
+In einer relativ leeren Region vermehren sie sich mit ca. 4&nbsp;%.
 Je näher sie dem Limit kommen, desto langsamer das Wachstum.
 Am schnellsten geht es bei ungefähr halben Besatz.
 In einer Ebene gibt es bei 25 Pferden jede Runde ein neues.
 Bei 500 Pferden kommen 10 pro Runde hinzu.
-Ab 1000 Pferden tut sich nichts mehr.
+Ab 1&nbsp;000 Pferden tut sich nichts mehr.
 
 Weiterhin gibt es in jeder Region maximal eine Kräuterart.
 Zur Zuordnung siehe die [Kräuterliste][krauterliste].

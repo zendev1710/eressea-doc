@@ -8,10 +8,10 @@ alias: bef-unterhalte
 **`UNTERHALTE`**`[`*`betrag`*`]`
 
 Die Einheit wird die Runde damit verbringen, die Bauern zu unterhalten. Pro Person und Talentstufe im Unterhalten kann man so bis zu 20 Silber verdienen.  
-Die Bauern geben aber nur 5% ihres Geldes für Unterhaltung aus. Versuchen mehr Einheiten, die Bauern zu unterhalten, als diese bezahlen werden, so wird das Geld auf alle unterhaltenden Einheiten aufgeteilt.  
+Die Bauern geben aber nur 5&nbsp;% ihres Geldes für Unterhaltung aus. Versuchen mehr Einheiten, die Bauern zu unterhalten, als diese bezahlen werden, so wird das Geld auf alle unterhaltenden Einheiten aufgeteilt.  
 Gibt man einen Betrag an, so wird die Einheit maximal so viel einnehmen.
 
-Die Bauern einer Region haben 1200 Silber.  
+Die Bauern einer Region haben 1&nbsp;200 Silber.  
 Die Unterhalter können demzufolge maximal 1200÷20=60 Silber verdienen.  
 Betrachten wir nun zwei Einheiten: A hat 1 Person mit Unterhaltung 1, und B 2 Personen mit Unterhaltung 2. A könnte 1×1×20=20 Silber verdienen, B könnte 2×2×20=80 Silber verdienen; zusammen also 100 Silber.
 

@@ -141,7 +141,7 @@ Dans le monde normal, on ne les rencontre que lorsqu'ils ont été éjectés de 
 
 Les Morts-Vivants constituent la plus grande partie des monstres.  
 
-Ils apparaissent là où les paysans meurent (de [famine][famine] et de maladie, ou victimes de [dragons][dragons-connus]), ou là où les guerriers tombent au cours d'une [bataille][guerre].  
+Ils apparaissent là où les paysans meurent (de [famine][starvation-fr-id] et de maladie, ou victimes de [dragons][dragons-connus]), ou là où les guerriers tombent au cours d'une [bataille][guerre].  
 Les Morts-Vivants peuvent acquérir diverses [[competences]], ce qui les rend plus dangereux.  
 
 Ils peuvent également muter, ce qui les rend nettement plus forts.  

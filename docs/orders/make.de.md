@@ -59,8 +59,8 @@ verkürzen auf
 MACHE TEMP lach "Clowns"
 ```
 
-Pro Partei sind maximal 2500 Einheiten erlaubt.
-Hat die Partei 2500 oder mehr Einheiten, so können mit `MACHE TEMP` keine neuen Einheiten geschaffen werden, es müssen erst andere Einheiten z.B. durch Zusammenfassen gelöscht werden.
+Pro Partei sind maximal 2&nbsp;500 Einheiten erlaubt.
+Hat die Partei 2&nbsp;500 oder mehr Einheiten, so können mit `MACHE TEMP` keine neuen Einheiten geschaffen werden, es müssen erst andere Einheiten z.B. durch Zusammenfassen gelöscht werden.
 Da das Auflösen leerer Einheiten in der Befehlsreihenfolge weit hinten kommt, können neue TEMP-Einheiten erst in der folgenden Woche geschaffen werden.
 
 Nach diesem Befehl werden die Befehle für die neue Einheit angegeben, bis der Befehl ENDE folgt.

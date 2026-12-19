@@ -244,7 +244,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 ### Beute Bewahren
 
 :   Dieser Zauber verhindert, dass ein Teil der sonst im Kampf zerstörten Gegenstände beschädigt wird.  
-    Die Verluste reduzieren sich um 5% pro Stufe des Zaubers bis zu einem Minimum von 25%.  
+    Die Verluste reduzieren sich um 5&nbsp;% pro Stufe des Zaubers bis zu einem Minimum von 25&nbsp;%.  
 
 | Mag. | Komponenten | Stufe |   Art   | Rang | Schiff | Fern. |
 |:----:|:-----------:|:-----:|:-------:|:----:|:------:|:-----:|
@@ -357,9 +357,9 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 :   Mit Hilfe dieses Zauber entzieht der Magier einem Quarzkristall all seine magischen Energien.  
     Der Kristall wird dann, wenn er zu feinem Staub zermahlen und verteilt wird, die beim Zaubern freigesetzten magischen Energien aufsaugen und die Kraft aller Zauber reduzieren, welche in der betreffenden Woche in der Region gezaubert werden.  
 
-| Mag. |     Komponenten      | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:--------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-|  T   | 50 aura, 3000 silber |   7   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |        Komponenten         | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:--------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+|  T   | 50 aura, 3&nbsp;000 silber |   7   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe Antimagiekristall'`  
 
@@ -404,9 +404,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
     Einheiten allerdings, die sich mit ihrem Tarnungs-Talent verstecken, bleiben weiterhin unentdeckt.  
 
-|  Mag.  |               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:------:|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| \*[^1] | 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|  Mag.  |                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:------:|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| \*[^1] | 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
@@ -447,9 +447,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 :   Mit diesem Spruch kann der Zauberer eine [Sphäre der Unsichtbarkeit][sphare-der-unsichtbarkeit-id] erschaffen.  
     Die Sphäre macht ihren Träger sowie neunundneunzig weitere Personen in derselben Einheit unsichtbar.  
 
-| Mag. |                Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:-----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-|  I   | 150 aura, 30000 silber, 3 permanente aura |  13   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                   Komponenten                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:-----------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+|  I   | 150 aura, 30&nbsp;000 silber, 3 permanente aura |  13   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe eine Sphäre der Unsichtbarkeit'`  
 
@@ -462,9 +462,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
     Auch ist es nicht möglich, einen Zauberbeutel in einem anderen zu transportieren.  
     Der Beutel selber wiegt 1 GE.  
 
-| Mag. |               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-|  T   | 30 aura, 1 permanente aura, 5000 silber |  10   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+|  T   | 30 aura, 1 permanente aura, 5&nbsp;000 silber |  10   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Beutel des Negativen Gewichts'`  
 
@@ -488,9 +488,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 :   Dieses mächtige Ritual erschafft einen Ring der Macht.  
     Ein Ring der Macht erhöht die Stärke jedes Zaubers, den sein Träger zaubert, als wäre der Magier eine Stufe besser.  
 
-| Mag. |               Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-|  T   | 100 aura, 1 permanente aura, 4000 silber |   9   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                  Komponenten                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:----------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+|  T   | 100 aura, 1 permanente aura, 4&nbsp;000 silber |   9   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Ring der Macht'`  
 
@@ -502,9 +502,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  
     In einer unsichtbaren Einheit muss jede Person einen Ring tragen.  
 
-|  Mag.  |               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:------:|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| \*[^1] | 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|  Mag.  |                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:------:|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| \*[^1] | 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Ring der Unsichtbarkeit'`  
 
@@ -796,7 +796,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 ### Gesang des schwachen Geistes
 
-:   Dieses Lied, das in die magische Essenz der Region gewoben wird, schwächt die natürliche Widerstandskraft gegen eine Verzauberung einmalig um 15%.  
+:   Dieses Lied, das in die magische Essenz der Region gewoben wird, schwächt die natürliche Widerstandskraft gegen eine Verzauberung einmalig um 15&nbsp;%.  
     Nur die Verbündeten des Barden (HELFE BEWACHE) sind gegen die Wirkung des Gesangs gefeit.  
 
 | Mag. | Komponenten | Stufe |  Art   | Rang | Schiff | Fern.                        |
@@ -811,7 +811,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 :   Dieses magische Lied wird, einmal mit Inbrunst gesungen, sich in der Region fortpflanzen, von Mund zu Mund springen und eine Zeitlang überall zu vernehmen sein.  
     Nach wie vielen Wochen der Gesang aus dem Gedächtnis der Region entschwunden ist, ist von dem Geschick des Barden abhängig.  
-    Bis das Lied ganz verklungen ist, wird seine Magie allen Verbündeten des Barden (HELFE BEWACHE), und natürlich auch seinen eigenem Volk, einen einmaligen Bonus von 15% auf die natürliche Widerstandskraft gegen eine Verzauberung verleihen.  
+    Bis das Lied ganz verklungen ist, wird seine Magie allen Verbündeten des Barden (HELFE BEWACHE), und natürlich auch seinen eigenem Volk, einen einmaligen Bonus von 15&nbsp;% auf die natürliche Widerstandskraft gegen eine Verzauberung verleihen.  
 
 | Mag. | Komponenten | Stufe |  Art   | Rang | Schiff | Fern.                        |
 |:----:|:-----------:|:-----:|:------:|:----:|:------:|:-----------------------------|
@@ -1192,9 +1192,9 @@ Aus 'Wanderungen' von Firudin dem Weisen.
     (Das soll sie auch an anderer Stelle ausgenutzt haben, ihr Ruf als Falschspielerin war berüchtigt).  
     Handwerker können somit das zehnfache produzieren, und bei einigen anderen Tätigkeiten könnte dies ebenfalls von Nutzen sein.  
 
-| Mag. |               Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:------|
-|  C   | 20 aura, 1 000 silber, 1 permanente aura |  11   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:------|
+|  C   | 20 aura, 1&nbsp;000 silber, 1 permanente aura |  11   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Miriams flinke Finger'`  
 
@@ -1378,7 +1378,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 ### Runen des Schutzes
 
 :   Zeichnet man diese Runen auf die Wände eines Gebäudes oder auf die Planken eines Schiffes, so wird es schwerer durch Zauber zu beeinflussen sein.  
-    Jedes Ritual erhöht die Widerstandskraft des Gebäudes oder Schiffes gegen Verzauberung um 20%.  
+    Jedes Ritual erhöht die Widerstandskraft des Gebäudes oder Schiffes gegen Verzauberung um 20&nbsp;%.  
     Werden mehrere Schutzzauber übereinander gelegt, so addiert sich ihre Wirkung, doch ein hundertprozentiger Schutz läßt sich so nicht erreichen.  
     Der Zauber hält mindestens drei Wochen an, je nach Talent des Magiers aber auch viel länger.  
 

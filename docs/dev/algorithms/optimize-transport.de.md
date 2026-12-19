@@ -21,7 +21,7 @@ Ein einfaches Beispiel:
 
 Zu transportieren sind 10 Steine (je 60 GE) und 100 Juwelen (je 1 GE).
 Es steht jedoch nur 500GE Kapazität zur Verfügung.
-Ein Stein wird mit einem Wert von 1200 bemessen, ein Juwel mit einem Wert von 50.
+Ein Stein wird mit einem Wert von 1&nbsp;200 bemessen, ein Juwel mit einem Wert von 50.
 Da die Juwelen mehr Wert pro GE bieten (50 je GE) laden wir also zuerst alle Juwelen auf:
 
 ```text
@@ -176,11 +176,11 @@ kompliziertere Bewertungsregeln:
 - Gibt es in einer nahen Quelle keinen Transport, in einer ferneren Quelle schon, und führt die Route über die nahe Quelle, so soll der Transport genau dann unterbleiben, wenn die ferne Quelle nach Beladung dann weniger von der Ware hätte als die Nahe Quelle nach Beladung.
   - Beispiel:
     - A hat 100 Steine Bedarf.
-    - In B, eine Runde von A entfernt, liegen 1000 Steine. Es gibt keinen verfügbaren Transport in B.
+    - In B, eine Runde von A entfernt, liegen 1&nbsp;000 Steine. Es gibt keinen verfügbaren Transport in B.
     - In C, zwei Runden von A und eine von B entfernt, liegen 500 Steine. Transport verfügbar.
     - -&gt; Transport sollte ggf. leer von C nach B fahren.
-    - Liegen in C 2000 Steine, werden die Steine mitgenommen.
-    - Liegen in C 1050 Steine, so werden 75 Steine mitgenommen. Beide Quellen haben nach aufladen auf den Transport dann noch 975 Steine.
+    - Liegen in C 2&nbsp;000 Steine, werden die Steine mitgenommen.
+    - Liegen in C 1&nbsp;050 Steine, so werden 75 Steine mitgenommen. Beide Quellen haben nach aufladen auf den Transport dann noch 975 Steine.
 
 ### Bewertungsbasis Warenwert
 
@@ -213,7 +213,7 @@ Eine exponentielle Funktion o.ä. auf die Dringlichkeit ist somit sinnvoll.
 
 Dies wären Werte die mir im Moment vorschweben und die entweder in einer Lookup Tabelle abgelegt werden, oder durch eine Funktion modelliert werden.  
 Die Ausdehnung dieser Formel hängt im wesentlichen von der Bandbreite der verwendeten Basiswerte ab.  
-Ein Flammenschwert, dass irgendwann benötig wird, mag einen Basiswert von 10000 haben, die 10 Silber die in einer anderen Region aber für Unterhalt dringend gebraucht werden, müssen dennoch zu einem Höheren Gesamtwert führen.  
+Ein Flammenschwert, dass irgendwann benötig wird, mag einen Basiswert von 10&nbsp;000 haben, die 10 Silber die in einer anderen Region aber für Unterhalt dringend gebraucht werden, müssen dennoch zu einem Höheren Gesamtwert führen.  
 Mit obiger Formel wäre das Flammenschwert 500 und die 10 Silber 100 wert - zu wenig also um geliefert zu werden.  
 Daher sollten die Parameter der Dringlichkeitsfunktion anhand der min und max werte der Basiswerte berechnet werden.  
 

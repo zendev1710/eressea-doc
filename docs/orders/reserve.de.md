@@ -19,7 +19,7 @@ Mit `RESERVIERE JE` werden *`anzahl`* Gegenstände *pro Person* reserviert.
 RESERVIERE JE 100 Silber
 ```
 
-reserviert bei einer Einheit mit 10 Personen also 1000 Silber.
+reserviert bei einer Einheit mit 10 Personen also 1&nbsp;000 Silber.
 
 ## Fehlerquellen
 

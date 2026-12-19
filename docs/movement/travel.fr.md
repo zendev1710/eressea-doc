@@ -63,14 +63,14 @@ Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chari
 
 <div class="sortable" markdown="1">
 
-| Bateau                                    | Capacité de transport |
-|-------------------------------------------|----------------------:|
-| [Barque][barque]{title="Boat"}            |                    50 |
-| [Chaloupe][chaloupe]{title="Longboat"}    |                   500 |
-| [Drakkar][drakkar]{title="Dragonship"}    |            1&nbsp;000 |
-| [Trirème][trireme-fr-id]{title="Trireme"} |            2&nbsp;000 |
-| [Caravelle][caravelle]{title="Caravelle"} |            3&nbsp;000 |
-| [Galion][galion]{title="Galleon"}         |           20&nbsp;000 |
+| Bateau                                         | Capacité de transport |
+|------------------------------------------------|----------------------:|
+| [Barque][boat-fr-id]{title="Boat"}             |                    50 |
+| [Chaloupe][[longboat-fr-id]]{title="Longboat"} |                   500 |
+| [Drakkar][dragonship]{title="Dragonship"}      |            1&nbsp;000 |
+| [Trirème][trireme-fr-id]{title="Trireme"}      |            2&nbsp;000 |
+| [Caravelle][caravel-fr-id]{title="Caravel"}    |            3&nbsp;000 |
+| [Galion][galleonfr-id]{title="Galleon"}        |           20&nbsp;000 |
 
 </div>
 

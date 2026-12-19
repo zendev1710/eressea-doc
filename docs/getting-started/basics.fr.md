@@ -35,9 +35,11 @@ Chaque unité ne peut effectuer qu'un seul [ordre long][ordres-courts-et-longs] 
 Les combats dans des régions que vous ne [gardez pas][cmd-guard-fr]{title="GUARD"} sont toujours longs, même si toute votre faction est attaquée par un seul éclaireur, il empêche **TOUTES** les unités qu'il [attaque][cmd-attack-fr]{title="ATTACK"} d'exécuter leur ordre long.  
 Vous devez donc vous assurer que vous gardez vos régions au plus tôt, dès que votre faction est susceptible d'être attaquée.  
 
+[](){ #basics-starvation-fr-id }
+
 ## La famine
 
-Évitez la [famine][famine] à tout prix. Les effets sont catastrophiques.  
+Évitez la [famine][starvation-fr-id] à tout prix. Les effets sont catastrophiques.  
 Chaque personne a besoin de 10 silver par tour pour ne pas avoir faim.
 
 ## Les finances
@@ -74,7 +76,7 @@ Par exemple, vous créez une nouvelle unité, recrutez un [Chat][chats]{"title=C
 Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr]{title="LEARN"} le [divertissement][skill-divertissement-id]{title="Entertainment"} le tour suivant (coûtera 10 silver de plus d'entretien).  
 
 Dans cette situation, il ne suffit pas de lui donner 20 silver pour le temps de trajet et le tour d'apprentissage.  
-Il faudra en fait lui donner en plus 90 silver pour votre propre recrutement, sinon, l'unité arrivera [affamée][famine] dans la région voisine.  
+Il faudra en fait lui donner en plus 90 silver pour votre propre recrutement, sinon, l'unité arrivera [affamée][starvation-fr-id] dans la région voisine.  
 
 ## Scout
 

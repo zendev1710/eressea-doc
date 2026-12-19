@@ -10,8 +10,8 @@ In der Runde 381 (letzte Woche des Monats Sturmmond im Jahre 8 des zweiten Zeita
 
 Die Schlacht zwischen dem Pentagramm und Tirawon gilt als eine der größten, die jemals in Eressea ausgetragen wurden.  
 In der Astralebene über der 6. Welt trafen insgesamt 182686 Personen\* aufeinander, 82398 vom Pentagramm und 100288 Tirawoner.  
-Das waren knapp 2% der damaligen Gesamtbevölkerung Eresseas.  
-Die Heere bestanden hauptsächlich aus Elfen, Zwergen und Halblingen (zusammen über 80%).  
+Das waren knapp 2&nbsp;% der damaligen Gesamtbevölkerung Eresseas.  
+Die Heere bestanden hauptsächlich aus Elfen, Zwergen und Halblingen (zusammen über 80&nbsp;%).  
 Das größte Einzelheer bestehend aus 32554 Elfen stellten die Garan-Elfen die praktisch alle mit Elfenbögen bewaffnet waren, sicherlich ein entscheidender Faktor für den Sieg Tirawons.  
 Erwähnenswert sind auch die fast 6000 Dämonen, die auf der Seite Tirawons kämpften, kein einziger von ihnen fiel im Kampf.
 

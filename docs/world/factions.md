@@ -1,13 +1,14 @@
 ---
 # cSpell:locale en-GB
-alias: factions
 ---
+
+[](){ #factions-id }
 
 # Factions
 
 Players lead so-called **factions** on Eressea.  
 A faction initially consists of one, later sometimes many units.  
-These units consist of one, a few or even thousands of people from the [race][races] of the faction.  
+These units consist of one, a few or even thousands of people from the [race][races-id] of the faction.  
 Each unit can have any number of items and silver, and can also learn all [[skills]] of Eressea.  
 You can give units [[orders]] every turn, which they will carry out as well as they can.
 
@@ -74,12 +75,12 @@ They will be only listed in the CR or in the template orders.
 More on this in the chapter on [[orders]].
 
 Units have a "combat status", which is "front" in this case.  
-The details are explained in the chapter about [[war]] in the section on [combat rows][combat-rows] and the explanation of the order [`COMBAT`][cmd-combat].
+The details are explained in the chapter about [war][war-id] in the section on [combat rows][combat-rows] and the explanation of the order [`COMBAT`][cmd-combat].
 
 A unit may guard a region (for more on the consequences, see [`GUARD`][cmd-guard]).  
 This will be noted with "guards the region" in the report.
 
-At last, a unit may be wounded by a [combat][war] or [Hunger][starvation].  
+At last, a unit may be wounded by a [combat][war-id] or [Hunger][starvation].  
 This will be noted with "exhausted", "wounded", or even "badly wounded".
 
 The next unit has the number 2ow, consists of a dwarf and has a horse and a silver bag.  
@@ -92,7 +93,7 @@ The only thing you can do is sending it a [`MESSAGE`][cmd-message].
 
 Finally you have some allied [trolls][trolls-id] carrying gems.  
 In addition to [humans][humans], [dwarves][dwarves], and [trolls][trolls-id], there are a lot of other races in Eressea.  
-They are describe in [this chapter][races].
+They are describe in [this chapter][races-id].
 
 You only get limited information on foreign units.  
 Their combat status, injuries, skills, faction, faction stealth, racial stealth, hero status, and spells are hidden.  
@@ -115,7 +116,7 @@ But they were no longer under the control of their former faction.
 - [The faction pool][faction-pool]
 - [[orders]]
 
-Continue reading: [[races]].
+Continue reading: [races][races-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteien/en&oldid=16635] -->
 

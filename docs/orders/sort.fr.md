@@ -12,7 +12,7 @@ Cet ordre modifie l'ordre de vos unités **dans le rapport** et l'[évaluation d
 Cela permet, par exemple, d'afficher les *élèves* (unités exécutant l'ordre `LEARN`) et les *enseignants* (unités exécutant l'ordre `TEACH`) les uns en dessous des autres.  
 
 !!! info
-    L'ordre de tri des unités [a un impact][echapper-a-la-mort-par-famine] en cas de famine.
+    L'ordre de tri des unités [a un impact][echapper-a-la-mort-par-famine] en cas de [famine][starvation-fr-id].
 
 Les limitations suivantes s'appliquent :
 

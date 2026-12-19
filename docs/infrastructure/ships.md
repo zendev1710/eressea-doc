@@ -40,23 +40,37 @@ The captain determines which other units are allowed to board the ship.
 He may [rename][cmd-name] or [describe][cmd-describe] the ship, and also counts as crew.
 
 Unlike buildings, ships cannot be expanded.  
-So once you start building a [longboat][longboat], you won't be able to convert it into a [caravel][caravel] later.
+So once you start building a [longboat][longboat-id], you won't be able to convert it into a [caravel][caravel-id] later.
 
 Newly built ships are not located on any coast and can therefore sail to any neighbouring ocean region.
 
 ## Ship types
+
+<!-- ship types are sorted by size -->
+
 <!-- TODO: add information  -->
+
+[](){ #boat-id }
+
 ### Boat
+
+[](){ #longboat-id }
 
 ### Longboat
 
+[](){ #dragonship-id }
+
 ### Dragonship
+
+[](){ #caravel-id }
 
 ### Caravel
 
 [](){ #trireme-id }
 
 ### Trireme
+
+[](){ #galleon-id }
 
 ### Galleon
 
@@ -66,14 +80,14 @@ Ships - type, range, capacity, needed sailing skill for captain/crew, needed bui
 
 <div class="sortable" markdown="1">
 
-| Type                     | Range | Capacity | Captain/Crew | Building skill |  Wood |
-|--------------------------|:-----:|---------:|-------------:|---------------:|------:|
-| [Boat][boat]             |   2   |       50 |          1/2 |              1 |     5 |
-| [Longboat][longboat]     |   3   |      500 |         1/10 |              1 |    50 |
-| [Dragonship][dragonship] | 5[^1] |    1 000 |         2/50 |              2 |   100 |
-| [Caravel][caravel]       |   5   |    3 000 |         3/30 |              3 |   250 |
-| [Trireme][trireme-id]    |   7   |    2 000 |        4/120 |              4 |   200 |
-| [Galleon][galleon]       |   5   |   20 000 |    5/250[^2] |              5 | 2 000 |
+| Type                        | Range | Capacity | Captain/Crew | Building skill |  Wood |
+|-----------------------------|:-----:|---------:|-------------:|---------------:|------:|
+| [Boat][boat-id]             |   2   |       50 |          1/2 |              1 |     5 |
+| [Longboat][longboat-id]     |   3   |      500 |         1/10 |              1 |    50 |
+| [Dragonship][dragonship-id] | 5[^1] |     1000 |         2/50 |              2 |   100 |
+| [Caravel][caravel-id]       |   5   |     3000 |         3/30 |              3 |   250 |
+| [Trireme][trireme-id]       |   7   |     2000 |        4/120 |              4 |   200 |
+| [Galleon][galleon-id]       |   5   |    20000 |    5/250[^2] |              5 | 2 000 |
 
 </div>
 

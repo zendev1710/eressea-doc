@@ -373,7 +373,7 @@ Les effets spéciaux affectent principalement Gwyrrd (des Ents enragés sont cr�
 La résistance à la magie d'une unité est la capacité inhérente de chaque personne à résister à un sort lancé contre elle et la gravité avec laquelle une personne est affectée par les dégâts de magie au combat.  
 La résistance à la magie d'une unité s'obtient par l'addition de :
 
-- La résistance naturelle à la magie des [peuples][peuples]
+- La résistance naturelle à la magie des [peuples][races-fr-id]
 - +5 % par niveau de compétence en magie
 - *+10 % x Nombre de licornes* par personne
 - Éventuellement un bonus ou un malus dû au [sort][liste-des-sorts] sur l'unité ou la région

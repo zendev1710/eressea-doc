@@ -1,17 +1,18 @@
 ---
 # cSpell:locale de
-alias: parteien
 ---
+
+[](){ #factions-de-id }
 
 # Parteien
 
-Spielende führen sogenannte **Parteien** auf Eressea. Eine Partei besteht zunächst aus einer, später dann mitunter aus sehr vielen Einheiten. Diese Einheiten bestehen aus einer, einigen wenigen oder gar Tausenden von Personen der [Rasse][rassen] der Partei. Jede Einheit kann beliebig viele Gegenstände und Silber besitzen, und ebenso alle [Talente][talente] von Eressea erlernen. Den Einheiten kannst du jede Runde [Befehle][befehl] geben, welche sie so gut wie möglich ausführen.
+Spielende führen sogenannte **Parteien** auf Eressea. Eine Partei besteht zunächst aus einer, später dann mitunter aus sehr vielen Einheiten. Diese Einheiten bestehen aus einer, einigen wenigen oder gar Tausenden von Personen der [Rasse][races-de-id] der Partei. Jede Einheit kann beliebig viele Gegenstände und Silber besitzen, und ebenso alle [Talente][talente] von Eressea erlernen. Den Einheiten kannst du jede Runde [Befehle][befehl] geben, welche sie so gut wie möglich ausführen.
 
 Du scheidest aus dem Spiel aus, wenn deine Partei keine Mitglieder mehr hat - wenn also alle Einheiten zerstört oder aufgelöst worden sind, oder wenn über fünf Runden nacheinander keine Befehle eingetroffen sind (5 NMR).
 
 ## Einheiten
 
-Das Spiel beginnt die Partei mit einer **Einheit**, bestehend aus einer Person mit 2500 Silber, 10 Holz, 4 Steinen und einem [rassenspezifischen Startgeschenk][start-der-6-welt].  
+Das Spiel beginnt die Partei mit einer **Einheit**, bestehend aus einer Person mit 2&nbsp;500 Silber, 10 Holz, 4 Steinen und einem [rassenspezifischen Startgeschenk][start-der-6-welt].  
 Ein Tip: Wenn du nicht weißt, was du da hast, probiere mal [`ZEIGE "`*`Gegenstand`*`"`].  
 Diese erste Person ist in keiner Weise speziell; es ist einfach die erste Person, die zur neuen Partei gehört.  
 Du kannst nun weitere Personen [rekrutieren][rekrutieren], später dann [Gegenstände produzieren][waren], [Gebäude][buildings-de-id] und [Schiffe][schiff] bauen, [Pferde][pferd-und-wagen] zähmen, [Waffen][kriegstabellen] schmieden und so weiter.
@@ -21,7 +22,7 @@ Eine neue Einheit enthält noch keine Leute; diese müssen entweder von einer be
 Einheiten, die von Einheiten auf Schiffen oder in Gebäuden gemacht werden, starten dort, also auf dem Schiff bzw. in dem Gebäude.
 
 Eine Partei kann nicht mehr als eine bestimmte Zahl von Einheiten, bekannt als das **Einheitenlimit**, haben.  
-Das liegt derzeit bei 2500 Einheiten und wird auch im Report angezeigt.  
+Das liegt derzeit bei 2&nbsp;500 Einheiten und wird auch im Report angezeigt.  
 Das Einheitenmlimit verhindert, dass neue Einheiten erzeugt werden.  
 Es ist dafür unerheblich, ob vielleicht später im Zug Einheiten aufgelöst werden.  
 Unter gewissen Umständen ist es möglich, dass eine Partei mehr Einheiten hat als das Einheitenlimit.  
@@ -62,19 +63,19 @@ Einheiten haben einen "Kampfstatus", in diesem Fall "vorne". Die Einzelheiten ka
 Eine Einheit kann eine Region bewachen (zu den Auswirkungen siehe [`BEWACHE`][bef-bewache]).  
 In diesem Fall steht bei ihr zusätzlich "bewacht die Region".
 
-Schlussendlich kann eine Einheit durch einen [Kampf][krieg] oder durch [Hunger][hunger-de-id] verwundet sein.  
+Schlussendlich kann eine Einheit durch einen [Kampf][krieg] oder durch [Hunger][starvation-de-id] verwundet sein.  
 In diesem Fall steht bei der Einheit noch "erschöpft", "verwundet" oder gar "schwer verwundet".
 
 Die nächste Einheit hat die Nummer 2ow, besteht aus einem [Zwergen][zwerge] und hat ein Pferd und einen Silberbeutel.  
 Das heißt, dass sie mehr als 500 Silber bei sich hat.  
-Hätte sie gar mehr als 5000 Silber bei sich, sähe man eine Silberkassette.  
+Hätte sie gar mehr als 5&nbsp;000 Silber bei sich, sähe man eine Silberkassette.  
 Hätte sie nur 500 Silber oder weniger, würde man bei einer fremden Einheit gar nichts sehen.  
 Welcher Partei die fremde Einheit angehört, kann man nicht sehen, denn sie hat sich [parteigetarnt], verbirgt also ihre Parteizugehörigkeit.  
 Dies ist bei Botschaftern natürlich keine besonders kluge Wahl, da die anderen Spielenden so auch nicht an die E-Mail-Adresse der Partei kommen. Du kannst einer solchen Einheit höchstens eine [`BOTSCHAFT`][bef-botschaft] zukommen lassen.
 
 Schließlich siehst du ein paar befreundete [Trolle][trolle], die Juwelen geladen haben.  
 Neben [Menschen][menschen], [Zwergen][zwerge] und [Trollen][trolle] gibt es noch viele andere Rassen in Eressea.  
-Sie werden [diesem Kapitel][rassen] näher behandelt.
+Sie werden [diesem Kapitel][races-de-id] näher behandelt.
 
 Über fremde Einheiten gibt es nur begrenzte Informationen.  
 Ihr Kampfstatus, Verletzungen, Talente, Gruppe, Parteitarnung, Rassentarnung, Heldenstatus und Zauber sind verborgen.  
@@ -95,7 +96,7 @@ Diese sind dann aber nicht mehr unter der Kontrolle ihrer ehemaligen Partei.
 - [Der Parteipool][parteipool]
 - [Befehle][befehl]
 
-Weiterlesen: [Rassen][rassen].
+Weiterlesen: [Rassen][races-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteien&oldid=16699] -->
 

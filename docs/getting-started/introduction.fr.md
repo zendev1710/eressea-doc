@@ -10,7 +10,7 @@ alias: introduction-fr
 <!-- TODO: logo 180X180 - should be to the left or right part of the page -->
 ![Eressea logo](../assets/images/logo.png "Eressea map view")
 
-Dans Eressea, chaque joueur prend en charge une [faction][faction] de personnes d'un [peuple][peuples] donné, qu'il devra choisir lors de l'[inscription][inscription].  
+Dans Eressea, chaque joueur prend en charge une [faction][faction] de personnes d'un [peuple][races-fr-id] donné, qu'il devra choisir lors de l'[inscription][inscription].  
 
 Les joueurs sont ensuite plongés avec quelques autres dans [le monde d'Eressea][le-monde-d-eressea-id] et peuvent alors commencer à explorer les alentours.
 

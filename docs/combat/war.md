@@ -4,6 +4,8 @@ alias:
     - war
 ---
 
+[](){ #war-id }
+
 # War
 
 Conflict is bound to arise in Eressea.  

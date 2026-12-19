@@ -25,7 +25,7 @@ Liste der alchemistischen Tränke
 | 3     | Nestwärme          | Insekten können auch im Winter rekrutieren                                                     |
 | 3     | Pferdeglück        | 50 Pferde vermehren sich bis zu vier mal                                                       |
 | 3     | Berserkerblut      | 10 Leute im Kampf Angriff +1                                                                   |
-| 4     | Bauernlieb         | gibt bis zu 1000 Bauern in der Region die zehnfache Chance, sich zu vermehren                  |
+| 4     | Bauernlieb         | gibt bis zu 1&nbsp;000 Bauern in der Region die zehnfache Chance, sich zu vermehren            |
 | 4     | Elixier der Macht  | Gibt 10 Personen fünffache Trefferpunkte                                                       |
 | 4     | Heiltrank          | Gibt einer Person im Todesfall 200 Trefferpunkte                                               |
 

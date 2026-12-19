@@ -62,7 +62,7 @@ alias: tybiedzauber
 ### Beute Bewahren
 
 :   Dieser Zauber verhindert, dass ein Teil der sonst im Kampf zerstörten Gegenstände beschädigt wird.  
-    Die Verluste reduzieren sich um 5% pro Stufe des Zaubers bis zu einem Minimum von 25%.  
+    Die Verluste reduzieren sich um 5&nbsp;% pro Stufe des Zaubers bis zu einem Minimum von 25&nbsp;%.  
 
 | Komponenten | Stufe |   Art   | Rang | Schiff | Fern. |
 |:-----------:|:-----:|:-------:|:----:|:------:|:-----:|
@@ -173,9 +173,9 @@ alias: tybiedzauber
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
     Einheiten allerdings, die sich mit ihrem Tarnungs-Talent verstecken, bleiben weiterhin unentdeckt.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
@@ -185,9 +185,9 @@ alias: tybiedzauber
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  
     In einer unsichtbaren Einheit muss jede Person einen Ring tragen.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Ring der Unsichtbarkeit'`  
 
@@ -233,7 +233,7 @@ alias: tybiedzauber
 
 | Mag. |     Komponenten      | Stufe |  Art   | Rang |       Schiff       | Fern. |
 |:--------------------:|:-----:|:------:|:----:|:------------------:|:-----:|
-| 50 aura, 3000 silber |   7   | Normal |  5   | :material-check:{ .success } |       |
+| 50 aura, 3&nbsp;000 silber |   7   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe Antimagiekristall'`  
 
@@ -263,7 +263,7 @@ alias: tybiedzauber
 ### Runen des Schutzes
 
 :   Zeichnet man diese Runen auf die Wände eines Gebäudes oder auf die Planken eines Schiffes, so wird es schwerer durch Zauber zu beeinflussen sein.  
-    Jedes Ritual erhöht die Widerstandskraft des Gebäudes oder Schiffes gegen Verzauberung um 20%.  
+    Jedes Ritual erhöht die Widerstandskraft des Gebäudes oder Schiffes gegen Verzauberung um 20&nbsp;%.  
     Werden mehrere Schutzzauber übereinander gelegt, so addiert sich ihre Wirkung, doch ein hundertprozentiger Schutz läßt sich so nicht erreichen.  
     Der Zauber hält mindestens drei Wochen an, je nach Talent des Magiers aber auch viel länger.  
 
@@ -301,9 +301,9 @@ alias: tybiedzauber
 :   Dieses mächtige Ritual erschafft einen Ring der Macht.  
     Ein Ring der Macht erhöht die Stärke jedes Zaubers, den sein Träger zaubert, als wäre der Magier eine Stufe besser.  
 
-|               Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 100 aura, 1 permanente aura, 4000 silber |   9   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 100 aura, 1 permanente aura, 4&nbsp;000 silber |   9   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Ring der Macht'`  
 
@@ -326,9 +326,9 @@ alias: tybiedzauber
     Auch ist es nicht möglich, einen Zauberbeutel in einem anderen zu transportieren.  
     Der Beutel selber wiegt 1 GE.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 30 aura, 1 permanente aura, 5000 silber |  10   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 30 aura, 1 permanente aura, 5&nbsp;000 silber |  10   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Beutel des Negativen Gewichts'`  
 

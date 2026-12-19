@@ -99,7 +99,7 @@ However, ships should let them go in peace
 
 Undead make up the largest part of the monsters.  
 
-They spawn where peasants die (from [famine][starvation] and disease, or as victims of [Dragons][known-dragons]), or where warriors fall in [battle][war].  
+They spawn where peasants die (from [famine][starvation] and disease, or as victims of [Dragons][known-dragons]), or where warriors fall in [battle][war-id].  
 Undead can learn various [[skills]], making them more dangerous.  
 
 They can also mutate, which makes them significantly stronger.  

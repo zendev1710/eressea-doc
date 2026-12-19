@@ -251,7 +251,7 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 #### Bauernlieb
 
-:   gibt bis zu 1000 Bauern in der Region die zehnfache Chance, sich zu vermehren.  
+:   gibt bis zu 1&nbsp;000 Bauern in der Region die zehnfache Chance, sich zu vermehren.  
 
 *Niveau*: **4**.  
 *Cible*: **Region**.  

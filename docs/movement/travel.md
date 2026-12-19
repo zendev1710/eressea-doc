@@ -49,14 +49,14 @@ A unit can increase its transport capacity through [horses and carts].
 
 <div class="sortable" markdown="1">
 
-| Ship                     | Transport capacity |
-|--------------------------|-------------------:|
-| [Boat][boat]             |                 50 |
-| [Longboat][longboat]     |                500 |
-| [Dragonship][dragonship] |               1000 |
-| [Caravel][caravel]       |               3000 |
-| [Trireme][trireme-id]    |               2000 |
-| [Galleon][galleon]       |              20000 |
+| Ship                        | Transport capacity |
+|-----------------------------|-------------------:|
+| [Boat][boat-id]             |                 50 |
+| [Longboat][longboat-id]     |                500 |
+| [Dragonship][dragonship-id] |               1000 |
+| [Caravel][caravel-id]       |               3000 |
+| [Trireme][trireme-id]       |               2000 |
+| [Galleon][galleon-id]       |              20000 |
 
 </div>
 

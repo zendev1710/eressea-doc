@@ -32,7 +32,7 @@ Schiffe, die von einer Meermenscheneinheit einer Meermenschenpartei gesteuert we
 **Beispiele:**
 
 - Eine [Trireme][trireme-de-id] kann mit einer Einheit mit 30 Personen mit Segeln 4 gesteuert werden oder mit einer Einheit mit einer Person der Stufe 4 und einer Einheit mit 58 Personen der Stufe 2.  
-  In jedem Fall segelt sie pro Runde 7 Regionen weit (Meermenschen 8) und kann 2000 GE mitnehmen, wovon das Gewicht der Crew natürlich abgeht.
+  In jedem Fall segelt sie pro Runde 7 Regionen weit (Meermenschen 8) und kann 2&nbsp;000 GE mitnehmen, wovon das Gewicht der Crew natürlich abgeht.
 - Eine Drachenschiff mit einer Einheit mit 25 Personen der Stufe 2 segelt 5 Regionen weit.  
   Mit 3 Personen der Stufe 20 kann es allerdings 7 Regionen weit segeln.
 
@@ -40,14 +40,14 @@ Schiffe - Reichweite, Kapazität, Talente
 
 <div class="sortable" markdown="1">
 
-| Typ      b                     | Reichweite | Kapazität | Kapitän/Besatzung | Bautalent | Bauholz |
-|--------------------------------|------------|-----------|-------------------|-----------|---------|
-| [Boot][boot]                   | 2          | 50        | 1/2               | 1         | 5       |
-| [Langboot][langboot]           | 3          | 500       | 1/10              | 1         | 50      |
-| [Drachenschiff][drachenschiff] | 5\*        | 1000      | 2/50              | 2         | 100     |
-| [Karavelle][karavelle]         | 5          | 3000      | 3/30              | 3         | 250     |
-| [Trireme][trireme-de-id]       | 7          | 2000      | 4/120             | 4         | 200     |
-| [Galeone][galeone]             | 5          | 20000     | 5/250\*\*         | 5         | 2000    |
+| Typ      b                     | Reichweite |   Kapazität | Kapitän/Besatzung | Bautalent |    Bauholz |
+|--------------------------------|:----------:|------------:|-------------------|:---------:|-----------:|
+| [Boot][boot]                   |     2      |          50 | 1/2               |     1     |          5 |
+| [Langboot][langboot]           |     3      |         500 | 1/10              |     1     |         50 |
+| [Drachenschiff][drachenschiff] |    5\*     |  1&nbsp;000 | 2/50              |     2     |        100 |
+| [Karavelle][karavelle]         |     5      |  3&nbsp;000 | 3/30              |     3     |        250 |
+| [Trireme][trireme-de-id]       |     7      |  2&nbsp;000 | 4/120             |     4     |        200 |
+| [Galeone][galeone]             |     5      | 2&nbsp;0000 | 5/250\*\*         |     5     | 2&nbsp;000 |
 
 </div>
 
@@ -103,22 +103,22 @@ Außerdem gibt es in den Meeren Seeschlagen, die vorbeifahrende Schiffe angreife
 Der Schaden wird in Prozent angegeben und reduziert die Kapazität prozentual um den angegebenen Schaden; es wird abgerundet.  
 Die Geschwindigkeit, inklusive aller Beschleunigungsboni (Meermenschen, Artefakte, Zauber), wird ebenfalls prozentual reduziert; hierbei wird jedoch stets aufgerundet.
 
-Beispiel: Ein Boot mit Meermenschenkapitänin ist zu 17% beschädigt.
+Beispiel: Ein Boot mit Meermenschenkapitänin ist zu 17&nbsp;% beschädigt.
 
 - Die Kapazität reduziert sich dadurch (50 \* 0,83 = 41,5 abrunden) auf 41 GE.
 - Die Geschwindigkeit (1 + 2 \* 0,83 = 2,49 aufrunden) bleibt also bei 3.
 
-Nimmt ein Schiff 100% Schaden, so sinkt es mit Mann und Maus.
+Nimmt ein Schiff 100&nbsp;% Schaden, so sinkt es mit Mann und Maus.
 
 Bei folgenden Ereignissen nimmt ein Schiff Schaden:
 
-- das Schiff ist in einen Kampf verwickelt 0%-20% (siehe [Kampf auf Schiffen][kampf-auf-und-von-schiffen])
-- das Schiff wird durch einen mächtigen Zauber beschädigt (bis 90%)
-- das Schiff nimmt durch Flutwellen Schäden (50%)
-- wenn das Schiff auf Klippen aufläuft, nimmt es 10% Schaden
-- ist das Schiff auf See nicht ausreichend bemannt, nimmt es 30% Schaden
-- ist das Schiff ohne Besitzer, nimmt es 5% Schaden
-- treibt das Schiff ab, nimmt es 2% Schaden
+- das Schiff ist in einen Kampf verwickelt 0&nbsp;%-20&nbsp;% (siehe [Kampf auf Schiffen][kampf-auf-und-von-schiffen])
+- das Schiff wird durch einen mächtigen Zauber beschädigt (bis 90&nbsp;%)
+- das Schiff nimmt durch Flutwellen Schäden (50&nbsp;%)
+- wenn das Schiff auf Klippen aufläuft, nimmt es 10&nbsp;% Schaden
+- ist das Schiff auf See nicht ausreichend bemannt, nimmt es 30&nbsp;% Schaden
+- ist das Schiff ohne Besitzer, nimmt es 5&nbsp;% Schaden
+- treibt das Schiff ab, nimmt es 2&nbsp;% Schaden
 
 Ein Schaden am Schiff kann mit [`MACHE [`*`stufen`*`] SCHIFF [`*`schiff-nr`*`]`][1] ausgebessert werden, genau so, als sei das Schiff noch nicht fertig gebaut.
 
@@ -127,7 +127,7 @@ Spielererfahrung: Schiff im Sturm abgetrieben; was ist passiert?
 Schiffe fahren über Küsten (Ozeanfelder mit mindestens einem angrenzenden Landfeld) oder über offenes Meer (Ozean mit nur angrenzenden Wasserfeldern).  
 Solange ein Schiff nur an der Küste entlangfaehrt (eine klassische Transportfahrt von Ebene zu Ebene auf einer Insel) wird es nie in einen Sturm geraten und es wird deswegen nie abtreiben.  
 Wenn ein Schiff über das offene Meer fährt (das ist unabhängig von Start- und Zielregion), kann es sein dass es dort in einen Sturm gerät und abgetrieben wird.  
-Dann bekommt es einen Schubs zur Seite und führt danach noch die restlichen Bewegungen aus. Wird ein Schiff abgetrieben so erleidet es ausnahmslos immer 2% Schaden. .
+Dann bekommt es einen Schubs zur Seite und führt danach noch die restlichen Bewegungen aus. Wird ein Schiff abgetrieben so erleidet es ausnahmslos immer 2&nbsp;% Schaden.  
 
 ## Siehe auch
 

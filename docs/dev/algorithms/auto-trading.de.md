@@ -49,7 +49,7 @@ Das kann über diverse Regeln oder eine "zielgerichtete Suche" erfolgen.
 Regeln wären z.b.:
 
 - Suche zu einer Zielregion einen Transport in einer nahen Ausgangsregion.
-- Ein Transport muss eine Füllung von min. x% erreichen
+- Ein Transport muss eine Füllung von min. x&nbsp;% erreichen
 
 Eine zielgerichtete Suche, kann Zustände erzeugen, die ein Teilergebnis darstellen und davon ausgehend die vielversprechendsten Folgezustände expandieren.  
 Da natürlich nicht nur auf den ersten Blick gute Teilergebnisse am Ende einen nahezu optimalen Endzustand erzeugen können, bedarf es einer Bewertung.  

@@ -196,7 +196,7 @@ The silver and material pools are now automatically active for all factions and 
 - [`RESERVE`][cmd-reserve]
 - [[orders-sequence]]
 
-Continue reading: [[war]].
+Continue reading: [war][war-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Materialpool&oldid=17006] -->
 

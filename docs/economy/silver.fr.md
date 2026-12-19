@@ -19,7 +19,7 @@ Surtout au début de votre aventure, le commerce peut être la plus grande sourc
 L'argent a son propre poids : 100 silver équivalent à une unité de poids.  
 Lors du calcul du poids, il est courant d'arrondir à l'unité supérieure; un seul silver peut surcharger une unité.  
 
-Comme les personnes (de la plupart des [peuples][peuples]) peuvent porter 5,4 lbs, elles peuvent transporter jusqu'à 540 silver;  
+Comme les personnes (de la plupart des [peuples][races-fr-id]) peuvent porter 5,4 lbs, elles peuvent transporter jusqu'à 540 silver;  
 lorsqu'elles en portent 541 une seule personne est surchargée.  
 Un bateau (capacité de 50 lbs) par exemple, peut transporter une personne (10 lbs dans la plupart des cas) avec 4&nbsp;000 silver; 4&nbsp;001 pièces serait une surcharge.  
 
@@ -29,7 +29,7 @@ Un bateau (capacité de 50 lbs) par exemple, peut transporter une personne (10 l
 
 Si l'on veut recruter des personnes, il faut suffisamment d'argent, car les candidats au recrutement sont souvent particulièrement avides ...  
 Pour chaque personne recrutée, il faut dépenser, selon le peuple, entre 40 et 150 Silver en frais de recrutement.  
-Le coût du recrutement dépend du peuple et est indiqué dans ce [tableau][peuples].  
+Le coût du recrutement dépend du peuple et est indiqué dans ce [tableau][races-fr-id].  
 
 Garder empêche le recrutement (sauf en cas d'utilisation de `HELP`).  
 
@@ -47,6 +47,8 @@ Ces frais d'entretien sont dûs dès le début du tour, ils doivent donc être p
 S'il n'y a pas assez d'argent disponible, la fonction du bâtiment ne peut pas être utilisée.  
 
 En savoir plus : les [bâtiments][buildings-fr-id].  
+
+[](){ #starvation-fr-id }
 
 ## Famine
 

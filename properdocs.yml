@@ -96,10 +96,25 @@ plugins:
   - redirects:
       redirect_maps:
         'flaming-sword.md': 'reference/items/flaming-sword.md'
-        'mine.md': 'economy/buildings-others.md#mine'
+        'mine.md': 'infrastructure/buildings-others.md#mine'
         # does not work with other languages, see https://github.com/mkdocs/mkdocs-redirects/issues/33
-        #'fr/mine.md': 'economy/buildings-others.md#mine'
-        #'de/mine.md': 'economy/buildings-others.md#bergwerk'
+        #'fr/mine.md': 'infrastructure/buildings-others.md#mine'
+        #'de/mine.md': 'infrastructure/buildings-others.md#bergwerk'
+        # V2: pages moved so that the folders mirror the navigation.
+        # Only generated for the default (EN) language: see the note above.
+        'getting-started/factions.md': 'world/factions.md'
+        'getting-started/races.md': 'world/races.md'
+        'economy/population-growth.md': 'world/population-growth.md'
+        'economy/buildings.md': 'infrastructure/buildings.md'
+        'economy/castles.md': 'infrastructure/castles.md'
+        'economy/buildings-others.md': 'infrastructure/buildings-others.md'
+        'economy/roads.md': 'infrastructure/roads.md'
+        'economy/ships.md': 'infrastructure/ships.md'
+        'economy/faction-pool.md': 'reference/items/faction-pool.md'
+        'alchemy/alchemy.md': 'magic/alchemy/alchemy.md'
+        'alchemy/herbs.md': 'magic/alchemy/herbs.md'
+        'alchemy/potions-and-herbs.md': 'magic/alchemy/potions-and-herbs.md'
+        'scenarios/christmas.md': 'reference/scenarios/christmas.md'
   - search :
       enabled: true
   - table-reader
@@ -143,6 +158,24 @@ plugins:
             References: Références
             War tables: Tables militaires
             Creatures: Créatures
+            # V2: new sections and labels
+            Money: Argent
+            Scenarios: Scénarios
+            "Tools & Help": Outils & Aide
+            Community: Communauté
+            Development: Développement
+            Extensions: Extensions
+            Algorithms: Algorithmes
+            Formats: Formats
+            FAQ: Questions fréquentes
+            Tutorials: Tutoriels
+            Troubleshooting: Dépannage
+            Tips and tricks: Trucs et astuces
+            Players: Joueurs
+            Contributors: Contributeurs
+            Thanks: Remerciements
+            You play too much if: Vous jouez trop à Eressea si
+            Archives: Archives
             # Getting-started submenu
             Rules: Règles
             Foreword: Avant-propos
@@ -232,7 +265,7 @@ plugins:
             References: Referenzen
             Dev: Entwicklung
             Tools: Werkzeuge
-            Help: Helfen
+            Help: Hilfe
             # DE - items submenu translations
             Skills: Talente
             Overview: Überblick
@@ -284,30 +317,70 @@ plugins:
             Index: Index
             Potions and herbs: Tränke und Kräuter
             Reference: Referenz
+            # V2: new sections and labels
+            Money: Geld
+            Scenarios: Szenarien
+            "Tools & Help": Werkzeuge & Hilfe
+            Community: Community
+            Development: Entwicklung
+            Extensions: Erweiterungen
+            Algorithms: Algorithmen
+            Formats: Formate
+            FAQ: FAQ
+            Tutorials: Anleitungen
+            Troubleshooting: Fehlerbehebung
+            Tips and tricks: Tipps und Tricks
+            Players: Spielerseiten
+            Contributors: Mitwirkende
+            Thanks: Danksagung
+            You play too much if: Du spielst zuviel Eressea, wenn
+            Archives: Archive
+            Movement: Bewegung
+            # labels previously missing in German
+            Terrains: Geländearten
+            Calendar: Kalender
+            Population growth: Bevölkerungswachstum
+            War tables: Kriegstabellen
+            Weapons: Waffen
+            Armour: Rüstungen
+            Creatures: Kreaturen
           # GERMAN nav is needed here to reorganize (sort) orders/*.md files in the right order
           nav:
             - Home: index.md
+            # Onboarding: read once, in order
             - Getting-started:
-              - Rules: getting-started/rules.md # index
-              - Foreword: getting-started/eressea.md # content to be moved, and page to be removed
               - Introduction: getting-started/introduction.md
-              - Factions and units: getting-started/factions.md
-              - Races: getting-started/races.md
+              - Foreword: getting-started/eressea.md
               - Quick start: getting-started/quickstart.md
-              # to move somewhere else
-              ###
-              - Beginner tips: getting-started/tips.md
-              - Basics: getting-started/basics.md
+              - Rules: getting-started/rules.md
               - First round: getting-started/first-round.md
               - Sending orders: getting-started/commands-send.md
               - Sending orders from Magellan: getting-started/commands-send-from-magellan.md
+              - Basics: getting-started/basics.md
+              - Beginner tips: getting-started/tips.md
               - Puppy protection: getting-started/puppy-protection.md
-              ###
+            # The world and what populates it (consulted during the game)
             - World:
               - The World: world/world.md
               - Terrains: world/terrains.md
               - Calendar: world/calendar.md
               - Events: world/events.md
+              - Factions and units: world/factions.md
+              - Races: world/races.md
+              - Population growth: world/population-growth.md
+            # Flows only: what is produced, extracted, spent and stored
+            - Economy:
+              - Overview: economy/production.md
+              - Resources: economy/resources.md
+              - Money: economy/silver.md
+              - Items pool: economy/items-pool.md
+            # Everything built with MAKE
+            - Infrastructure:
+              - Buildings: infrastructure/buildings.md
+              - Castles: infrastructure/castles.md
+              - Other buildings: infrastructure/buildings-others.md
+              - Roads: infrastructure/roads.md
+              - Ships: infrastructure/ships.md
             - Movement:
               - Travel: movement/travel.md
               - Sailing: movement/sailing.md
@@ -316,18 +389,6 @@ plugins:
               - Modifiers: skills/skills-modifiers.md
               - List: skills/skills-list.md
               - Stealth: skills/stealth.md
-            - Economy:
-              - Overview: economy/production.md
-              - Resources: economy/resources.md
-              - Silver: economy/silver.md
-              - Buildings: economy/buildings.md
-              - Castles: economy/castles.md
-              - Other buildings: economy/buildings-others.md
-              - Roads: economy/roads.md
-              - Ships: economy/ships.md
-              - Faction pool: economy/faction-pool.md
-              - Items pool: economy/items-pool.md
-              - Population growth: economy/population-growth.md
             - Combat:
               - War: combat/war.md
               - Armed unit: combat/armed.md
@@ -348,10 +409,10 @@ plugins:
               - Spells:
                 - List: magic/spells/list.md
                 - Description: magic/spells/descriptions.md
-            - Alchemy:
-              - Overview: alchemy/alchemy.md
-              - Herbs: alchemy/herbs.md
-              - Potions and herbs: alchemy/potions-and-herbs.md
+              - Alchemy:
+                - Overview: magic/alchemy/alchemy.md
+                - Herbs: magic/alchemy/herbs.md
+                - Potions and herbs: magic/alchemy/potions-and-herbs.md
             - Orders:
               - Overview: orders/index.md
               - Sequence: orders/sequence.md
@@ -421,25 +482,10 @@ plugins:
                 - ZEIGE: orders/show.md
                 - ZERSTÖRE: orders/destroy.md
                 - ZÜCHTE: orders/grow.md
-            - Misc:
-              - Events:
-                - scenarios/christmas.md
-                # - farmers-hike.md # TODO: farmers-hike.md does not exist in docs/
-              - Weekly reports: system/communication/weekly-report.md
-              - blog/xontormia-express.md
-            - References:
-              - War tables: reference/war/war-tables.md
-              - Creatures:
-                - reference/creatures/monsters.md
-                - reference/creatures/dream-eye.md
-                - reference/creatures/iron-golem.md
-                - reference/creatures/mistletoe.md
-                - reference/creatures/mountain-guard.md
-                - reference/creatures/snowman.md
-                - reference/creatures/stone-golem.md
-                - reference/creatures/toad.md
+            - Reference:
               - Items:
                 - Overview: reference/items/items.md
+                - Faction pool: reference/items/faction-pool.md
                 - reference/items/amulet-of-true-sight.md
                 - reference/items/antimagic-crystal.md
                 - reference/items/belt-of-troll-strength.md
@@ -460,44 +506,64 @@ plugins:
                 - reference/items/stardust.md
                 - reference/items/solar-sail.md
                 - reference/items/pot-of-toadslime.md
-            - Tools:
-              - tools/desktop/magellan.md
-              - tools/desktop/csmapfx.md
-              - tools/cli/echeck.md
-              - tools/cli/vorlage.md
-              - tools/cli/ehmv.md
-            - Dev:
-              - dev/extensions/extended-commands.md
-              - dev/extensions/fftools.md
-              - dev/development.md
-              - dev/algorithms/auto-event-response.md
-              - dev/algorithms/auto-learning-chains.md
-              - dev/algorithms/auto-trading.md
-              - dev/algorithms/auto-transport.md
-              - dev/algorithms/auto-way-finding.md
-              - dev/algorithms/optimize-learning-chains.md
-              - dev/algorithms/optimize-production.md
-              - dev/algorithms/optimize-transport.md
-              - dev/algorithms/optimize-way-finding.md
-              - dev/formats/cr.md
-              - dev/formats/nr.md
-              - dev/formats/reports.md
-              - dev/formats/move-template.md
-            - System:
-              - system/code-of-conduct.md
-              - system/play-too-much-if.md
-              - system/tips-and-tricks.md
-              - system/tutorials.md
-              - system/faq.md
-              - system/troubleshootings.md
-              - system/player-pages.md
-              - system/contributors.md
-              - system/thanks.md
-              - Archives:
-                - system/archives/eressea-story.md
-                - system/archives/the-third-age.md
-                - system/archives/atlantis.md
-                - system/archives/pentagram-and-tirawon.md
+              - Creatures:
+                - reference/creatures/monsters.md
+                - reference/creatures/dream-eye.md
+                - reference/creatures/iron-golem.md
+                - reference/creatures/mistletoe.md
+                - reference/creatures/mountain-guard.md
+                - reference/creatures/snowman.md
+                - reference/creatures/stone-golem.md
+                - reference/creatures/toad.md
+              - War tables: reference/war/war-tables.md
+              - Scenarios:
+                - reference/scenarios/christmas.md
+            # Tools, help, community and developer documentation
+            - "Tools & Help":
+              - Tools:
+                - Magellan: tools/desktop/magellan.md
+                - CSMap: tools/desktop/csmapfx.md
+                - ECheck: tools/cli/echeck.md
+                - Vorlage: tools/cli/vorlage.md
+                - EHMV: tools/cli/ehmv.md
+              - Help:
+                - FAQ: system/faq.md
+                - Tutorials: system/tutorials.md
+                - Troubleshooting: system/troubleshootings.md
+                - Tips and tricks: system/tips-and-tricks.md
+                - Players: system/player-pages.md
+                - Weekly reports: system/communication/weekly-report.md
+              - Community:
+                - Code of Conduct: system/code-of-conduct.md
+                - Contributors: system/contributors.md
+                - Thanks: system/thanks.md
+                - You play too much if: system/play-too-much-if.md
+                - blog/xontormia-express.md
+                - Archives:
+                  - system/archives/eressea-story.md
+                  - system/archives/the-third-age.md
+                  - system/archives/atlantis.md
+                  - system/archives/pentagram-and-tirawon.md
+              - Development:
+                - Development: dev/development.md
+                - Extensions:
+                  - dev/extensions/extended-commands.md
+                  - dev/extensions/fftools.md
+                - Algorithms:
+                  - dev/algorithms/auto-event-response.md
+                  - dev/algorithms/auto-learning-chains.md
+                  - dev/algorithms/auto-trading.md
+                  - dev/algorithms/auto-transport.md
+                  - dev/algorithms/auto-way-finding.md
+                  - dev/algorithms/optimize-learning-chains.md
+                  - dev/algorithms/optimize-production.md
+                  - dev/algorithms/optimize-transport.md
+                  - dev/algorithms/optimize-way-finding.md
+                - Formats:
+                  - dev/formats/cr.md
+                  - dev/formats/nr.md
+                  - dev/formats/reports.md
+                  - dev/formats/move-template.md
 
       docs_structure: suffix
       # build_only_locale: !ENV [BUILD_ONLY_LOCALE]
@@ -560,24 +626,40 @@ markdown_extensions:
 # ENGLISH navigation structure (also used for FRENCH language)
 nav:
   - Home: index.md
+  # Onboarding: read once, in order
   - Getting-started:
-    - Rules: getting-started/rules.md
-    - Foreword: getting-started/eressea.md
     - Introduction: getting-started/introduction.md
-    - Factions and units: getting-started/factions.md
-    - Races: getting-started/races.md
+    - Foreword: getting-started/eressea.md
     - Quick start: getting-started/quickstart.md
-    - Beginner tips: getting-started/tips.md
-    - Basics: getting-started/basics.md
+    - Rules: getting-started/rules.md
     - First round: getting-started/first-round.md
     - Sending orders: getting-started/commands-send.md
     - Sending orders from Magellan: getting-started/commands-send-from-magellan.md
+    - Basics: getting-started/basics.md
+    - Beginner tips: getting-started/tips.md
     - Puppy protection: getting-started/puppy-protection.md
+  # The world and what populates it (consulted during the game)
   - World:
     - The World: world/world.md
     - Terrains: world/terrains.md
     - Calendar: world/calendar.md
     - Events: world/events.md
+    - Factions and units: world/factions.md
+    - Races: world/races.md
+    - Population growth: world/population-growth.md
+  # Flows only: what is produced, extracted, spent and stored
+  - Economy:
+    - Overview: economy/production.md
+    - Resources: economy/resources.md
+    - Money: economy/silver.md
+    - Items pool: economy/items-pool.md
+  # Everything built with MAKE
+  - Infrastructure:
+    - Buildings: infrastructure/buildings.md
+    - Castles: infrastructure/castles.md
+    - Other buildings: infrastructure/buildings-others.md
+    - Roads: infrastructure/roads.md
+    - Ships: infrastructure/ships.md
   - Movement:
     - Travel: movement/travel.md
     - Sailing: movement/sailing.md
@@ -586,18 +668,6 @@ nav:
     - Modifiers: skills/skills-modifiers.md
     - List: skills/skills-list.md
     - Stealth: skills/stealth.md
-  - Economy:
-    - Overview: economy/production.md
-    - Resources: economy/resources.md
-    - Silver: economy/silver.md
-    - Buildings: economy/buildings.md
-    - Castles: economy/castles.md
-    - Other buildings: economy/buildings-others.md
-    - Roads: economy/roads.md
-    - Ships: economy/ships.md
-    - Faction pool: economy/faction-pool.md
-    - Items pool: economy/items-pool.md
-    - Population growth: economy/population-growth.md
   - Combat:
     - War: combat/war.md
     - Armed unit: combat/armed.md
@@ -618,10 +688,10 @@ nav:
     - Spells:
       - List: magic/spells/list.md
       - Description: magic/spells/descriptions.md
-  - Alchemy:
-    - Overview: alchemy/alchemy.md
-    - Herbs: alchemy/herbs.md
-    - Potions and herbs: alchemy/potions-and-herbs.md
+    - Alchemy:
+      - Overview: magic/alchemy/alchemy.md
+      - Herbs: magic/alchemy/herbs.md
+      - Potions and herbs: magic/alchemy/potions-and-herbs.md
   - Orders:
     - Overview: orders/index.md
     - Sequence: orders/sequence.md
@@ -691,27 +761,11 @@ nav:
       - UNIT: orders/unit.md
       - USE: orders/use.md
       - WORK: orders/work.md
-  - Misc:
-    - Events:
-      - scenarios/christmas.md
-    # - farmers-hike.md # TODO: farmers-hike.md does not exist in docs/
-    # - the-third-age.md
-    - Weekly reports: system/communication/weekly-report.md
-    - blog/xontormia-express.md
-    # TODO: end
-  - References:
-    - War tables: reference/war/war-tables.md
-    - Creatures:
-      - reference/creatures/monsters.md
-      - reference/creatures/dream-eye.md
-      - reference/creatures/iron-golem.md
-      - reference/creatures/mistletoe.md
-      - reference/creatures/mountain-guard.md
-      - reference/creatures/snowman.md
-      - reference/creatures/stone-golem.md
-      - reference/creatures/toad.md
+  # Lookup material: tables, lists, bestiary, scenarios
+  - Reference:
     - Items:
       - Overview: reference/items/items.md
+      - Faction pool: reference/items/faction-pool.md
       - reference/items/amulet-of-true-sight.md
       - reference/items/antimagic-crystal.md
       - reference/items/belt-of-troll-strength.md
@@ -732,41 +786,61 @@ nav:
       - reference/items/stardust.md
       - reference/items/solar-sail.md
       - reference/items/pot-of-toadslime.md
-  - Tools:
-    - tools/desktop/magellan.md
-    - tools/desktop/csmapfx.md
-    - tools/cli/echeck.md
-    - tools/cli/vorlage.md
-    - tools/cli/ehmv.md
-  - Dev:
-    - dev/extensions/extended-commands.md
-    - dev/extensions/fftools.md
-    - dev/development.md
-    - dev/algorithms/auto-event-response.md
-    - dev/algorithms/auto-learning-chains.md
-    - dev/algorithms/auto-trading.md
-    - dev/algorithms/auto-transport.md
-    - dev/algorithms/auto-way-finding.md
-    - dev/algorithms/optimize-learning-chains.md
-    - dev/algorithms/optimize-production.md
-    - dev/algorithms/optimize-transport.md
-    - dev/algorithms/optimize-way-finding.md
-    - dev/formats/cr.md
-    - dev/formats/nr.md
-    - dev/formats/reports.md
-    - dev/formats/move-template.md
-  - System:
-    - system/code-of-conduct.md
-    - system/play-too-much-if.md
-    - system/tips-and-tricks.md
-    - system/tutorials.md
-    - system/faq.md
-    - system/troubleshootings.md
-    - system/player-pages.md
-    - system/contributors.md
-    - system/thanks.md
-    - Archives:
-      - system/archives/eressea-story.md
-      - system/archives/the-third-age.md
-      - system/archives/atlantis.md
-      - system/archives/pentagram-and-tirawon.md
+    - Creatures:
+      - reference/creatures/monsters.md
+      - reference/creatures/dream-eye.md
+      - reference/creatures/iron-golem.md
+      - reference/creatures/mistletoe.md
+      - reference/creatures/mountain-guard.md
+      - reference/creatures/snowman.md
+      - reference/creatures/stone-golem.md
+      - reference/creatures/toad.md
+    - War tables: reference/war/war-tables.md
+    - Scenarios:
+      - reference/scenarios/christmas.md
+  # Tools, help, community and developer documentation
+  - "Tools & Help":
+    - Tools:
+      - Magellan: tools/desktop/magellan.md
+      - CSMap: tools/desktop/csmapfx.md
+      - ECheck: tools/cli/echeck.md
+      - Vorlage: tools/cli/vorlage.md
+      - EHMV: tools/cli/ehmv.md
+    - Help:
+      - FAQ: system/faq.md
+      - Tutorials: system/tutorials.md
+      - Troubleshooting: system/troubleshootings.md
+      - Tips and tricks: system/tips-and-tricks.md
+      - Players: system/player-pages.md
+      - Weekly reports: system/communication/weekly-report.md
+    - Community:
+      - Code of Conduct: system/code-of-conduct.md
+      - Contributors: system/contributors.md
+      - Thanks: system/thanks.md
+      - You play too much if: system/play-too-much-if.md
+      - blog/xontormia-express.md
+      - Archives:
+        - system/archives/eressea-story.md
+        - system/archives/the-third-age.md
+        - system/archives/atlantis.md
+        - system/archives/pentagram-and-tirawon.md
+    - Development:
+      - Development: dev/development.md
+      - Extensions:
+        - dev/extensions/extended-commands.md
+        - dev/extensions/fftools.md
+      - Algorithms:
+        - dev/algorithms/auto-event-response.md
+        - dev/algorithms/auto-learning-chains.md
+        - dev/algorithms/auto-trading.md
+        - dev/algorithms/auto-transport.md
+        - dev/algorithms/auto-way-finding.md
+        - dev/algorithms/optimize-learning-chains.md
+        - dev/algorithms/optimize-production.md
+        - dev/algorithms/optimize-transport.md
+        - dev/algorithms/optimize-way-finding.md
+      - Formats:
+        - dev/formats/cr.md
+        - dev/formats/nr.md
+        - dev/formats/reports.md
+        - dev/formats/move-template.md

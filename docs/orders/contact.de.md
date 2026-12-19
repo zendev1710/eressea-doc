@@ -24,13 +24,13 @@ Man darf Einheiten fremder Parteien normalerweise nichts geben, ohne dass man mi
       EINHEIT x
       KONTAKTIERE EINHEIT a ; erlaube Zahlung.
 
-Einheit a darf Einheit x also die 1000 Silber übergeben. Falls x die einzige bewachende Einheit der Region ist, darf a auch rekrutieren und Steuern eintreiben. Einheit b von Partei ff darf nichts davon. Dafür müsste Einheit x den Befehl `KONTAKTIERE PARTEI ff` geben.
+Einheit a darf Einheit x also die 1&nbsp;000 Silber übergeben. Falls x die einzige bewachende Einheit der Region ist, darf a auch rekrutieren und Steuern eintreiben. Einheit b von Partei ff darf nichts davon. Dafür müsste Einheit x den Befehl `KONTAKTIERE PARTEI ff` geben.
 
 - Einheit x und Einheit y einer Partei bewachen die Region. Damit Einheit a rekrutieren kann, müssen x und y beide `KONTAKTIERE EINHEIT a` oder `KONTAKTIERE PARTEI ff` befehlen.
 
 ## Unterschiede zu HELFE
 
-`KONTAKTIERE` hat eine ähnliche Funktion wie [`HELFE GIB + HELFE BEWACHE`][bef-helfe], ist aber nicht 100%ig dasselbe.
+`KONTAKTIERE` hat eine ähnliche Funktion wie [`HELFE GIB + HELFE BEWACHE`][bef-helfe], ist aber nicht 100&nbsp;%ig dasselbe.
 
 - `KONTAKTIERE` ist für manche Dinge erforderlich, die `HELFE GIB` oder `HELFE BEWACHE` nicht abdeckt, wie zum Beispiel [`GIB PERSONEN`][bef-gib] und manche Zauber.
 - `HELFE` schließt `HELFE SILBER, HELFE KÄMPFE` und `HELFE PARTEITARNUNG` ein.

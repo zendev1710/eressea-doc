@@ -30,7 +30,7 @@ But sometimes the "raw" skill value without bonus is also needed, especially for
 ## Learn skills
 
 Reaching a new skill level becomes more and more difficult with each level.  
-On average, progressing to a new skill level with the [`LEARN`][cmd-learn] order takes approximately a number of weeks equal to the targeted skill level, regardless of changes made by [race][races] or terrain.
+On average, progressing to a new skill level with the [`LEARN`][cmd-learn] order takes approximately a number of weeks equal to the targeted skill level, regardless of changes made by [race][races-id] or terrain.
 The minimum learning time is 1 week. The maximum learning time does not exceed (2 x new level − 1).
 Extreme values ​​are less frequent than the average value. So moving from level 3 to level 4 can take up to 7 weeks, but will take an average of 4 weeks.  
 It takes an average of two weeks for a [dwarf][dwarves] to go from level 3 to level 4 in the Mining skill, as dwarves have a +2 modifier for this skill (4-2=2).
@@ -196,7 +196,7 @@ Other essential combat skills are:
 - [Riding][riding]
 - [Tactics][tactics-id]
 
-All of these skills are particularly important in [battles][war], whether against other factions or monsters.
+All of these skills are particularly important in [battles][war-id], whether against other factions or monsters.
 
 Continue reading: [[list-of-skills]].
 

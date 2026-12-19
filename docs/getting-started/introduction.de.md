@@ -8,7 +8,7 @@ alias: einleitung
 <!-- TODO: logo 180X180 - should be to the left or right part of the page -->
 ![Eressea logo](../assets/images/logo.png "Map view")
 
-In Eressea übernimmst du eine [Partei][parteien] von Personen einer bestimmten [Rasse][rassen], die du dir bei der [Anmeldung][anmeldung] aussuchen kannst. Du wirst dann mit einigen anderen gemeinsam in der Welt von Eressea ausgesetzt und kannst von dort aus mit der Erforschung der Umgebung und der ganzen Welt beginnen.
+In Eressea übernimmst du eine [Partei][factions-de-id] von Personen einer bestimmten [Rasse][races-de-id], die du dir bei der [Anmeldung][anmeldung] aussuchen kannst. Du wirst dann mit einigen anderen gemeinsam in der Welt von Eressea ausgesetzt und kannst von dort aus mit der Erforschung der Umgebung und der ganzen Welt beginnen.
 
 <!-- TODO: icons 160X160 - should be to the left or right part of the page -->
 ![Eressea icons](../assets/images/fantasy-symbols.png "Fantasy symbols")

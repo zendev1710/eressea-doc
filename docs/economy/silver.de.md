@@ -17,8 +17,8 @@ Der Handel kann in Eressea, Regionen mit entsprechenden Luxusgütern vorausgeset
 Silber hat ein Gewicht: je 100 Silberstücke wiegen eine Gewichtseinheit.  
 Bei der Berechnung des Gewichtes wird nicht gerundet - allein ein Silberstück kann also zu viel sein.
 
-Da Personen (der meisten [Rassen][rassen] 5,4 GE tragen können, können sie bis zu 540 Silber mit sich führen; bei 541 Silber sind sie überladen.  
-Ein Boot (50 GE Tragekapazität) kann z.B. eine Person (10 GE bei den meisten [Rassen][rassen]) mit 4000 Silber tragen; schon 4001 Silber wären zu viel.
+Da Personen (der meisten [Rassen][races-de-id] 5,4 GE tragen können, können sie bis zu 540 Silber mit sich führen; bei 541 Silber sind sie überladen.  
+Ein Boot (50 GE Tragekapazität) kann z.B. eine Person (10 GE bei den meisten [Rassen][races-de-id]) mit 4&nbsp;000 Silber tragen; schon 4&nbsp;001 Silber wären zu viel.
 
 ## Ausgaben
 
@@ -44,7 +44,7 @@ Diese Unterhaltskosten fallen schon am Rundenanfang an, müssen also bereits in 
 Steht nicht genug Geld zur Verfügung, kann die Funktion des Gebäudes nicht benutzt werden.  
 Näheres im Kapitel über [Gebäude][buildings-de-id] nachzulesen.
 
-[](){ #hunger-de-id }
+[](){ #starvation-de-id }
 
 ## Hunger
 
@@ -54,7 +54,7 @@ Hungernde Einheiten nehmen Schaden, verlieren also Trefferpunkte. Die verfressen
 
 Eine hungernde Einheit kann keine Personen an andere Einheiten abgeben. Zudem fallen bei hungernden Einheiten die Talentwerte um die Hälfte, sie regenerieren so lange sie hungern keine Lebenspunkte und sie lernen deutlich langsamer als normalerweise. Hungernde oder verwundete Einheiten können aber noch lange Befehle ausführen.
 
-Im Laufe der Zeit erholen sich verwundete Einheiten wieder. Dabei regenerieren Einheiten normalerweise 5% (einige Rassen mehr) ihrer maximalen Trefferpunkte pro Runde hinzu, mindestens aber je einen Punkt pro Person in der Einheit. Untote Einheiten regenerieren nicht.
+Im Laufe der Zeit erholen sich verwundete Einheiten wieder. Dabei regenerieren Einheiten normalerweise 5&nbsp;% (einige Rassen mehr) ihrer maximalen Trefferpunkte pro Runde hinzu, mindestens aber je einen Punkt pro Person in der Einheit. Untote Einheiten regenerieren nicht.
 
 Das Talent Segeln wird bei hungernden Einheiten nur um eine Stufe reduziert. Dennoch ist Hunger auf See eine kritische Situation. Zum einen kann dort niemand außer [Meermenschen][meermenschen] arbeiten, die Besatzung ist also auf Silber von außen angewiesen. Zum anderen kann es geschehen, dass auf Grund der Talentreduzierung nicht mehr genügend Segeltalent zum Manövrieren des Schiffes vorhanden ist, wodurch das Schiff [Schaden][schiff] nimmt und abtreiben kann.
 
@@ -66,7 +66,7 @@ Beherrscht sie das [Ausdauertalent][skill-ausdauer-id] auf hohem Niveau, so kann
 
 Auch Bauern benötigen Unterhalt, den sie normalerweise selbst verdienen und dem Regionsvorrat entnehmen. Ist der Regionsvorrat erschöpft, hungern die Bauern und sterben. Dies kann verschiedene Ursachen haben:
 
-- Die Region ist überbevölkert. In einer Ebene ohne Bäume, in der jeder Bauer 12 Silber verdient, können langfristig nur 12000 Bauern überleben, weil nur 10000 Bauern arbeiten, dabei 120000 verdienen, was nur für 12000 Bauern ausreicht. Kurzfristig kann die Zahl der Bauern höher liegen, so lange noch genügend Silber im Regionsvorrat ist.
+- Die Region ist überbevölkert. In einer Ebene ohne Bäume, in der jeder Bauer 12 Silber verdient, können langfristig nur 12&nbsp;000 Bauern überleben, weil nur 10&nbsp;000 Bauern arbeiten, dabei 120&nbsp;000 verdienen, was nur für 12&nbsp;000 Bauern ausreicht. Kurzfristig kann die Zahl der Bauern höher liegen, so lange noch genügend Silber im Regionsvorrat ist.
 - Die Region ist zwar nicht überbevölkert, aber [arbeitende][bef-arbeite] Spieler-Einheiten belegen einen Teil der Arbeitsplätze.
 - Die Bauern verdienen zwar genug Silber, aber Spieler-Einheiten [treiben][bef-treibe] dieses Silber ein, bevor sich die Bauern damit selbst versorgen können.
 - Des weiteren gibt es Gerüchte über besondere Ereignisse, die zeitweilig oder dauerhaft die Fruchtbarkeit einer Region verschlechtern können, wodurch die Bauern nicht mehr ihren eigenen Unterhalt erarbeiten können.
@@ -82,7 +82,7 @@ Je größer allerdings die Wälder in einer Region sind, um so weniger bebaubare
 Wie viele Personen maximal, d.h. ohne jeglichen Wald, in einer Region arbeiten (nicht wohnen) können, hängt vom Terrain ab (siehe die Tabelle beim Befehl [`ARBEITE`][bef-arbeite]).  
 
 Ein Bauer verdient normalerweise 11 Silber pro Runde.  
-Dieser Lohn kann sich durch den Bonus einer Zitadelle bis auf 16 Silber pro Bauer und Runde erhöhen (s.a. die [Burgen-Tabelle][ubersicht]). Wird z.B. eine Zitadelle in einer Ebene errichtet und ist der Wald abgeholzt, können 10000 Bauern in einer Runde sich selber ernähren und weitere 60000 Silber werden dem Regionssilber hinzugefügt.  
+Dieser Lohn kann sich durch den Bonus einer Zitadelle bis auf 16 Silber pro Bauer und Runde erhöhen (s.a. die [Burgen-Tabelle][ubersicht]). Wird z.B. eine Zitadelle in einer Ebene errichtet und ist der Wald abgeholzt, können 10&nbsp;000 Bauern in einer Runde sich selber ernähren und weitere 60&nbsp;000 Silber werden dem Regionssilber hinzugefügt.  
 
 Arbeitende Einheiten von Spielern verdienen jedoch weniger - schließlich sind sie nur Hilfsarbeiter.  
 Wie viel sie verdienen können (meist 1 Silber weniger als Bauern), ist zum einen im Report angegeben, zum anderen kann man das in der Tabelle beim Befehl [`ARBEITE`][bef-arbeite] nachlesen.
@@ -98,14 +98,14 @@ Hierzu brauchen sie natürlich das Talent Steuereintreiben, außerdem pro Person
 
 Wenn die Bauern nahe am Maximum der Bevölkerungsdichte leben, werden fast alle Geldreserven von den Bauern selber aufgebraucht, so dass sie kein Silber mehr für Steuern "übrig" haben.  
 Steuern können dann trotzdem (in Höhe des Regionsvorrats) eingetrieben werden, aber die nicht versorgten Bauern werden dann verhungern (und dadurch werden die Verdienste auch nicht mehr ...).  
-Gerade hier ist es sinnvoll, eine Burg zu bauen, da damit der Arbeitslohn steigt: Schon bei 12 statt 11 Silber verdienen 2000 Bauern auch 2000 Silber pro Runde mehr!
+Gerade hier ist es sinnvoll, eine Burg zu bauen, da damit der Arbeitslohn steigt: Schon bei 12 statt 11 Silber verdienen 2&nbsp;000 Bauern auch 2&nbsp;000 Silber pro Runde mehr!
 
 Steuereintriben wird durch Bewachung verhindert.
 
 ### Unterhaltung
 
 Das Geld, das den Bauern nach den Steuern noch übrig bleibt, ist das Regionssilber (quasi der Silbervorrat der Bauern).  
-Von diesem Silber sind 5% durch Unterhaltung zu erwirtschaften.  
+Von diesem Silber sind 5&nbsp;% durch Unterhaltung zu erwirtschaften.  
 In der Statistik der Region ist dieser Betrag auch angegeben.  
 Jede Person kann pro Runde und Talentstufe Unterhaltung mit dem Befehl [`UNTERHALTE`][bef-unterhalte] bis zu 20 Silber verdienen, falls die Bauern genügend Geld zur Verfügung haben.
 
@@ -115,12 +115,12 @@ Verdienst und Lebenskosten
 
 <div class="sortable" markdown="1">
 
-| Region | Bäume | Bauern | Arbeitsplätze | Lohn | Einnahmen | Lebenskosten | Überschuss | Unterhaltung |
-|--------|-------|--------|---------------|------|-----------|--------------|------------|--------------|
-| Ebene  | 200   | 3742   | 8400          | 11   | 41162     | 37420        | 3742       | 187          |
-| Ebene  | 200   | 3742   | 8400          | 14   | 52388     | 37420        | 14968      | 748          |
-| Wald   | 818   | 3742   | 3456          | 11   | 38016     | 37420        | 596        | 29           |
-| Wald   | 818   | 3742   | 3456          | 12   | 41472     | 37420        | 4052       | 202          |
+| Region | Bäume | Bauern     | Arbeitsplätze | Lohn | Einnahmen   | Lebenskosten | Überschuss  | Unterhaltung |
+|--------|-------|------------|---------------|------|-------------|--------------|-------------|--------------|
+| Ebene  | 200   | 3&nbsp;742 | 8&nbsp;400    | 11   | 41&nbsp;162 | 37&nbsp;420  | 3&nbsp;742  | 187          |
+| Ebene  | 200   | 3&nbsp;742 | 8&nbsp;400    | 14   | 52&nbsp;388 | 37&nbsp;420  | 14&nbsp;968 | 748          |
+| Wald   | 818   | 3&nbsp;742 | 3&nbsp;456    | 11   | 38&nbsp;016 | 37&nbsp;420  | 596         | 29           |
+| Wald   | 818   | 3&nbsp;742 | 3&nbsp;456    | 12   | 41&nbsp;472 | 37&nbsp;420  | 4&nbsp;052  | 202          |
 
 </div>
 
@@ -128,7 +128,7 @@ Pro Baum können 8 Bauern, pro Schössling 4 Bauern in der Region nicht arbeiten
 
 Im letzten Beispiel kann man auch nachrechnen, dass nicht alle Bauern der Region arbeiten konnten: zu viele Bäume machen Ackerland zunichte.
 
-Nicht berücksichtigt wurde, dass die Bauern meist eine Rücklage haben, von denen sie zum einen bei Überbevölkerung zehren können, und die zum anderen für die Berechnung der Ausgaben für Unterhaltung benutzt werden. In der Regel kann daher auch mehr Silber durch Unterhaltung verdient werden, denn die 5% beziehen sich auf diese Rücklage.
+Nicht berücksichtigt wurde, dass die Bauern meist eine Rücklage haben, von denen sie zum einen bei Überbevölkerung zehren können, und die zum anderen für die Berechnung der Ausgaben für Unterhaltung benutzt werden. In der Regel kann daher auch mehr Silber durch Unterhaltung verdient werden, denn die 5&nbsp;% beziehen sich auf diese Rücklage.
 
 Unterhalten wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
@@ -165,7 +165,7 @@ Handel wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
 Jede Handelsware hat einen festen Grundpreis (siehe Tabelle).  
 Dies ist der Preis, zu dem man die unter Luxusgüter zum angegebenen Preis angegebene Anzahl Luxusgüter ohne Preissteigerung kaufen kann.  
-Sobald jeweils diese Anzahl (entsprechend 1% der Bauern) an Luxusgütern von den Spielern gekauft wurde, steigt der Einkaufspreis um den Grundpreis.  
+Sobald jeweils diese Anzahl (entsprechend 1&nbsp;% der Bauern) an Luxusgütern von den Spielern gekauft wurde, steigt der Einkaufspreis um den Grundpreis.  
 Der Einkaufspreis sinkt in der nächsten Runde wieder auf den einfachen Grundpreis, da die Luxusgüter wieder produziert werden.
 
 Grundpreise von Luxusgütern
@@ -185,9 +185,9 @@ Grundpreise von Luxusgütern
 </div>
 
 Der Verkaufspreis eines Luxusgutes ist ein Vielfaches des Grundpreises und ist im Regionsreport angegeben.  
-Sobald in einer Runde jeweils 1% der Bauern ein Produkt gekauft hat, sinkt der Verkaufspreis um den Grundpreis und steigt in den nächsten Wochen erst langsam wieder an.  
-Jede Runde besteht für jedes Luxusgut eine 10%ige Chance, dass sich der Verkaufspreis um den Grundpreis erhöht.  
-In Regionen, in denen ein [Hafen][andere-gebaude-id] ist, liegt diese Chance bei 20%.  
+Sobald in einer Runde jeweils 1&nbsp;% der Bauern ein Produkt gekauft hat, sinkt der Verkaufspreis um den Grundpreis und steigt in den nächsten Wochen erst langsam wieder an.  
+Jede Runde besteht für jedes Luxusgut eine 10&nbsp;%ige Chance, dass sich der Verkaufspreis um den Grundpreis erhöht.  
+In Regionen, in denen ein [Hafen][andere-gebaude-id] ist, liegt diese Chance bei 20&nbsp;%.  
 Liegt der Kaufpreis bereits beim 25fachen Grundpreis, wird er sich nicht weiter erhöhen.
 
 Die angegebenen Preise und Maxima gelten für alle Parteien der Region zusammen und nicht pro Partei, allerdings pro Luxusgut.  
@@ -198,10 +198,10 @@ Die Preissteigerung bzw. der Preisverfall betrifft also gleichmäßig alle, die 
 
 Beispiele:
 
-- Angenommen, in einer Region mit 8000 Bauern wird für Weihrauch 4 Silber verlangt, und für Gewürze werden 15 Silber geboten.  
-  1% der Bauern sind 80.  
+- Angenommen, in einer Region mit 8&nbsp;000 Bauern wird für Weihrauch 4 Silber verlangt, und für Gewürze werden 15 Silber geboten.  
+  1&nbsp;% der Bauern sind 80.  
   Verkauft ein Händler nun 200 Gewürze, werden die ersten 80 Gewürze zu 15 Silber verkauft, die nächsten 80 Gewürze zu 10 Silber, und die restlichen 40 Gewürze zu 5 Silber.  
-  In der kommenden Woche würden Gewürze hier nur noch für 5 Silber verkauft werden können - wenn der Preis nicht mit einer Wahrscheinlichkeit von 10% wieder auf 10 gestiegen ist.
+  In der kommenden Woche würden Gewürze hier nur noch für 5 Silber verkauft werden können - wenn der Preis nicht mit einer Wahrscheinlichkeit von 10&nbsp;% wieder auf 10 gestiegen ist.
 
 - Werden in der selben Region 100 Weihrauch gekauft, so kosten die ersten 80 Weihrauch 4 Silber, und die nächsten 20 Weihrauch kosten 8 Silber.  
   In der kommenden Woche liegt der Preis für Weihrauch wieder bei 4 Silber und man kann die ersten 80 Weihrauch wieder für diesen Preis einkaufen.  

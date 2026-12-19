@@ -7,10 +7,12 @@ alias: bateaux
 
 # Bateaux
 
-Les bateaux sont construits avec l'ordre [**`MAKE`**&#91;*`niveaux`*&#93;*`type de bateau`*][cmd-make-fr].  
-Les bateaux existants, inachevés ou endommagés sont construits avec **`MAKE`**&#91;*`niveaux`*&#91;&nbsp;`SHIP`&nbsp;&#91;`*`id-bateau`*&#93;.  
+Les bateaux permettent de se déplacer en mer.  
 
-Pour cela, il te faut du bois. Plus le bateau est complexe, plus il est difficile à construire et à commander.
+Ils sont construits avec l'ordre [**`MAKE`**&#91;*`niveaux`*&#93;*`type de bateau`*][cmd-make-fr].  
+Les bateaux existants inachevés ou endommagés, sont construits avec **`MAKE`**&#91;*`niveaux`*&#91;&nbsp;`SHIP`&nbsp;&#91;`*`id-bateau`*&#93;.  
+
+Pour cela, il vous faut du bois. Plus le bateau est complexe, plus il est difficile à construire et à commander.
 Ceci est résumé dans le tableau ci-dessous.  
 
 Pour commencer à construire un bateau, poursuivre sa construction ou le réparer, l'unité a besoin du niveau requis en compétence de construction navale.  
@@ -43,12 +45,20 @@ Donc, si vous avez commencé à construire un Drakkar, vous ne pouvez pas le tra
 Les bateaux nouvellement construits ne sont situés sur aucune côte et peuvent donc partir vers n'importe quelle région océanique voisine.
 
 ## Types de bateau
+
+<!-- ship types are sorted by size -->
+
 <!-- TODO: add information  -->
+
+[](){ #boat-fr-id }
+
 ### Barque
 
 <!-- cspell:disable -->
 *Boat (EN), Boot (DE).*
 <!-- cspell:enable -->
+
+[](){ #longboat-fr-id }
 
 ### Chaloupe
 
@@ -56,11 +66,15 @@ Les bateaux nouvellement construits ne sont situés sur aucune côte et peuvent 
 *Longboat (EN), Langboot (DE).*
 <!-- cspell:enable -->
 
+[](){ #dragonship-fr-id }
+
 ### Drakkar
 
 <!-- cspell:disable -->
 *Dragonship (EN), Drachenschiff (DE).*
 <!-- cspell:enable -->
+
+[](){ #caravel-fr-id }
 
 ### Caravelle
 
@@ -75,6 +89,8 @@ Les bateaux nouvellement construits ne sont situés sur aucune côte et peuvent 
 <!-- cspell:disable -->
 *Trireme (EN), Trireme (DE).*
 <!-- cspell:enable -->
+
+[](){ #galleon-fr-id }
 
 ### Galion
 

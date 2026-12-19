@@ -82,15 +82,15 @@ Burgenbau - Baumaterial, Mindesttalent, Bonus und Erlösanteil
 
 <div class="sortable" markdown="1">
 
-| Typ           |   Sz | Burgenbau | Silberbonus | Erlösanteil | Verteidigungsbonus |
-|---------------|-----:|:---------:|:-----------:|------------:|-------------------:|
-| Grundmauern   |    1 |    T1     |      -      |           - |                  - |
-| Handelsposten |    2 |    T1     |      -      |    6&nbsp;% |                  - |
-| Befestigung   |   10 |    T2     |    +1 S     |   12&nbsp;% |                 +1 |
-| Turm          |   50 |    T3     |    +2 S     |   18&nbsp;% |                 +2 |
-| Burg          |  250 |    T4     |    +3 S     |   24&nbsp;% |                 +3 |
-| Festung       | 1250 |    T5     |    +4 S     |   30&nbsp;% |                 +4 |
-| Zitadelle     | 6250 |    T6     |    +5 S     |   36&nbsp;% |                 +5 |
+| Typ           |         Sz | Burgenbau | Silberbonus | Erlösanteil | Verteidigungsbonus |
+|---------------|-----------:|:---------:|:-----------:|------------:|-------------------:|
+| Grundmauern   |          1 |    T1     |      -      |           - |                  - |
+| Handelsposten |          2 |    T1     |      -      |    6&nbsp;% |                  - |
+| Befestigung   |         10 |    T2     |    +1 S     |   12&nbsp;% |                 +1 |
+| Turm          |         50 |    T3     |    +2 S     |   18&nbsp;% |                 +2 |
+| Burg          |        250 |    T4     |    +3 S     |   24&nbsp;% |                 +3 |
+| Festung       | 1&nbsp;250 |    T5     |    +4 S     |   30&nbsp;% |                 +4 |
+| Zitadelle     | 6&nbsp;250 |    T6     |    +5 S     |   36&nbsp;% |                 +5 |
 
 </div>
 

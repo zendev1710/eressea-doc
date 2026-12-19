@@ -17,7 +17,7 @@ Auch Spieler können unter bestimmten Umständen Einheiten mit Monster-Rassen (z
 ## Untote
 
 Untote stellen den größten Teil der Monster-Partei.
-Sie entstehen da, wo Bauern sterben (durch [Hungersnöte][hunger-de-id] und Seuchen oder als Opfer von [Drachen][drachen]) oder wo Krieger im [Kampf][krieg] fallen.
+Sie entstehen da, wo Bauern sterben (durch [Hungersnöte][starvation-de-id] und Seuchen oder als Opfer von [Drachen][drachen]) oder wo Krieger im [Kampf][krieg] fallen.
 Untote können verschiedene [[talente]] lernen und werden dadurch gefährlicher.
 Sie können aber auch mutieren, wodurch sie nochmals deutlich stärker werden.
 Untote können (wie alle Monster) Spieler-Einheiten angreifen. Im Kampf verfügen sie über verschiedene Spezial-Angriffe und Imunitäten. Sie können mit bloßen Händen angreifen (gelten auch dann als [[bewaffnet]]), können aber auch Waffen tragen.

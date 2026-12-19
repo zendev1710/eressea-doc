@@ -22,7 +22,7 @@ Manchmal wird aber auch der "rohe" Talentwert ohne Boni benötigt, vor allem um 
 ## Talente erlernen
 
 Eine weitere Talentstufe zu erreichen, wird von Stufe zu Stufe schwieriger.  
-Im Mittel dauert der Aufstieg in eine neue Talentstufe mit dem Befehl [LERNE][bef-lerne] in etwa Anzahl von Wochen entsprechend der angepeilten Talentstufe, ohne Berücksichtigung von Modifikationen durch [Rasse][rassen] oder Terrain.  
+Im Mittel dauert der Aufstieg in eine neue Talentstufe mit dem Befehl [LERNE][bef-lerne] in etwa Anzahl von Wochen entsprechend der angepeilten Talentstufe, ohne Berücksichtigung von Modifikationen durch [Rasse][races-de-id] oder Terrain.  
 Die minimale Lernzeit beträgt eine Woche.  
 Die maximale Lernzeit übersteigt (2 x neue Stufe − 1) nicht.  
 Diese Extremwerte kommen weniger häufig vor als die durchschnittliche Dauer.
@@ -57,7 +57,7 @@ LERNE Hiebwaffen
 Ergebnis: Einheit l1 lehrt 10 Personen von Einheit s1 in Ausdauer.  
 Einheit l2 lehrt die restlichen 5 Personen von s1 in Ausdauer und 5 Personen von Einheit s2 in Hiebwaffen.  
 Einheit s1 wird von l1 und l2 gelehrt und lernt doppelt so schnell wie normal.  
-Einheit s2 wird nur zur Hälfte in Ausdauer gelehrt und lernt deshalb nur 50% schneller.  
+Einheit s2 wird nur zur Hälfte in Ausdauer gelehrt und lernt deshalb nur 50&nbsp;% schneller.  
 
 Vorsicht! Lehren mehrere Lehrer-Einheiten mehrere Schüler-Einheiten in verschiedenen Talenten oder Talentstufen seitens der Lehrer, kann es passieren, dass einige Schüler keine oder nicht die richtigen Lehrer abbekommen.  
 Dies lässt sich aufgrund der Interna von Eressea nicht anders gestalten.  
@@ -72,7 +72,7 @@ Die Einheit, welche eines dieser Talente lernt, muss dieses Silber bei sich trag
 Dabei ist es für die Kosten unerheblich, ob die Einheit gelehrt wird oder nicht.  
 Befindet sich die Einheit in einer [Akademie][akademie], verdoppeln sich die Lernkosten teurer Talente.  
 
-Wenn der lernenden Einheit zum Zeitpunkt des Bezahlens nicht der volle Betrag des Geldes zur Verfügung steht, lernt sie anteilig je nach vorhandener Geldmenge, das heißt, wenn sie beispielsweise nur 500 von 550 Silber hat, sinkt ihre Lerngeschwindigkeit um etwa 10%.
+Wenn der lernenden Einheit zum Zeitpunkt des Bezahlens nicht der volle Betrag des Geldes zur Verfügung steht, lernt sie anteilig je nach vorhandener Geldmenge, das heißt, wenn sie beispielsweise nur 500 von 550 Silber hat, sinkt ihre Lerngeschwindigkeit um etwa 10&nbsp;%.
 
 In seltenen Fällen will eine Einheit ein Talent auch wieder loswerden.  
 Dies ist mit dem Befehl [`VERGISS`][bef-vergiss] möglich.

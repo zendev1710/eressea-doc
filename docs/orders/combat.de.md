@@ -25,7 +25,7 @@ Dies verwendet man mit Vorteil, wenn es wirklich auf das letzte bisschen Offensi
 ## `KÄMPFE VORNE`
 
 Im Kampf steht die Einheit an der Front.
-Sie wird versuchen zu fliehen, wenn sie weniger oder gleich 20% ihrer Trefferpunkte hat.
+Sie wird versuchen zu fliehen, wenn sie weniger oder gleich 20&nbsp;% ihrer Trefferpunkte hat.
 Dies verwendet man mit Vorteil für gute Schwertkämpfer.
 Kann auch mit `KÄMPFE` gesetzt werden.
 
@@ -33,18 +33,18 @@ Kann auch mit `KÄMPFE` gesetzt werden.
 
 Die Einheit kämpft in der zweiten Reihe.
 Ist die Front aufgerieben, werden diese Einheiten trotzdem in den Nahkampf hineingezogen! Dies verwendet man mit Vorteil für Schützen.
-Die Einheit versucht zu fliehen, wenn sie weniger oder gleich 20% ihrer Trefferpunkte hat.
+Die Einheit versucht zu fliehen, wenn sie weniger oder gleich 20&nbsp;% ihrer Trefferpunkte hat.
 
 ## `KÄMPFE DEFENSIV`
 
-Wie `KÄMPFE HINTEN`, aber die Einheit wird schon fliehen, wenn sie noch 90% ihrer Trefferpunkte hat.
+Wie `KÄMPFE HINTEN`, aber die Einheit wird schon fliehen, wenn sie noch 90&nbsp;% ihrer Trefferpunkte hat.
 Dies verwendet man mit Vorteil für Magier.
 
 ## `KÄMPFE NICHT`
 
 Die Einheit kämpft nur noch dann mit, wenn sie selber das Ziel eines feindlichen [`ATTACKIERE`][bef-attackiere]-Befehls ist.
 Dies setzt man mit Vorteil für Einheiten ein, die sich aus dem Kampf heraushalten, aber nicht fliehen sollen, weil sie z.B. ein Gebäude besetzt halten sollen.
-Die Einheit versucht zu fliehen, wenn sie noch 90% ihrer Trefferpunkte hat.
+Die Einheit versucht zu fliehen, wenn sie noch 90&nbsp;% ihrer Trefferpunkte hat.
 
 ## `KÄMPFE FLIEHE`
 

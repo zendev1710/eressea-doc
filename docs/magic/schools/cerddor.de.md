@@ -172,9 +172,9 @@ alias: cerddorzauber
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
     Einheiten allerdings, die sich mit ihrem Tarnungs-Talent verstecken, bleiben weiterhin unentdeckt.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
@@ -184,9 +184,9 @@ alias: cerddorzauber
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  
     In einer unsichtbaren Einheit muss jede Person einen Ring tragen.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Ring der Unsichtbarkeit'`  
 
@@ -328,7 +328,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 :   Dieses magische Lied wird, einmal mit Inbrunst gesungen, sich in der Region fortpflanzen, von Mund zu Mund springen und eine Zeitlang überall zu vernehmen sein.  
     Nach wie vielen Wochen der Gesang aus dem Gedächtnis der Region entschwunden ist, ist von dem Geschick des Barden abhängig.  
-    Bis das Lied ganz verklungen ist, wird seine Magie allen Verbündeten des Barden (HELFE BEWACHE), und natürlich auch seinen eigenem Volk, einen einmaligen Bonus von 15% auf die natürliche Widerstandskraft gegen eine Verzauberung verleihen.  
+    Bis das Lied ganz verklungen ist, wird seine Magie allen Verbündeten des Barden (HELFE BEWACHE), und natürlich auch seinen eigenem Volk, einen einmaligen Bonus von 15&nbsp;% auf die natürliche Widerstandskraft gegen eine Verzauberung verleihen.  
 
 | Komponenten | Stufe |  Art   | Rang | Schiff |            Fern.             |
 |:-----------:|:-----:|:------:|:----:|:------:|:----------------------------:|
@@ -370,9 +370,9 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
     (Das soll sie auch an anderer Stelle ausgenutzt haben, ihr Ruf als Falschspielerin war berüchtigt).  
     Handwerker können somit das zehnfache produzieren, und bei einigen anderen Tätigkeiten könnte dies ebenfalls von Nutzen sein.  
 
-|               Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 20 aura, 1 000 silber, 1 permanente aura |  11   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 20 aura, 1&nbsp;000 silber, 1 permanente aura |  11   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Miriams flinke Finger'`  
 
@@ -392,7 +392,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 ### Gesang des schwachen Geistes
 
-:   Dieses Lied, das in die magische Essenz der Region gewoben wird, schwächt die natürliche Widerstandskraft gegen eine Verzauberung einmalig um 15%.  
+:   Dieses Lied, das in die magische Essenz der Region gewoben wird, schwächt die natürliche Widerstandskraft gegen eine Verzauberung einmalig um 15&nbsp;%.  
     Nur die Verbündeten des Barden (HELFE BEWACHE) sind gegen die Wirkung des Gesangs gefeit.  
 
 | Komponenten | Stufe |  Art   | Rang | Schiff |            Fern.             |

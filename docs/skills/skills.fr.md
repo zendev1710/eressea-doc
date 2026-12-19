@@ -25,13 +25,13 @@ Les compétences **qui ne s'améliorent pas** en les **exerçant** sont les suiv
 - la taxation
 
 Dans la plupart des cas, la valeur de compétence affichée dans le rapport est celle à utiliser.  
-Elle inclut les bonus des peuples, régionaux et des éléments comme la famine ou la magie, qui modifient la valeur de la compétence.  
+Elle inclut les bonus des peuples, régionaux et des éléments comme la [famine][starvation-fr-id] ou la magie, qui modifient la valeur de la compétence.  
 Mais parfois, la valeur de compétence "brute" sans bonus est également nécessaire, notamment pour calculer les coûts d'apprentissage de la magie et les temps d'apprentissage.
 
 ## Apprendre des compétences
 
 Atteindre un nouveau niveau de compétence devient de plus en plus difficile à chaque niveau.  
-En moyenne, la progression vers un nouveau niveau de compétence avec la commande [`LEARN`][cmd-learn-fr] prend environ un nombre de semaines égal au niveau de compétence visé, sans tenir compte des modifications apportées par le [peuple][peuples] ou le terrain.  
+En moyenne, la progression vers un nouveau niveau de compétence avec la commande [`LEARN`][cmd-learn-fr] prend environ un nombre de semaines égal au niveau de compétence visé, sans tenir compte des modifications apportées par le [peuple][races-fr-id] ou le terrain.  
 Le temps d'apprentissage minimal est d'1 semaine. La durée maximale d'apprentissage ne dépasse pas (2 x nouveau niveau − 1).  
 Les valeurs extrêmes sont moins fréquentes que la valeur moyenne. Ainsi, passer du niveau 3 au niveau 4 peut prendre jusqu'à 7 semaines, mais prendra en moyenne 4 semaines.  
 Il faut en moyenne deux semaines à un [nain][nains]{title="Dwarves"} pour passer du niveau 3 au niveau 4 dans la compétence Mining, car les nains ont un modificateur de +2 pour cette compétence (4-2=2).

@@ -5,7 +5,7 @@ alias: talentmodifikatoren
 
 # Talentmodifikatoren
 
-Die verschiedenen [Rassen][rassen] haben neben ihren Spezialfähigkeiten unterschiedliche Rekrutierungskosten und Modifikatoren auf [Talente][talente].  
+Die verschiedenen [Rassen][races-de-id] haben neben ihren Spezialfähigkeiten unterschiedliche Rekrutierungskosten und Modifikatoren auf [Talente][talente].  
 Diese sind in dieser Tabelle zusammengefasst.  
 Im Report sind diese Modifikatoren bereits berücksichtigt, das heißt, es wird immer die effektive Stufe angezeigt.  
 
@@ -18,7 +18,7 @@ Rassenmodifikatoren
 | Rekrutierungskosten | 110              | 70           | 130            | 90               | 150                | 80                     | 75                   | 40                       | 80                   | 90               | 80                     |
 | Trefferpunkte       | 24               | 24           | 18             | 20               | 50                 | 18                     | 20                   | 16                       | 24                   | 30               | 20                     |
 | nat. Rüstung        | 0                | 0            | 0              | 0                | 2                  | 0                      | 0                    | 0                        | 2                    | 1                | 0                      |
-| Regeneration        | 5%               | 5%           | 5%             | 5%               | 7.5%               | 5%                     | 5%                   | 10%                      | 5%                   | 7.5%             | 5%                     |
+| Regeneration        | 5&nbsp;%         | 5&nbsp;%     | 5&nbsp;%       | 5&nbsp;%         | 7,5&nbsp;%         | 5&nbsp;%               | 5&nbsp;%             | 10&nbsp;%                | 5&nbsp;%             | 7.5&nbsp;%       | 5&nbsp;%               |
 | Magieresistenz      | 5                | -5           | 10             | 0                | 15                 | 5                      | 0                    | -5                       | 5                    | 10               | 0                      |
 | Alchemie            | 0                | +1           | -1             | -1               | +2                 | 0                      | 0                    | +1                       | 0                    | 0                | 0                      |
 | Armbrustschießen    | 0                | 0            | 0              | 0                | 0                  | +1                     | 0                    | 0                        | +1                   | 0                | 0                      |

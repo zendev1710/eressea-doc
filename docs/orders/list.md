@@ -3,6 +3,8 @@
 alias: list-of-orders
 ---
 
+[](){ #list-of-orders-id }
+
 # List of orders
 
 Under `S`/`L` it is noted whether the [order][orders] is a Short or Long order.  

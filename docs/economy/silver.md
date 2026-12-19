@@ -18,8 +18,8 @@ Especially at the beginning of your ventures, trading might be the biggest sourc
 Silver has a weight: each 100 pieces of silver equal one unit of weight (UW/lbs).  
 There is no rounding: even one piece of silver above your carrying limit can overload.
 
-Because persons (of most [[races]]) can carry 5.4 UW/lbs, they can carry up to 540 silver with them; when carrying 541 silver a single person is overloaded.  
-A [boat][boat] (50 lbs capacity), for example, can carry one person (10 lbs for most [[races]]) with 4000 Silver; even 4001 silver would be too much.
+Because persons (of most [races][races-id]) can carry 5.4 UW/lbs, they can carry up to 540 silver with them; when carrying 541 silver a single person is overloaded.  
+A [boat][boat] (50 lbs capacity), for example, can carry one person (10 lbs for most [races][races-id]) with 4000 Silver; even 4001 silver would be too much.
 
 ## Expenses
 
@@ -27,7 +27,7 @@ A [boat][boat] (50 lbs capacity), for example, can carry one person (10 lbs for 
 
 If you want to [recruit][cmd-recruit] people, all you need is enough small change, because those willing to be recruited are often particularly thirsty.  
 Depending on the race, you have to spend between 40 and 150 silver as recruitment costs for each person you recruit.  
-The amount of the recruitment costs depends on the race and can be found in the [modifiers table][races].
+The amount of the recruitment costs depends on the race and can be found in the [modifiers table][races-id].
 
 Recruitment is prevented by guarding.
 
@@ -43,6 +43,8 @@ Some buildings also require a weekly maintenance cost in order to function.
 These maintenance costs are incurred at the start of the round, i.e. they must be collected in the preliminary round and are due as soon as the building has been started (i.e. even for half-finished buildings).  
 If there is not enough silver available, the function of the building cannot be used.  
 More details can be found in the chapter on [buildings][buildings-id].
+
+[](){ #starvation-id }
 
 ## Starvation
 

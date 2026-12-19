@@ -84,7 +84,7 @@ L'ordre d'affichage des unités d'une faction dans un rapport définit la priori
 Les mages, les percepteurs, les tacticiens et autres unités importantes doivent donc être placés le plus haut possible.  
 L'argent est presque toujours distribué du haut vers le bas (bien que cela ne soit pas garanti par le Maître de Jeu !).  
 
-Si une région manque d'argent pour nourrir tout le monde, par négligence ou vol, les unités de rang supérieur s'accapareront la nourriture en premier, laissant les suivantes  mourir de faim.  
+Si une région manque d'argent pour nourrir tout le monde, par négligence ou vol, les unités de rang supérieur s'accapareront la nourriture en premier, laissant les suivantes [mourir de faim][starvation-fr-id].  
 
 Si un seul membre d'une unité souffre de la faim, l'unité entière subit le désavantage de voir ses compétences réduites de moitié.  
 Par conséquent, placer une unité de 100 collecteurs d'impôts tout en bas d'une région n'est peut-être pas la meilleure stratégie.  

@@ -101,9 +101,9 @@ alias: draigzauber
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen [Ring der Unsichtbarkeit][ring-der-unsichtbarkeit-id] geschützt sind, zu sehen.  
     Einheiten allerdings, die sich mit ihrem Tarnungs-Talent verstecken, bleiben weiterhin unentdeckt.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 50 aura, 3000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                  | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:---------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 50 aura, 3&nbsp;000 silber, 1 permanente aura |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
@@ -218,9 +218,9 @@ alias: draigzauber
 :   Dieses mächtige Ritual erschafft einen Ring der Macht.  
     Ein Ring der Macht erhöht die Stärke jedes Zaubers, den sein Träger zaubert, als wäre der Magier eine Stufe besser.  
 
-|               Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 100 aura, 1 permanente aura, 4000 silber |   9   | Normal |  5   | :material-check:{ .success } |       |
+|                  Komponenten                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 100 aura, 1 permanente aura, 4&nbsp;000 silber |   9   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen Ring der Macht'`  
 

@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: peuples-fr
 ---
+
+[](){ #races-fr-id }
 
 # Peuples
 
@@ -47,7 +48,7 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
   La compétence peut perdre jusqu'à 3 tours d'apprentissage (40 %) ou augmenter jusqu'à 3 tours d'apprentissage (60 %).
   Il n'en résulte pas de valeurs négatives; aucune compétence ne peut descendre en dessous du niveau 0.
 - Les démons dévorent des paysans à chaque tour.
-  Un paysan nourrit 10 démons. Les démons qui ne reçoivent pas de nourriture (pas assez de paysans) perdent des points de vie et sont soumis à la réduction de compétences selon la règle normale de la [famine][famine].
+  Un paysan nourrit 10 démons. Les démons qui ne reçoivent pas de nourriture (pas assez de paysans) perdent des points de vie et sont soumis à la réduction de compétences selon la règle normale de la [famine][starvation-fr-id].
   Les unités se nourrissent des paysans dans l'ordre où ils apparaissent dans le [rapport][cr-fr-id].
 - Les démons [recrutés][recruter] ne sont pas déduits de la réserve de paysans.
   Cependant, pour des raisons techniques de jeu, la limite de recrutement par région s'applique quand même.
@@ -167,7 +168,7 @@ Dans les déserts et les marais, régions qu'ils affectionnent, ils bénéficien
 Dans les montagnes et les glaciers, ils reçoivent un malus de **-1**.  
 
 Les insectes ne peuvent normalement pas entrer dans les glaciers, et ne peuvent pas y être recrutés, il y fait trop froid.  
-Ceux qui pénètrent malgré tout dans un glacier perdent des points de vie et voient leur compétence réduite de moitié selon la règle normale de la [famine][famine].
+Ceux qui pénètrent malgré tout dans un glacier perdent des points de vie et voient leur compétence réduite de moitié selon la règle normale de la [famine][starvation-fr-id].
 
 Durant les **mois d'hiver** ([Feu du Foyer][feu-du-foyer]{title="Hearth Fire"}, [Vent des Glaces][vent-des-glaces]{title="Icewind"} et [Neiges Envoûtantes][neiges-envoutantes]{title="Snowbane"}), les insectes peuvent **recruter uniquement dans les déserts**.  
 Il est cependant possible grâce à l'[alchimie][alchimie]{title="Alchemy"} de [créer][make-potions-fr-id] une [potion de chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"} qui permet de recruter dans d'autres types de région.

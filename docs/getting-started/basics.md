@@ -7,7 +7,7 @@ alias: basics
 
 Just because there is no winner in Eressea doesn't mean you can't lose.  
 
-We often see avoidable mistakes among beginners that lead to one [faction][factions] being eliminated from the game early because a rule was not fully understood, or the player encountering problems unprepared.  
+We often see avoidable mistakes among beginners that lead to one [faction][factions-id] being eliminated from the game early because a rule was not fully understood, or the player encountering problems unprepared.  
 
 The following basic things every player should understand.  
 

@@ -27,7 +27,7 @@ It is similar to a permanent [`CONTACT`][cmd-contact] for [`GIVE`][cmd-give].
 
 ## `HELP COMBAT`
 
-Your own combat-ready units (except those with `COMBAT FLEE` or `COMBAT NOT`) will [join a fight][war] if the allied faction is being attacked.
+Your own combat-ready units (except those with `COMBAT FLEE` or `COMBAT NOT`) will [join a fight][war-id] if the allied faction is being attacked.
 
 ## `HELP SILVER`
 

@@ -11,7 +11,7 @@ alias: bef-beschreibe
 **`BESCHREIBE PRIVAT`**`"`*`text`*`"`  
 
 Die Beschreibung für das aufgeführte Objekt wird geändert.
-Diese Beschreibung wird jeweils nach dem Objekt aufgelistet und kann bis zu 8191 Zeichen lang sein.  
+Diese Beschreibung wird jeweils nach dem Objekt aufgelistet und kann bis zu 8&nbsp;191 Zeichen lang sein.  
 
 Der Computer vergibt bei der Erschaffung von Objekten keine Beschreibungen.  
 

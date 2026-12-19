@@ -279,7 +279,7 @@ Here is a brief overview:
 - [`RECRUIT`][cmd-recruit]
 - [`ENTERTAIN`][cmd-entertain]
 
-Continue reading: [[factions]].
+Continue reading: [factions][factions-id].
 
 [^1]: despite many trees
 

@@ -8,7 +8,7 @@ alias: naviguer
 Seuls les [bateaux][bateaux-id] permettent de quitter son île et ainsi, par exemple, d'ouvrir de nouveaux marchés ou d'établir un contact direct avec d'autres factions.  
 Avec un bateau, on peut naviguer jusqu'à 7 régions, et même plus loin avec des capitaines aquariens ou de la magie.  
 
-Tous les bateaux plus grands qu'une [barque][barque]{title="Boat"} (et cela inclut les [chaloupes][chaloupe]{title="Longboat"}) ne peuvent accoster que dans les plaines et les forêts.  
+Tous les bateaux plus grands qu'une [barque][barque]{title="Boat"} (et cela inclut les [chaloupes][longboat-fr-id]{title="Longboat"}) ne peuvent accoster que dans les plaines et les forêts.  
 Tous les autres types de régions (par exemple les montagnes, les hauts-plateaux, les marais, etc.) ont besoin d'un **[port][port]** pour que les bateaux puissent accoster.  
 Si un bateau tente d'accoster dans une région inappropriée, il subit des [dommages][dommages-aux-bateaux].  
 Les bateaux peuvent cependant appareiller n'importe où, on peut donc construire des bateaux dans toutes les régions côtières et les mettre à l'eau.  

@@ -152,7 +152,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un artiste.
 *Endurance (EN), Ausdauer (DE)*.
 <!-- cspell:enable -->
 
-Cette capacité permet à une unité d'encaisser plus de points de dégâts au combat et de mieux résister à la [famine][famine]{title="Starvation"}.  
+Cette capacité permet à une unité d'encaisser plus de points de dégâts au combat et de mieux résister à la [famine][starvation-fr-id].  
 
 En pratique, une unité [bénéficie d'un bonus de PV][table-endurance-fr-id], dont la valeur est fonction de son **niveau en endurance** et de **son peuple**.  
 

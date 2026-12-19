@@ -10,7 +10,7 @@ alias: introduction
 <!-- TODO: logo 180X180 - should be to the left or right part of the page -->
 ![Eressea logo](../assets/images/logo.png "Eressea map view")
 
-In Eressea, each player takes charge of a [faction][factions] of people of a certain [race][races] that they can choose at [sign up][registration]. Players are then dropped into the world of Eressea with a few others and can begin to explore the surrounding area and more from there.
+In Eressea, each player takes charge of a [faction][factions-id] of people of a certain [race][races-id] that they can choose at [sign up][registration]. Players are then dropped into the world of Eressea with a few others and can begin to explore the surrounding area and more from there.
 
 <!-- TODO: icons 160X160 - should be to the left or right part of the page -->
 ![Eressea icons](../assets/images/fantasy-symbols.png "Fantasy symbols")
@@ -19,7 +19,7 @@ Eressea is a fantastic world. Creatures such as [elves] and [dwarves][dwarves] p
 
 Eressea is a large world. Hundreds of peoples live on the islands of Eressea, and many of them will probably never meet, as it can take years to bridge the distances.
 
-Eressea is a complex world. Leading a nation is no easy task. There is a lot to consider to ensure that everything runs smoothly, and the neighbours are also involved. Agreements have to be made, there may be quarrels, even [[war]]. And even if everything goes well, Eressea takes up a lot of time. Whilst you barely need an hour a week at the beginning, this can later increase to ten or more hours a week.
+Eressea is a complex world. Leading a nation is no easy task. There is a lot to consider to ensure that everything runs smoothly, and the neighbours are also involved. Agreements have to be made, there may be quarrels, even [war][war-id]. And even if everything goes well, Eressea takes up a lot of time. Whilst you barely need an hour a week at the beginning, this can later increase to ten or more hours a week.
 
 <!-- TODO: icons 160X160 - should be to the left or right part of the page -->
 ![Eressea report](../assets/images/nr-report.jpg "An NR report")

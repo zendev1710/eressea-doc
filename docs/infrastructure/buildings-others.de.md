@@ -20,24 +20,24 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 <div class="sortable" markdown="1">
 
-| Gebäude                                    | Baukosten |      |       |        | Talent | Unterhalt |            | Max.  | Kapazität   |
-|--------------------------------------------|-----------|------|-------|--------|--------|-----------|------------|-------|-------------|
-|                                            | Stein     | Holz | Eisen | Silber |        | Silber    | Ressourcen |       |             |
-| [Leuchtturm][leuchtturm]                   | 2         | 1    | 1     | 100    | 3      | 100       | --         | keins | 4 Einheiten |
-| [Bergwerk][bergwerk]                       | 5         | 10   | 1     | 250    | 4      | 500       | --         | keins | Größe       |
-| [Steinbruch][steinbruch]                   | 1         | 5    | 1     | 250    | 2      | 250       | --         | keins | Größe       |
-| [Sägewerk][sagewerk]                       | 5         | 5    | 3     | 200    | 3      | 250       | --         | keins | Größe       |
-| [Schmiede][schmiede]                       | 5         | 5    | 2     | 200    | 3      | 300       | 1 Holz     | keins | Größe       |
-| [Pferdezucht][pferdezucht]                 | 2         | 4    | 1     | 100    | 2      | 150       | --         | keins | Größe       |
-| [Hafen][hafen]                             | 5         | 5    | --    | 250    | 3      | 250       | --         | 25    | Größe       |
-| [Karawanserei][karawanserei]               | 1         | 5    | 1     | 500    | 2      | 3000      | 2 Pferde   | 10    | Größe       |
-| [Akademie][akademie]                       | 5         | 5    | 1     | 500    | 3      | 1000      | --         | 25    | Größe       |
-| [Magierturm][buildings-mage-tower-de-id]\* | 5         | 3    | 3     | 500    | 5      | 1000      | --         | 50    | 2 Personen  |
-| [Damm][damm]                               | 5         | 10   | 1     | 500    | 4      | 1000      | 3 Holz     | 50    | Größe       |
-| [Tunnel][buildings-tunnel-de-id]           | 10        | 5    | 1     | 300    | 6      | 100       | 2 Stein    | 100   | Größe       |
-| [Taverne][taverne]                         | 4         | 3    | 1     | 200    | 2      | 5\*Größe  | --         | keins | Größe       |
-| [Monument][buildings-monument-de-id]       | 1         | 1    | 1     | 400    | 4      | --        | --         | keins | Größe       |
-| [Steinkreis]                               | 5         | 5    | --    | --     | 2      | --        | --         | 100   | 3 Personen  |
+| Gebäude                                    | Baukosten |      |       |        | Talent |  Unterhalt |            | Max.  | Kapazität   |
+|--------------------------------------------|-----------|------|-------|--------|--------|-----------:|------------|-------|-------------|
+|                                            | Stein     | Holz | Eisen | Silber |        |     Silber | Ressourcen |       |             |
+| [Leuchtturm][leuchtturm]                   | 2         | 1    | 1     | 100    | 3      |        100 | --         | keins | 4 Einheiten |
+| [Bergwerk][bergwerk]                       | 5         | 10   | 1     | 250    | 4      |        500 | --         | keins | Größe       |
+| [Steinbruch][steinbruch]                   | 1         | 5    | 1     | 250    | 2      |        250 | --         | keins | Größe       |
+| [Sägewerk][sagewerk]                       | 5         | 5    | 3     | 200    | 3      |        250 | --         | keins | Größe       |
+| [Schmiede][schmiede]                       | 5         | 5    | 2     | 200    | 3      |        300 | 1 Holz     | keins | Größe       |
+| [Pferdezucht][pferdezucht]                 | 2         | 4    | 1     | 100    | 2      |        150 | --         | keins | Größe       |
+| [Hafen][hafen]                             | 5         | 5    | --    | 250    | 3      |        250 | --         | 25    | Größe       |
+| [Karawanserei][karawanserei]               | 1         | 5    | 1     | 500    | 2      | 3&nbsp;000 | 2 Pferde   | 10    | Größe       |
+| [Akademie][akademie]                       | 5         | 5    | 1     | 500    | 3      | 1&nbsp;000 | --         | 25    | Größe       |
+| [Magierturm][buildings-mage-tower-de-id]\* | 5         | 3    | 3     | 500    | 5      | 1&nbsp;000 | --         | 50    | 2 Personen  |
+| [Damm][damm]                               | 5         | 10   | 1     | 500    | 4      | 1&nbsp;000 | 3 Holz     | 50    | Größe       |
+| [Tunnel][buildings-tunnel-de-id]           | 10        | 5    | 1     | 300    | 6      |        100 | 2 Stein    | 100   | Größe       |
+| [Taverne][taverne]                         | 4         | 3    | 1     | 200    | 2      |   5\*Größe | --         | keins | Größe       |
+| [Monument][buildings-monument-de-id]       | 1         | 1    | 1     | 400    | 4      |         -- | --         | keins | Größe       |
+| [Steinkreis]                               | 5         | 5    | --    | --     | 2      |         -- | --         | 100   | 3 Personen  |
 
 </div>
 
@@ -49,14 +49,14 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 <!-- TODO: add headers -->
 
-|                            |                                              |
-|----------------------------|----------------------------------------------|
-| Baukosten pro Größenpunkt: | 5 Steine, 5 Holz, 1 Eisen, 500 Silber        |
-| Baukosten gesamt:          | 125 Steine, 125 Holz, 25 Eisen, 12500 Silber |
-| Mindestbautalent:          | T3                                           |
-| Unterhalt pro Runde:       | 1000 Silber                                  |
-| Größenbegrenzung:          | 25                                           |
-| Kapazität:                 | Personen entsprechend Größe                  |
+|                            |                                                    |
+|----------------------------|----------------------------------------------------|
+| Baukosten pro Größenpunkt: | 5 Steine, 5 Holz, 1 Eisen, 500 Silber              |
+| Baukosten gesamt:          | 125 Steine, 125 Holz, 25 Eisen, 12&nbsp;500 Silber |
+| Mindestbautalent:          | T3                                                 |
+| Unterhalt pro Runde:       | 1&nbsp;000 Silber                                  |
+| Größenbegrenzung:          | 25                                                 |
+| Kapazität:                 | Personen entsprechend Größe                        |
 
 - Einheiten, die in einer Akademie lernen, können mit einer Chance von 1/3 in dieser Woche einmal zusätzlich lernen; wenn sie einen Lehrer haben sogar mit einer Chance von 2/3.
 - Lernen in einer Akademie kostet bei nicht kostenpflichtigen Talenten 50 Silber pro Person, bei kostenpflichtigen Talenten das Doppelte der normalen Lernkosten.
@@ -92,14 +92,14 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 ## Damm
 
-|                            |                                              |
-|----------------------------|----------------------------------------------|
-| Baukosten pro Größenpunkt: | 5 Steine, 10 Holz, 1 Eisen, 500 Silber       |
-| Baukosten gesamt:          | 250 Steine, 500 Holz, 50 Eisen, 25000 Silber |
-| Mindestbautalent:          | T4                                           |
-| Unterhalt pro Runde:       | 1000 Silber, 3 Holz                          |
-| Größenbegrenzung:          | 50                                           |
-| Kapazität:                 | Personen entsprechend Größe                  |
+|                            |                                                    |
+|----------------------------|----------------------------------------------------|
+| Baukosten pro Größenpunkt: | 5 Steine, 10 Holz, 1 Eisen, 500 Silber             |
+| Baukosten gesamt:          | 250 Steine, 500 Holz, 50 Eisen, 25&nbsp;000 Silber |
+| Mindestbautalent:          | T4                                                 |
+| Unterhalt pro Runde:       | 1&nbsp;000 Silber, 3 Holz                          |
+| Größenbegrenzung:          | 50                                                 |
+| Kapazität:                 | Personen entsprechend Größe                        |
 
 - Ein Damm ermöglicht den Straßenbau in Sümpfen. Wird der Damm zerstört, so wird die Hälfte der Straße vernichtet. Eine fertige Straße bleibt bestehen, wenn der Gebäudeunterhalt nicht bezahlt wird.
 - Der Damm funktioniert nur, wenn er voll ausgebaut ist!
@@ -113,7 +113,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 |                            |                                           |
 |----------------------------|-------------------------------------------|
 | Baukosten pro Größenpunkt: | 5 Steine, 5 Holz, 250 Silber              |
-| Baukosten gesamt:          | 125 Steine, 125 Holz, 6250 Silber         |
+| Baukosten gesamt:          | 125 Steine, 125 Holz, 6&nbsp;250 Silber   |
 | Mindestbautalent:          | T3                                        |
 | Unterhalt pro Runde:       | 250 Silber                                |
 | Größenbegrenzung:          | 25                                        |
@@ -122,23 +122,23 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 - Schiffe größer als ein Boot können auch in Nichtebenen anlegen, wenn ein Hafen vorhanden ist.
 - Eine Region mit Hafen kann als "Kanalregion" genutzt werden, d.h. ein Schiff in dem Hafen kann in jede beliebige andere Richtung mit Ozean davon segeln.
 - Voraussetzung ist in beiden Fällen, dass der Hafeneigner dem Kapitän [HELFE BEWACHE][bef-helfe] gesetzt hat oder der selben Partei angehört.
-- Der Eigentümer erhält 10% aller Handelseinnahmen, zusätzlich zu eventuellen Einnahmen durch Burgen.
-- Der Eigentümer erhält (2 \* Handeln)% aller Luxusgüter, die sich auf einlaufenden Schiffen befinden, es sei denn, die die Gegenstände tragende Einheit ist besser getarnt als die Wahrnehmung des Hafenmeisters (Schmuggel) oder der Schiffskapitän ist mit dem Hafenmeister alliiert.
-- In Regionen mit Hafen steigen die Preise für Luxusgüter mit einer Wahrscheinlichkeit von 20% (normalerweise 10%).
+- Der Eigentümer erhält 10&nbsp;% aller Handelseinnahmen, zusätzlich zu eventuellen Einnahmen durch Burgen.
+- Der Eigentümer erhält (2 \* Handeln)&nbsp;% aller Luxusgüter, die sich auf einlaufenden Schiffen befinden, es sei denn, die die Gegenstände tragende Einheit ist besser getarnt als die Wahrnehmung des Hafenmeisters (Schmuggel) oder der Schiffskapitän ist mit dem Hafenmeister alliiert.
+- In Regionen mit Hafen steigen die Preise für Luxusgüter mit einer Wahrscheinlichkeit von 20&nbsp;% (normalerweise 10&nbsp;%).
 - Ein Hafen funktioniert nur, wenn er voll ausgebaut ist. Es kann nur einen Hafen pro Region geben. Wer zuerst fertig ist, hat gewonnen ... Der halbfertige Hafen kann mit dem Befehl [ZERSTÖRE][bef-zerstore-id] zerstört werden.
 
 [](){ #buildings-caravanserai-de-id }
 
 ## Karawanserei
 
-|                            |                                           |
-|----------------------------|-------------------------------------------|
-| Baukosten pro Größenpunkt: | 1 Stein, 5 Holz, 1 Eisen, 500 Silber      |
-| Baukosten gesamt:          | 10 Steine, 50 Holz, 10 Eisen, 5000 Silber |
-| Mindestbautalent:          | T2                                        |
-| Unterhalt pro Runde:       | 3000 Silber, 2 Pferde                     |
-| Größenbegrenzung:          | 10                                        |
-| Kapazität:                 | Personen entsprechend Größe               |
+|                            |                                                 |
+|----------------------------|-------------------------------------------------|
+| Baukosten pro Größenpunkt: | 1 Stein, 5 Holz, 1 Eisen, 500 Silber            |
+| Baukosten gesamt:          | 10 Steine, 50 Holz, 10 Eisen, 5&nbsp;000 Silber |
+| Mindestbautalent:          | T2                                              |
+| Unterhalt pro Runde:       | 3&nbsp;000 Silber, 2 Pferde                     |
+| Größenbegrenzung:          | 10                                              |
+| Kapazität:                 | Personen entsprechend Größe                     |
 
 - Ermöglicht Straßenbau in Wüsten. Wird die Karawanserei komplett zerstört, wird die Hälfte der Straße vernichtet. Eine fertige Straße bleibt bestehen, wenn der Gebäudeunterhalt nicht bezahlt wird.
 - Verdoppelt in Wüsten das dort mögliche Handelsvolumen. Der Besitzer erhält einen Erlösanteil vom Handel entsprechend den Burgen (siehe [Tabelle zu Burgen][ubersicht]).
@@ -160,13 +160,13 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 <div class="sortable" markdown="1">
 
-| Größe | Wahrnehmung | Sichtweite |
-|-------|-------------|------------|
-| 10    | 3           | 1          |
-| 10    | 6           | 2          |
-| 100   | 9           | 3          |
-| 1000  | 12          | 4          |
-| etc   |             |            |
+|      Größe | Wahrnehmung | Sichtweite |
+|-----------:|------------:|:----------:|
+|         10 |           3 |     1      |
+|         10 |           6 |     2      |
+|        100 |           9 |     3      |
+| 1&nbsp;000 |          12 |     4      |
+|        etc |             |            |
 
 </div>
 
@@ -181,19 +181,19 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 <!-- TODO: add headers -->
 
-|                            |                                                                      |
-|----------------------------|----------------------------------------------------------------------|
-| Baukosten pro Größenpunkt: | 5 Steine, 3 Holz, 2 Mallorn, 3 Eisen, 2 Laen, 500 Silber             |
-| Baukosten gesamt:          | 250 Steine, 150 Holz, 100 Mallorn, 150 Eisen, 100 Laen, 25000 Silber |
-| Mindestbautalent:          | T5                                                                   |
-| Unterhalt pro Runde:       | 1000 Silber                                                          |
-| Größenbegrenzung:          | 50                                                                   |
-| Kapazität:                 | 2 Personen                                                           |
+|                            |                                                                            |
+|----------------------------|----------------------------------------------------------------------------|
+| Baukosten pro Größenpunkt: | 5 Steine, 3 Holz, 2 Mallorn, 3 Eisen, 2 Laen, 500 Silber                   |
+| Baukosten gesamt:          | 250 Steine, 150 Holz, 100 Mallorn, 150 Eisen, 100 Laen, 25&nbsp;000 Silber |
+| Mindestbautalent:          | T5                                                                         |
+| Unterhalt pro Runde:       | 1&nbsp;000 Silber                                                          |
+| Größenbegrenzung:          | 50                                                                         |
+| Kapazität:                 | 2 Personen                                                                 |
 
-- In einem Magierturm regeneriert ein Magier 75% mehr Aura.
+- In einem Magierturm regeneriert ein Magier 75&nbsp;% mehr Aura.
 - Die Stärke jedes Zaubers, der von einem Magierturm aus gesprochen wird, erhöht sich, als wäre der Zauber mit einer Stufe mehr gezaubert worden.
 - Patzer passieren deutlich seltener.
-- Das Gebäude selbst hat 40% erhöhte Magieresistenz.
+- Das Gebäude selbst hat 40&nbsp;% erhöhte Magieresistenz.
 - Ein Magierturm funktioniert nur, wenn er voll ausgebaut ist!
 
 [](){ #buildings-monument-de-id }
@@ -226,7 +226,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 | Kapazität:                 | Personen entsprechend Größe           |
 
 - In einer Pferdezucht können mit dem Befehl [ZÜCHTE][bef-zuchte-id] Pferde gezüchtet werden. Hierzu braucht der Pferdezüchter das Talent Pferdezucht und mindestens zwei Pferde.
-- Die Chance ein Pferd zu züchten entspricht dem Talent des Pferdezüchters. Zusätzlich hat er entsprechend seinem Talent mehrere Versuche. Hat ein Pferdezüchter T5, so hat er 5 Versuche zu je 5% ein Pferd zu züchten.
+- Die Chance ein Pferd zu züchten entspricht dem Talent des Pferdezüchters. Zusätzlich hat er entsprechend seinem Talent mehrere Versuche. Hat ein Pferdezüchter T5, so hat er 5 Versuche zu je 5&nbsp;% ein Pferd zu züchten.
 - Für jeden Zuchtversuch benötigt der Züchter ein Pferd. Sind nicht genug Pferde vorhanden, verfallen die Versuche.
 
 [](){ #buildings-sawmill-de-id }
@@ -299,9 +299,9 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 - Ein Steinkreis kann durch einen mächtigen Zauber [gesegnet werden][segne-steinkreis]. Dieser entfaltet dann einige sonderbare Wirkungen. Unter anderem scheint er die überaus seltenen Elfenpferde anzulocken. Außerdem können Magier in dem Gebäude die Verbindung zwischen Astralraum und Realwelt unterbrechen.
 - Ein Steinkreis funktioniert nur, wenn er voll ausgebaut und gesegnet ist!
-- In einem gesegneten Steinkreis regeneriert ein Magier 50% mehr Aura.
+- In einem gesegneten Steinkreis regeneriert ein Magier 50&nbsp;% mehr Aura.
 - Die Stärke jedes Zaubers, der von einem gesegneten Steinkreis aus gesprochen wird, erhöht sich, als wäre der Zauber mit einer Stufe mehr gezaubert worden.
-- Insassen haben 30% zusätzliche Magieresistenz.
+- Insassen haben 30&nbsp;% zusätzliche Magieresistenz.
 
 [](){ #buildings-inn-de-id }
 
@@ -315,21 +315,21 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 | Größenbegrenzung:          | keine                                |
 | Kapazität:                 | Personen entsprechend Größe          |
 
-- Einheiten in einer Taverne regenerieren 50% schneller.
+- Einheiten in einer Taverne regenerieren 50&nbsp;% schneller.
 - Einheiten in einer Taverne verbrauchen 14 Silber als Unterhalt!
 
 [](){ #buildings-tunnel-de-id }
 
 ## Tunnel
 
-|                            |                                                |
-|----------------------------|------------------------------------------------|
-| Baukosten pro Größenpunkt: | 10 Steine, 5 Holz, 1 Eisen, 300 Silber         |
-| Baukosten gesamt:          | 1000 Steine, 500 Holz, 100 Eisen, 30000 Silber |
-| Mindestbautalent:          | T6                                             |
-| Unterhalt pro Runde:       | 100 Silber, 2 Steine                           |
-| Größenbegrenzung:          | 100                                            |
-| Kapazität:                 | Personen entsprechend Größe                    |
+|                            |                                                            |
+|----------------------------|------------------------------------------------------------|
+| Baukosten pro Größenpunkt: | 10 Steine, 5 Holz, 1 Eisen, 300 Silber                     |
+| Baukosten gesamt:          | 1&nbsp;000 Steine, 500 Holz, 100 Eisen, 30&nbsp;000 Silber |
+| Mindestbautalent:          | T6                                                         |
+| Unterhalt pro Runde:       | 100 Silber, 2 Steine                                       |
+| Größenbegrenzung:          | 100                                                        |
+| Kapazität:                 | Personen entsprechend Größe                                |
 
 - Ein Tunnel ermöglicht den Straßenbau in Gletschern. Wird der Tunnel zerstört, so wird die Hälfte der Straße vernichtet. Eine fertige Straße bleibt bestehen, wenn der Gebäudeunterhalt nicht bezahlt wird.
 - Der Tunnel funktioniert nur, wenn er voll ausgebaut ist!

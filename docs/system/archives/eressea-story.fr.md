@@ -44,7 +44,7 @@ En voici une liste, loin d'être complète.
 
 Un jour
 
-- Les [peuples][peuples] sont introduits dans le jeu
+- Les [peuples][races-fr-id] sont introduits dans le jeu
 - Seuls les humains peuvent désormais recevoir des migrants, les migrants des autres peuples sont convertis dans le peuple du propriétaire, tout en conservant leur niveau de compétence
 - Les elfes perdent leurs bonus de +1 en divertissement et en exploitation forestière
 

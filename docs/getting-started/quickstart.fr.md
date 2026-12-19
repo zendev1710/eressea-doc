@@ -5,86 +5,69 @@ alias: quickstart-fr
 
 [](){ #quickstart-fr-id }
 
-<!-- cspell:disable -->
+# Démarrage rapide
 
-# Quick start
+Cette page présente le minimum nécessaire pour jouer vos premières semaines à Eressea.  
+Pour un exemple guidé complet, avec un véritable rapport et un fichier d'ordres, consultez [Le premier tour][premier-tour].  
+Pour des conseils généraux, voir [Conseils aux débutants][conseils-pour-debutants].
 
-This page gives you the minimum to play your first weeks in Eressea.  
-For a complete guided example with a real report and orders file, see [The first round][first-round].  
-For general advice, see [Beginner tips][beginner-tips].
+## 1. S'inscrire
 
-## 1. Subscribe
+Envoyez un courriel à [eressea-server@kn-bremen.de](mailto:eressea-server@kn-bremen.de), avec pour objet `ERESSEA SUB` et en indiquant le peuple souhaité (voir [Peuples][races-fr-id]).  
+Vous recevrez votre premier rapport, qui indiquera le numéro et le mot de passe de votre [faction][factions-fr-id], ainsi que votre unité de départ.
 
-Send an email to [eressea-server@kn-bremen.de](mailto:eressea-server@kn-bremen.de) with the subject `ERESSEA SUB` and your desired race (see [Races][races]).  
-You will receive your first report with your [faction][factions] number, password and your starting unit.
+## 2. Lire son rapport
 
-## 2. Read your report
+Chaque semaine, vous recevez deux rapports contenant les mêmes données :
 
-Every week you receive two reports with the same data:
+- le **rapport normal** (NR) — un fichier texte lisible avec n'importe quel éditeur ;
+- le **rapport informatique** (CR) — un fichier lisible par des outils comme [Magellan][magellan-fr-id] et [CSMap][csmap-fr-id].
 
-- the **normal report** (NR) — a text file readable with any editor;
-- the **computer report** (CR) — a file understood by tools like [Magellan][magellan-id] and [CSMap][csmap-id].
+Les débutants devraient commencer avec le rapport normal et un éditeur de texte : les premiers ordres dépassent rarement une douzaine de lignes.
 
-Beginners should use the normal report and a text editor: the first orders are rarely more than a dozen lines.
+## 3. Rédiger ses ordres
 
-## 3. Write your orders
-
-Answer to the server with the subject `ERESSEA <faction> ORDERS`, containing:
+Répondez au serveur avec l'objet `ERESSEA <faction> ORDERS` et le contenu suivant :
 
 ```text
-ERESSEA 37wj "your-password"
+ERESSEA 37wj "votre-mot-de-passe"
 REGION 0,0
 UNIT vdko
-    NAME FACTION "The Dragon Clan"
-    PASSWORD "a-new-password"
+    NAME FACTION "Le clan des Dragons"
+    PASSWORD "un-nouveau-mot-de-passe"
     LEARN Forestry
     WORK
 ```
 
-A unit can only perform **one long order** per week, but any number of short ones.  
-See [Long and short orders][short-and-long-orders] and the [orders list][commands-list].
+Une unité ne peut effectuer qu'**un seul ordre long** par semaine, mais peut donner autant d'ordres courts qu'elle le souhaite.  
+Voir les [ordres longs et courts][armed-fr-id] et la [liste des ordres][tableau-recapitulatif-des-ordres].
 
-!!! warning "Danger"
-    [Combat][combat-id] can be a long action, even if you haven't attacked yourself: a battle in a region you don't [guard][cmd-guard] blocks the long order of **all** attacked units. Guard your regions from the first week you can be attacked.
+!!! warning "Attention"
+    Le [combat][guerre] peut constituer une action longue, même si vous n'avez pas attaqué vous-même : une bataille dans une région que vous ne [gardez][cmd-guard-fr] bloque l'ordre long de **toutes** les unités attaquées. Gardez vos régions dès la première semaine où votre faction peut être attaquée.
 
-## 4. Survive
+## 4. Survivre
 
-- **Hunger kills**: each person needs 10 silver maintenance per week. Avoid [starvation][starvation] at all costs.
-- **Earn silver**: [`ENTERTAIN`][cmd-entertain] and [`TAX`][cmd-tax] are the quickest income; use [`WORK`][cmd-work] only in an emergency.
-- **Recruit and learn**: create units with [`MAKE TEMP`][cmd-make] + [`RECRUIT`][cmd-recruit] + [`LEARN`][cmd-learn].
-- **Explore**: send single-person units to discover mountain and forest regions (ore and wood).
+- **La faim tue** : chaque personne a besoin de 10 pièces d'argent par semaine pour son entretien. Évitez la [famine][starvation-fr-id] à tout prix.
+- **Gagner de l'argent** : [`ENTERTAIN`][cmd-entertain-fr] et [`TAX`][cmd-tax-fr] sont les moyens les plus rapides d'en gagner ; n'utilisez [`WORK`][cmd-work-fr] qu'en cas d'urgence.
+- **Recruter et apprendre** : créez des unités avec [`MAKE TEMP`][cmd-make-fr] + [`RECRUIT`][cmd-recruit-fr] + [`LEARN`][cmd-learn-fr].
+- **Explorer** : envoyez des unités d'une seule personne découvrir les régions montagneuses et forestières (minerai et bois).
 
-## 5. Use the tools
+## 5. Utiliser les outils
 
-- [Magellan][magellan-id] reads the CR, displays it clearly and helps create orders.
-- [ECheck][echeck-id] checks the spelling and parameter order of your orders; the server runs it automatically on incoming moves.
+- [Magellan][magellan-fr-id] lit le CR, le présente clairement et aide à rédiger les ordres.
+- [ECheck][echeck-fr-id] vérifie l'orthographe et l'ordre des paramètres de vos ordres ; le serveur l'exécute automatiquement à la réception des ordres.
 
-## Next steps
+## Pour continuer
 
-- [The first round][first-round] — a complete example with a real report and orders file.
-- [Beginner tips][beginner-tips] — what to do (and avoid) in the first weeks.
-- [Orders sequence][orders-sequence] — the fixed order in which the server evaluates your orders.
-- [Skills][skills] — how learning and teaching work.
+- [Le premier tour][premier-tour] — un exemple complet avec un véritable rapport et un fichier d'ordres.
+- [Conseils aux débutants][conseils-pour-debutants] — que faire (et éviter) pendant les premières semaines.
+- [Séquence des ordres][sequence-des-ordres] — l'ordre fixe dans lequel le serveur évalue vos ordres.
+- [Compétences][competences] — comment fonctionnent l'apprentissage et l'enseignement.
 
-<!-- cspell:enable -->
-
-[races]: races.md "Races"
-[factions]: factions.md "Factions and units"
-[first-round]: first-round.md "The first round"
-[beginner-tips]: tips.md "Beginner tips"
-[magellan-id]: ../tools/desktop/magellan.md "Magellan"
-[csmap-id]: ../tools/desktop/csmapfx.md "CSMap"
-[short-and-long-orders]: ../combat/armed.md "Long and short orders"
-[combat-id]: ../combat/war.md "Combat"
-[cmd-guard]: ../orders/guard.md "GUARD"
-[starvation]: factions.md "Starvation"
-[cmd-entertain]: ../orders/entertain.md "ENTERTAIN"
-[cmd-tax]: ../orders/tax.md "TAX"
-[cmd-work]: ../orders/work.md "WORK"
-[cmd-make]: ../orders/make.md "MAKE TEMP"
-[cmd-recruit]: ../orders/recruit.md "RECRUIT"
-[cmd-learn]: ../orders/learn.md "LEARN"
-[commands-list]: ../orders/list.md "Orders list"
-[orders-sequence]: ../orders/sequence.md "Orders sequence"
-[skills]: ../skills/skills.md "Skills"
-[echeck-id]: ../tools/cli/echeck.md "ECheck"
+[cmd-entertain-fr]: [[cmd-entertain-fr]]
+[cmd-guard-fr]: [[cmd-guard-fr]]
+[cmd-learn-fr]: [[cmd-learn-fr]]
+[cmd-make-fr]: [[cmd-make-fr]]
+[cmd-tax-fr]: [[cmd-tax-fr]]
+[cmd-work-fr]: [[cmd-work-fr]]
+[cmd-recruit-fr]: [[cmd-recruit-fr]]

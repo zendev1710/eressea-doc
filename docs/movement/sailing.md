@@ -40,14 +40,14 @@ Ships piloted by a unit of aquarians from an aquarian faction (migrant aquarians
 
 <div class="sortable" markdown="1">
 
-| Type                     | Range | Capacity | Captain / Crew | Shipcraft lvl | Qty of wood |
-|--------------------------|:-----:|---------:|---------------:|:-------------:|------------:|
-| [Boat][boat]             |   2   |       50 |        1 /   2 |       1       |           5 |
-| [Longboat][longboat]     |   3   |      500 |        1 /  10 |       1       |          50 |
-| [Dragonship][dragonship] | 5[^1] |     1000 |        2 /  50 |       2       |         100 |
-| [Caravel][caravel]       |   5   |     3000 |        3 /  30 |       3       |         250 |
-| [Trireme][trireme-id]    |   7   |     2000 |        4 / 120 |       4       |         200 |
-| [Galleon][galleon]       |   5   |    20000 |    5 / 250[^2] |       5       |        2000 |
+| Type                        | Range | Capacity | Captain / Crew | Shipcraft lvl | Qty of wood |
+|-----------------------------|:-----:|---------:|---------------:|:-------------:|------------:|
+| [Boat][boat]                |   2   |       50 |        1 /   2 |       1       |           5 |
+| [Longboat][longboat-id]     |   3   |      500 |        1 /  10 |       1       |          50 |
+| [Dragonship][dragonship-id] | 5[^1] |     1000 |        2 /  50 |       2       |         100 |
+| [Caravel][caravel-id]       |   5   |     3000 |        3 /  30 |       3       |         250 |
+| [Trireme][trireme-id]       |   7   |     2000 |        4 / 120 |       4       |         200 |
+| [Galleon][galleon-id]       |   5   |    20000 |    5 / 250[^2] |       5       |        2000 |
 
 </div>
 

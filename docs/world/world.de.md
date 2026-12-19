@@ -62,8 +62,8 @@ Jeder Bauer nimmt einen, jeder Schössling vier und jeder Baum acht Arbeitsplät
 Zwar können in jeder Geländeart nahezu endlos viele Bäume wachsen, in einer sehr bewaldeten Region wird es dann nur so gut wie keine Arbeitsplätze mehr geben.  
 In einem Gletscher reichen sehr wenige Bäume aus um fast alle Arbeitsplätze zu belegen, in einer Ebene können einige Hundert Bäume stehen und dennoch ein paar Tausend Bauern auf den Feldern arbeiten.  
 Doch selbst eine sehr dicht bewaldete Region wirft für einige wenige Bauern noch genügend Früchte, Wurzeln oder Pilze ab, um davon leben zu können.  
-Dadurch findet ein kleiner Teil Bauern immer einer Arbeitsplatz in der Region: 10% der maximalen Anzahl Arbeitsplätze in einer Region, jedoch nicht mehr als 200, werden daher nie von Bäumen oder Schösslingen blockiert.  
-Ein Berg in dem beispielsweise 150 Bäume stehen, finden also noch 100 Bauern einen Arbeitsplatz (10% der maximalen Anzahl Arbeitsplätze), obwohl durch die vielen Bäume eigentlich keine Arbeitsplätze mehr vorhanden sind (150 Bäume x 8 belegte Arbeitsplätze = 1200 belegte Arbeitsplätze &gt; 1000 maximal verfügbare Arbeitsplätze).
+Dadurch findet ein kleiner Teil Bauern immer einer Arbeitsplatz in der Region: 10&nbsp;% der maximalen Anzahl Arbeitsplätze in einer Region, jedoch nicht mehr als 200, werden daher nie von Bäumen oder Schösslingen blockiert.  
+Ein Berg in dem beispielsweise 150 Bäume stehen, finden also noch 100 Bauern einen Arbeitsplatz (10&nbsp;% der maximalen Anzahl Arbeitsplätze), obwohl durch die vielen Bäume eigentlich keine Arbeitsplätze mehr vorhanden sind (150 Bäume x 8 belegte Arbeitsplätze = 1&nbsp;200 belegte Arbeitsplätze &gt; 1&nbsp;000 maximal verfügbare Arbeitsplätze).
 
 Der einzige Unterschied zwischen einer Ebene und einem Wald ist die Anzahl Bäume und Schösslinge in der Region.  
 Ab einer Gesamtzahl von 600 Bäumen und/oder Schösslingen gilt eine Ebene als Wald.  
@@ -72,14 +72,14 @@ So kann man durch Holzfällen einen Wald zu einer Ebene machen oder umgekehrt du
 <div class="sortable" markdown="1">
 
 | Gelände     | max. Anzahl Arbeitsplätze | Mindestanzahl Arbeitsplätze (trotz vieler Bäume) | Steine für Straße (je Richtung) | mögliche Kräuter                                                                        |
-|-------------|---------------------------|--------------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------|
-| [Berge]     | 1000                      | 100                                              | 250                             | Steinbeißer, Spaltwachs, Höhlenglimm                                                    |
-| [Ebene]     | 10000                     | 200                                              | 50                              | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb |
-| [Wald]      | 10000                     | 200                                              | 50                              | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb |
-| [Gletscher] | 100                       | 10                                               | 250                             | Eisblume, Weißer Wüterich, Schneekristall                                               |
-| [Hochland]  | 4000                      | 200                                              | 100                             | Windbeutel, Fjordwuchs, Alraune                                                         |
-| [Sumpf]     | 2000                      | 200                                              | 75                              | Gurgelkraut, Knotiger Saugwurz, Blasenmorchel                                           |
-| [Vulkan]    | 500                       | 50                                               | 250                             | --                                                                                      |
+|-------------|--------------------------:|--------------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------|
+| [Berge]     |                1&nbsp;000 | 100                                              | 250                             | Steinbeißer, Spaltwachs, Höhlenglimm                                                    |
+| [Ebene]     |               10&nbsp;000 | 200                                              | 50                              | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb |
+| [Wald]      |               10&nbsp;000 | 200                                              | 50                              | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb |
+| [Gletscher] |                       100 | 10                                               | 250                             | Eisblume, Weißer Wüterich, Schneekristall                                               |
+| [Hochland]  |                4&nbsp;000 | 200                                              | 100                             | Windbeutel, Fjordwuchs, Alraune                                                         |
+| [Sumpf]     |                2&nbsp;000 | 200                                              | 75                              | Gurgelkraut, Knotiger Saugwurz, Blasenmorchel                                           |
+| [Vulkan]    |                       500 | 50                                               | 250                             | --                                                                                      |
 
 </div>
 
@@ -102,7 +102,7 @@ Außerdem ist Straßenbau in Gletschern, Sümpfen und Wüsten nur möglich, wenn
 Zusätzlich bestimmt die Geländeart, welche [Ressourcen] in der Region mit welcher Chance vorkommen können.  
 So findet man in Bergen und Gletschern, in denen bisher keine Rohstoffe abgebaut wurden, stets Eisen und Steine bereits auf Abbaustufe 1.  
 Berge haben jedoch stets deutlich mehr Rohstoffe als ein Gletscher.  
-In einem Vulkan findet ein Steinbauer mit 50% Chance Steine auf Abbautiefe 1, ebenso wird ein Bergbauer nur mit 50% Chance Eisen dort auf Stufe 1 finden.  
+In einem Vulkan findet ein Steinbauer mit 50&nbsp;% Chance Steine auf Abbautiefe 1, ebenso wird ein Bergbauer nur mit 50&nbsp;% Chance Eisen dort auf Stufe 1 finden.  
 Ein Vulkan kann also Steine und Eisen vergleichbar wie ein Berg liefern, oder nur eine der beiden Ressourcen oder mit Pech auch gar keine.  
 Der Abbau in einem Vulkan ist aber natürlich ungleich gefährlicher, weil dieser von Zeit zu Zeit ausbrechen kann und dann den Personen, die sich in der Region aufhalten, erheblichen Schaden zufügen wird.  
 Zusammengefasst kann man sich aber merken, dass man in diesen drei Regionstypen (Berge, Gletscher und Vulkan) immer auf Stufe 1 Steine und/oder Eisen finden wird - so es sie denn in der Region überhaupt gibt.  
@@ -281,7 +281,7 @@ Hier eine kurze Übersicht:
 - [`REKRUTIERE`][bef-rekrutiere]
 - [`UNTERHALTE`][bef-unterhalte]
 
-Weiterlesen: [Parteien][parteien].
+Weiterlesen: [Parteien][factions-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Welt/de&oldid=16560] -->
 

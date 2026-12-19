@@ -7,7 +7,7 @@ alias: modificateurs-de-competences
 
 # Modificateurs de compétences
 
-Les différents [peuples][peuples] ont, en plus de leurs capacités spéciales, des coûts de recrutement (silver) et des modificateurs différents sur les [compétences][competences]  
+Les différents [peuples][races-fr-id] ont, en plus de leurs capacités spéciales, des coûts de recrutement (silver) et des modificateurs différents sur les [compétences][competences]  
 Les caractéristiques et modificateurs de compétences sont répertoriés dans le tableau ci-dessous.  
 
 <div class="sortable" markdown="1">

@@ -218,7 +218,7 @@ Die Auswahl wird von seinem Magiegebiet seine Rasse und seiner Magiestufe bestim
 In der folgenden Tabelle findet sich in der ersten Spalte die Rasse des Magiers, der einen Vertrauten versucht an sich zu binden.
 In der zweiten Spalte findet sich die Standard-Vertrautenrasse (Primärvertrauter), die sich dieser Magierrasse anschließt.
 In den fünf darauffolgenden Spalten, stehen die Rassen, die sich dem Magier bevorzugt anschließen, wenn er in dem jeweiligen Magiegebiet bewandert ist.
-Mit 50%-100% (je nach Stufe) wird die Rasse des Magiegebiets gewählt, mit ungefähr Stufe% eine beliebige, sonst die Primärrasse.
+Mit 50&nbsp;%-100&nbsp;% (je nach Stufe) wird die Rasse des Magiegebiets gewählt, mit ungefähr Stufe&nbsp;% eine beliebige, sonst die Primärrasse.
 
 Spielererfahrung: Die Angaben zu den Prozentzahlen sind mit Vorsicht zu genießen und sollten im Code nochmal gegengecheckt werden!
 

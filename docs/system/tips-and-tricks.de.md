@@ -45,7 +45,7 @@ Mit Handel kann man große Mengen an Geld machen, das "aus dem Nichts" entsteht,
 
 ## Leben am Rande des Einheiten-Limits
 
-Hat eine Partei 2500 Einheiten (E3:250), so kann sie keine neuen Einheiten mehr erschaffen.  
+Hat eine Partei 2&nbsp;500 Einheiten (E3:250), so kann sie keine neuen Einheiten mehr erschaffen.  
 Zunächst müssen einige Einheiten aufgelöst werden, in dem man mehrere Einheiten zusammenlegt (verhungern lassen, Kämpfe verlieren und GIB 0 geht natürlich auch).  
 Da leere Einheiten aber erst kurz vor Ende der Befehlsreihenfolge aufgelöst werden, kann man auf die Weise erst in der nächsten Woche neue Einheiten erschaffen.
 

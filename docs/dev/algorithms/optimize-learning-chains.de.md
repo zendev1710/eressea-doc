@@ -66,7 +66,7 @@ Die Parameter A, B und C sind nach langen Tests und teils durch gleichsetzen div
 Die Formel lässt sich problemlos auch fürGehirnschmalz und Akademienutzung verwenden, indem die 3, bzw. 6 durch die Anzahl der Lernversuche \* 3 ersetzt wird.  
 Lernen mit Gehirnschmalz ergibt also (1 + 1/3) \* 3 = 4.
 
-Wir man sich ausrechnen kann, ist lernen mit Lehrer durch Faktor C nicht doppelt so gewinnbringend wie ohne Lehrer, sondern nur ca. 27% mehr wert.  
+Wir man sich ausrechnen kann, ist lernen mit Lehrer durch Faktor C nicht doppelt so gewinnbringend wie ohne Lehrer, sondern nur ca. 27&nbsp;% mehr wert.  
 Und dadurch, dass die Stufe als Potenz in die Formel eingeht, gewinnt man weit mehr wenn man 8 hochstufe Leute lehrt statt 10 Neulinge.
 
 ## Schätzfunktion
@@ -204,14 +204,14 @@ Produktions-Einheiten wollen viel Zeit zum Arbeiten haben und nur dann lernen, w
   Benötigt werden drei Einheiten und 111 Personen.
   Im folgenden geben wir das als 4-Tupel (0.8000, 0.5405, 3, 111) an.
 
-Im Vergleich dazu die selbe Rechnung unter der Annahme, dass jede Schicht 10% weniger lernen muss, als die nächst-höhere.
+Im Vergleich dazu die selbe Rechnung unter der Annahme, dass jede Schicht 10&nbsp;% weniger lernen muss, als die nächst-höhere.
 
 - L kann nicht gelehrt werden.
   Der Anteil der Zeit in der L lernt sei x.
   Er lehrt also 1-x.
   Ergibt: \[0 / x / 1-x / 0\].
 - S1 wird 1-x von L gelehrt und lernt y ohne Lehrer.
-  Da S1 10% weniger lernen muss als L, gilt: 2\*(1-x)+y= 0.9x .
+  Da S1 10&nbsp;% weniger lernen muss als L, gilt: 2\*(1-x)+y= 0.9x .
   Also ist y=2.9x-2.
   Die restliche Zeit \[1-(1-x)-(2.9x-2)=2-1.9x\] lehrt S1.
   Ergibt \[1-x / 2.9x-2 / 2-1.9x / 0\].
@@ -246,34 +246,34 @@ Hier nun eine **Übersicht der Lernketten-Analyse** für die oben genannten Beis
 
 ### Weitere Einflüsse auf die Geschwindigkeit
 
-Die obigen Analysen zeigen wie man aus 100% Zeit mehr Zeit rausholen kann, indem man die lehren nutzt und dabei meist eine Reduzierung der Lerngeschwindigkeit in Kauf nimmt.  
+Die obigen Analysen zeigen wie man aus 100&nbsp;% Zeit mehr Zeit rausholen kann, indem man die lehren nutzt und dabei meist eine Reduzierung der Lerngeschwindigkeit in Kauf nimmt.  
 Für bestimmte Talente ist es aber von enormer Wichtigkeit diese möglichst gut zu beherrschen und trotzdem noch ausreichend Schüler lehren zu können.  
-Ziel ist daher die Lerngeschwindigkeit über 100% (= Immer lernen ohne Lehrer) zu heben.
+Ziel ist daher die Lerngeschwindigkeit über 100&nbsp;% (= Immer lernen ohne Lehrer) zu heben.
 
 Bekannt sind die Steigerung durch Akademie und Gehirnschmalz.  
-Sie wirken sich beim Lernen ohne Lehrer jeweils zu 1/3 aus, d.h. beide zusammen ergeben eine Lerngeschwindigkeit von 166%.
+Sie wirken sich beim Lernen ohne Lehrer jeweils zu 1/3 aus, d.h. beide zusammen ergeben eine Lerngeschwindigkeit von 166&nbsp;%.
 
 Weitere Einflussfaktoren die die maximale Lerngeschwindigkeit steigern sind Rassen, Terrain und Vertraute.  
 Hierbei wird sich zu nutzen gemacht, dass je nach "Zustand" das Talent schwankt und damit durch ändern des Zustands eine Einheit vom Lehrer zum Schüler werden kann.  
 Bestes Beispiel dafür sind Insekten, die so in Kombination mit anderen Rassen jedes Talent pushen können.
 
-Ohne zu sehr ins Detail zu gehen, halten wir fest die maximale Lerngeschwindigkeit der besten Einheiten kann über 100% liegen.  
+Ohne zu sehr ins Detail zu gehen, halten wir fest die maximale Lerngeschwindigkeit der besten Einheiten kann über 100&nbsp;% liegen.  
 Damit müssen obige Betrachtungen noch erweitert werden.
 
 #### 5er Pyramide
 
 Gehen wir von einer Akademie und Gehirnschmalz für die 6 Lehrer-Einheiten aus.  
-So erhalten wir 5/3=166%.  
-Beim lehren gibt es keinen Lernfortschritt (Schüler nicht in Akademie) daher 0/3 = 0% in dem Fall.  
-Ein Lehrer lehrt, 5 Lernen -&gt; 1/6 \* 0/3 + 5/6 \* 5/3= 0 + 25/18 = 139%.  
-Die nächste Ebene mit 3 Lehrereinheiten teilt sich in 2 lernende und 1 lehrende auf: 2/3 \* 6/3 + 1/3 \* 0% = 4/3 = 133% Das ist leicht langsamer, aber am Ende doch schneller, da jede Ebene etwa 10% weniger lernen muss, wie oben schon erwähnt.  
+So erhalten wir 5/3=166&nbsp;%.  
+Beim lehren gibt es keinen Lernfortschritt (Schüler nicht in Akademie) daher 0/3 = 0&nbsp;% in dem Fall.  
+Ein Lehrer lehrt, 5 Lernen -&gt; 1/6 \* 0/3 + 5/6 \* 5/3= 0 + 25/18 = 139&nbsp;%.  
+Die nächste Ebene mit 3 Lehrereinheiten teilt sich in 2 lernende und 1 lehrende auf: 2/3 \* 6/3 + 1/3 \* 0&nbsp;% = 4/3 = 133&nbsp;% Das ist leicht langsamer, aber am Ende doch schneller, da jede Ebene etwa 10&nbsp;% weniger lernen muss, wie oben schon erwähnt.  
 1-2 weitere solche Zwischenebenen sind möglich und verfünffachen so jeweils die Zahl der möglichen Schüler.
 
 Beginnt man mit 2er Einheiten an der Spitze so füllen diese eine Akademie zur Hälfte - brauchen aber auch viel Gehirnschmalz.  
 Die erste Zwischenebene hat dann 3 Einheiten á 10 Personen, die zweite 3 Einheiten mit je 50 Personen.  
-Die dritte und wohl meist letzte Zwischenebene hat 250 Personen pro Einheit und kann so 2500 Personen auf einmal ausbilden - mit 200%, d.h. die Schüler holen auf.  
-Sonst wären es 3750 die mit 133% hochgelehrt werden können.  
-d.h. nach Abzug einiger Prozente für die Stufenunterschiede sollten 4000 Schüler möglich sein.
+Die dritte und wohl meist letzte Zwischenebene hat 250 Personen pro Einheit und kann so 2&nbsp;500 Personen auf einmal ausbilden - mit 200&nbsp;%, d.h. die Schüler holen auf.  
+Sonst wären es 3&nbsp;750 die mit 133&nbsp;% hochgelehrt werden können.  
+d.h. nach Abzug einiger Prozente für die Stufenunterschiede sollten 4&nbsp;000 Schüler möglich sein.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Optimierung\_Lernketten&oldid=3553] -->
 

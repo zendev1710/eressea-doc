@@ -39,17 +39,31 @@ Neu gebaute Schiffe liegen an keiner Küste und können deshalb in jede benachba
 
 ## Schiffstypen
 
+<!-- ship types are sorted by size -->
+
+<!-- TODO: add information  -->
+
+[](){ #boat-de-id }
+
 ### Boot
+
+[](){ #longboat-de-id }
 
 ### Langboot
 
+[](){ #dragonship-de-id }
+
 ### Drachenschiff
+
+[](){ #caravel-de-id }
 
 ### Karavelle
 
 [](){ #trireme-de-id }
 
 ### Trireme
+
+[](){ #galleon-de-id }
 
 ### Galeone
 
@@ -59,14 +73,14 @@ Schiffe - Reichweite, Kapazität, Talente
 
 <div class="sortable" markdown="1">
 
-| Typ                            | Reichweite | Kapazität | Kapitän/Besatzung | Bautalent | Bauholz |
-|--------------------------------|:----------:|----------:|------------------:|----------:|--------:|
-| [Boot][boot]                   |     2      |        50 |               1/2 |         1 |       5 |
-| [Langboot][langboot]           |     3      |       500 |              1/10 |         1 |      50 |
-| [Drachenschiff][drachenschiff] |   5[^1]    |      1000 |              2/50 |         2 |     100 |
-| [Karavelle][karavelle]         |     5      |      3000 |              3/30 |         3 |     250 |
-| [Trireme][trireme-de-id]       |     7      |      2000 |             4/120 |         4 |     200 |
-| [Galeone][galeone]             |     5      |     20000 |         5/250[^2] |         5 |    2000 |
+| Typ                            | Reichweite |   Kapazität | Kapitän/Besatzung | Bautalent |    Bauholz |
+|--------------------------------|:----------:|------------:|------------------:|:---------:|-----------:|
+| [Boot][boot]                   |     2      |          50 |               1/2 |     1     |          5 |
+| [Langboot][langboot]           |     3      |         500 |              1/10 |     1     |         50 |
+| [Drachenschiff][drachenschiff] |   5[^1]    |  1&nbsp;000 |              2/50 |     2     |        100 |
+| [Karavelle][karavelle]         |     5      |  3&nbsp;000 |              3/30 |     3     |        250 |
+| [Trireme][trireme-de-id]       |     7      |  2&nbsp;000 |             4/120 |     4     |        200 |
+| [Galeone][galeone]             |     5      | 20&nbsp;000 |         5/250[^2] |     5     | 2&nbsp;000 |
 
 </div>
 
@@ -99,7 +113,7 @@ Die Reichweite entspricht der des Schiffstyps, maximaler Schaden und Traglast ve
 Beispiel:
 
 Ein Konvoi aus 3 Karavellen benötigt einen Kapitän mit mindestens 3 Personen mit Segeln T3 und Besatzung mit 90 Stufen Gesamttalent.  
-Sie haben wie zuvor eine Reichweite von 5 Feldern, aber eine Kapazität von 9000 GE.  
+Sie haben wie zuvor eine Reichweite von 5 Feldern, aber eine Kapazität von 9&nbsp;000 GE.  
 Es ist also z.B. folgende Konstellation erlaubt und seetüchtig:  
 
 ```text
@@ -116,9 +130,9 @@ Der ganze Konvoi treibt beispielsweise gemeinsam ab, nimmt als Ganzes Schaden un
 Boote sind von dieser Regel ausgeschlossen und die Schiffe eines Konvois müssen vom gleichen Typ sein, es sind also beispielsweise keine Mischungen aus Triremen und Karavellen erlaubt.  
 
 Beschädigte oder unvollständige Schiffe können ebenfalls übergeben werden, der Zustand wirkt sich dann anteilig auf den Konvoi aus.  
-Wird ein Schiff mit 8% Schaden an einen Konvoi aus 3 Schiffen übergeben, besteht der Konvoi danach aus 4 Schiffen mit 2% Schaden.  
+Wird ein Schiff mit 8&nbsp;% Schaden an einen Konvoi aus 3 Schiffen übergeben, besteht der Konvoi danach aus 4 Schiffen mit 2&nbsp;% Schaden.  
 Wird auch nur ein im Bau befindliches Schiff übergeben, befindet sich der ganze Konvoi danach im Bau und kann erst nach Fertigstellung segeln.  
-Ein 50% fertiges Schiff (im Bau) und ein fertiges gibt zwei 75% fertige Schiffe (im Bau).  
+Ein 50&nbsp;% fertiges Schiff (im Bau) und ein fertiges gibt zwei 75&nbsp;% fertige Schiffe (im Bau).  
 
 Mit demselben Befehl kann man auch Schiffe aus einem Konvoi wieder heraus lösen.  
 Die Schiffe oder Konvois der Geber- und Empfängereinheit müssen an der gleichen Küste liegen oder sich auf dem Ozean befinden.  

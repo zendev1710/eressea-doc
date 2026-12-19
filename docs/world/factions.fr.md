@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: faction-fr
 ---
+
+[](){ #factions-fr-id }
 
 # Faction
 
@@ -9,7 +10,7 @@ Dans Eressea, un joueur dirige ce que l'on appelle une **faction**.
 
 Une faction est au départ composée d'une seule **unité** d'une personne, puis progressivement d'un grand nombre d'unités.  
 
-Une unité est composée d'une, de quelques ou même de milliers de personnes du **[peuple][peuples]** de la faction.  
+Une unité est composée d'une, de quelques ou même de milliers de personnes du **[peuple][races-fr-id]** de la faction.  
 
 Chaque unité peut posséder autant d'objets et [d'argent][argent] (***silver***) qu'elle le souhaite, et peut apprendre toutes les [[competences]] d'Eressea.  
 Vous pouvez donner aux unités des [ordres][ordres] à chaque tour, qu'elles exécuteront du mieux possible.
@@ -85,7 +86,7 @@ Les détails sont expliqués dans le chapitre sur la [guerre][guerre] dans la se
 Une unité peut garder une région (pour plus de détails sur les conséquences, voir [`GUARD`][cmd-guard-fr]).  
 Cela sera noté par "guards the region" dans le rapport.
 
-Enfin, une unité peut [perdre en vitalité][etat-de-sante] lors d'un [combat][guerre] ou d'une [famine][famine].  
+Enfin, une unité peut [perdre en vitalité][etat-de-sante] lors d'un [combat][guerre] ou d'une [famine][starvation-fr-id].  
 
 L'unité suivante porte l'identifiant ***2ow***, est composée d'un nain, d'un cheval et d'une [bourse d'argent][bourse-d-argent-id]{title="Silverbag"}.  
 Cela signifie qu'elle possède au moins 500 silver.  
@@ -96,7 +97,7 @@ La seule chose que vous pouvez faire est de lui envoyer un [`MESSAGE`][cmd-messa
 
 Enfin, des alliés [Trolls][trolls-fr-id]{title="Trolls"} transportent des gems (joyaux).  
 En plus des [Humains][humains]{title="Humans"}, [Nains][nains]{title="Dwarves"}, et [Trolls][trolls-fr-id]{title="Trolls"}, il y a beaucoup d'autres peuples en Eressea.  
-Plus d'information : [les peuples][peuples].
+Plus d'information : [les peuples][races-fr-id].
 
 Vous ne disposez que d'informations limitées sur les unités étrangères.  
 Leur statut au combat, leurs blessures, leurs compétences, leur groupe, leur camouflage de faction ou de peuple, leur statut de héros et leurs sorts sont cachés.  
@@ -119,7 +120,7 @@ Cependant, ils n'étaient plus sous le contrôle de leur ancienne faction.
 - [Réserve de faction][reserve-de-faction]
 - [Ordres][ordres]
 
-Poursuivre la lecture : [les peuples][peuples].
+Poursuivre la lecture : [les peuples][races-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteien/fr&oldid=16447] -->
 

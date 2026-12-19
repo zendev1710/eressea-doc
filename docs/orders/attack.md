@@ -18,7 +18,7 @@ In the first few weeks, a faction is [immune][puppy-protection] to attacks.
 
 ## See also
 
-- [[war]]
+- [War][war-id]
 - [`COMBAT`][cmd-combat] order
 
 [^1]: The `ATTACK` order is a [pseudo-long order][short-and-long-orders]:

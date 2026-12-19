@@ -20,7 +20,7 @@ Si vous précisez un montant, un maximum de ce montant sera collecté en taxes.
 Seules des dizaines peuvent être spécifiées; dans le cas contraire, le montant est arrondi à la dizaine suivante.  
 
 !!! warning "Attention"
-    Les paysans donnent même l’argent dont ils ont réellement besoin pour survivre, **ce qui peut conduire à la [famine][famine]**.  
+    Les paysans donnent même l’argent dont ils ont réellement besoin pour survivre, **ce qui peut conduire à la [famine][starvation-fr-id]**.  
 
 Si plusieurs factions passent l'ordre de collecte des impôts, l’argent résultant de la collecte sera réparti entre les différentes factions.  
 Si vous souhaitez empêcher les factions non alliées de collecter l'impôt, vous devrez donner l'ordre [`GUARD`][cmd-guard-fr].  

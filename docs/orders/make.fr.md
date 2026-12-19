@@ -115,7 +115,7 @@ Les bateaux ne peuvent être construits qu'à la taille définie selon leur type
 Avec les bâtiments ainsi que les bateaux, vous pouvez spécifier avec *niveau* combien de points de taille vous souhaitez ajouter.  
 
 - première semaine : `MAKE longboat`. Un nouveau bateau est construit et reçoit l'identifiant 76 de la part du serveur.
-- deuxième semaine : `MAKE SHIP 76`. Poursuit la construction d'une [chaloupe][chaloupe]{title="Longboat"} d'identifiant 76.
+- deuxième semaine : `MAKE SHIP 76`. Poursuit la construction d'une [chaloupe][longboat-fr-id]{title="Longboat"} d'identifiant 76.
 
 [](){ #make-routes-id }
 

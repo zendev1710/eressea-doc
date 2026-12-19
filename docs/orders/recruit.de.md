@@ -9,7 +9,7 @@ alias: bef-rekrutiere
 
 Hiermit werden neue Personen aus den Bauern der Region angeheuert.  
 
-Pro angeheuerter Person muss man je nach [Rasse][rassen] zwischen 40 und 150 Silber an [Rekrutierungskosten][talentmodifikatoren] ausgeben.  
+Pro angeheuerter Person muss man je nach [Rasse][races-de-id] zwischen 40 und 150 Silber an [Rekrutierungskosten][talentmodifikatoren] ausgeben.  
 Die Einheit, welche neue Mitglieder rekrutiert, muss dieses Silber bei sich tragen.  
 Wird eine neue Einheit erschaffen, muss man der neuen Einheit das nötige Geld geben, damit sie rekrutieren kann.  
 Hat die Einheit nicht genug Silber, holt sie es sich aus dem [Silberpool][der-silberpool].
@@ -19,7 +19,7 @@ Man kann nur Personen der eigenen Parteirasse anwerben.
 Die Bauern einer Region haben keine Rasse.  
 Sie "entscheiden" sich erst bei der Rekrutierung, welcher Rasse sie angehören.  
 
-Pro Runde können insgesamt nur 2,5% der Bauern einer Region angeworben werden.  
+Pro Runde können insgesamt nur 2,5&nbsp;% der Bauern einer Region angeworben werden.  
 Die genaue Zahl erscheint im Regionsreport.  
 Falls mehrere Parteien rekrutieren, werden die verfügbaren Rekruten "gleichmäßig" auf sie aufgeteilt.  
 Falls mehrere Einheiten einer Partei rekrutieren, werden die ihr zugeteilten Rekruten nach Regionsreihenfolge zugeteilt.  

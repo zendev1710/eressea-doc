@@ -9,7 +9,7 @@ title: Magic
 
 # Magic
 
-Magic is a mystical and powerful way to change and create things and can weaken the enemy or strengthen allies in [[war]].
+Magic is a mystical and powerful way to change and create things and can weaken the enemy or strengthen allies in [war][war-id].
 
 ## The Study of Magic
 
@@ -17,7 +17,7 @@ Each faction must choose one of the five [[schools-of-magic]]: [Illaun][illaun-s
 
 The faction's magic area is determined by the very first unit that learns magic in the faction.
 This is done using the [`LEARN MAGIC "<magic school>"`][cmd-learn].  
-As a result, the order is now just called `LEARN MAGIC "<magic school>"` and all mages of a [faction][factions] then automatically learn the magic school chosen by the faction.  
+As a result, the order is now just called `LEARN MAGIC "<magic school>"` and all mages of a [faction][factions-id] then automatically learn the magic school chosen by the faction.  
 However, it is possible to order multiple units to `LEARN MAGIC "<magic school>"` if you are unsure which unit will come first.  
 
 !!! note
@@ -355,7 +355,7 @@ Special effects mainly affect Gwyrrd (enraged Ents are created) and Draig (pawn 
 A person/unit's magic resistance is each person's inherent ability to resist a spell cast against them, and how severely a person is affected by magical damage in combat.  
 A unit's magic resistance is:
 
-- the natural magic resistance of the [[races]]
+- the natural magic resistance of the [races][races-id]
 - plus 5% per magic skill
 - plus 10%*Unicorns per person
 - Possibly bonus or penalty due to [spell][list-of-spells] on the unit or region

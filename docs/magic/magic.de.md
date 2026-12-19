@@ -14,7 +14,7 @@ Magie ist ein mystischer und machtvoller Weg, Dinge zu verändern, zu erschaffen
 Jede Partei muss sich für eines der fünf [[magiegebiete]] entscheiden: [Illaun][illaunzauber], [Tybied][tybiedzauber], [Gwyrrd][gwyrrdzauber], [Cerddor][cerddorzauber] oder [Draig][draigzauber].
 Das Magiegebiet der Partei wird durch die allererste Einheit bestimmt, die in der Partei Magie lernt.
 Dies geschieht mit Hilfe des Befehls [LERNE MAGIE "Magiegebiet"][bef-lerne].
-In Folge heißt der Befehl nur noch [LERNE MAGIE][bef-lerne] und alle Magier einer [Partei][parteien] erlernen dann automatisch das von der Partei gewählte Magiegebiet.
+In Folge heißt der Befehl nur noch [LERNE MAGIE][bef-lerne] und alle Magier einer [Partei][factions-de-id] erlernen dann automatisch das von der Partei gewählte Magiegebiet.
 Es ist jedoch möglich, mehreren Einheiten [LERNE MAGIE "Magiegebiet"][bef-lerne] zu befehlen, falls man sich nicht sicher ist, welche Einheit zuerst kommt.
 Ein einmal gewähltes Magiegebiet kann nicht mehr geändert werden.
 Deshalb will diese Entscheidung wohl überlegt sein!
@@ -27,12 +27,12 @@ Das Talent Magie zu erlernen kostet (50 + 25 \* (1 + Stufe) \* Stufe) Silber pro
 
 Lernkosten
 
-|               |     |     |     |     |     |      |      |      |      |      |      |      |      |      |      |     |       |     |       |     |       |
-|---------------|-----|-----|-----|-----|-----|------|------|------|------|------|------|------|------|------|------|-----|-------|-----|-------|-----|-------|
-| Nächste Stufe | 1   | 2   | 3   | 4   | 5   | 6    | 7    | 8    | 9    | 10   | 11   | 12   | 13   | 14   | 15   | ... | 20    | ... | 30    | ... | 40    |
-| Kosten        | 100 | 200 | 350 | 550 | 800 | 1100 | 1450 | 1850 | 2300 | 2800 | 3350 | 3950 | 4600 | 5300 | 6050 | ... | 10550 | ... | 23300 | ... | 41050 |
+|               |     |     |     |     |     |            |            |            |            |            |            |            |            |            |            |     |             |     |             |     |             |
+|---------------|-----|-----|-----|-----|-----|------------|------------|------------|------------|------------|------------|------------|------------|------------|------------|-----|-------------|-----|-------------|-----|-------------|
+| Nächste Stufe | 1   | 2   | 3   | 4   | 5   | 6          | 7          | 8          | 9          | 10         | 11         | 12         | 13         | 14         | 15         | ... | 20          | ... | 30          | ... | 40          |
+| Kosten        | 100 | 200 | 350 | 550 | 800 | 1&nbsp;100 | 1&nbsp;450 | 1&nbsp;850 | 2&nbsp;300 | 2&nbsp;800 | 3&nbsp;350 | 3&nbsp;950 | 4&nbsp;600 | 5&nbsp;300 | 6&nbsp;050 | ... | 1&nbsp;0550 | ... | 23&nbsp;300 | ... | 41&nbsp;050 |
 
-Ein ungelernter Magier bezahlt also 100 Silber für seine ersten Lektionen; hat er schon Stufe 5 im Magietalent, so muss er 1100 Silber pro Lernwoche bezahlen.
+Ein ungelernter Magier bezahlt also 100 Silber für seine ersten Lektionen; hat er schon Stufe 5 im Magietalent, so muss er 1&nbsp;100 Silber pro Lernwoche bezahlen.
 
 !!! warning "Achtung"
     Die Lernkosten beziehen sich immer auf die gelernte Stufe vor der Anwendung eventueller Rassenboni oder -mali.  
@@ -99,7 +99,7 @@ Stufe: 6
 Rang: 5
 Komponenten:
     - 50 Aura
-    - 3000 Silber
+    - 3&nbsp;000 Silber
     - 1 permanente Aura
 Modifikationen: Schiffszauber
 Syntax:
@@ -313,8 +313,8 @@ Die Wahrscheinlichkeit für einen Patzer hängt von vielen Faktoren ab, unter an
 
 Patzer können äußerst unangenehme Nebenwirkungen haben! Überlebt die Einheit jedoch einen Patzer, sind diese normalerweise nicht permanent.
 
-Spielererfahrung: Solthar Ein Spruch, der auf der maximal möglichen Stufe gezaubert wird, hat ca 20% Patzerchance; auf der halben Stufe sind es 0% Chance.  
-Für Draigmagier sind es 10% mehr. Mögliche Folgen (in absteigender Häufigkeit):
+Spielererfahrung: Solthar Ein Spruch, der auf der maximal möglichen Stufe gezaubert wird, hat ca 20&nbsp;% Patzerchance; auf der halben Stufe sind es 0&nbsp;% Chance.  
+Für Draigmagier sind es 10&nbsp;% mehr. Mögliche Folgen (in absteigender Häufigkeit):
 
 - Der Zauber funktioniert, aber nachfolgende Sprüche werden viel teurer.
 - Alle Aura geht verloren, der Zauber funktioniert oder auch nicht.
@@ -332,17 +332,17 @@ Spezielle Effekte betreffen vor allem Gwyrrd (wütende Ents entstehen) und Draig
 Die Magieresistenz einer Person/Einheit ist die jeder Person innewohnende Fähigkeit, einem gegen sie gerichteten Zauber zu widerstehen, und wie stark eine Person von magischem Schaden im Kampf betroffen wird.  
 Die Magieresistenz einer Einheit ist:
 
-- die natürliche Magieresistenz der [Rassen][rassen]
-- plus 5% pro Magietalent
-- plus 10% \* Einhörner pro Person
+- die natürliche Magieresistenz der [Rassen][races-de-id]
+- plus 5&nbsp;% pro Magietalent
+- plus 10&nbsp;% \* Einhörner pro Person
 - evtl. Bonus oder Abzug durch [Zauber][zauberliste] auf der Einheit oder der Region
 - evtl. Bonus durch [Gebäude][steinkreis]
-- Diese Werte werden addiert, das Ergebnis kann aber nie höher als 90% sein.
+- Diese Werte werden addiert, das Ergebnis kann aber nie höher als 90&nbsp;% sein.
 
 Bei bestimmten direkten Verzauberungen wird sie zusätzlich von der Erfahrung der Einheit beeinflusst:
 
-- 50% + 5% \* (Höchster Talentwert der verzauberten Einheit - Magietalent der zaubernden Einheit)
-- nie unter 2%, nie über 98%
+- 50&nbsp;% + 5&nbsp;% \* (Höchster Talentwert der verzauberten Einheit - Magietalent der zaubernden Einheit)
+- nie unter 2&nbsp;%, nie über 98&nbsp;%
 
 Gegen Kampfzauber wie Feuerbälle und als magisch geltende Waffen wirken stattdessen zusätzlich eventuelle Boni durch [Waffen oder Rüstungen][war-table-magieresistenz-id].  
 Gegen magischen Schaden wirken sonst nur magischer Schutz und die natürliche Rüstung.
@@ -350,19 +350,19 @@ Gegen magischen Schaden wirken sonst nur magischer Schutz und die natürliche R�
 Auch "unbelebte Materie", also Regionen, Schiffe, Gebäude usw. haben bisweilen eine Magieresistenz.  
 Auch sie kann durch bestimmte Zauber verstärkt werden.
 
-**Beispiele:** Die Basischance ist 0% für Menschen, 10% für [Elfen][talentmodifikatoren], für [Goblins][talentmodifikatoren] ist sie nur -5%.
+**Beispiele:** Die Basischance ist 0&nbsp;% für Menschen, 10&nbsp;% für [Elfen][talentmodifikatoren], für [Goblins][talentmodifikatoren] ist sie nur -5&nbsp;%.
 
-Eine Einheit mit Bergbau 10 hat eine 50%-ige Chance, einem Zauber wie [Chaosfluch][chaosfluch] gezaubert von einer Einheit mit Magie 10 zu widerstehen.  
-Ist das Magietalent 12, sinkt die Chance auf 40%.  
-Besteht die Zieleinheit aus Goblins, sinkt die Chance weiter auf 35%.
+Eine Einheit mit Bergbau 10 hat eine 50&nbsp;%-ige Chance, einem Zauber wie [Chaosfluch][chaosfluch] gezaubert von einer Einheit mit Magie 10 zu widerstehen.  
+Ist das Magietalent 12, sinkt die Chance auf 40&nbsp;%.  
+Besteht die Zieleinheit aus Goblins, sinkt die Chance weiter auf 35&nbsp;%.
 
-Ein Feuerball, der zum Beispiel 50 Schaden verursachen würde (5d10 + 15), macht gegen einen Elf mit [Laenschwert][war-table-magieresistenz-id] nur (90% \* 70%) = 63% davon, also etwa 31 Schaden.
+Ein Feuerball, der zum Beispiel 50 Schaden verursachen würde (5d10 + 15), macht gegen einen Elf mit [Laenschwert][war-table-magieresistenz-id] nur (90&nbsp;% \* 70&nbsp;%) = 63&nbsp;% davon, also etwa 31 Schaden.
 
 [](){ #magic-magierturm-id }
 
 ## Magierturm
 
-Ein [Magierturm][buildings-mage-tower-de-id] erhöht die Aura-Regeneration um 75% und erhöht die effektive Stufe jedes Zaubers, der in ihnen gezaubert wird, um 1 — gegebenenfalls zusätzlich zu einem Ring der Macht — ohne die Kosten zu erhöhen.  
+Ein [Magierturm][buildings-mage-tower-de-id] erhöht die Aura-Regeneration um 75&nbsp;% und erhöht die effektive Stufe jedes Zaubers, der in ihnen gezaubert wird, um 1 — gegebenenfalls zusätzlich zu einem Ring der Macht — ohne die Kosten zu erhöhen.  
 Außerdem wird die Wahrscheinlichkeit eines Zauberpatzers deutlich verringert.
 
 ## Vertraute

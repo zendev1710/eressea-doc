@@ -9,7 +9,7 @@ alias: cmd-promote
 
 Promotes a unit of your own faction race to **Hero** status.  
 
-Heroes are particularly strong in [combat][war].  
+Heroes are particularly strong in [combat][war-id].  
 **They attack 5 times in each combat round**.  
 That's why it's worth promoting units with combat skills to hero status.  
 

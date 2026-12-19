@@ -33,7 +33,7 @@ Straßenbau
 **Beispiel:** Um von der Ebene bei (0,0) über den Sumpf bei (1,0) bis zum Berg in (1,1) eine Straße zu bauen, brauchst du
 
 - 50 Steine für `MACHE Straße O` in (0,0)
-- einen Damm in (1,0), der während des Baus funktioniert, also pro Runde 1000 Silber und 3 Holz kostet
+- einen Damm in (1,0), der während des Baus funktioniert, also pro Runde 1&nbsp;000 Silber und 3 Holz kostet
 - 75 Steine für `MACHE Straße W` in (1,0)
 - 75 Steine für `MACHE Straße NO` in (1,0)
 - 250 Steine für `MACHE Straße SW` in (1,1)

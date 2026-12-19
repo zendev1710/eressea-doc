@@ -14,19 +14,19 @@ Die Berechnungsregeln stehen unter [Krieg][krieg], die aggregierten Werte in der
 
 *Eigenschaften eines Kettenhemds im Kampf.*
 
-| Eigenschaft                              |  Wert |
-| ---------------------------------------- | ----: |
-| Panzerung                                |     3 |
-| Änderung der Chance, getroffen zu werden | +15 % |
+| Eigenschaft                              |       Wert |
+|------------------------------------------|-----------:|
+| Panzerung                                |          3 |
+| Änderung der Chance, getroffen zu werden | +15&nbsp;% |
 
 ### Plattenpanzer
 
 *Eigenschaften eines Plattenpanzers im Kampf.*
 
-| Eigenschaft                              |  Wert |
-| ---------------------------------------- | ----: |
-| Panzerung                                |     5 |
-| Änderung der Chance, getroffen zu werden | +30 % |
+| Eigenschaft                              |       Wert |
+|------------------------------------------|-----------:|
+| Panzerung                                |          5 |
+| Änderung der Chance, getroffen zu werden | +30&nbsp;% |
 
 ---
 
@@ -38,39 +38,39 @@ Diese Rüstung bietet den **besten** Schutz.
 
 *Eigenschaften einer Adamantiumrüstung im Kampf.*
 
-| Eigenschaft                              |  Wert |
-| ---------------------------------------- | ----: |
-| Panzerung                                |     7 |
-| Änderung der Chance, getroffen zu werden | +10 % |
+| Eigenschaft                              |       Wert |
+|------------------------------------------|-----------:|
+| Panzerung                                |          7 |
+| Änderung der Chance, getroffen zu werden | +10&nbsp;% |
 
 ### Laenkettenhemd
 
-Wie alle **Laenwaffen und -rüstungen** erhöht es die [Magieresistenz][war-table-magieresistenz-id] um **30 %**.
+Wie alle **Laenwaffen und -rüstungen** erhöht es die [Magieresistenz][war-table-magieresistenz-id] um **30&nbsp;%**.
 
 *Eigenschaften eines Laenkettenhemds im Kampf.*
 
-| Eigenschaft                              | Wert |
-| ---------------------------------------- | ---: |
-| Panzerung                                |    6 |
-| Änderung der Chance, getroffen zu werden |  0 % |
+| Eigenschaft                              |     Wert |
+|------------------------------------------|---------:|
+| Panzerung                                |        6 |
+| Änderung der Chance, getroffen zu werden | 0&nbsp;% |
 
 ### Rostiger Plattenpanzer
 
 *Eigenschaften eines rostigen Plattenpanzers im Kampf.*
 
-| Eigenschaft                              |  Wert |
-| ---------------------------------------- | ----: |
-| Panzerung                                |     3 |
-| Änderung der Chance, getroffen zu werden | +45 % |
+| Eigenschaft                              |       Wert |
+|------------------------------------------|-----------:|
+| Panzerung                                |          3 |
+| Änderung der Chance, getroffen zu werden | +45&nbsp;% |
 
 ### Rostiges Kettenhemd
 
 *Eigenschaften eines rostigen Kettenhemds im Kampf.*
 
-| Eigenschaft                              |  Wert |
-| ---------------------------------------- | ----: |
-| Panzerung                                |     2 |
-| Änderung der Chance, getroffen zu werden | +30 % |
+| Eigenschaft                              |       Wert |
+|------------------------------------------|-----------:|
+| Panzerung                                |          2 |
+| Änderung der Chance, getroffen zu werden | +30&nbsp;% |
 
 ## Schilde
 
@@ -78,29 +78,29 @@ Wie alle **Laenwaffen und -rüstungen** erhöht es die [Magieresistenz][war-tabl
 
 *Eigenschaften eines Schildes im Kampf.*
 
-| Eigenschaft                              |  Wert |
-| ---------------------------------------- | ----: |
-| Panzerung                                |     1 |
-| Änderung der Chance, getroffen zu werden | −15 % |
+| Eigenschaft                              |       Wert |
+|------------------------------------------|-----------:|
+| Panzerung                                |          1 |
+| Änderung der Chance, getroffen zu werden | −15&nbsp;% |
 
 ---
 
 ### Laenschild
 
-Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-table-magieresistenz-id] um **30 %**.
+Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-table-magieresistenz-id] um **30&nbsp;%**.
 
 *Eigenschaften eines Laenschildes im Kampf.*
 
-| Eigenschaft                              |  Wert |
-| ---------------------------------------- | ----: |
-| Panzerung                                |     2 |
-| Änderung der Chance, getroffen zu werden | −25 % |
+| Eigenschaft                              |       Wert |
+|------------------------------------------|-----------:|
+| Panzerung                                |          2 |
+| Änderung der Chance, getroffen zu werden | −25&nbsp;% |
 
 ### Rostiger Schild
 
 *Eigenschaften eines rostigen Schildes im Kampf.*
 
-| Eigenschaft                              | Wert |
-| ---------------------------------------- | ---: |
-| Panzerung                                |    1 |
-| Änderung der Chance, getroffen zu werden |  0 % |
+| Eigenschaft                              |     Wert |
+|------------------------------------------|---------:|
+| Panzerung                                |        1 |
+| Änderung der Chance, getroffen zu werden | 0&nbsp;% |

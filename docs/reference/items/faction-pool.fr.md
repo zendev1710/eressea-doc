@@ -9,7 +9,7 @@ La réserve de faction contient des objets spéciaux, généralement placés là
 N'importe quelle unité peut prendre des objets dans la réserve grâce à l'ordre [`CLAIM`][cmd-claim-fr].  
 **Les objets ne peuvent ensuite plus être remis dans la réserve**.
 
-Le but de la réserve de faction est de te permettre de choisir quelle unité utilisera un objet particulier.  
+Le but de la réserve de faction est de vous permettre de choisir quelle unité utilisera un objet particulier.  
 Les objets de la réserve possèdent généralement des pouvoirs magiques spéciaux.
 
 Vous pouvez obtenir des informations sur ces pouvoirs en utilisant l'ordre [`SHOW`][cmd-show-fr].  

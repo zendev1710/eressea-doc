@@ -24,10 +24,10 @@ Sie können somit Steuern eintreiben, Ressourcen abbauen, Straßen zerstören un
 
 ## Fluchtchance erhöhen
 
-Die Standardfluchtchance einer Einheit im [Kampf][die-flucht] beträgt 25% (Halblinge 50%).  
-Mit jeder Stufe Tarnung steigt die Fluchtchance der Einheit um 5%.  
-Ein Pferd steigert die Fluchtchance einer Person einmalig um 10% (5 Pferde bringen einer Person also NICHT +50% sondern nur +10), dabei ist es nicht relevant ob die Einheit reiten kann.  
-Die maximale Fluchtchance beträgt 75% (Halblinge 90%).
+Die Standardfluchtchance einer Einheit im [Kampf][die-flucht] beträgt 25&nbsp;% (Halblinge 50&nbsp;%).  
+Mit jeder Stufe Tarnung steigt die Fluchtchance der Einheit um 5&nbsp;%.  
+Ein Pferd steigert die Fluchtchance einer Person einmalig um 10&nbsp;% (5 Pferde bringen einer Person also NICHT +50&nbsp;% sondern nur +10), dabei ist es nicht relevant ob die Einheit reiten kann.  
+Die maximale Fluchtchance beträgt 75&nbsp;% (Halblinge 90&nbsp;%).
 
 ## Diebstahl von Silber
 
@@ -52,10 +52,10 @@ Diebstahl stellt hin und wieder eine effektive Möglichkeit dar, Spione zur Stre
 ## Spionage
 
 Gibt eine Einheit mit dem Talent [Spionage][skill-spionage-id] den Befehl [`SPIONIERE`*`einheit-nr`*], wird ihr Spionagetalent mit dem Wert der Tarnung der Zieleinheit verglichen.  
-Die Grundchance für einen erfolgreichen Spionageversuch ist 10%.  
-Für jede Talentstufe, die das Spionagetalent das Tarnungstalent des Opfers übersteigt, erhöht sich dieses um 5%.  
+Die Grundchance für einen erfolgreichen Spionageversuch ist 10&nbsp;%.  
+Für jede Talentstufe, die das Spionagetalent das Tarnungstalent des Opfers übersteigt, erhöht sich dieses um 5&nbsp;%.  
 Ein hohes Tarnungstalent hilft also der Einheit einen erfolgreichen Spionageversuch zu erschweren.  
-Um eine Erfolgschance von 50% zu erreichen muss der Spion 8 Stufen besser sein.  
+Um eine Erfolgschance von 50&nbsp;% zu erreichen muss der Spion 8 Stufen besser sein.  
 Lernt man nun wenigstens Tarnung 2 braucht der Spion überproportional länger um die 8 Stufen zu erreichen.  
 
 Ist der Spionageversuch erfolgreich, erfährt der Spion den Kampfstatus, die Gegenstände im Besitz der Einheit und die Talente.  
@@ -63,7 +63,7 @@ Die Parteizugehörigkeit kann zusätzlich ermittelt werden, wenn das Spionagetal
 Eine hohe Tarnung ist also sinnvoll für eine gelungene Parteitarnung.  
 
 Anschließend wird - unabhängig vom Erfolg - gewürfelt, ob der Spionageversuch bemerkt wurde.
-Die Wahrscheinlichkeit dafür ist (100 − SpionageSpion x 5 + WahrnehmungOpfer x 2) %.
+Die Wahrscheinlichkeit dafür ist (100 − SpionageSpion x 5 + WahrnehmungOpfer x 2)&nbsp;%.
 
 ## Einschätzung
 

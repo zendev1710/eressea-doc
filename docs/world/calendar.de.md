@@ -79,14 +79,14 @@ Die Wahrscheinlichkeit, auf See auf einen Sturm zu stoßen, schwankt im Laufe de
 
 | Monat                                          | Jahreszeit | Sturmhäufigkeit |
 |------------------------------------------------|------------|----------------:|
-| [Feldsegen][feldsegen]                         | Sommer     |            0.5% |
-| [Nebeltage][nebeltage]                         | Herbst     |              3% |
-| [Sturmmond][sturmmond]                         | Herbst     |              4% |
-| [Herdfeuer][herdfeuer]                         | Winter     |            2.5% |
-| [Eiswind][eiswind]                             | Winter     |            1.5% |
-| [Schneebann][schneebann]                       | Winter     |              3% |
-| [Blütenregen][blutenregen]                     | Frühling   |              3% |
-| [Mond der milden Winde][mond-der-milden-winde] | Frühling   |            0.5% |
-| [Sonnenfeuer][sonnenfeuer]                     | Sommer     |              3% |
+| [Feldsegen][feldsegen]                         | Sommer     |      0,5&nbsp;% |
+| [Nebeltage][nebeltage]                         | Herbst     |        3&nbsp;% |
+| [Sturmmond][sturmmond]                         | Herbst     |        4&nbsp;% |
+| [Herdfeuer][herdfeuer]                         | Winter     |      2,5&nbsp;% |
+| [Eiswind][eiswind]                             | Winter     |      1,5&nbsp;% |
+| [Schneebann][schneebann]                       | Winter     |        3&nbsp;% |
+| [Blütenregen][blutenregen]                     | Frühling   |        3&nbsp;% |
+| [Mond der milden Winde][mond-der-milden-winde] | Frühling   |      0,5&nbsp;% |
+| [Sonnenfeuer][sonnenfeuer]                     | Sommer     |        3&nbsp;% |
 
 </div>

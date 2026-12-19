@@ -15,7 +15,7 @@ Die Berechnungsregeln stehen unter [Krieg][krieg], die aggregierten Werte in der
 *Kampfeigenschaften: Schwert.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 1d9+2 |
 | Durchschnitt zu Fuß   |     7 |
 | Schaden zu Pferd      | 1d9+2 |
@@ -31,7 +31,7 @@ Die Berechnungsregeln stehen unter [Krieg][krieg], die aggregierten Werte in der
 *Kampfeigenschaften: Bihänder.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 2d8+3 |
 | Durchschnitt zu Fuß   |    12 |
 | Schaden zu Pferd      | 2d8+3 |
@@ -45,7 +45,7 @@ Die Berechnungsregeln stehen unter [Krieg][krieg], die aggregierten Werte in der
 *Kampfeigenschaften: Kriegsaxt.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 2d6+4 |
 | Durchschnitt zu Fuß   |    11 |
 | Schaden zu Pferd      | 2d6+4 |
@@ -61,7 +61,7 @@ Die Berechnungsregeln stehen unter [Krieg][krieg], die aggregierten Werte in der
 *Kampfeigenschaften: Adamantiumaxt.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        | 3d4+15 |
 | Durchschnitt zu Fuß   |   22,5 |
 | Schaden zu Pferd      | 3d4+15 |
@@ -77,7 +77,7 @@ Ein Flammenschwert zaubert pro Kampfrunde zusätzlich einen kleinen Feuerball.
 *Kampfeigenschaften: Flammenschwert.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        | 3d6+10 |
 | Durchschnitt zu Fuß   |   20,5 |
 | Schaden zu Pferd      | 3d6+10 |
@@ -88,12 +88,12 @@ Ein Flammenschwert zaubert pro Kampfrunde zusätzlich einen kleinen Feuerball.
 
 ### Laenschwert
 
-Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-table-magieresistenz-id] um **30 %**.
+Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-table-magieresistenz-id] um **30&nbsp;%**.
 
 *Kampfeigenschaften: Laenschwert.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        | 3d6+10 |
 | Durchschnitt zu Fuß   |   20,5 |
 | Schaden zu Pferd      | 3d6+10 |
@@ -107,7 +107,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 *Kampfeigenschaften: Schartiges Schwert.*
 
 | Eigenschaft           | Wert |
-| --------------------- | ---: |
+|-----------------------|-----:|
 | Schaden zu Fuß        |  1d9 |
 | Durchschnitt zu Fuß   |    5 |
 | Schaden zu Pferd      |  1d9 |
@@ -121,7 +121,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 *Kampfeigenschaften: Rostige Kriegsaxt.*
 
 | Eigenschaft           | Wert |
-| --------------------- | ---: |
+|-----------------------|-----:|
 | Schaden zu Fuß        |  2d6 |
 | Durchschnitt zu Fuß   |    7 |
 | Schaden zu Pferd      |  2d6 |
@@ -135,7 +135,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 *Kampfeigenschaften: Rostiger Zweihänder.*
 
 | Eigenschaft           | Wert |
-| --------------------- | ---: |
+|-----------------------|-----:|
 | Schaden zu Fuß        |  2d8 |
 | Durchschnitt zu Fuß   |    9 |
 | Schaden zu Pferd      |  2d8 |
@@ -151,7 +151,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 *Kampfeigenschaften: Hellebarde.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 2d6+3 |
 | Durchschnitt zu Fuß   |    10 |
 | Schaden zu Pferd      | 2d6+3 |
@@ -165,7 +165,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 *Kampfeigenschaften: Lanze.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        |   1d5 |
 | Durchschnitt zu Fuß   |     3 |
 | Schaden zu Pferd      | 2d6+5 |
@@ -179,7 +179,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 *Kampfeigenschaften: Speer.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        |   1d10 |
 | Durchschnitt zu Fuß   |    5,5 |
 | Schaden zu Pferd      | 1d12+2 |
@@ -192,12 +192,12 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 
 ### Mallornlanze
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15 %**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornlanze.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 1d5+1 |
 | Durchschnitt zu Fuß   |     4 |
 | Schaden zu Pferd      | 2d6+6 |
@@ -208,12 +208,12 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 
 ### Mallornspeer
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15 %**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornspeer.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        | 1d10+1 |
 | Durchschnitt zu Fuß   |    6,5 |
 | Schaden zu Pferd      | 1d12+3 |
@@ -227,7 +227,7 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 *Kampfeigenschaften: Rostige Hellebarde.*
 
 | Eigenschaft           | Wert |
-| --------------------- | ---: |
+|-----------------------|-----:|
 | Schaden zu Fuß        |  2d6 |
 | Durchschnitt zu Fuß   |    7 |
 | Schaden zu Pferd      |  2d6 |
@@ -243,7 +243,7 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 *Kampfeigenschaften: Armbrust.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 3d3+5 |
 | Durchschnitt zu Fuß   |    11 |
 | Schaden zu Pferd      | 3d3+5 |
@@ -257,7 +257,7 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 *Kampfeigenschaften: Bogen.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        | 1d11+1 |
 | Durchschnitt zu Fuß   |      7 |
 | Schaden zu Pferd      | 1d11+1 |
@@ -275,7 +275,7 @@ Sie treffen dabei **6** Ziele.
 *Kampfeigenschaften: Katapult.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        | 3d10+5 |
 | Durchschnitt zu Fuß   |   21,5 |
 | Schaden zu Pferd      | 3d10+5 |
@@ -293,7 +293,7 @@ Dieser Bogen kann nur von Elfen hergestellt werden.
 *Kampfeigenschaften: Elfenbogen.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 2d6+4 |
 | Durchschnitt zu Fuß   |    11 |
 | Schaden zu Pferd      | 2d6+4 |
@@ -304,12 +304,12 @@ Dieser Bogen kann nur von Elfen hergestellt werden.
 
 ### Mallornarmbrust
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15 %**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornarmbrust.*
 
 | Eigenschaft           |  Wert |
-| --------------------- | ----: |
+|-----------------------|------:|
 | Schaden zu Fuß        | 3d3+6 |
 | Durchschnitt zu Fuß   |    12 |
 | Schaden zu Pferd      | 3d3+6 |
@@ -320,12 +320,12 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 
 ### Mallornbogen
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15 %**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornbogen.*
 
 | Eigenschaft           |   Wert |
-| --------------------- | -----: |
+|-----------------------|-------:|
 | Schaden zu Fuß        | 1d11+2 |
 | Durchschnitt zu Fuß   |      8 |
 | Schaden zu Pferd      | 1d11+2 |

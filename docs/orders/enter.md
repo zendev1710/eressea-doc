@@ -3,6 +3,8 @@
 alias: cmd-enter
 ---
 
+[](){ #cmd-enter-id }
+
 # `ENTER`
 
 **`ENTER`**` BUILDING `*`building-id`*  

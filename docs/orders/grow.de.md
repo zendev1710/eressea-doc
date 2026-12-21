@@ -3,7 +3,7 @@
 alias: bef-zuechte
 ---
 
-[](){ #bef-zuchte-id }
+[](){ #cmd-grow-de-id }
 
 # `ZÜCHTE`
 
@@ -22,8 +22,6 @@ Spielererfahrung: Solthar`PFLANZE` und `ZÜCHTE` sind synonyme Befehle. Du kanns
 
 ## Siehe auch
 
-- [`PFLANZE`][bef-pflanze] Kräuter/Bäume/Samen
+- [`PFLANZE`][cmd-plant-de-id] Kräuter/Bäume/Samen
 
 <!-- From [https://wiki.eressea.de/index.php?title=ZÜCHTE&oldid=16739] -->
-
-[bef-pflanze]: [[bef-pflanze]]

@@ -8,7 +8,7 @@ alias: chateaux
 Les châteaux augmentent les revenus des paysans, permettent d'échanger des biens de luxe et offrent à leurs occupants une protection en cas d'attaque.  
 Ils réduisent également la probabilité de [peste][peste].  
 
-Les châteaux sont construits en pierres à l'aide de l'ordre [`MAKE CASTLE`][cmd-make-fr] par des unités maîtrisant la [maçonnerie][maconnerie]{title="Masonry"}.  
+Les châteaux sont construits en pierres à l'aide de l'ordre [`MAKE CASTLE`][cmd-make-fr-id] par des unités maîtrisant la [maçonnerie][maconnerie]{title="Masonry"}.  
 Un château entre dans une nouvelle catégorie selon sa taille :
 
 *Taille d'un château selon son type.*
@@ -203,5 +203,3 @@ Le tableau ci-dessous définit pour chaque type de château :
 Poursuivre la lecture : [bâtiments spéciaux][batiments-speciaux].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Burg/fr&oldid=14498] -->
-
-[cmd-make-fr]: [[cmd-make-fr]]

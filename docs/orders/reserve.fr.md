@@ -3,6 +3,8 @@
 alias: cmd-reserve-fr
 ---
 
+[](){ #cmd-reserve-fr-id }
+
 # `RESERVE`
 
 **`RESERVE`**` `*`number`*` `*`Item`*  
@@ -24,8 +26,8 @@ Pour une unité de 10 personnes, 100 silver sont réservés pour chaque personne
 
 ## Sources d'erreur
 
-- une unité `TEMP` ne peut pas réserver ! Les objets tout comme l'argent doivent leur être donnés en utilisant l'ordre [`GIVE`][cmd-give-fr]
-- L'ordre `RESERVE` s'exéute avanr les ordres [`GIVE`][cmd-give-fr] et [`RECRUIT`][cmd-recruit-fr] dans la [[orders-sequence]]. Donc l'instruction `EACH` s'applique sur le nombre de personnes **avant** passation et recrutement
+- une unité `TEMP` ne peut pas réserver ! Les objets tout comme l'argent doivent leur être donnés en utilisant l'ordre [`GIVE`][cmd-give-fr-id]
+- L'ordre `RESERVE` s'exéute avanr les ordres [`GIVE`][cmd-give-fr-id] et [`RECRUIT`][cmd-recruit-fr-id] dans la [[orders-sequence]]. Donc l'instruction `EACH` s'applique sur le nombre de personnes **avant** passation et recrutement
 - Si les unités d'une faction réservent plus d'un objet donné que ce qui est disponible dans la région (dans la réserve d'objets) dans son ensemble, le résultat est difficile à prédire. Pour plus de détails, voir [Réserve d'objets¶][items-pool]
 - Si le même article est réservé plusieurs fois par une même unité, seule le dernier ordre est valable et pris en compte
 
@@ -54,9 +56,6 @@ L'unité réservera une épée et 50 Silver.
 ## Voir aussi
 
 - [Réserve d'objets][reserve-d-objets-id]
-- [`GIVE`][cmd-give-fr]
+- [`GIVE`][cmd-give-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=RESERVE&oldid=14809] -->
-
-[cmd-give-fr]: [[cmd-give-fr]]
-[cmd-recruit-fr]: [[cmd-recruit-fr]]

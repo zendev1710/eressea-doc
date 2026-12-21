@@ -6,7 +6,7 @@ alias: allianz
 # Allianz
 
 Allianzen bilden das Rückgrat der Welt, ob dies nun Kriegs-, Handels- oder einfach nur Friedensallianzen sind.
-In Eressea gibt es einige Bereiche, in denen man anderen Parteien nicht nur "im Geiste" helfen, sondern sie auch regeltechnisch unterstützen kann, was mit dem Befehl [`HELFE`][bef-helfe] geschieht.
+In Eressea gibt es einige Bereiche, in denen man anderen Parteien nicht nur "im Geiste" helfen, sondern sie auch regeltechnisch unterstützen kann, was mit dem Befehl [`HELFE`][cmd-help-de-id] geschieht.
 
 Wenn eine Partei einer anderen hilft, bedeutet das nicht automatisch, dass die andere Partei dies auch macht.
 Hier verhilft nur die Probe auf's Exempel zur Klarheit.
@@ -17,11 +17,11 @@ Zu den einzelnen Bereichen der Unterstützung:
 ## `HELFE GIB`
 
 Die eigenen Einheiten werden alles annehmen, was alliierte Einheiten ihnen geben (Silber, Gegenstände usw.).
-Dies ist quasi ein ständiges [`KONTAKTIERE`][bef-kontaktiere] für [`GIB`][bef-gib].
+Dies ist quasi ein ständiges [`KONTAKTIERE`][cmd-contact-de-id] für [`GIB`][cmd-give-de-id].
 
 !!! warning "Achtung"
-    Für die Übergabe einzelner Personen oder Einheiten an Einheiten einer anderen Partei mit dem Befehl [GIB fremder-einheit anzahl PERSONEN][bef-gib] muss weiterhin der [`KONTAKTIERE`][bef-kontaktiere]-Befehl explizit von der Empfänger-Partei benutzt werden!  
-    Ebenso kann für einige Zauber ein [`KONTAKTIERE`][bef-kontaktiere] notwendig sein.
+    Für die Übergabe einzelner Personen oder Einheiten an Einheiten einer anderen Partei mit dem Befehl [GIB fremder-einheit anzahl PERSONEN][cmd-give-de-id] muss weiterhin der [`KONTAKTIERE`][cmd-contact-de-id]-Befehl explizit von der Empfänger-Partei benutzt werden!  
+    Ebenso kann für einige Zauber ein [`KONTAKTIERE`][cmd-contact-de-id] notwendig sein.
 
 ## `HELFE KÄMPFE`
 
@@ -35,16 +35,16 @@ Für das reine Bereitstellen von Unterhalt über HELFE SILBER ist kein HELFE GIB
 
 ## `HELFE BEWACHE`
 
-Hebt die behindernden Funktionen von [`BEWACHE`][bef-bewache] auf und dehnt die nützlichen Funktionen auf die Zielpartei aus: Normalerweise lassen bewachende Einheiten keine andere Partei [Steuern eintreiben][silver-steuereintreiben-id], [rekrutieren][rekrutieren] oder endliche [Rohstoffe][rohstoffe] abbauen und manchmal werden fremde Einheiten bei der [Durchreise aufgehalten][bef-bewache].
+Hebt die behindernden Funktionen von [`BEWACHE`][cmd-guard-de-id] auf und dehnt die nützlichen Funktionen auf die Zielpartei aus: Normalerweise lassen bewachende Einheiten keine andere Partei [Steuern eintreiben][silver-steuereintreiben-id], [rekrutieren][rekrutieren] oder endliche [Rohstoffe][rohstoffe] abbauen und manchmal werden fremde Einheiten bei der [Durchreise aufgehalten][cmd-guard-de-id].
 Ist diese Hilfe gesetzt, wird den Einheiten der anderen Partei dieses gestattet und sie können ungehindert durchreisen, abbauen und rekrutieren.
 
 Außerdem dürfen alliierte Parteien eventuell nach langen Kämpfen noch lange Befehle ausführen (siehe [Kampfende][das-ende]).
 
-Schließlich wird hiermit alliierten Parteien erlaubt, eigene Burgen und Schiffe zu [betreten][bef-betrete].
+Schließlich wird hiermit alliierten Parteien erlaubt, eigene Burgen und Schiffe zu [betreten][cmd-enter-de-id].
 
 ## `HELFE PARTEITARNUNG`
 
-Wenn man eigene Einheiten mit [bef-tarne|TARNE PARTEI NUMMER xx] mit einer anderen Parteikennung versieht, können Parteien, denen man diesen Helfe-Status gibt, die echte Partei trotzdem erkennen.
+Wenn man eigene Einheiten mit [cmd-tarne|TARNE PARTEI NUMMER xx-de-id] mit einer anderen Parteikennung versieht, können Parteien, denen man diesen Helfe-Status gibt, die echte Partei trotzdem erkennen.
 
 ## `HELFE ALLES`
 
@@ -52,16 +52,10 @@ ist die Zusammenfassung aller einzelnen Bereiche.
 
 ## siehe auch
 
-- [`HELFE`][bef-helfe]
-- [`BEWACHE`][bef-bewache]
-- [`KONTAKTIERE`][bef-kontaktiere]
+- [`HELFE`][cmd-help-de-id]
+- [`BEWACHE`][cmd-guard-de-id]
+- [`KONTAKTIERE`][cmd-contact-de-id]
 
 Weiterlesen: [Magie][magie-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Allianz&oldid=16179] -->
-
-[bef-betrete]: [[bef-betrete]]
-[bef-bewache]: [[bef-bewache]]
-[bef-gib]: [[bef-gib]]
-[bef-helfe]: [[bef-helfe]]
-[bef-kontaktiere]: [[bef-kontaktiere]]

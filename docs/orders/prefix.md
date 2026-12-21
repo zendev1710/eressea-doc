@@ -3,6 +3,8 @@
 alias: cmd-prefix
 ---
 
+[](){ #cmd-prefix-id }
+
 # `PREFIX`
 
 **`PREFIX`**`[`*`prefix`*`]`  

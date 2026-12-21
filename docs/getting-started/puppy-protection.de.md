@@ -9,7 +9,7 @@ Normalerweise findet sich in den ersten Reports einer Partei ein Hinweis der For
 
 Die genaue Dauer kann je nach Zeitpunkt des Aussetzens variieren.  
 
-Dies bedeutet, dass deine Partei nicht [angegriffen][bef-attackiere] oder [beklaut][bef-beklaue] werden kann und auch, dass du selber noch nicht [bewachen][bef-bewache] kannst.  
+Dies bedeutet, dass deine Partei nicht [angegriffen][cmd-attack-de-id] oder [beklaut][cmd-steal-de-id] werden kann und auch, dass du selber noch nicht [bewachen][cmd-guard-de-id] kannst.  
 Dies soll der besseren Spielbalance bei ganz jungen Parteien dienen.
 
 In der Vergangenheit hieß die Meldung "Deine Partei ist noch x Wochen immun gegen Angriffe".  
@@ -21,7 +21,3 @@ In der Vergangenheit hieß die Meldung "Deine Partei ist noch x Wochen immun geg
 Weiterlesen: [Befehle einschicken][befehle-einschicken].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Welpenschutz&oldid=7255] -->
-
-[bef-attackiere]: [[bef-attackiere]]
-[bef-beklaue]: [[bef-beklaue]]
-[bef-bewache]: [[bef-bewache]]

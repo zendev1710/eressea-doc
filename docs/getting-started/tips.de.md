@@ -8,7 +8,7 @@ alias: anfangertipps
 # Anfängertipps
 
 Achtet bei der Befehlseingabe darauf, dass ihr die richtige Parteinummer und die richtigen Einheitennummern verwendet habt.
-Setzt ein [Passwort] und vergesst es nicht.
+Setzt ein [Passwort][cmd-password-de-id] und vergesst es nicht.
 
 Es ist für alle interessanter, wenn ihr eure Partei und alle Einheiten auf originelle Art und Weise benennt.
 Beachtet dabei bitte, dass Eressea ein Fantasy-Rollenspiel ist - Namen wie "Barney's Folterknechte der Fernbedienung" (ja, sowas gab es wirklich!) passen partout nicht in die Atmosphäre von Eressea.
@@ -35,7 +35,7 @@ Vorsicht: das Silber für die Rekrutierung muss dabei eingerechnet werden!
 
 Erschafft weitere Einheiten und lernt ein paar Talente, die ihr in den nächsten drei bis vier Runden zu brauchen gedenkt:
 
-Hier ist vor allem [Unterhaltung] essenziell, um Geld zu verdienen.
+Hier ist vor allem [Unterhaltung][cmd-entertain-de-id] essenziell, um Geld zu verdienen.
 Ohne entsprechendes Silber wird eure Partei nicht wachsen können.
 Auch [Steuereintreiber][silver-steuereintreiben-id] sind eine gute Einnahmequelle;
 hierfür braucht man z.B. Metalle ([vom-bergbau]) oder Holz ([Holzfällen][tief-im-wald]), um Waffen wie Schwerter oder Speere zu bauen;
@@ -95,8 +95,8 @@ Pflegt Kontakt mit vielen Parteien, dies macht das Spiel spannend und es wird eu
 Gerät man in Konflikte, ist es gut zu wissen, dass man nicht alleine dasteht.
 Kontakte erlauben euch einen Informationsaustausch, z.B. für Karteninformation; sie ermöglichen es, Erfahrungen und Tipps auszutauschen, und besonders das gegenseitige Lehren ist sehr hilfreich.
 
-Um Kontakt mit den anderen Parteien aufzunehmen, beschafft euch die Liste der anderen Parteien in euren Regionen mit [`OPTION`][bef-option] ADRESSEN und kontaktiert sie direkt.
-Verwendet den Befehl [`BOTSCHAFT`][bef-botschaft] REGION, um die Mitspieler auf euch aufmerksam zu machen.
+Um Kontakt mit den anderen Parteien aufzunehmen, beschafft euch die Liste der anderen Parteien in euren Regionen mit [`OPTION`][cmd-option-de-id] ADRESSEN und kontaktiert sie direkt.
+Verwendet den Befehl [`BOTSCHAFT`][cmd-message-de-id] REGION, um die Mitspieler auf euch aufmerksam zu machen.
 
 Um die Ziele zu erreichen, die ihr euch gesteckt habt, solltet ihr keine Ausgaben scheuen.
 Das Startkapital ist zur Investition gedacht.
@@ -113,10 +113,10 @@ Dafür braucht man Händler und Wagen.
 Kauft euch einen Wagen und zwei Pferde vom Burgherren oder baut selber einen.
 
 Man muss mit Handelspartnern nicht alliiert sein.
-Verwendet den Befehl [`KONTAKTIERE`][bef-kontaktiere], um mit anderen Parteien Waren und Silber austauschen zu können, ohne alliiert zu sein.
+Verwendet den Befehl [`KONTAKTIERE`][cmd-contact-de-id], um mit anderen Parteien Waren und Silber austauschen zu können, ohne alliiert zu sein.
 
 Eine der wichtigsten Tabellen in dieser Anleitung ist die [Befehlsreihenfolge], also die Reihenfolge, in der die Befehle beim Server bearbeitet werden.
-Aus ihr ist ersichtlich, dass man z.B. eiem Waffenbauer durchaus noch in der selben Woche Rohstoffe geben kann, bevor er produziert ([[bef-gib]] kommt an Position 14, [`MACHE`][bef-mache] an Position 22), man aber keine Tränke übergeben und dann sofort benutzen kann ([[bef-benutze]] ist an Stelle 7).
+Aus ihr ist ersichtlich, dass man z.B. einem Waffenbauer durchaus noch in derselben Woche Rohstoffe geben kann, bevor er produziert ([`GIB`][cmd-give-de-id] kommt an Position 14, [`MACHE`][cmd-make-de-id] an Position 22), man aber keine Tränke übergeben und dann sofort benutzen kann ([`BENUTZE`][cmd-use-de-id] ist an Stelle 7).
 
 Es gibt keine Gewinner in diesem Spiel.
 Das Spiel dauert so lange, bis ihr an euch selber verzweifelt oder eure Feinde euch ausgerottet haben.
@@ -138,10 +138,3 @@ Weiterlesen: [Xontormia-Express][xontormia-express-de-id].
 
 [1]: https://discord.gg/JyAeYJw%7CDiscord
 [PbEm-Spiele-Forum]: https://web.archive.org/web/20260722020118/http://www.pbem-spiele.de/
-
-[Passwort]: [[bef-passwort]]
-[Unterhaltung]: [[bef-unterhalte]]
-[bef-botschaft]: [[bef-botschaft]]
-[bef-mache]:[[bef-mache]]
-[bef-option]: [[bef-option]]
-[bef-kontaktiere]: [[bef-kontaktiere]]

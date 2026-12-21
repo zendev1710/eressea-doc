@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-beschreibe
 ---
+
+[](){ #cmd-describe-de-id }
+
 # `BESCHREIBE`
 
 **`BESCHREIBE EINHEIT`**`"`*`text`*`"`  

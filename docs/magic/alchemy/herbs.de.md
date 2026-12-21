@@ -7,16 +7,16 @@ alias: kraeuter
 
 # Kräuter
 
-**Kräuter** werden mit dem Befehl [MACHE KRÄUTER] gemacht.
+**Kräuter** werden mit dem Befehl [MACHE KRÄUTER][cmd-make-de-id] gemacht.
 Je nach Talentwert in [Kräuterkunde][skill-krauterkunde-id] findet man mehr oder weniger Kräuter der Region, in der man sich befindet, wobei jede Region nur ein Kraut hat.
-Kräuter wachsen ähnlich wie Bäume nach; wenn man nicht aufpasst, kann man durchaus alle Kräuter einer Region pflücken und muss dann mittels [ZÜCHTE KRÄUTER][bef-zuchte-id] zuerst wieder welche anpflanzen.
+Kräuter wachsen ähnlich wie Bäume nach; wenn man nicht aufpasst, kann man durchaus alle Kräuter einer Region pflücken und muss dann mittels [ZÜCHTE KRÄUTER][cmd-group-de-id] zuerst wieder welche anpflanzen.
 Selbst dann kann nur das ursprünglich dort wachsende Kraut wieder angepflanzt werden.
 Im Zweifelsfall muss man ausprobieren, welches Kraut jemals hier gewachsen ist.
 
 Kräuter werden vor allem für [Alchemie][alchemie-id] gebraucht.
 Auch manche [Zauber][magie-de-id] brauchen Kräuter als Komponenten.
 
-Mit [FORSCHE KRÄUTER] kann man ungefähr feststellen, wie viele Kräuter in der Region wachsen; dazu benötigt man Kräuterkunde der Stufe 7 oder höher.
+Mit [FORSCHE KRÄUTER][cmd-research-de-id] kann man ungefähr feststellen, wie viele Kräuter in der Region wachsen; dazu benötigt man Kräuterkunde der Stufe 7 oder höher.
 
 sehr wenige = Weniger als 10
 
@@ -96,6 +96,3 @@ Liste der Kräuter und ihrer Verbreitung inkl. engl. Bezeichnung
 Weiterlesen: [Befehle][befehl].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Kräuter&oldid=16100] -->
-
-[MACHE KRÄUTER]: [[bef-mache]]
-[FORSCHE KRÄUTER]: [[bef-forsche]]

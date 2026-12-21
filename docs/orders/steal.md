@@ -3,6 +3,8 @@
 alias: cmd-steal
 ---
 
+[](){ #cmd-steal-id }
+
 # `STEAL`
 
 *[long order][short-and-long-orders].*

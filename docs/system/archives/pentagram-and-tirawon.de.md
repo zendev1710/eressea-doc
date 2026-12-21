@@ -30,7 +30,7 @@ Bemerkung: (\*) Um es nicht unnötig kompliziert zu machen, sprechen wir auch da
 ## Beteiligte Parteien
 
 Laut Kampfbericht waren die folgenden Parteien beteiligt.  
-Es ist nicht auszuschließen, dass einige Teilnehmer unter [falschem Banner] an dieser Schlacht teilnahmen.  
+Es ist nicht auszuschließen, dass einige Teilnehmer unter [falschem Banner][cmd-hide-de-id] an dieser Schlacht teilnahmen.  
 Wahrscheinlichster Kandidat ist der Nebelmeermensch Gornt (mwq4), der sich als Tänzer im Sturm ausgab, aber höchstwahrscheinlich ein Aquazone war.
 
 Auf Seiten **Tirawons** kämpften 15 Völker:
@@ -96,5 +96,3 @@ Und:
 <!-- From [https://wiki.eressea.de/index.php?title=Pentagramm\_und\_Tirawon&oldid=3551] -->
 
 [Ausführlicher Bericht aus der Sicht Tirawons]: https://web.archive.org/web/20041103110058/http://members.chello.at/r.lang/eressea/pentagramm/index.html
-
-[falschem Banner]: [[bef-tarne]]

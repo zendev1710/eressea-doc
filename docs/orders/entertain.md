@@ -3,6 +3,8 @@
 alias: cmd-entertain
 ---
 
+[](){ #cmd-entertain-id }
+
 # `ENTERTAIN`
 
 **`ENTERTAIN`**`[`*`Amount`*`]`  

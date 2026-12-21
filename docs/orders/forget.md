@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-forget
 ---
+
+[](){ #cmd-forget-id }
+
 # `FORGET`
 
 **`FORGET`**` `*`skill`*  

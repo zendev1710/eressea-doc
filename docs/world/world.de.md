@@ -37,7 +37,7 @@ Rahel erkannte Wälder und Gebirge, viele Sümpfe und einige unbewaldete Ebenen.
 </div>
 
 In diesem Beispiel ist bei (0,0) ein Sumpf, nordöstlich davon bei (0,1) ein Gebirge.  
-Jede Partei in Eressea hat ein eigenes Koordinatensystem, welches mit dem Befehl [`URSPRUNG`][bef-ursprung] verschoben werden kann, beispielsweise, um es an das einer anderen Partei anzugleichen.  
+Jede Partei in Eressea hat ein eigenes Koordinatensystem, welches mit dem Befehl [`URSPRUNG`][cmd-origin-de-id] verschoben werden kann, beispielsweise, um es an das einer anderen Partei anzugleichen.  
 
 <div class="lore-dialogue">
 "Gut, mein Kind", bestätigte Selen die um so vieles jüngere Katze.
@@ -278,13 +278,9 @@ Hier eine kurze Übersicht:
 ## Siehe auch
 
 - [Geld][geld]
-- [`REKRUTIERE`][bef-rekrutiere]
-- [`UNTERHALTE`][bef-unterhalte]
+- [`REKRUTIERE`][cmd-recruit-de-id]
+- [`UNTERHALTE`][cmd-entertain-de-id]
 
 Weiterlesen: [Parteien][factions-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Welt/de&oldid=16560] -->
-
-[bef-rekrutiere]: [[bef-rekrutiere]]
-[bef-unterhalte]: [[bef-unterhalte]]
-[bef-ursprung]: [[bef-ursprung]]

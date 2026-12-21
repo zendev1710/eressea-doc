@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-bezahle-nicht
 ---
+
+[](){ #cmd-pay-not-de-id }
+
 # `BEZAHLE NICHT`
 
 **`BEZAHLE NICHT`**  

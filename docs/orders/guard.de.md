@@ -3,6 +3,8 @@
 alias: bef-bewache
 ---
 
+[](){ #cmd-guard-de-id }
+
 # `BEWACHE`
 
 **`BEWACHE`**`[NICHT]`  
@@ -11,12 +13,12 @@ Einheiten können ihre Region bewachen.
 Dazu muss die Einheit mit mindestens einer [Waffe][waffeneigenschaften] [bewaffnet][bewaffnet] sein und das passende Waffentalent haben.  
 Ozeanregionen können nicht bewacht werden.
 
-Wenn eine Partei eine Region bewacht, gelten für Einheiten, die mit ihr nicht [alliiert][allianz] sind ([`HELFE BEWACHE`][bef-helfe] oder [`KONTAKTIERE`][bef-kontaktiere]), folgende Einschränkungen:
+Wenn eine Partei eine Region bewacht, gelten für Einheiten, die mit ihr nicht [alliiert][allianz] sind ([`HELFE BEWACHE`][cmd-help-de-id] oder [`KONTAKTIERE`][cmd-contact-de-id]), folgende Einschränkungen:
 
 - Sie können in dieser Region keine Steuern mehr eintreiben, Rohstoffe abbauen, [handel][handel] oder Bauern rekrutieren.
 - Sie werden auf der Durchreise mit einer gewissen Wahrscheinlichkeit gestoppt.
-- Befinden sie sich auf einem Schiff, so können sie nicht [`ARBEITE`][bef-arbeite]`,`[[bef-unterhalte]]`,`[[bef-attackiere]] oder sofort über Land weiterziehen.  
-  Um die Aktionen in der Folgewoche ausführen zu können, müssen sie das Schiff erst [`VERLASSE`][bef-verlasse] haben.
+- Befinden sie sich auf einem Schiff, so können sie nicht [`ARBEITE`][cmd-work-de-id], [`UNTERHALTE`][cmd-entertain-de-id], [`ATTACKIERE`][cmd-attack-de-id] oder sofort über Land weiterziehen.  
+  Um die Aktionen in der Folgewoche ausführen zu können, müssen sie das Schiff erst [`VERLASSE`][cmd-leave-de-id] haben.
 
 Wenn die Einheit nicht gesehen wird, beispielsweise weil sie ein höheres Tarnungstalent hat als das beste Wahrnehmungstalent der bewachenden Partei in der Region ist, so gelten die ersten beiden Beschränkungen nicht.
 
@@ -33,7 +35,7 @@ Die bewachende Einheit wird sofort für alle anderen Einheiten in der Region sic
 
 Mit `BEWACHE NICHT` wird der Bewachungsstatus einer Einheit aufgelöst.  
 Das passiert außerdem, wenn sich die Einheit fortbewegt.  
-Einheiten mit dem Kampfstatus [KÄMPFE FLIEHE][bef-kampfe-id] können nicht bewachen und Einheiten, aus denen im Kampf alle überlebenden Personen fliehen, beenden ebenfalls das Bewachen.
+Einheiten mit dem Kampfstatus [KÄMPFE FLIEHE][cmd-combat-de-id] können nicht bewachen und Einheiten, aus denen im Kampf alle überlebenden Personen fliehen, beenden ebenfalls das Bewachen.
 
 Wenn eine Einheit durch eine Region reist, die von mindestens einer nicht verbündeten Partei bewacht wird, hängt die Chance, dass sie aufgehalten wird von mehreren Faktoren ab:
 Sie wird vergrößert durch die Anzahl der feindlichen Bewacher, den Regionstyp (es wird schwerer in Sümpfen, Gletschern, Bergen und Vulkanen), das Wahrnehmungstalent der feindlichen Bewacher, Amulette des Wahren Sehens, sowie die Größe der Burg des Regionsbesitzers, falls dieser nicht verbündet ist.  
@@ -46,13 +48,8 @@ In den [ersten Wochen][welpenschutz] kann deine Partei noch nicht bewachen.
 
 ## Siehe auch
 
-- [`HELFE BEWACHE`][bef-helfe]
+- [`HELFE BEWACHE`][cmd-help-de-id]
 - [Allianz][allianz]
-- [`KONTAKTIERE`][bef-kontaktiere]
+- [`KONTAKTIERE`][cmd-contact-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=BEWACHE&oldid=16839] -->
-
-[bef-arbeite]: [[bef-arbeite]]
-[bef-helfe]: [[bef-helfe]]
-[bef-kontaktiere]: [[bef-kontaktiere]]
-[bef-verlasse]: [[bef-verlasse]]

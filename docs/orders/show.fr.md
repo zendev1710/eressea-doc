@@ -3,6 +3,8 @@
 alias: cmd-show-fr
 ---
 
+[](){ #cmd-show-fr-id }
+
 # `SHOW`
 
 **`SHOW "<sort>"`**  

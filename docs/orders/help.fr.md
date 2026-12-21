@@ -3,6 +3,8 @@
 alias: cmd-help-fr
 ---
 
+[](){ #cmd-help-fr-id }
+
 # `HELP`
 
 <!-- TODO: replace PARTEITARNUNG -->

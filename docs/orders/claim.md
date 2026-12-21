@@ -3,6 +3,8 @@
 alias: cmd-claim
 ---
 
+[](){ #cmd-claim-id }
+
 # `CLAIM`
 
 **`CLAIM`**` `*`Number Item`*

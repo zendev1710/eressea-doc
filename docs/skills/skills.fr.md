@@ -5,9 +5,9 @@ alias: competences
 
 # Compétences
 
-Les compétences sont un élément essentiel qui définit une [unité][cmd-unit-fr] dans Eressea.  
+Les compétences sont un élément essentiel qui définit une [unité][cmd-unit-fr-id] dans Eressea.  
 Toutes les personnes d'une unité ont les mêmes compétences. Elles doivent d'abord les apprendre.  
-Pour être précis, avec l'ordre [`LEARN`][cmd-learn-fr], une unité peut faire une tentative par tour pour gagner un nouveau niveau.
+Pour être précis, avec l'ordre [`LEARN`][cmd-learn-fr-id], une unité peut faire une tentative par tour pour gagner un nouveau niveau.
 
 [](){ #skills-progression-by-use-fr-id }
 
@@ -31,7 +31,7 @@ Mais parfois, la valeur de compétence "brute" sans bonus est également nécess
 ## Apprendre des compétences
 
 Atteindre un nouveau niveau de compétence devient de plus en plus difficile à chaque niveau.  
-En moyenne, la progression vers un nouveau niveau de compétence avec la commande [`LEARN`][cmd-learn-fr] prend environ un nombre de semaines égal au niveau de compétence visé, sans tenir compte des modifications apportées par le [peuple][races-fr-id] ou le terrain.  
+En moyenne, la progression vers un nouveau niveau de compétence avec la commande [`LEARN`][cmd-learn-fr-id] prend environ un nombre de semaines égal au niveau de compétence visé, sans tenir compte des modifications apportées par le [peuple][races-fr-id] ou le terrain.  
 Le temps d'apprentissage minimal est d'1 semaine. La durée maximale d'apprentissage ne dépasse pas (2 x nouveau niveau − 1).  
 Les valeurs extrêmes sont moins fréquentes que la valeur moyenne. Ainsi, passer du niveau 3 au niveau 4 peut prendre jusqu'à 7 semaines, mais prendra en moyenne 4 semaines.  
 Il faut en moyenne deux semaines à un [nain][nains]{title="Dwarves"} pour passer du niveau 3 au niveau 4 dans la compétence Mining, car les nains ont un modificateur de +2 pour cette compétence (4-2=2).
@@ -42,7 +42,7 @@ Passer du niveau 3 au niveau 4 prend en moyenne 4 semaines, mais parfois aussi p
 Une [unité de nains][nains]{title="Dwarves"} avec le minage 3 dans le rapport est en fait de niveau 1 "brut", puisque les nains ont un modificateur de +2 sur le minage.  
 Il faut en moyenne deux semaines pour progresser dans la compétence d'extraction minière du niveau 3 au niveau 4.
 
-Pour réduire le temps nécessaire à l'apprentissage d'une compétence, une seconde unité, plus expérimentée que la première, peut [enseigner][cmd-teach-fr] la compétence.  
+Pour réduire le temps nécessaire à l'apprentissage d'une compétence, une seconde unité, plus expérimentée que la première, peut [enseigner][cmd-teach-fr-id] la compétence.  
 Cette unité doit avoir au moins 2 niveaux de plus que l'élève dans la compétence.  
 L'unité élève apprend deux fois plus vite que si elle apprenait sans professeur. L'unité enseignante, elle, n'en tire aucune expérience.  
 Un apprentissage dans une [académie][academie]{title="Academy"} permet d'apprendre plus rapidement.
@@ -74,7 +74,7 @@ L'unité s2 n'est enseignée qu'à moitié en endurance et n'apprend donc que 50
     Si plusieurs unités de professeurs enseignent à plusieurs unités d'élèves dans différentes compétences ou niveaux de compétence, il est possible que certains élèves n'aient pas de professeur ou ne reçoivent pas le bon professeur.  
     Il n'est pas possible de faire autrement en raison de l'organisation interne d'Eressea.  
     Dans ce cas, vous devez créer des « relations claires » en restructurant les unités pédagogiques.  
-    Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr], le serveur tente d'automatiser l'apprentissage et l'enseignement dans une région.  
+    Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr-id], le serveur tente d'automatiser l'apprentissage et l'enseignement dans une région.  
     Cependant, comme cela est dû à une simple heuristique, il n’est pas garanti qu’une chaîne d’apprentissage optimale (à long terme) soit créée.  
 
 [La magie][magie-fr-id], [l'alchimie][alchimie]{title="Alchemy"}, [l'herboristerie][herboristerie]{title="Herbalism"}, [l'espionnage][skill-espionnage-id]{title="Espionage"} et [la tactique][tactique] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
@@ -87,7 +87,7 @@ Si l'unité est dans une [académie][academie]{title="Academy"}, le coût d'appr
 Si l'unité en apprentissage ne dispose pas de suffisamment au moment du paiement, elle apprendra au prorata de la quantité de Silver dont elle dispose;  
 par exemple si elle n'a que 500 Silver sur 550, ses chances d'apprendre diminueront d'environ 10 %.  
 
-Dans de rares cas, une unité peut vouloir se débarrasser d'une compétence. Ceci est possible avec l'ordre [`FORGET`][cmd-forget-fr].
+Dans de rares cas, une unité peut vouloir se débarrasser d'une compétence. Ceci est possible avec l'ordre [`FORGET`][cmd-forget-fr-id].
 
 ## Mélanger les compétences
 
@@ -200,9 +200,3 @@ Toutes ces compétences sont particulièrement importantes dans les [batailles][
 Poursuivre la lecture : [liste des compétences][liste-des-competences].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Talente/fr&oldid=16177] -->
-
-[cmd-teach-fr]: [[cmd-teach-fr]]
-[cmd-unit-fr]: [[cmd-unit-fr]]
-[cmd-learn-fr]: [[cmd-learn-fr]]
-[cmd-forget-fr]: [[cmd-forget-fr]]
-[cmd-learn-auto-fr]: [[cmd-learn-auto-fr]]

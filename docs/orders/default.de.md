@@ -3,6 +3,8 @@
 alias: bef-default
 ---
 
+[](){ #cmd-default-de-id }
+
 # `DEFAULT`
 
 **`DEFAULT`**`"`*`befehl`*`"`
@@ -14,13 +16,13 @@ alias: bef-default
 Nachdem ich meine Befehle eingeschickt habe und der Server die Auswertung erstellt hat, kommen für jede Einheit bestimmte Befehle zurück.
 Das sind die Defaultbefehle.
 Sie werden in der nächsten Woche ausgeführt, falls du *für diese Einheit* keine Befehle einschickst.
-Die Defaultbefehle bekommst du mit dem Report als Textdatei (auch Zugvorlage oder Befehlsvorlage genannt) zugeschickt, falls du sie nicht mit [`ZUGVORLAGE NICHT`][bef-option] abgeschaltet hast.
+Die Defaultbefehle bekommst du mit dem Report als Textdatei (auch Zugvorlage oder Befehlsvorlage genannt) zugeschickt, falls du sie nicht mit [`ZUGVORLAGE NICHT`][cmd-option-de-id] abgeschaltet hast.
 Außerdem sind sie im Computerreport (CR) enthalten.
 Der Normalreport (NR) enthält immer nur den ersten langen Defaultbefehl. Man kann dort also nicht alle Defaultbefehle sehen.
 
 In die Defaultbefehle einer Einheit werden normalerweise alle [langen Befehle][kurze-und-lange-befehle] übernommen.
 Ausgenommen davon sind `ATTACKIERE`, `FOLGE` und `NACH`.
-Außerdem werden alle [`//`][bef-kommentar-mit-schraegstrichen]-Kommentare und alle Befehle, die mit @ beginnen übernommen.
+Außerdem werden alle [`//`][cmd-comment-with-slashes-de-id]-Kommentare und alle Befehle, die mit @ beginnen übernommen.
 Die Schreibweise wird dabei möglicherweise standardisiert.
 
 Eingeschickte Befehle:
@@ -53,7 +55,7 @@ Das Gleiche gilt für sonstige ungültige Befehle.
 
 Der Befehl DEFAULT ändert dieses Verhalten, indem die Defaultbefehle, die vom Server zurückkommen, verändert werden.
 Wenn die Einheit einen `DEFAULT`-Befehl bekommen hat, werden ihre **langen** Befehle nicht in die Vorlage übernommen.
-[Lange Kommentare][bef-kommentar-mit-schraegstrichen] (mit `//`) und kurze `@`-Befehle werden dagegen übernommen.
+[Lange Kommentare][cmd-comment-with-slashes-de-id] (mit `//`) und kurze `@`-Befehle werden dagegen übernommen.
 Die gegebenen Befehle werden dabei bis zu einem gewissen Grade validiert.
 Ungültige Befehle werden also nicht übernommen.
 Diese Prüfung hat jedoch Grenzen, es ist besser, sich nicht darauf zu verlassen.
@@ -197,6 +199,3 @@ Für solche Vorhaben sind Scriptsprachen wie [Vorlage][vorlage-de-id], [[extende
 - [[befehle-einschicken]]
 
 <!-- From [https://wiki.eressea.de/index.php?title=DEFAULT&oldid=16788] -->
-
-[bef-option]: [[bef-option]]
-[bef-kommentar-mit-schraegstrichen]: [[bef-kommentar-mit-schraegstrichen]]

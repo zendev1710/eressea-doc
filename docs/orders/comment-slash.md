@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-comment-with-slashes
 ---
+
+[](){ #cmd-comment-with-slashes-id }
+
 # `//`
 
 **`//`**` `*`Comment`*  

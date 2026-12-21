@@ -3,6 +3,8 @@
 alias: cmd-hide
 ---
 
+[](){ #cmd-hide-id }
+
 # `HIDE`
 
 **`HIDE`**`[`*`level`*`]`  

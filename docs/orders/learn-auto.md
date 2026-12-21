@@ -3,6 +3,8 @@
 alias: cmd-learn-auto
 ---
 
+[](){ #cmd-learn-auto-id }
+
 # `LEARN AUTO`
 
 **`LEARN AUTO`**` `*`skill`*  

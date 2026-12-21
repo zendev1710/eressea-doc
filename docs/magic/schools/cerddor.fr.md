@@ -7,7 +7,7 @@ alias: sorts-cerddor
 
 Les sorts de l'École de magie **Cerddor** sont décrits ci-dessous par ordre de niveau croissant.  
 
-*Note : Dans les descriptions ci-dessous N représente le niveau spécifié sur les ordres [`CAST`][cmd-cast-fr] ou [`COMBATSPELL`][cmd-combatspell-fr] lancés.*
+*Note : Dans les descriptions ci-dessous N représente le niveau spécifié sur les ordres [`CAST`][cmd-cast-fr-id] ou [`COMBATSPELL`][cmd-combatspell-fr-id] lancés.*
 
 ## Niveau 1
 
@@ -403,7 +403,7 @@ Un dernier mot d'avertissement : cela prend beaucoup de temps, et si vous souhai
 <!-- cspell:enable -->
 
 :   Ce rituel permet d'incorporer n'importe quelle entité, quel que soit son type, dans sa propre faction.  
-    Il le prouve en [contactant][cmd-contact-fr] le mage.  
+    Il le prouve en [contactant][cmd-contact-fr-id] le mage.  
     Il sera également exclusivement occupé aux préparatifs du rituel tout au long de la semaine.  
     Le rituel échouera s’il est trop fortement lié à son ancienne faction, par exemple s’il leur doit des services en échange de son éducation coûteuse.  
     Le mage menant le rituel doit naturellement dépenser de l'aura en permanence pour assurer la liaison permanente de l'initié à son groupe.  
@@ -596,7 +596,3 @@ Extrait de « Errants » de Firudin le Sage.
 `CAST [REGION x y] "Riot"`  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Cerddorzauber&oldid=7018] -->
-
-[cmd-cast-fr]: [[cmd-cast-fr]]
-[cmd-contact-fr]: [[cmd-contact-fr]]
-[cmd-combatspell-fr]: [[cmd-combatspell-fr]]

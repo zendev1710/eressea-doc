@@ -3,6 +3,8 @@
 alias: cmd-ride-fr
 ---
 
+[](){ #cmd-ride-fr-id }
+
 # `RIDE`
 
 *`RIDE` est un ordre [long][ordres-courts-et-longs].*  
@@ -41,10 +43,7 @@ Règles restrictives :
 ## Voir aussi
 
 - [Déplacements][deplacements]
-- [`MOVE`][cmd-move-fr]
-- [`ROUTE`][cmd-route-fr]
+- [`MOVE`][cmd-move-fr-id]
+- [`ROUTE`][cmd-route-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=RIDE&oldid=16721] -->
-
-[cmd-move-fr]: [[cmd-move-fr]]
-[cmd-route-fr]: [[cmd-route-fr]]

@@ -3,6 +3,8 @@
 alias: cmd-sort
 ---
 
+[](){ #cmd-sort-id }
+
 # `SORT`
 
 **`SORT`**` BEFORE `*`unit-id`*  

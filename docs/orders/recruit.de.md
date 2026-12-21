@@ -3,6 +3,8 @@
 alias: bef-rekrutiere
 ---
 
+[](){ #cmd-recruit-de-id }
+
 # `REKRUTIERE`
 
 **`REKRUTIERE`**` `*`anzahl`*  

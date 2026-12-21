@@ -3,6 +3,8 @@
 alias: bef-treibe
 ---
 
+[](){ #cmd-tax-de-id }
+
 # `TREIBE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*
@@ -17,7 +19,7 @@ Hierbei können nur volle 10er Beträge angegeben werden, alles andere wird auf 
 Dabei geben die Bauern sogar Silber weg, das sie eigentlich zum Überleben bräuchten, was zu [Hunger][starvation-de-id] führen kann.
 
 Wollen mehrere Parteien Steuern eintreiben, so wird das Geld zwischen den Parteien aufgeteilt.  
-Will man verhindern, daß nicht-alliierte Parteien Steuern eintreiben, kann man dies mit dem Befehl [`BEWACHE`][bef-bewache] tun.
+Will man verhindern, daß nicht-alliierte Parteien Steuern eintreiben, kann man dies mit dem Befehl [`BEWACHE`][cmd-guard-de-id] tun.
 
 Das Steuereintreiben-Talent steigt nicht während der Anwendung.
 
@@ -26,5 +28,3 @@ Das Steuereintreiben-Talent steigt nicht während der Anwendung.
 - [Geld][geld]
 
 <!-- From [https://wiki.eressea.de/index.php?title=TREIBE&oldid=16747] -->
-
-[bef-bewache]: [[bef-bewache]]

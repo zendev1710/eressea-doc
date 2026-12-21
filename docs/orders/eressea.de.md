@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-eressea
 ---
+
+[](){ #cmd-eressea-de-id }
+
 # `ERESSEA`
 
 **`ERESSEA`**` `*`partei-nr`*`"`*`passwort`*`"`  

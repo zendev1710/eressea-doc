@@ -3,6 +3,8 @@
 alias: cmd-spy
 ---
 
+[](){ #cmd-spy-id }
+
 # `SPY`
 
 *[long prder][short-and-long-orders].*

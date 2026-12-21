@@ -9,11 +9,11 @@ Konflikte werden in Eressea nicht zu vermeiden sein. Es wird Streit um Silber, u
 
 ## Die Seiten in einer Schlacht
 
-Mit dem Befehl [`ATTACKIERE`][bef-attackiere] startet man den Angriff gegen den Gegner. Die `ATTACKIERE`-Befehle werden in einer zufälligen Reihenfolge ausgeführt. Bei einer Attacke sammeln sich die Einheiten aller Seiten in der Region und kämpfen als Einzelpersonen gegeneinander. Eine Schlacht dauert maximal sechs Runden: fünf reguläre Kampfrunden und eventuell noch die Runde 0 (Null), die [Taktikerrunde][die-taktikerrunde].
+Mit dem Befehl [`ATTACKIERE`][cmd-attack-de-id] startet man den Angriff gegen den Gegner. Die `ATTACKIERE`-Befehle werden in einer zufälligen Reihenfolge ausgeführt. Bei einer Attacke sammeln sich die Einheiten aller Seiten in der Region und kämpfen als Einzelpersonen gegeneinander. Eine Schlacht dauert maximal sechs Runden: fünf reguläre Kampfrunden und eventuell noch die Runde 0 (Null), die [Taktikerrunde][die-taktikerrunde].
 
 Die angreifende Seite besteht aus allen Einheiten, welche `ATTACKIERE`-Befehle gegen eine oder mehrere Einheiten der verteidigenden Partei gegeben haben.
 
-Die verteidigende Seite besteht aus den Einheiten der verteidigenden Partei, die angegriffen wurden, wo der Gegner also `ATTACKIERE`*`einheit-nr`* gemacht hat, und allen Einheiten, die kampfbereit sind (also [`KÄMPFE`]`,`[`KÄMPFE AGGRESSIV`][`KÄMPFE`]`,`[`KÄMPFE HINTEN`][`KÄMPFE`] oder [`KÄMPFE DEFENSIV`][`KÄMPFE`] gesetzt haben). Außerdem helfen alle kampfbereiten Einheiten alliierter Parteien, also jener, die [`HELFE KÄMPFE`][bef-helfe] für die angegriffene Partei gesetzt haben.
+Die verteidigende Seite besteht aus den Einheiten der verteidigenden Partei, die angegriffen wurden, wo der Gegner also `ATTACKIERE`*`einheit-nr`* gemacht hat, und allen Einheiten, die kampfbereit sind (also [`KÄMPFE`]`,`[`KÄMPFE AGGRESSIV`][`KÄMPFE`]`,`[`KÄMPFE HINTEN`][`KÄMPFE`] oder [`KÄMPFE DEFENSIV`][`KÄMPFE`] gesetzt haben). Außerdem helfen alle kampfbereiten Einheiten alliierter Parteien, also jener, die [`HELFE KÄMPFE`][cmd-help-de-id] für die angegriffene Partei gesetzt haben.
 
 Es gibt also unterschiedliche Gründe, warum eine Einheit am Kampf teilnimmt. Diese sind in der Reihenfolge ihrer Priorität:
 
@@ -24,13 +24,13 @@ Es gibt also unterschiedliche Gründe, warum eine Einheit am Kampf teilnimmt. Di
 
 Alliierte helfen also automatisch nur Verteidigern und *nur dann, wenn der Verteidiger nicht selber attackiert hat*.  
 Angegriffene verteidigen sich mit dem Rest der Partei, wenn dieser sich nicht explizit aus dem Kampf heraushält.  
-Für einen Angriff spielt der Kampfstatus primär keine Rolle: außer Verteidigern werden nur solche Einheiten in den Kampf verwickelt, die einen [`ATTACKIERE`][bef-attackiere] Befehl gegeben haben.  
-Einheiten, die jedoch [`KÄMPFE NICHT`][`KÄMPFE`] oder [`KÄMPFE FLIEHE`][`KÄMPFE`] gesetzt haben, können aber nicht angreifen.
+Für einen Angriff spielt der Kampfstatus primär keine Rolle: außer Verteidigern werden nur solche Einheiten in den Kampf verwickelt, die einen [`ATTACKIERE`][cmd-attack-de-id] Befehl gegeben haben.  
+Einheiten, die jedoch [`KÄMPFE NICHT`][cmd-combat-de-id] oder [`KÄMPFE FLIEHE`][cmd-combat-de-id] gesetzt haben, können aber nicht angreifen.
 
 Um also einen Feind gemeinsam anzugreifen, muss jede angreifende Partei mindestens eine Einheit des Feindes attackieren.  
 Um sich gemeinsam gegen Angreifer zu wehren, müssen sich die verteidigenden Parteien nur gegenseitig helfen.
 
-Prinzipiell gilt jeder als alliiert, dem [`HELFE KÄMPFE`] gesetzt wurde, und der niemanden attackiert hat, dem [`HELFE KÄMPFE`][bef-helfe] gesetzt wurde.
+Prinzipiell gilt jeder als alliiert, dem [`HELFE KÄMPFE`] gesetzt wurde, und der niemanden attackiert hat, dem [`HELFE KÄMPFE`][cmd-help-de-id] gesetzt wurde.
 
 **Beispiel 1:** A hilft B und C. C attackiert B, deshalb greift A in den Kampf mit ein: B ist alliiert.  
 Partei C gilt nicht als alliiert, weil sie einen Alliierten angreift.  
@@ -53,7 +53,7 @@ Spielererfahrung: Es ist eigentlich noch ein bisschen komplizierter.
 Ein paar Tips helfen, die gröbsten Schnitzer zu verhindern:
 
 - Du solltest regelmäßig deine Helfe-Stati kontrollieren zu allen Verbündeten. Am besten ist HELFE ALLES für alle, mit denen du in einen Kampf geraten *könntest*. Misstrauen tut hier oft weh.
-- Nach Möglichkeit sollte nur eine [`GRUPPE`][bef-gruppe] vorhanden sein.
+- Nach Möglichkeit sollte nur eine [`GRUPPE`][cmd-group-de-id] vorhanden sein.
 - Von deiner Partei sollten entweder alle Kampfeinheiten ATTACKIERE-Befehle haben oder keine. Wenn nur ein Teil deiner Einheiten attackiert, kann es sein, dass der Rest nicht am Kampf teilnimmt, wenn ein Verbündeter angegriffen wird.
 - Es ist ratsam, alle feindlichen Einheiten anzugreifen. Mindestens solltest du von jeder feindlichen Partei eine Einheit angreifen. Beachte auch, dass durch Parteitarnung nicht immer klar sein könnte, wer wirklich zu welcher Partei gehört. Eine andere Strategie könnte sein, überhaupt nur eine feindliche Einheit anzugreifen und vielleicht zu hoffen, dass auf der Gegenseite falsch HELFE-Stati zu Verwirrung fühlen. Ob dies ein ehrenwertes Vorgehen wäre, wollen wir hier nicht beurteilen.
 
@@ -63,20 +63,20 @@ Eine Schlacht dauert fünf Kampfrunden zuzüglich einer eventuellen Taktikerrund
 In jeder Kampfrunde schlagen die Kämpfenden in einer zufälligen Reihenfolge zu.
 
 Man beachte, dass an einem Kampf teilnehmende Personen (das sind Personen, die im Kampfbericht aufgelistet werden) grundsätzlich keine weiteren langen Befehle ausführen können.
-Ausnahmen sind [Kämpfe auf See][kampf-auf-und-von-schiffen] und Kämpfe in Regionen, die *zu Kampfbeginn* von mindestens einer Einheit, die dem Kämpfer [`HELFE BEWACHE`][bef-helfe] gesetzt hat, oder aus der eigenen Partei ist, bewacht wird.
+Ausnahmen sind [Kämpfe auf See][kampf-auf-und-von-schiffen] und Kämpfe in Regionen, die *zu Kampfbeginn* von mindestens einer Einheit, die dem Kämpfer [`HELFE BEWACHE`][cmd-help-de-id] gesetzt hat, oder aus der eigenen Partei ist, bewacht wird.
 In diesem Fall sind weitere lange Befehle möglich.
 
 ### Kampfreihen
 
 Im Kampf gibt es vier Kampfreihen.
 Diese bestehen nur aus den Einheiten, die auch wirklich am Kampf teilnehmen (s.o.).
-Für weitere Informationen über die Kampfstati siehe [KÄMPFE][`KÄMPFE`].
+Für weitere Informationen über die Kampfstati siehe [KÄMPFE][cmd-combat-de-id].
 
-1. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE`] oder [`KÄMPFE AGGRESSIV`][`KÄMPFE`] gesetzt haben.
-2. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE HINTEN`][`KÄMPFE`] oder [`KÄMPFE DEFENSIV`][`KÄMPFE`] gesetzt haben.
-3. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE NICHT`][`KÄMPFE`] gesetzt haben.
+1. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE`][cmd-combat-de-id] oder [`KÄMPFE AGGRESSIV`][cmd-combat-de-id] gesetzt haben.
+2. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE HINTEN`][cmd-combat-de-id] oder [`KÄMPFE DEFENSIV`][cmd-combat-de-id] gesetzt haben.
+3. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE NICHT`][cmd-combat-de-id] gesetzt haben.
 4. Reihe: Hier stehen alle Einheiten, die gerade versuchen, zu fliehen.  
-   Also die, die [`KÄMPFE FLIEHE`][`KÄMPFE`] gesetzt haben und solche, die entsprechend viele Trefferpunkte verloren haben (siehe auch [Flucht][die-flucht]).
+   Also die, die [`KÄMPFE FLIEHE`][cmd-combat-de-id] gesetzt haben und solche, die entsprechend viele Trefferpunkte verloren haben (siehe auch [Flucht][die-flucht]).
 
 Nur die ersten beiden Kampfreihen nehmen aktiv am Kampf teil, können also zuschlagen, schießen und getroffen werden.
 Nicht kampfbereite Einheiten, die direkt angegriffen werden, nehmen erst am Kampf teil, wenn eine der vorderen Reihen überrannt wird.
@@ -111,6 +111,8 @@ Ein Fernkämpfer, der plötzlich in der ersten Reihe angegriffen wird, muss zu e
 Dann werden 5 Personen mit Schwert, Schild und Kettenhemd kämpfen, 5 weitere mit Schwert und Schild, 5 nur mit einem Schwert und die letzten 5 Kämpfer bleiben unbewaffnet.
 Eine Einheit mit 10 Personen und 10 Schwertern und 10 Kriegsäxten wird mit Schwertern kämpfen, da diese den besseren Bonus haben, obwohl sie wahrscheinlich weniger Schaden verursachen!
 
+[](){ #tactician-round-de-id }
+
 ## Die Taktikerrunde
 
 Vor der Schlacht wird der beste [Taktiker][taktik] aller teilnehmenden Einheiten bestimmt.
@@ -132,12 +134,12 @@ Das können 0 bis 10 Personen sein, im langfristigen Mittel sind es aber etwa 3 
 ## Helden
 
 Helden sind besonders starke Kämpfer.
-Sie müssen zuvor mit dem Befehl [`BEFOERDERE`][bef-befordere-id] ernannt worden sein.
+Sie müssen zuvor mit dem Befehl [`BEFOERDERE`][cmd-promote-de-id] ernannt worden sein.
 Helden können in jeder Kampfrunde 5 mal angreifen.
 
 Achtung! Dies gilt nicht für magische Angriffe und auch nicht für Armbrüste und Katapulte.
 
-Für nähere Informationen siehe [`BEFOERDERE`][bef-befordere-id].
+Für nähere Informationen siehe [`BEFOERDERE`][cmd-promote-de-id].
 
 ## Der Kampf zwischen zwei Personen
 
@@ -151,7 +153,7 @@ Dabei wird folgendermaßen vorgegangen:
 - Werte voneinander abziehen: Für jeden Punkt Differenz zwischen der Attacke des Angreifers und der Parade des Verteidigers wird jetzt die BT um 5&nbsp;% erhöht bzw erniedrigt. Die tatsächliche Trefferchance ergibt sich also aus folgender Formel: (Attacke(Angreifer)-Parade(Verteidiger)) \* 5&nbsp;% + 30&nbsp;%.
 - Anfängerglück: Schlägt der Angriff fehl, hat der Angreifer zusätzlich eine 10&nbsp;%ige Chance, seinen Angriff doch noch zu verwandeln: Er kann ein zweites Mal zuschlagen und zwar mit einer um 90 bis 99&nbsp;% (Zufall) erhöhten Trefferchance. Dadurch haben stark benachteiligte Kämpfer die Möglichkeit, zumindest einige Zufallstreffer zu landen.
 
-Jede Person attackiert einmal pro Kampfrunde (außer [Helden][bef-befordere-id] und einigen Monstern).
+Jede Person attackiert einmal pro Kampfrunde (außer [Helden][cmd-promote-de-id] und einigen Monstern).
 
 Gelingt einem Kämpfer ein Treffer, so fügt er dem Gegner Schaden zu.
 Dabei verursachen verschiedene Waffen auch verschieden starken Schaden (Schadenspunkte, siehe [Waffeneigenschaften][waffeneigenschaften]).
@@ -357,10 +359,10 @@ Hieraus folgt auch, dass Speerträger ein wenig wirksamer gegen berittene Truppe
 
 ## Die Flucht
 
-Personen, die [KÄMPFE FLIEHE][`KÄMPFE`] gesetzt haben und [attackiert][bef-attackiere] werden, versuchen zu fliehen.
+Personen, die [KÄMPFE FLIEHE][cmd-combat-de-id] gesetzt haben und [attackiert][cmd-attack-de-id] werden, versuchen zu fliehen.
 Dies tun sie vor jeder Kampfrunde, es kann also sein, dass sie erst (weitere) Treffer hinnehmen müssen, bevor die Flucht gelingt.
 
-Personen mit [`KÄMPFE`] oder [`KÄMPFE HINTEN`][`KÄMPFE`], die nur noch 20&nbsp;% ihrer Trefferpunkte haben und Personen mit [`KÄMPFE DEFENSIV`][`KÄMPFE`] oder [`KÄMPFE NICHT`][`KÄMPFE`], die nur nur noch 90&nbsp;% ihrer Trefferpunkte haben, versuchen ebenfalls zu fliehen, aber erst, wenn sie im Kampf einen Treffer abbekommen haben.
+Personen mit [`KÄMPFE`][cmd-combat-de-id] oder [`KÄMPFE HINTEN`][cmd-combat-de-id], die nur noch 20&nbsp;% ihrer Trefferpunkte haben und Personen mit [`KÄMPFE DEFENSIV`][cmd-combat-de-id] oder [`KÄMPFE NICHT`][cmd-combat-de-id], die nur nur noch 90&nbsp;% ihrer Trefferpunkte haben, versuchen ebenfalls zu fliehen, aber erst, wenn sie im Kampf einen Treffer abbekommen haben.
 Dabei zählen auch Treffer, deren Schadenspunkte vollständig von der Rüstung aufgehalten wurden und fehlgeschlagene Trefferversuche.
 Das soll verhindern, dass Einheiten, die schon vor dem Kampf angeschlagen waren, fliehen, obwohl sie nicht tatsächlich in Gefahr waren.
 
@@ -376,7 +378,7 @@ Besonderheiten gelten für Einheiten mit dem Status FLIEHE.
 Diese Einheiten können sich nach dem Kampf noch bewegen, auch wenn sie sonst keinen langen Befehl ausführen dürften.
 Weiterhin können diese Einheiten keine Regionen bewachen.
 Eine durchgeführte Bewachung wird automatisch aufgelöst, wenn die Einheit den Status FLIEHE einnimmt.
-Dies geschieht zu Beginn der Runde, womit alle Effekte von [`BEWACHE`][bef-bewache] sofort aufgelöst werden.
+Dies geschieht zu Beginn der Runde, womit alle Effekte von [`BEWACHE`][cmd-guard-de-id] sofort aufgelöst werden.
 
 ## Kampf auf und von Schiffen
 
@@ -392,11 +394,11 @@ Diese Monster haben, wie auch einige Vertraute, einen Angriff der jede Kampfrund
 
 Ist das Schiff nach der Schlacht unterbesetzt oder leer, treibt es ohne Kontrolle im Ozean und nimmt weiteren [Schaden][schiffsschaden].
 
-Will man mit einem Schiff Truppen in einer feindlich [bewachten][bef-bewache] Region anlanden, so müssen diese erst das Schiff [`VERLASSE`][bef-verlasse] und können erst in der folgenden Runde den Angriff starten oder sich bewegen.
+Will man mit einem Schiff Truppen in einer feindlich [bewachten][cmd-guard-de-id] Region anlanden, so müssen diese erst das Schiff [`VERLASSE`][cmd-leave-de-id] und können erst in der folgenden Runde den Angriff starten oder sich bewegen.
 Dadurch hat der Gegner die Möglichkeit, entsprechend zu reagieren.
 
 Von Land aus kann man Schiffe an der Küste sofort angreifen.
-Auch reihen sich Truppen auf Schiffen normal gemäß Kampf- und [`HELFE KÄMPFE`][bef-helfe]-Status in die Kampfreihen ein, falls sie oder Verbündete angegriffen werden.
+Auch reihen sich Truppen auf Schiffen normal gemäß Kampf- und [`HELFE KÄMPFE`][cmd-help-de-id]-Status in die Kampfreihen ein, falls sie oder Verbündete angegriffen werden.
 
 [](){ #piraterie-de-id }
 
@@ -406,16 +408,16 @@ Mit **Piraterie** hat ein Schiffskapitän die Möglichkeit, Schiffe anderer Part
 
 Der Kapitän legt sich auf die Lauer nach Schiffen, die nach ihrer Bewegung in einer Nachbarregion liegen.
 Dort angekommen, kann die Mannschaft in der kommenden Runde ganz normal agieren.
-Mit Hilfe von [`FOLGE SCHIFF`][bef-folge] könnte man zum Beispiel seine Opfer auch erstmal verfolgen.
+Mit Hilfe von [`FOLGE SCHIFF`][cmd-follow-de-id] könnte man zum Beispiel seine Opfer auch erstmal verfolgen.
 Bei der ganzen Geschichte sind einige Sachen zu beachten:
 
 - Als Ziele werden nur Parteien erkannt, mit denen man nicht mit `HELFE KÄMPFE` alliiert ist.
-- Werden Parteinummern angegeben ([`PIRATERIE <parteinummer> ...`], so werden nur Kapitäne der angegebenen Parteien als Ziele erkannt.
+- Werden Parteinummern angegeben ([`PIRATERIE <parteinummer> ...`][cmd-piracy-de-id], so werden nur Kapitäne der angegebenen Parteien als Ziele erkannt.
 - Der Mechanismus funktioniert auch, wenn das Piratenschiff an Land ist. Er bietet also eine effektive Möglichkeit zum Küstenschutz.
 - Piraten segeln auch in Landregionen, sofern das Schiff dort landen kann. Falls es nicht landen kann, nimmt es Schaden.
 - Piratenkapitäne sind dumm wie Brot. Sie können nicht einschätzen, ob ein Ziel ihnen möglicherweise überlegen ist, und werden fröhlich auch mit einem einzigen Schiff in einer feindliche Flotte von 100 Schiffen hineinfahren. Das Piratendasein hat eben seine Risiken.
 - Stehen mehrere potentielle Ziele zur Auswahl, wird der Kapitän eines nach dem Zufallsprinzip aussuchen.
-- Piratenflotten bleiben zusammen. Genauer gesagt: Hat bereits ein alliiertes Schiff (zu dem der Kapitän [`HELFE KÄMPFE`][bef-helfe] gesetzt hat) aus der eigenen Region ein Opfer erkannt, so segelt unser Schiff auch in die betreffende Region, vorausgesetzt, das vom ersten Schiff erkannte Opfer ist ebenfalls ein potentielles Opfer für uns.
+- Piratenflotten bleiben zusammen. Genauer gesagt: Hat bereits ein alliiertes Schiff (zu dem der Kapitän [`HELFE KÄMPFE`][cmd-help-de-id] gesetzt hat) aus der eigenen Region ein Opfer erkannt, so segelt unser Schiff auch in die betreffende Region, vorausgesetzt, das vom ersten Schiff erkannte Opfer ist ebenfalls ein potentielles Opfer für uns.
 
 ## Das Ende
 
@@ -427,7 +429,7 @@ Im Laufe der Zeit erholen sich die verletzten Einheiten wieder.
 Dabei regenerieren Einheiten normalerweise 5&nbsp;% (einige [rassen][talentmodifikatoren] mehr) ihrer maximalen Trefferpunkte pro Runde, mindestens aber je einen Punkt pro Person in der Einheit.
 Untote Einheiten regenerieren nicht.
 
-Wenn die Region, in der gekämpft wurde, *bei Kampfbeginn* von einer eigenen Einheit oder von einer Einheit, die zur eigenen Partei ein [`HELFE BEWACHE`][bef-helfe] gesetzt hat, [bewacht][allianz] wurde, können alle Einheiten, die am Kampf teilnehmen (die also im Kampfreport auftauchen), noch einen langen Befehl ausführen.
+Wenn die Region, in der gekämpft wurde, *bei Kampfbeginn* von einer eigenen Einheit oder von einer Einheit, die zur eigenen Partei ein [`HELFE BEWACHE`][cmd-help-de-id] gesetzt hat, [bewacht][allianz] wurde, können alle Einheiten, die am Kampf teilnehmen (die also im Kampfreport auftauchen), noch einen langen Befehl ausführen.
 Das funktioniert selbst, wenn feindliche Truppen die Region ebenfalls bewachen.
 Es funktioniert auch, wenn man selbst angegriffen hat (also die `ATTACKIERE`-Befehle selbst gesetzt wurden).
 Hat man zu Beginn des Kampfes keine eigenen oder verbündeten Einheiten, die die Region `BEWACHEN`, können die am Kampf teilnehmenden Einheiten nach dem Kampf keine langen Befehle mehr ausführen.
@@ -435,8 +437,8 @@ Hat man zu Beginn des Kampfes keine eigenen oder verbündeten Einheiten, die die
 Der `BEWACHE`-Befehl wird [erst nach][befehlsreihenfolge]{title="Befehlsreihenfolge"} `ATTACKIERE` abgearbeitet, deshalb zählt eine Region, die in derselben Runde erstmals bewacht wird, nicht: Die Bewachung muss bereits zu Beginn des Kampfes aktiv gewesen sein.
 Die Bewachung endet außerdem, sobald die bewachende Einheit sich bewegt.
 
-Die einzigen Ausnahmen bilden Einheiten mit dem Kampfstatus [`KÄMPFE FLIEHE`][`KÄMPFE`], Einheiten, aus denen während des Kampfes mindestens eine Person geflohen ist, und Einheiten auf See.  
-Einheiten mit dem Status `KÄMPFE FLIEHE` können sich nach dem Kampf noch bewegen, wenn sie einen der folgenden Befehle gesetzt haben: [[bef-nach]], [[bef-route]] oder [`FOLGE`][bef-folge].  
+Die einzigen Ausnahmen bilden Einheiten mit dem Kampfstatus [`KÄMPFE FLIEHE`][cmd-combat-de-id], Einheiten, aus denen während des Kampfes mindestens eine Person geflohen ist, und Einheiten auf See.  
+Einheiten mit dem Status `KÄMPFE FLIEHE` können sich nach dem Kampf noch bewegen, wenn sie einen der folgenden Befehle gesetzt haben: [`NACH`][cmd-move-de-id], [`ROUTE`][cmd-route-de-id] oder [`FOLGE`][cmd-follow-de-id].  
 Andere Einheiten können sich nach dem Kampf nur dann ebenso bewegen, wenn während des Kampfes mindestens eine ihrer Personen erfolgreich geflohen ist.  
 Nach Kämpfen auf See kann man stets noch lange Befehle ausführen.
 
@@ -448,14 +450,3 @@ Nach Kämpfen auf See kann man stets noch lange Befehle ausführen.
 Weiterlesen: [allianz][allianz].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Krieg&oldid=16610] -->
-
-[`KÄMPFE`]: [[bef-kaempfe]]
-[bef-gruppe]: [[bef-gruppe]]
-[MACHE Katapultmunition]: [[bef-mache]]
-[`PIRATERIE <parteinummer> ...`]: [[bef-piraterie]]
-
-[bef-attackiere]: [[bef-attackiere]]
-[bef-bewache]: [[bef-bewache]]
-[bef-folge]: [[bef-folge]]
-[bef-helfe]: [[bef-helfe]]
-[bef-verlasse]: [[bef-verlasse]]

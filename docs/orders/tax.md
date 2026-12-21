@@ -3,6 +3,8 @@
 alias: cmd-tax
 ---
 
+[](){ #cmd-tax-id }
+
 # `TAX`
 
 *[long order][short-and-long-orders].*

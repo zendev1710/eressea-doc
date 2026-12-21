@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-eressea
 ---
+
+[](){ #cmd-eressea-id }
+
 # `ERESSEA`
 
 **`ERESSEA`**` `*`faction-id`*`"`*`passwort`*`"`  

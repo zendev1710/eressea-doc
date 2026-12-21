@@ -3,6 +3,8 @@
 alias: bef-arbeite
 ---
 
+[](){ #cmd-work-de-id }
+
 # `ARBEITE`
 
 **`ARBEITE`**  
@@ -37,10 +39,6 @@ Es gibt kein Maximum für die Anzahl Bäume die in einer Region stehen können.
 
 </div>
 
-Einheiten an Bord von Schiffen in fremd bewachten Regionen können weder arbeiten noch unterhalten (siehe [`BEWACHE`][bef-bewache], [HELFE][bef-helfe] und [`UNTERHALTE`][bef-unterhalte]).
+Einheiten an Bord von Schiffen in fremd bewachten Regionen können weder arbeiten noch unterhalten (siehe [`BEWACHE`][cmd-guard-de-id], [HELFE][cmd-help-de-id] und [`UNTERHALTE`][cmd-entertain-de-id]).
 
 <!-- From [https://wiki.eressea.de/index.php?title=ARBEITE/de&oldid=11714] -->
-
-[bef-bewache]: [[bef-bewache]]
-[bef-helfe]: [[bef-helfe]]
-[bef-unterhalte]: [[bef-unterhalte]]

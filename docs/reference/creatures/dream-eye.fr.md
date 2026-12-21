@@ -2,8 +2,10 @@
 # cSpell:locale fr
 alias: dream-eye-fr
 ---
-<!-- cspell:disable -->
-# Dream Eye
+
+[](){ #dreameye-fr-id }
+
+# Œil des rêves
 
 <!-- cspell:disable -->
 *Dream eye (EN), Traumauge (DE)*.

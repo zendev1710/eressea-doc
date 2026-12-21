@@ -29,7 +29,7 @@ Einheiten können nur eine lange [Aktion][kurze-und-lange-befehle] Aktion pro Wo
 
 ## Kampf
 
-Kämpfe in Regionen die man nicht [bewacht][bef-bewache] sind immer lang, auch wenn deine ganze Partei von nur einem Kundschafter angegriffen wird, hindert dieser ALLE Einheiten, die er [attackiert][bef-attackiere] hat, daran ihren langen Befehl auszuführen.
+Kämpfe in Regionen die man nicht [bewacht][cmd-guard-de-id] sind immer lang, auch wenn deine ganze Partei von nur einem Kundschafter angegriffen wird, hindert dieser ALLE Einheiten, die er [attackiert][cmd-attack-de-id] hat, daran ihren langen Befehl auszuführen.
 Du solltest also dafür sorgen, dass du spätestens ab der ersten Woche, in der deine Partei angegriffen werden kann, deine Regionen bewachst.
 
 [](){ #basics-starvation-de-id }
@@ -74,6 +74,3 @@ Wichtige Nachbarregionen sichern, aber nur, wenn man sich das leisten kann.
 In der Regel reicht es nicht, eine Unterhalter-Einheit in den benachbarten Berg zu stellen, wenn sie ihn nicht bewachen kann.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Grundlagen&oldid=17000] -->
-
-[bef-attackiere]: [[bef-attackiere]]
-[bef-bewache]: [[bef-bewache]]

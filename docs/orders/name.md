@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-name
 ---
+
+[](){ #cmd-name-id }
+
 # `NAME`
 
 **`NAME UNIT "<name>"`**  

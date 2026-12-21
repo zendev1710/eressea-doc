@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: cmd-describe-fr
 ---
+
+[](){ #cmd-describe-fr-id }
+
 # `DESCRIBE`
 
 **`DESCRIBE UNIT`**`"`*`text`*`"`  

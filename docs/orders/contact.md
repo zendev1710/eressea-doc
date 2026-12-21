@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-contact
 ---
+
+[](){ #cmd-contact-id }
+
 # `CONTACT`
 
 **`CONTACT`**` UNIT `*`unit-id`*  

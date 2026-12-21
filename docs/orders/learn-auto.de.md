@@ -3,11 +3,13 @@
 alias: bef-lerne-auto
 ---
 
+[](){ #cmd-learn-auto-de-id }
+
 # `LERNE AUTO`
 
 **`LERNE AUTO`**` `*`talent`*  
 
-Durch den Befehl versucht der Server, das [Lernen][bef-lerne] und [Lehren][bef-lehre] in einer Region für alle Einheiten einer Partei mit diesem Befehl für dieses Talent zu automatisieren.  
+Durch den Befehl versucht der Server, das [Lernen][cmd-learn-de-id] und [Lehren][cmd-teach-de-id] in einer Region für alle Einheiten einer Partei mit diesem Befehl für dieses Talent zu automatisieren.  
 Eine Mischung von `LEHRE` und `LERNE AUTO` ist allerdings nicht möglich.
 
 Wenn in einer Region mehrere Einheiten den Befehl `LERNE AUTO <Talent>` geben, z.B. LERNE AUTO Segeln, dann sucht der Server aus diesen Einheiten selber diejenigen heraus, die lehren müssen, damit der Rest die maximale Lernausbeute bekommt.  
@@ -26,7 +28,7 @@ Können keine Schüler zugewiesen werden, lernt die Einheit normal.
 Einheiten, die LERNE AUTO benutzen, können nicht durch `LEHRE` gelehrt werden.
 
 Es kann trotzdem sinnvoll sein, `LEHRE` und `LERNE AUTO` parallel für verschiedene Einheiten zu nutzen.  
-Die Vorteile von [LEHRE][bef-lehre] sind:
+Die Vorteile von [LEHRE][cmd-teach-de-id] sind:
 
 - Einheiten mit teuren Talenten können gelehrt werden.
 - Eine Einheit kann Einheiten in unterschiedlichen Talenten lehren.
@@ -42,6 +44,3 @@ Spielererfahrung: XolgrimEin Block für `LERNE AUTO` besteht pro Region und Tale
 Setzen mehr Einheiten einer Partei in einer Region den Befehl, wird ein zweiter Block gebildet, der unabhängig vom ersten eine Lehre/Lern-Kette aufbaut.
 
 <!-- From [https://wiki.eressea.de/index.php?title=LERNE\_AUTO&oldid=15393] -->
-
-[bef-lehre]: [[bef-lehre]]
-[bef-lerne]: [[bef-lerne]]

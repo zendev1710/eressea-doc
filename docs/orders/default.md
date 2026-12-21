@@ -3,6 +3,8 @@
 alias: cmd-default
 ---
 
+[](){ #cmd-default-id }
+
 # `DEFAULT`
 
 **`DEFAULT "<order>"`**  

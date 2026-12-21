@@ -3,6 +3,8 @@
 alias: cmd-use-fr
 ---
 
+[](){ #cmd-use-fr-id }
+
 # `USE`
 
 **`USE`**`[`*`<quantité>`*`] "`*`<Potion>`*`" [`*`<unit-id>`*`]`  
@@ -22,8 +24,6 @@ Avec cet ordre, d'autres objets que les potions peuvent être utilisés, par exe
 - Un [Cristal d'Antimagie][cristal-d-anti-magie-id]
 - Certains objets de la réserve de faction (voir [Noël][noel-id])
 
-Ceux-ci peuvent avoir des paramètres supplémentaires, qui sont spécifiés dans la [description][cmd-show-fr] de l'item à utiliser.  
+Ceux-ci peuvent avoir des paramètres supplémentaires, qui sont spécifiés dans la [description][cmd-show-fr-id] de l'item à utiliser.  
 
 <!-- From [https://wiki.eressea.de/index.php?title=USE&oldid=16350] -->
-
-[cmd-show-fr]: [[cmd-show-fr]]

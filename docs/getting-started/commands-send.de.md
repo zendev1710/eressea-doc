@@ -103,9 +103,9 @@ Mails an Eressea
 
 ## Was man bei der Eingabe beachten muss
 
-Jeder Zug muss mit der Zeile [ERESSEA xxx "passwort"] beginnen.  
+Jeder Zug muss mit der Zeile [ERESSEA xxx "passwort"][cmd-eressea-de-id] beginnen.  
 xxx ist die eigene Parteinummer, und "passwort" ist das Passwort der Partei.  
-Jeder Zug muss mit dem Schlüsselwort [NÄCHSTER][bef-nachster-id] beendet werden.
+Jeder Zug muss mit dem Schlüsselwort [NÄCHSTER][cmd-next-de-id] beendet werden.
 
 Alle Befehle werden pro Einheit abgegeben, auch wenn es Befehle sind, die die Partei als Ganzes betreffen; irgendjemand muss sie halt ausführen.
 
@@ -137,8 +137,8 @@ NÄCHSTER
 
 Die erste Zeile mit dem ECHECK ist für den Syntax-Checker.
 Er erkennt diese Zeile und benutzt die Parameter der Zeile.
-Mit dem -z werden die Personen und deren Vermögen aus dem Kommentar hinter dem Befehl [`EINHEIT`][bef-einheit] ausgewertet, ebenso werden dann Einnahmen mit [`ARBEITE`][bef-arbeite] (idR. je 11 Silber pro Person) und [TREIBE STEUERN EIN] und [`UNTERHALTE`][bef-unterhalte] (je 20 Silber pro Person) berücksichtigt.
-Teure Talente wie z.B. [LERNE MAGIE][bef-lerne] und Einheiten, die mit [NACH][bef-nach] Silber bewegen, werden dann ausgewertet und bei zu wenig Silber Warnungen ausgegeben.
+Mit dem -z werden die Personen und deren Vermögen aus dem Kommentar hinter dem Befehl [`EINHEIT`][cmd-unit-de-id] ausgewertet, ebenso werden dann Einnahmen mit [`ARBEITE`][cmd-work-de-id] (idR. je 11 Silber pro Person) und [TREIBE STEUERN EIN][cmd-tax-de-id] und [`UNTERHALTE`][cmd-entertain-de-id] (je 20 Silber pro Person) berücksichtigt.
+Teure Talente wie z.B. [LERNE MAGIE][cmd-learn-de-id] und Einheiten, die mit [NACH][cmd-move-de-id] Silber bewegen, werden dann ausgewertet und bei zu wenig Silber Warnungen ausgegeben.
 Das -w4 ist der "Warning-Level", 4 heißt hier, besonders pingelig zu sein.
 Und das -r100 schließlich besagt, daß die Rekrutierungskosten dieser Partei 100 Silber pro Person betragen.
 
@@ -146,7 +146,7 @@ Die Zeile ; ECHECK LOHN 12 ist ebenfalls für ECheck und legt den Lohn für Arb
 
 Man kann erkennen, dass Personen aus Einheit 32 hungern werden: 30 Silber reichen nicht für fünf Personen.
 Mit dem oben benutzten ECheck-Parameter -z -w4 wird ECheck dies aber bemerken und eine Warnung ausgeben.
-Die Einheit sollte also entweder Geld verdienen (z.B. mit [`UNTERHALTE`][bef-unterhalte], sofern sie das Talent Unterhaltung schon beherrscht, sonst ggf. mit [`ARBEITE`][bef-arbeite]) oder eine andere Einheit mit genug Silber sollte in die Region 5,3 ziehen.
+Die Einheit sollte also entweder Geld verdienen (z.B. mit [`UNTERHALTE`][cmd-entertain-de-id], sofern sie das Talent Unterhaltung schon beherrscht, sonst ggf. mit [`ARBEITE`][cmd-work-de-id]) oder eine andere Einheit mit genug Silber sollte in die Region 5,3 ziehen.
 
 Alle [Befehle][befehl] können abgekürzt werden.
 Der Computer nimmt einfach das erste Wort, welches dem eingegebenen Befehl entspricht.
@@ -176,9 +176,9 @@ Werden für die Befehle Zeichenketten (z.B. für den Namen) verlangt, muss man s
 Falls nötig, können diese Zeichenketten sich über mehrere Zeilen erstrecken, sofern diese wie oben beschrieben verlängert wird.
 Zwischen den Anführungsstrichen werden mehrfache Leerzeichen, Zeilenumbrüche und Tabulatoren immer auf jeweils ein Leerzeichen komprimiert.
 
-Aller Text, der hinter einem Semikolon ('[;]') steht, wird als [Kommentar][;] angesehen.
+Aller Text, der hinter einem Semikolon ('[;][cmd-comment-de-id]') steht, wird als [Kommentar][cmd-comment-de-id] angesehen.
 Kommentare können einem das Verstehen der gemachten Züge beim nächsten Mal sehr erleichtern.
-Schreibt man Kommentare mit dem [Kommentar-Befehl //], so wird der Kommentar automatisch in die [Zugvorlage][befehl] der nächsten Runde übernommen.
+Schreibt man Kommentare mit dem [Kommentar-Befehl //][cmd-comment-with-slashes-de-id], so wird der Kommentar automatisch in die [Zugvorlage][befehl] der nächsten Runde übernommen.
 
 Es können mehrere Züge eingeschickt werden.
 Man kann durchaus Befehle nur für einige Einheiten einschicken und somit sich selbst und dem Server Übertragungsvolumen ersparen.
@@ -198,14 +198,3 @@ Weiterlesen: [Verhaltenskodex][verhaltenskodex].
 [eressea-server@kn-bremen.de]: mailto:eressea-server@kn-bremen.de
 [Notepad++]: http://notepad-plus.sourceforge.net/
 [magellan-web]: http://magellan-client.sf.net
-
-[ERESSEA xxx "passwort"]: [[bef-eressea]]
-[TREIBE STEUERN EIN]: [[bef-treibe]]
-[bef-unterhalte]: [[bef-unterhalte]]
-[;]: [[bef-kommentar]]
-[Kommentar-Befehl //]: [[bef-kommentar-mit-schraegstrichen]]
-
-[bef-arbeite]: [[bef-arbeite]]
-[bef-einheit]: [[bef-einheit]]
-[bef-lerne]: [[bef-lerne]]
-[bef-nach]: [[bef-nach]]

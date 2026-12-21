@@ -3,55 +3,57 @@
 alias: befehlsreihenfolge
 ---
 
+[](){ #orders-sequence-de-id }
+
 # Befehlsreihenfolge
 
 Die Befehle von Eressea werden in einer festen Reihenfolge ausgewertet. Befehle, die unter der selben Nummer stehen, werden zur gleichen Zeit ausgeführt oder die Reihenfolge spielt keine Rolle.
 
 1. neue Default-Befehle werden gesetzt
-2. [`GRUPPE`][bef-gruppe], [`MACHE TEMP`][bef-mache]
-3. [`BENENNE`][bef-benenne], [`BESCHREIBE`][bef-beschreibe], [`BEWACHE NICHT`][bef-bewache], [`HELFE`][bef-helfe], [`KÄMPFE`][bef-kampfe-id], [`KAMPFZAUBER`][bef-kampfzauber], [`TARNE`][bef-tarne], [`URSPRUNG`][bef-ursprung], [`ZEIGE`][bef-zeige]
-4. [`BANNER`][bef-banner], [`EMAIL`][bef-email], [`OPTION`][bef-option], [`PASSWORT`][bef-passwort]
-5. [`KONTAKTIERE`][bef-kontaktiere]
-6. [`BOTSCHAFT`][bef-botschaft]
-7. [`BETRETE`][bef-betrete]; 1. Versuch
-8. [`BENUTZE`][bef-benutze]
-9. [`VERLASSE`][bef-verlasse]
-10. [`BETRETE`][bef-betrete]; 2. Versuch
-11. [`ATTACKIERE`][bef-attackiere]
-12. [`RESERVIERE`][bef-reserviere], [`BEANSPRUCHE`][bef-beanspruche]
-13. [`BETRETE`][bef-betrete]; 3. Versuch
-14. [`GIB KOMMANDO`][bef-gib]
-15. [`VERGISS`][bef-vergiss]
-16. [`GIB`][bef-gib]
-17. [`REKRUTIERE`][bef-rekrutiere] \*
-18. [`ZERSTÖRE`][bef-zerstore-id]
-19. [`FOLGE`][bef-folge] wird gesetzt
-20. [`BEFOERDERE`][bef-befordere-id]
-21. [`BEZAHLE NICHT`][bef-bezahle-nicht] Stellt Funktion und Unterhaltskosten für das entsprechende Gebäude ein.
+2. [`GRUPPE`][cmd-group-de-id], [`MACHE TEMP`][cmd-make-de-id]
+3. [`BENENNE`][cmd-name-de-id], [`BESCHREIBE`][cmd-describe-de-id], [`BEWACHE NICHT`][cmd-guard-de-id], [`HELFE`][cmd-help-de-id], [`KÄMPFE`][cmd-combat-de-id], [`KAMPFZAUBER`][cmd-combatspell-de-id], [`TARNE`][cmd-hide-de-id], [`URSPRUNG`][cmd-origin-de-id], [`ZEIGE`][cmd-show-de-id]
+4. [`BANNER`][cmd-banner-de-id], [`EMAIL`][cmd-email-de-id], [`OPTION`][cmd-option-de-id], [`PASSWORT`][cmd-password-de-id]
+5. [`KONTAKTIERE`][cmd-contact-de-id]
+6. [`BOTSCHAFT`][cmd-message-de-id]
+7. [`BETRETE`][cmd-enter-de-id]; 1. Versuch
+8. [`BENUTZE`][cmd-use-de-id]
+9. [`VERLASSE`][cmd-leave-de-id]
+10. [`BETRETE`][cmd-enter-de-id]; 2. Versuch
+11. [`ATTACKIERE`][cmd-attack-de-id]
+12. [`RESERVIERE`][cmd-reserve-de-id], [`BEANSPRUCHE`][cmd-claim-de-id]
+13. [`BETRETE`][cmd-enter-de-id]; 3. Versuch
+14. [`GIB KOMMANDO`][cmd-give-de-id]
+15. [`VERGISS`][cmd-forget-de-id]
+16. [`GIB`][cmd-give-de-id]
+17. [`REKRUTIERE`][cmd-recruit-de-id] \*
+18. [`ZERSTÖRE`][cmd-destroy-de-id]
+19. [`FOLGE`][cmd-follow-de-id] wird gesetzt
+20. [`BEFOERDERE`][cmd-promote-de-id]
+21. [`BEZAHLE NICHT`][cmd-pay-not-de-id] Stellt Funktion und Unterhaltskosten für das entsprechende Gebäude ein.
 22. Unterhaltskosten für unterhaltspflichtige Gebäude fallen an; sonst haben sie keine Funktion!
-23. [`STIRB`][bef-stirb]
-24. [`ZAUBERE`][bef-zaubere]
-25. [`LEHRE`][bef-lehre]
-26. [`LERNE`][bef-lerne]
-27. [`MACHE TEMP`][bef-mache] \*
-28. [`FORSCHE`][bef-forsche], [`PFLANZE`][bef-pflanze], [`SPIONIERE`][bef-spioniere], [ZÜCHTE][bef-zuchte-id]
-29. [`UNTERHALTE`][bef-unterhalte] \*
-30. [`ARBEITE`][bef-arbeite] \*
-31. [`TREIBE`][bef-treibe] \*
-32. [`KAUFE`][bef-kaufe] \*
-33. [`VERKAUFE`][bef-verkaufe] \*
-34. [`BEKLAUE`][bef-beklaue] \*
+23. [`STIRB`][cmd-quit-de-id]
+24. [`ZAUBERE`][cmd-cast-de-id]
+25. [`LEHRE`][cmd-teach-de-id]
+26. [`LERNE`][cmd-learn-de-id]
+27. [`MACHE TEMP`][cmd-make-de-id] \*
+28. [`FORSCHE`][cmd-research-de-id], [`PFLANZE`][cmd-plant-de-id], [`SPIONIERE`][cmd-spy-de-id], [ZÜCHTE][cmd-group-de-id]
+29. [`UNTERHALTE`][cmd-entertain-de-id] \*
+30. [`ARBEITE`][cmd-work-de-id] \*
+31. [`TREIBE`][cmd-tax-de-id] \*
+32. [`KAUFE`][cmd-buy-de-id] \*
+33. [`VERKAUFE`][cmd-sell-de-id] \*
+34. [`BEKLAUE`][cmd-steal-de-id] \*
 35. Schiffe mit mangelnder Besatzung nehmen Schäden
-36. `BETRETE`[bef-betrete]; 4. Versuch
-37. [`NACH`][bef-nach] und [`ROUTE`][bef-route], dabei wird auch [`FAHRE`][bef-fahre] und [`TRANSPORTIERE`][bef-transportiere] ausgeführt und Verfolger folgen
-38. [`BEWACHE`][bef-bewache] an; das geht nur, wenn die Einheit sich nicht bewegt hat
+36. `BETRETE`[cmd-enter-de-id]; 4. Versuch
+37. [`NACH`][cmd-move-de-id] und [`ROUTE`][cmd-route-de-id], dabei wird auch [`FAHRE`][cmd-ride-de-id] und [`TRANSPORTIERE`][cmd-carry-de-id] ausgeführt und Verfolger folgen
+38. [`BEWACHE`][cmd-guard-de-id] an; das geht nur, wenn die Einheit sich nicht bewegt hat
 39. Schiffe treiben auf hoher See
-40. [`DEFAULT`][bef-default]
+40. [`DEFAULT`][cmd-default-de-id]
 41. leere Einheiten werden beseitigt
 42. die Bauern, Pferde und Wälder vermehren sich, falls möglich; die übriggebliebenen Bauern wandern umher
 43. Silber für die Versorgung der Einheiten wird abgezogen
-44. [`SORTIERE`][bef-sortiere]
-45. [`NUMMER`][bef-nummer]
+44. [`SORTIERE`][cmd-sort-de-id]
+45. [`NUMMER`][cmd-number-de-id]
 
 \* So markierte Befehle werden "gerecht" aufgeteilt. Siehe [Erläuterungen][erlauterungen-id] unten.
 
@@ -91,51 +93,3 @@ Es bedeutet nicht, dass Einheiten, die ein Schiff verlassen, noch in derselben R
 Weiterlesen: [Kurzbeschreibung][kurzbeschreibung].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehlsreihenfolge/de&oldid=13925] -->
-
-[bef-arbeite]: [[bef-arbeite]]
-[bef-attackiere]: [[bef-attackiere]]
-[bef-banner]: [[bef-banner]]
-[bef-beanspruche]: [[bef-beanspruche]]
-[bef-beklaue]: [[bef-beklaue]]
-[bef-benenne]: [[bef-benenne]]
-[bef-benutze]: [[bef-benutze]]
-[bef-beschreibe]: [[bef-beschreibe]]
-[bef-betrete]: [[bef-betrete]]
-[bef-bewache]: [[bef-bewache]]
-[bef-bezahle-nicht]: [[bef-bezahle-nicht]]
-[bef-botschaft]: [[bef-botschaft]]
-[bef-default]: [[bef-default]]
-[bef-email]: [[bef-email]]
-[bef-fahre]: [[bef-fahre]]
-[bef-folge]: [[bef-folge]]
-[bef-forsche]: [[bef-forsche]]
-[bef-gib]: [[bef-gib]]
-[bef-gruppe]: [[bef-gruppe]]
-[bef-helfe]: [[bef-helfe]]
-[bef-kampfzauber]: [[bef-kampfzauber]]
-[bef-kaufe]: [[bef-kaufe]]
-[bef-kontaktiere]: [[bef-kontaktiere]]
-[bef-lehre]: [[bef-lehre]]
-[bef-lerne]: [[bef-lerne]]
-[bef-mache]: [[bef-mache]]
-[bef-nach]: [[bef-nach]]
-[bef-nummer]: [[bef-nummer]]
-[bef-option]: [[bef-option]]
-[bef-passwort]: [[bef-passwort]]
-[bef-pflanze]: [[bef-pflanze]]
-[bef-rekrutiere]: [[bef-rekrutiere]]
-[bef-reserviere]: [[bef-reserviere]]
-[bef-route]: [[bef-route]]
-[bef-sortiere]: [[bef-sortiere]]
-[bef-spioniere]: [[bef-spioniere]]
-[bef-stirb]: [[bef-stirb]]
-[bef-tarne]: [[bef-tarne]]
-[bef-transportiere]: [[bef-transportiere]]
-[bef-treibe]: [[bef-treibe]]
-[bef-unterhalte]: [[bef-unterhalte]]
-[bef-ursprung]: [[bef-ursprung]]
-[bef-vergiss]: [[bef-vergiss]]
-[bef-verkaufe]: [[bef-verkaufe]]
-[bef-verlasse]: [[bef-verlasse]]
-[bef-zaubere]: [[bef-zaubere]]
-[bef-zeige]: [[bef-zeige]]

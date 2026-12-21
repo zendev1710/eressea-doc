@@ -43,13 +43,13 @@ Eine Einheit kann pro Woche nur **einen langen Befehl** ausführen, aber beliebi
 Siehe [lange und kurze Befehle][armed-de-id] und die [Befehlsliste][kurzbeschreibung].
 
 !!! warning "Achtung"
-    Ein [Kampf][krieg] kann eine lange Aktion verhindern, auch wenn du selbst niemanden angegriffen hast: Eine Schlacht in einer Region, die du nicht [bewachst][bef-bewache], blockiert den langen Befehl **aller** angegriffenen Einheiten. Bewache deine Regionen ab der ersten Woche, in der deine Partei angegriffen werden kann.
+    Ein [Kampf][krieg] kann eine lange Aktion verhindern, auch wenn du selbst niemanden angegriffen hast: Eine Schlacht in einer Region, die du nicht [bewachst][cmd-guard-de-id], blockiert den langen Befehl **aller** angegriffenen Einheiten. Bewache deine Regionen ab der ersten Woche, in der deine Partei angegriffen werden kann.
 
 ## 4. Überleben
 
 - **Hunger ist tödlich**: Jede Person benötigt pro Woche 10 Silber für den Unterhalt. Vermeide [Hunger][starvation-de-id] um jeden Preis.
-- **Silber verdienen**: [`UNTERHALTE`][bef-unterhalte] und [`TREIBE`][bef-treibe] bringen am schnellsten Silber; setze [`ARBEITE`][bef-arbeite] nur im Notfall ein.
-- **Rekrutieren und lernen**: Erstelle Einheiten mit [`MACHE TEMP`][bef-mache] + [`REKRUTIERE`][bef-rekrutiere] + [`LERNE`][bef-lerne].
+- **Silber verdienen**: [`UNTERHALTE`][cmd-entertain-de-id] und [`TREIBE`][cmd-tax-de-id] bringen am schnellsten Silber; setze [`ARBEITE`][cmd-work-de-id] nur im Notfall ein.
+- **Rekrutieren und lernen**: Erstelle Einheiten mit [`MACHE TEMP`][cmd-make-de-id] + [`REKRUTIERE`][cmd-recruit-de-id] + [`LERNE`][cmd-learn-de-id].
 - **Erkunden**: Schicke Ein-Personen-Einheiten los, um Gebirgs- und Waldregionen (Erz und Holz) zu entdecken.
 
 ## 5. Werkzeuge verwenden
@@ -63,11 +63,3 @@ Siehe [lange und kurze Befehle][armed-de-id] und die [Befehlsliste][kurzbeschrei
 - [Anfängertipps][anfangertipps] — was du in den ersten Wochen tun (und vermeiden) solltest.
 - [Befehlsreihenfolge][befehlsreihenfolge] — die feste Reihenfolge, in der der Server deine Befehle ausführt.
 - [Talente][talente] — wie Lernen und Lehren funktionieren.
-
-[bef-arbeite]: [[bef-arbeite]]
-[bef-bewache]: [[bef-bewache]]
-[bef-lerne]: [[bef-lerne]]
-[bef-mache]: [[bef-mache]]
-[bef-rekrutiere]: [[bef-rekrutiere]]
-[bef-treibe]: [[bef-treibe]]
-[bef-unterhalte]: [[bef-unterhalte]]

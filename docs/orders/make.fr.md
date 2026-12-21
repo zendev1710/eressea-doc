@@ -3,6 +3,8 @@
 alias: cmd-make-fr
 ---
 
+[](){ #cmd-make-fr-id }
+
 # `MAKE`
 
 **`MAKE TEMP`**` `*`unit-alias-id`*`["`*`nom`*`"]`  

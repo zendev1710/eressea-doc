@@ -3,7 +3,7 @@
 alias: bef-naechster
 ---
 
-[](){ #bef-nachster-id }
+[](){ #cmd-next-de-id }
 
 # `NÄCHSTER`
 

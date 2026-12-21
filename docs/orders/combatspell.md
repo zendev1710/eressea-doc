@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-combatspell
 ---
+
+[](){ #cmd-combatspell-id }
+
 # `COMBATSPELL`
 
 **`COMBATSPELL`**` [LEVEL `*`n`*`] "<spell>"`  

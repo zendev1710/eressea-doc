@@ -3,6 +3,8 @@
 alias: cmd-origin
 ---
 
+[](){ #cmd-origin-id }
+
 # `ORIGIN`
 
 **`ORIGIN`**` `*`x y`*  

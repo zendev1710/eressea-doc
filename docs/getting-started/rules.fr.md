@@ -3,6 +3,8 @@
 alias: regles
 ---
 
+[](){ #rules-fr-id }
+
 # Règles
 
 Eressea se joue exclusivement par e-mail.

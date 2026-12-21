@@ -22,14 +22,14 @@ Vous êtes éliminé du jeu lorsque votre faction n'a plus aucun membre, c'est-�
 La faction commence la partie avec une **unité**, composée d'une personne avec 2&nbsp;500 Silver, 10 Bois, 4 Pierres et un [cadeau de bienvenue spécifique au peuple choisi][debut-du-6eme-monde].
 
 !!! Tip "Astuce"
-    Si vous ne savez pas à quoi sert l'objet cadeau, essayez l'ordre [`SHOW <Item>`][cmd-show-fr].
+    Si vous ne savez pas à quoi sert l'objet cadeau, essayez l'ordre [`SHOW <Item>`][cmd-show-fr-id].
 
 Cette première personne n'est en aucun cas spéciale;  
 il s'agit simplement de la première personne appartenant à votre nouvelle faction.  
 Vous pouvez [recruter][recruter] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][buildings-fr-id] ou des [bateaux][bateaux-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][armes-id] et ainsi de suite.  
 
-Les nouvelles unités sont créées en les générant avec une unité existante à l'aide de l'ordre [`MAKE TEMP`][cmd-make-fr].  
-Une nouvelle unité n'a pas encore de personnes : vous devez d'abord y [transférer][cmd-give-fr] les personnes d'une autre unité ou en recruter, ce qui nécessite de [l'argent][depenses].  
+Les nouvelles unités sont créées en les générant avec une unité existante à l'aide de l'ordre [`MAKE TEMP`][cmd-make-fr-id].  
+Une nouvelle unité n'a pas encore de personnes : vous devez d'abord y [transférer][cmd-give-fr-id] les personnes d'une autre unité ou en recruter, ce qui nécessite de [l'argent][depenses].  
 Les unités créées par des unités sur des bateaux ou dans des bâtiments commenceront à l'intérieur du même bateau ou bâtiment.  
 
 Une faction ne peut pas avoir plus d'un certain nombre d'unités, connu sous le nom de **limite d'unités**.  
@@ -72,30 +72,30 @@ Vous pouvez utiliser la langue qui vous convient pour nommer et décrire vos uni
 
 Cette première unité de l'exemple est l'unité de la faction qui a reçu ce rapport.  
 Elle est composée d'un Humain de sa propre faction (non affiché), possède 20 Silver et peut se battre en [mêlée][skill-melee-fr-id]{title="Melee"}, compétence dans laquelle l'unité est de niveau 1.  
-Il maîtrise [taxation][cmd-tax-fr] au niveau 2 (pour plus de détails : les [[competences]]).  
+Il maîtrise [taxation][cmd-tax-fr-id] au niveau 2 (pour plus de détails : les [[competences]]).  
 Comme vous pouvez le voir, Konrad a également une [épée][epee]{title="Sword"}.  
-"`TAX`" est ce qu'on appelle un ordre par [défaut][cmd-default-fr].  
+"`TAX`" est ce qu'on appelle un ordre par [défaut][cmd-default-fr-id].  
 Si l'unité ne reçoit pas de nouveaux ordres pour le prochain tour, elle continuera à collecter des taxes.  
 Un seul ordre par défaut est donné dans le NR, mais les unités peuvent parfois en avoir plus d'un.  
 Ils ne seront listés que dans le CR ou dans les modèles d'ordres.  
 Plus d'informations à ce sujet dans le chapitre [ordres][ordres].
 
-Les unités ont un "combat status" (posture en combat), qui dans ce cas est "front" (devant).  
-Les détails sont expliqués dans le chapitre sur la [guerre][guerre] dans la section sur [lignes de combat][lignes-de-combat] et l'explication de l'ordre [`COMBAT`][cmd-combat-fr].
+Les unités ont un statut de combat (posture en combat), qui dans ce cas est "front" (devant).  
+Les détails sont expliqués dans le chapitre sur la [guerre][guerre] dans la section sur [lignes de combat][lignes-de-combat] et l'explication de l'ordre [`COMBAT`][cmd-combat-fr-id].
 
-Une unité peut garder une région (pour plus de détails sur les conséquences, voir [`GUARD`][cmd-guard-fr]).  
-Cela sera noté par "guards the region" dans le rapport.
+Une unité peut garder une région (pour plus de détails sur les conséquences, voir [`GUARD`][cmd-guard-fr-id]).  
+Cela sera noté par `guards the region` dans le rapport.
 
 Enfin, une unité peut [perdre en vitalité][etat-de-sante] lors d'un [combat][guerre] ou d'une [famine][starvation-fr-id].  
 
 L'unité suivante porte l'identifiant ***2ow***, est composée d'un nain, d'un cheval et d'une [bourse d'argent][bourse-d-argent-id]{title="Silverbag"}.  
 Cela signifie qu'elle possède au moins 500 silver.  
 Si elle avait plus de 5&nbsp;000 silver, vous verriez un coffre d'argent.  
-Vous ne pouvez pas voir à quelle faction appartient l'unité car elle est [masquée][cmd-hide-fr], c'est-à-dire qu'elle ne révèle pas la faction à laquelle elle appartient.  
+Vous ne pouvez pas voir à quelle faction appartient l'unité car elle est [masquée][cmd-hide-fr-id], c'est-à-dire qu'elle ne révèle pas la faction à laquelle elle appartient.  
 Ce n'est probablement pas un choix très judicieux pour un "Botschafter" (ambassadeur), car vous n'avez même pas l'adresse e-mail de la faction.  
-La seule chose que vous pouvez faire est de lui envoyer un [`MESSAGE`][cmd-message-fr].
+La seule chose que vous pouvez faire est de lui envoyer un [`MESSAGE`][cmd-message-fr-id].
 
-Enfin, des alliés [Trolls][trolls-fr-id]{title="Trolls"} transportent des gems (joyaux).  
+Enfin, des alliés [Trolls][trolls-fr-id]{title="Trolls"} transportent des [gemmes]{title="Gems"}.  
 En plus des [Humains][humains]{title="Humans"}, [Nains][nains]{title="Dwarves"}, et [Trolls][trolls-fr-id]{title="Trolls"}, il y a beaucoup d'autres peuples en Eressea.  
 Plus d'information : [les peuples][races-fr-id].
 
@@ -106,7 +106,7 @@ La plupart des objets sont visibles, mais l'argent, les herbes et les objets mag
 ### Dissolution des unités
 
 Si une unité se retrouve sans personne à la [fin du tour][sequence-des-ordres] (que ce soit à cause de la famine, en donnant des personnes ou en ne les obtenant jamais), elle sera dissoute.  
-Ses objets vont à une unité de votre faction, s'il y en a une, ou à une faction alliée sinon (elle doit avoir [`HELP silver`][cmd-help-fr] envers cette faction, qui elle doit avoir `HELP GIVE` envers la notre).  
+Ses objets vont à une unité de votre faction, s'il y en a une, ou à une faction alliée sinon (elle doit avoir [`HELP silver`][cmd-help-fr-id] envers cette faction, qui elle doit avoir `HELP GIVE` envers la notre).  
 En général, c'est à la première unité dans l'ordre du rapport que tout revient.  
 Si les deux options ne sont pas possibles, l'argent et les chevaux vont à la région et tous les autres objets sont perdus.
 
@@ -123,14 +123,3 @@ Cependant, ils n'étaient plus sous le contrôle de leur ancienne faction.
 Poursuivre la lecture : [les peuples][races-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteien/fr&oldid=16447] -->
-
-[cmd-combat-fr]: [[cmd-combat-fr]]
-[cmd-default-fr]: [[cmd-default-fr]]
-[cmd-give-fr]: [[cmd-give-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-help-fr]: [[cmd-help-fr]]
-[cmd-hide-fr]: [[cmd-hide-fr]]
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-message-fr]: [[cmd-message-fr]]
-[cmd-show-fr]: [[cmd-show-fr]]
-[cmd-tax-fr]: [[cmd-tax-fr]]

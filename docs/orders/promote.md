@@ -3,6 +3,8 @@
 alias: cmd-promote
 ---
 
+[](){ #cmd-promote-id }
+
 # `PROMOTE`
 
 **`PROMOTE`**  

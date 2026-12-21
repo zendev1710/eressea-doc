@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-password
 ---
+
+[](){ #cmd-password-id }
+
 # `PASSWORD`
 
 **`PASSWORD`**`["new-password"]`  

@@ -3,6 +3,8 @@
 alias: cmd-learn-fr
 ---
 
+[](){ #cmd-learn-fr-id }
+
 # `LEARN`
 
 *Ordre [long][ordres-courts-et-longs]*.
@@ -24,11 +26,11 @@ Ce type d'ordre ne sera pas pris en compte par le serveur lors de la phase d'év
 
 ## Apprentissage accéléré
 
-Une unité peut bénéficier de [l'enseignement d'un Maître][cmd-teach-fr] pour **réduire de moitié** les temps d'apprentissage habituellement nécessaires.
+Une unité peut bénéficier de [l'enseignement d'un Maître][cmd-teach-fr-id] pour **réduire de moitié** les temps d'apprentissage habituellement nécessaires.
 
 ## Apprentissage automatique
 
-Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr], le serveur **tentera d'automatiser** l'apprentissage et l'enseignement dans une région au sein d'une faction.
+Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr-id], le serveur **tentera d'automatiser** l'apprentissage et l'enseignement dans une région au sein d'une faction.
 
 !!! warning "Attention"
     L'utilisation simultanée d'ordres `TEACH` et `LEARN AUTO` par les unités d'une même faction dans une région n'est pas autorisée.
@@ -40,10 +42,7 @@ L'ordre `LEARN Magic "<Magic School>"` détermine [l'École de Magie][magie] pou
 ## Voir aussi
 
 - [Apprendre][apprendre-des-competences]
-- [Enseigner][cmd-teach-fr]
-- [L'apprentissage automatisé][cmd-learn-auto-fr]
+- [Enseigner][cmd-teach-fr-id]
+- [L'apprentissage automatisé][cmd-learn-auto-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=LEARN&oldid=16727] -->
-
-[cmd-learn-auto-fr]: [[cmd-learn-auto-fr]]
-[cmd-teach-fr]: [[cmd-teach-fr]]

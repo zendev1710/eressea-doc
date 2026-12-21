@@ -3,6 +3,8 @@
 alias: bef-kampfzauber
 ---
 
+[](){ #cmd-combatspell-de-id }
+
 # `KAMPFZAUBER`
 
 **`KAMPFZAUBER`**` [STUFE `*`n`*`] "<Zauberspruch>"`  
@@ -15,14 +17,11 @@ Die gewählten Zauber werden von der Einheit automatisch eingesetzt, sollte sie 
 Mit `KAMPFZAUBER <Zauberspruch> NICHT` bzw. `KAMPFZAUBER NICHT` wird das Setzen eines bzw. aller Kampfzauber rückgängig gemacht.
 
 Nicht alle Zaubersprüche sind Kampfzauber, dieses kann der Beschreibung der Zauber, welche man im Spiel erhält, entnommen werden.
-Die Beschreibung eines Zaubers kann man sich mit dem Befehl [`ZEIGE`][bef-zeige] erneut zeigen lassen.
+Die Beschreibung eines Zaubers kann man sich mit dem Befehl [`ZEIGE`][cmd-show-de-id] erneut zeigen lassen.
 
 ## Siehe auch
 
 - [Magie][magie-de-id]
-- [`ZAUBERE`][bef-zaubere]
+- [`ZAUBERE`][cmd-cast-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=KAMPFZAUBER&oldid=16818] -->
-
-[bef-zeige]: [[bef-zeige]]
-[bef-zaubere]: [[bef-zaubere]]

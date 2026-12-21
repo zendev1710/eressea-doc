@@ -3,6 +3,8 @@
 alias: bef-tarne
 ---
 
+[](){ #cmd-hide-de-id }
+
 # `TARNE`
 
 **`TARNE`**`[`*`stufe`*`]`  
@@ -23,7 +25,7 @@ Mit `TARNE PARTEI NICHT` wird diese Anonymisierung wieder aufgehoben und andere 
 Es gibt keinen einfachen Weg, diese Form der Tarnung zu durchschauen.
 Um wieder der eigenen Partei zugehörig zu erscheinen, muß für `nummer` die eigene Parteinummer verwendet werden.
 Die angegebene Partei muss der Partei, welche den Befehl gibt, bekannt sein, d.h. in deren Report auftauchen, ansonsten schlägt der Befehl fehl.
-Parteien, die von der Partei oder Gruppe der Einheit [`HELFE xyz PARTEITARNUNG`][bef-helfe] bekommen, können die wahre Parteizugehörigkeit der Einheit sehen.
+Parteien, die von der Partei oder Gruppe der Einheit [`HELFE xyz PARTEITARNUNG`][cmd-help-de-id] bekommen, können die wahre Parteizugehörigkeit der Einheit sehen.
 
 Soweit, so einfach.
 Diese Tarnung bringt jedoch ein paar Besonderheiten mit sich, die hier in loser Reihenfolge aufgezählt werden:
@@ -40,7 +42,7 @@ Diese Tarnung bringt jedoch ein paar Besonderheiten mit sich, die hier in loser 
   Nun greift der Eisenzwerg den Flusself an.
   Dadurch erscheinen im Kampfreport drei Heere: Die Eisenzwerge, und zwei Flusselfen-Heere.
 
-[[bef-gruppe]] hat allerdings auch die Nebenwirkung mit den mehreren Heeren.
+[`GRUPPE`][cmd-group-de-id] hat allerdings auch die Nebenwirkung mit den mehreren Heeren.
 Auf diese Weise kann man also nicht sehen ob Einheiten sich als eine fremde Partei ausgeben oder ob der Betreffende nur mehrere Gruppen hat.
 
 Mit `TARNE rasse` können [Dämonen][damonen] sich als andere Rasse tarnen.
@@ -52,5 +54,3 @@ Mit `TARNE rasse` können [Dämonen][damonen] sich als andere Rasse tarnen.
 - [Wahrnehmung][wahrnehmung]
 
 <!-- From [https://wiki.eressea.de/index.php?title=TARNE&oldid=15791] -->
-
-[bef-helfe]: [[bef-helfe]]

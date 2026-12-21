@@ -3,6 +3,8 @@
 alias: cmd-ride
 ---
 
+[](){ #cmd-ride-id }
+
 # `RIDE`
 
 *`RIDE` is a [long order][short-and-long-orders].  

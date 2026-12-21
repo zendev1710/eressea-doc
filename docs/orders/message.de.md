@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-botschaft
 ---
+
+[](){ #cmd-message-de-id }
+
 # `BOTSCHAFT`
 
 **`BOTSCHAFT`**` EINHEIT `*`einh-nr`*`"`*`text`*`"`  

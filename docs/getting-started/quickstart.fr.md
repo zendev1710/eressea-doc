@@ -43,13 +43,13 @@ Une unité ne peut effectuer qu'**un seul ordre long** par semaine, mais peut do
 Voir les [ordres longs et courts][armed-fr-id] et la [liste des ordres][tableau-recapitulatif-des-ordres].
 
 !!! warning "Attention"
-    Le [combat][guerre] peut constituer une action longue, même si vous n'avez pas attaqué vous-même : une bataille dans une région que vous ne [gardez][cmd-guard-fr] bloque l'ordre long de **toutes** les unités attaquées. Gardez vos régions dès la première semaine où votre faction peut être attaquée.
+    Le [combat][guerre] peut constituer une action longue, même si vous n'avez pas attaqué vous-même : une bataille dans une région que vous ne [gardez][cmd-guard-fr-id] bloque l'ordre long de **toutes** les unités attaquées. Gardez vos régions dès la première semaine où votre faction peut être attaquée.
 
 ## 4. Survivre
 
 - **La faim tue** : chaque personne a besoin de 10 pièces d'argent par semaine pour son entretien. Évitez la [famine][starvation-fr-id] à tout prix.
-- **Gagner de l'argent** : [`ENTERTAIN`][cmd-entertain-fr] et [`TAX`][cmd-tax-fr] sont les moyens les plus rapides d'en gagner ; n'utilisez [`WORK`][cmd-work-fr] qu'en cas d'urgence.
-- **Recruter et apprendre** : créez des unités avec [`MAKE TEMP`][cmd-make-fr] + [`RECRUIT`][cmd-recruit-fr] + [`LEARN`][cmd-learn-fr].
+- **Gagner de l'argent** : [`ENTERTAIN`][cmd-entertain-fr-id] et [`TAX`][cmd-tax-fr-id] sont les moyens les plus rapides d'en gagner ; n'utilisez [`WORK`][cmd-work-fr-id] qu'en cas d'urgence.
+- **Recruter et apprendre** : créez des unités avec [`MAKE TEMP`][cmd-make-fr-id] + [`RECRUIT`][cmd-recruit-fr-id] + [`LEARN`][cmd-learn-fr-id].
 - **Explorer** : envoyez des unités d'une seule personne découvrir les régions montagneuses et forestières (minerai et bois).
 
 ## 5. Utiliser les outils
@@ -63,11 +63,3 @@ Voir les [ordres longs et courts][armed-fr-id] et la [liste des ordres][tableau-
 - [Conseils aux débutants][conseils-pour-debutants] — que faire (et éviter) pendant les premières semaines.
 - [Séquence des ordres][sequence-des-ordres] — l'ordre fixe dans lequel le serveur évalue vos ordres.
 - [Compétences][competences] — comment fonctionnent l'apprentissage et l'enseignement.
-
-[cmd-entertain-fr]: [[cmd-entertain-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-learn-fr]: [[cmd-learn-fr]]
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-tax-fr]: [[cmd-tax-fr]]
-[cmd-work-fr]: [[cmd-work-fr]]
-[cmd-recruit-fr]: [[cmd-recruit-fr]]

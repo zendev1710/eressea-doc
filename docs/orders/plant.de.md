@@ -3,6 +3,8 @@
 alias: bef-pflanze
 ---
 
+[](){ #cmd-plant-de-id }
+
 # `PFLANZE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*  
@@ -40,7 +42,7 @@ Es wird aber nicht empfohlen.
 
 ## Siehe auch
 
-- [ZÜCHTE Pferde][bef-zuchte-id]
+- [ZÜCHTE Pferde][cmd-group-de-id]
 - [Rohstoffe][rohstoffe]
 
 <!-- From [https://wiki.eressea.de/index.php?title=PFLANZE&oldid=16730] -->

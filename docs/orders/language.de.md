@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-sprache
 ---
+
+[](){ #cmd-language-de-id }
+
 # `SPRACHE`
 
 **`SPRACHE`**`de`  
@@ -11,8 +14,6 @@ So ändert man die Sprache der Partei von Englisch auf Deutsch oder umgekehrt. D
 
 ## Siehe auch
 
-- [`LOCALE`][bef-locale]
+- [`LOCALE`][cmd-locale-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=SPRACHE&oldid=16697] -->
-
-[bef-locale]: [[bef-locale]]

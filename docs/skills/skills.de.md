@@ -9,7 +9,7 @@ Eine der wesentlichen Eigenschaften, die [Einheiten] in Eressea definieren, sind
 Alle Mitglieder einer Einheit haben dieselben Talente.  
 Jedes Talent hat eine Stufe.  
 Je höher die Stufe desto besser kann die Einheit das Talent benutzen.  
-Um ein Talent zu lernen, kann eine Einheit mit dem Befehl [LERNE][bef-lerne] pro Zug einen Versuch machen, in eine neue Stufe aufzusteigen.
+Um ein Talent zu lernen, kann eine Einheit mit dem Befehl [LERNE][cmd-learn-de-id] pro Zug einen Versuch machen, in eine neue Stufe aufzusteigen.
 
 Manche Talente verbessern sich zudem noch durch Anwendung.  
 Wendet die Einheit das Talent lediglich an, dauert es ungefähr dreimal so lange, eine Stufe aufzusteigen, wie beim Lernen.  
@@ -22,7 +22,7 @@ Manchmal wird aber auch der "rohe" Talentwert ohne Boni benötigt, vor allem um 
 ## Talente erlernen
 
 Eine weitere Talentstufe zu erreichen, wird von Stufe zu Stufe schwieriger.  
-Im Mittel dauert der Aufstieg in eine neue Talentstufe mit dem Befehl [LERNE][bef-lerne] in etwa Anzahl von Wochen entsprechend der angepeilten Talentstufe, ohne Berücksichtigung von Modifikationen durch [Rasse][races-de-id] oder Terrain.  
+Im Mittel dauert der Aufstieg in eine neue Talentstufe mit dem Befehl [LERNE][cmd-learn-de-id] in etwa Anzahl von Wochen entsprechend der angepeilten Talentstufe, ohne Berücksichtigung von Modifikationen durch [Rasse][races-de-id] oder Terrain.  
 Die minimale Lernzeit beträgt eine Woche.  
 Die maximale Lernzeit übersteigt (2 x neue Stufe − 1) nicht.  
 Diese Extremwerte kommen weniger häufig vor als die durchschnittliche Dauer.
@@ -31,7 +31,7 @@ Diese Extremwerte kommen weniger häufig vor als die durchschnittliche Dauer.
 Eine [Zwergeneinheit][zwerge] mit Bergbau 3 im Report hat "roh" eigentlich Stufe 1, da Zwerge auf Bergbau einen Modifikator von +2 haben.  
 Sie benötigt für den Aufstieg im Talent Bergbau von Stufe 3 nach Stufe 4 im Schnitt zwei Wochen.
 
-Um die Zeit herabzusetzen, die eine Einheit zum Erlernen eines Talentes benötigt, kann eine zweite Einheit, die besser ist, die erste Einheit das Talent [lehren][bef-lehre].  
+Um die Zeit herabzusetzen, die eine Einheit zum Erlernen eines Talentes benötigt, kann eine zweite Einheit, die besser ist, die erste Einheit das Talent [lehren][cmd-teach-de-id].  
 Diese lehrende Einheit muss eine Talentstufe haben, die um mindestens 2 größer ist als die Talentstufe der Schüler.  
 Damit lernt die gelehrte Einheit doppelt so schnell, als wenn sie versucht, ein Talent auf eigene Faust zu verbessern.  
 Die lehrende Einheit lernt jedoch gar nicht.  
@@ -62,7 +62,7 @@ Einheit s2 wird nur zur Hälfte in Ausdauer gelehrt und lernt deshalb nur 50&nbs
 Vorsicht! Lehren mehrere Lehrer-Einheiten mehrere Schüler-Einheiten in verschiedenen Talenten oder Talentstufen seitens der Lehrer, kann es passieren, dass einige Schüler keine oder nicht die richtigen Lehrer abbekommen.  
 Dies lässt sich aufgrund der Interna von Eressea nicht anders gestalten.  
 Hier solltest du also ggf. durch Umstrukturieren der Lehrer-Einheiten "klare Verhältnisse" schaffen.  
-Beim Befehl [LERNE AUTO][bef-lerne-auto] versucht der Server, das Lernen und Lehren in einer Region zu automatisieren.  
+Beim Befehl [LERNE AUTO][cmd-learn-auto-de-id] versucht der Server, das Lernen und Lehren in einer Region zu automatisieren.  
 Da dies allerdings durch eine einfache Heuristik bewirkt wird, ist nicht garantiert, dass hier eine (dauerhaft) optimale Lernkette entsteht.  
 
 [Magie][magie-de-id], [Alchemie][skill-alchemie-id], [Kräuterkunde][skill-krauterkunde-id], [Spionage][skill-spionage-id] und [Taktik][taktik] zu erlernen ist besonders schwer und aufwendig.  
@@ -75,7 +75,7 @@ Befindet sich die Einheit in einer [Akademie][akademie], verdoppeln sich die Ler
 Wenn der lernenden Einheit zum Zeitpunkt des Bezahlens nicht der volle Betrag des Geldes zur Verfügung steht, lernt sie anteilig je nach vorhandener Geldmenge, das heißt, wenn sie beispielsweise nur 500 von 550 Silber hat, sinkt ihre Lerngeschwindigkeit um etwa 10&nbsp;%.
 
 In seltenen Fällen will eine Einheit ein Talent auch wieder loswerden.  
-Dies ist mit dem Befehl [`VERGISS`][bef-vergiss] möglich.
+Dies ist mit dem Befehl [`VERGISS`][cmd-forget-de-id] möglich.
 
 ## Mischen von Talenten
 
@@ -153,9 +153,3 @@ Die Waffentalente Armbrustschießen, Bogenschießen, Hiebwaffen, Katapultbedienu
 Weiterlesen: [Liste der Talente][liste-der-talente].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Talente&oldid=16985] -->
-
-[Einheiten]: [[bef-einheit]]
-[bef-lehre]: [[bef-lehre]]
-[bef-lerne]: [[bef-lerne]]
-[bef-lerne-auto]: [[bef-lerne-auto]]
-[bef-vergiss]: [[bef-vergiss]]

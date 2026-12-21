@@ -3,7 +3,7 @@
 alias: bef-zerstoere
 ---
 
-[](){ #bef-zerstore-id }
+[](){ #cmd-destroy-de-id }
 
 # `ZERSTÖRE`
 

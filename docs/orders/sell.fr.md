@@ -3,9 +3,11 @@
 alias: cmd-sell-fr
 ---
 
+[](){ #cmd-sell-fr-id }
+
 # `SELL`
 
-*`SELL` est, comme [`BUY`][cmd-buy-fr], un ordre [pseudo-long][ordres-courts-et-longs][^1].*  
+*`SELL` est, comme [`BUY`][cmd-buy-fr-id], un ordre [pseudo-long][ordres-courts-et-longs][^1].*  
 
 **`SELL`**` `*`nombre`*` `*`produit de luxe`*  
 **`SELL`**` ALL `*`produit de luxe`*  
@@ -34,8 +36,6 @@ Dans le rapport informatique (CR) et le [modèle d'ordres][ordres] tous les ordr
 ## Voir aussi
 
 - [Le commerce][le-commerce]
-- [`BUY`][cmd-buy-fr]
+- [`BUY`][cmd-buy-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=SELL&oldid=16784] -->
-
-[cmd-buy-fr]: [[cmd-buy-fr]]

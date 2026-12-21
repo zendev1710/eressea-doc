@@ -3,6 +3,8 @@
 alias: bef-beklaue
 ---
 
+[](){ #cmd-steal-de-id }
+
 # `BEKLAUE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*

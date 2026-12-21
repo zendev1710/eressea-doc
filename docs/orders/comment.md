@@ -3,6 +3,8 @@
 alias: cmd-comment
 ---
 
+[](){ #cmd-comment-id }
+
 # `;`
 
 The semicolon `;` is used in Eressea orders to mark (temporary) comments.  

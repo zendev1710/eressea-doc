@@ -3,6 +3,8 @@
 alias: sequence-des-ordres
 ---
 
+[](){ #orders-sequence-fr-id }
+
 # Séquence des ordres
 
 Les ordres d'Eressea sont exécutés dans un ordre fixe.  
@@ -11,50 +13,50 @@ Les ordres qui sont dans une même séquence sont exécutés en même temps ou l
 <!-- TODO: add piracy in sequence? -->
 <!-- TODO: a word about commands which are not orders (next, unit, locale, eressea)? about learn auto? -->
 1. Les nouveaux ordres par défaut sont définis
-2. [`GROUP`][cmd-group-fr], [`MAKE TEMP`][cmd-make-fr]
-3. [`NAME`][cmd-name-fr], [`DESCRIBE`][cmd-describe-fr], [`GUARD NOT`][cmd-guard-fr], [`HELP`][cmd-help-fr], [`COMBAT`][cmd-combat-fr], [`COMBATSPELL`][cmd-combatspell-fr], [`HIDE`][cmd-hide-fr], [`ORIGIN`][cmd-origin-fr], [`SHOW`][cmd-show-fr]
-4. [`BANNER`][cmd-banner-fr], [`EMAIL`][cmd-email-fr], [`OPTION`][cmd-option-fr], [`PASSWORD`][cmd-password-fr]
-5. [`CONTACT`][cmd-contact-fr]
-6. [`MESSAGE`][cmd-message-fr]
-7. [`ENTER`][cmd-enter-fr]; 1er essai
-8. [`USE`][cmd-use-fr]
-9. [`LEAVE`][cmd-leave-fr]
-10. [`ENTER`][cmd-enter-fr]; 2ème essai
-11. [`ATTACK`][cmd-attack-fr]
-12. [`RESERVE`][cmd-reserve-fr], [`CLAIM`][cmd-claim-fr]
-13. [`ENTER`][cmd-enter-fr]; 3ème essai
-14. [`GIVE CONTROL`][cmd-give-fr]
-15. [`FORGET`][cmd-forget-fr]
-16. [`GIVE`][cmd-give-fr]
-17. [`RECRUIT`][cmd-recruit-fr][^1]
-18. [`DESTROY`][cmd-destroy-fr]
-19. [`FOLLOW`][cmd-follow-fr] est défini
-20. [`PROMOTE`][cmd-promote-fr]
-21. [`PAY NOT`][cmd-pay-not-fr] définit pour la fonctionnalité et les coûts d'entretien du bâtiment concerné.
+2. [`GROUP`][cmd-group-fr-id], [`MAKE TEMP`][cmd-make-fr-id]
+3. [`NAME`][cmd-name-fr-id], [`DESCRIBE`][cmd-describe-fr-id], [`GUARD NOT`][cmd-guard-fr-id], [`HELP`][cmd-help-fr-id], [`COMBAT`][cmd-combat-fr-id], [`COMBATSPELL`][cmd-combatspell-fr-id], [`HIDE`][cmd-hide-fr-id], [`ORIGIN`][cmd-origin-fr-id], [`SHOW`][cmd-show-fr-id]
+4. [`BANNER`][cmd-banner-fr-id], [`EMAIL`][cmd-email-fr-id], [`OPTION`][cmd-option-fr-id], [`PASSWORD`][cmd-password-fr-id]
+5. [`CONTACT`][cmd-contact-fr-id]
+6. [`MESSAGE`][cmd-message-fr-id]
+7. [`ENTER`][cmd-enter-fr-id]; 1er essai
+8. [`USE`][cmd-use-fr-id]
+9. [`LEAVE`][cmd-leave-fr-id]
+10. [`ENTER`][cmd-enter-fr-id]; 2ème essai
+11. [`ATTACK`][cmd-attack-fr-id]
+12. [`RESERVE`][cmd-reserve-fr-id], [`CLAIM`][cmd-claim-fr-id]
+13. [`ENTER`][cmd-enter-fr-id]; 3ème essai
+14. [`GIVE CONTROL`][cmd-give-fr-id]
+15. [`FORGET`][cmd-forget-fr-id]
+16. [`GIVE`][cmd-give-fr-id]
+17. [`RECRUIT`][cmd-recruit-fr-id][^1]
+18. [`DESTROY`][cmd-destroy-fr-id]
+19. [`FOLLOW`][cmd-follow-fr-id] est défini
+20. [`PROMOTE`][cmd-promote-fr-id]
+21. [`PAY NOT`][cmd-pay-not-fr-id] définit pour la fonctionnalité et les coûts d'entretien du bâtiment concerné.
 22. Les coûts d'entretien des bâtiments soumis à l'obligation d'entretien s'appliquent ; sinon, ils n'ont aucune fonctionnalité !
-23. [`QUIT`][cmd-quit-fr]
-24. [`CAST`][cmd-cast-fr]
-25. [`TEACH`][cmd-teach-fr]
-26. [`LEARN`][cmd-learn-fr]
-27. [`MAKE TEMP`][cmd-make-fr][^1]
-28. [`RESEARCH`][cmd-research-fr], [`PLANT`][cmd-plant-fr], [`SPY`][cmd-spy-fr], [`GROW`][cmd-grow-fr]
-29. [`ENTERTAIN`][cmd-entertain-fr][^1]
-30. [`WORK`][cmd-work-fr][^1]
-31. [`TAX`][cmd-tax-fr][^1]
-32. [`BUY`][cmd-buy-fr][^1]
-33. [`SELL`][cmd-sell-fr][^1]
-34. [`STEAL`][cmd-steal-fr][^1]
+23. [`QUIT`][cmd-quit-fr-id]
+24. [`CAST`][cmd-cast-fr-id]
+25. [`TEACH`][cmd-teach-fr-id]
+26. [`LEARN`][cmd-learn-fr-id]
+27. [`MAKE TEMP`][cmd-make-fr-id][^1]
+28. [`RESEARCH`][cmd-research-fr-id], [`PLANT`][cmd-plant-fr-id], [`SPY`][cmd-spy-fr-id], [`GROW`][cmd-grow-fr-id]
+29. [`ENTERTAIN`][cmd-entertain-fr-id][^1]
+30. [`WORK`][cmd-work-fr-id][^1]
+31. [`TAX`][cmd-tax-fr-id][^1]
+32. [`BUY`][cmd-buy-fr-id][^1]
+33. [`SELL`][cmd-sell-fr-id][^1]
+34. [`STEAL`][cmd-steal-fr-id][^1]
 35. Les bateaux dont l'équipage est insuffisant subissent des dommages
-36. [`ENTER`][cmd-enter-fr]; 4ème essai
-37. [`MOVE`][cmd-move-fr] et [`ROUTE`][cmd-route-fr], incluant [`RIDE`][cmd-ride-fr] et [`CARRY`][cmd-carry-fr] sont exécutés et les unités ayant reçu l'ordre `FOLLOW` d'autres unités le font.
-38. [`GUARD`][cmd-guard-fr] cela n'est possible que si l'unité n'a pas bougé.
+36. [`ENTER`][cmd-enter-fr-id]; 4ème essai
+37. [`MOVE`][cmd-move-fr-id] et [`ROUTE`][cmd-route-fr-id], incluant [`RIDE`][cmd-ride-fr-id] et [`CARRY`][cmd-carry-fr-id] sont exécutés et les unités ayant reçu l'ordre `FOLLOW` d'autres unités le font.
+38. [`GUARD`][cmd-guard-fr-id] cela n'est possible que si l'unité n'a pas bougé.
 39. Les bateaux dérivent en haute mer
-40. [`DEFAULT`][cmd-default-fr]
+40. [`DEFAULT`][cmd-default-fr-id]
 41. Les unités vides sont supprimées
 42. Les paysans, les chevaux et les forêts se multiplient, si possible ; des paysans se déplacent vers d'autres régions.
 43. Les Silver pour l'entretien des unités est déduit
-44. [`SORT`][cmd-sort-fr]
-45. [`NUMBER`][cmd-number-fr]
+44. [`SORT`][cmd-sort-fr-id]
+45. [`NUMBER`][cmd-number-fr-id]
 
 Les ordres ne doivent toutefois pas nécessairement être saisis dans cet ordre.  
 Il est tout à fait permis d'écrire :
@@ -99,55 +101,3 @@ Poursuivre la lecture : [Tableau récapitulatif des ordres][tableau-recapitulati
 [^1]: ordres divisés "équitablement"; voir les [notes explicatives][notes-explicatives].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehlsreihenfolge/fr&oldid=13985] -->
-
-[cmd-attack-fr]: [[cmd-attack-fr]]
-[cmd-banner-fr]: [[cmd-banner-fr]]
-[cmd-buy-fr]: [[cmd-buy-fr]]
-[cmd-carry-fr]: [[cmd-carry-fr]]
-[cmd-cast-fr]: [[cmd-cast-fr]]
-[cmd-claim-fr]: [[cmd-claim-fr]]
-[cmd-combat-fr]: [[cmd-combat-fr]]
-[cmd-combatspell-fr]: [[cmd-combatspell-fr]]
-[cmd-contact-fr]: [[cmd-contact-fr]]
-[cmd-default-fr]: [[cmd-default-fr]]
-[cmd-describe-fr]: [[cmd-describe-fr]]
-[cmd-destroy-fr]: [[cmd-destroy-fr]]
-[cmd-email-fr]: [[cmd-email-fr]]
-[cmd-enter-fr]: [[cmd-enter-fr]]
-[cmd-entertain-fr]: [[cmd-entertain-fr]]
-[cmd-follow-fr]: [[cmd-follow-fr]]
-[cmd-forget-fr]: [[cmd-forget-fr]]
-[cmd-give-fr]: [[cmd-give-fr]]
-[cmd-group-fr]: [[cmd-group-fr]]
-[cmd-grow-fr]: [[cmd-grow-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-help-fr]: [[cmd-help-fr]]
-[cmd-hide-fr]: [[cmd-hide-fr]]
-[cmd-learn-fr]: [[cmd-learn-fr]]
-[cmd-leave-fr]: [[cmd-leave-fr]]
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-message-fr]: [[cmd-message-fr]]
-[cmd-move-fr]: [[cmd-move-fr]]
-[cmd-name-fr]: [[cmd-name-fr]]
-[cmd-number-fr]: [[cmd-number-fr]]
-[cmd-option-fr]: [[cmd-option-fr]]
-[cmd-origin-fr]: [[cmd-origin-fr]]
-[cmd-password-fr]: [[cmd-password-fr]]
-[cmd-pay-not-fr]: [[cmd-pay-not-fr]]
-[cmd-plant-fr]: [[cmd-plant-fr]]
-[cmd-promote-fr]: [[cmd-promote-fr]]
-[cmd-quit-fr]: [[cmd-quit-fr]]
-[cmd-recruit-fr]: [[cmd-recruit-fr]]
-[cmd-research-fr]: [[cmd-research-fr]]
-[cmd-reserve-fr]: [[cmd-reserve-fr]]
-[cmd-ride-fr]: [[cmd-ride-fr]]
-[cmd-route-fr]: [[cmd-route-fr]]
-[cmd-sell-fr]: [[cmd-sell-fr]]
-[cmd-show-fr]: [[cmd-show-fr]]
-[cmd-sort-fr]: [[cmd-sort-fr]]
-[cmd-spy-fr]: [[cmd-spy-fr]]
-[cmd-steal-fr]: [[cmd-steal-fr]]
-[cmd-tax-fr]: [[cmd-tax-fr]]
-[cmd-teach-fr]: [[cmd-teach-fr]]
-[cmd-use-fr]: [[cmd-use-fr]]
-[cmd-work-fr]: [[cmd-work-fr]]

@@ -3,6 +3,8 @@
 alias: cmd-combat
 ---
 
+[](){ #cmd-combat-id }
+
 # `COMBAT`
 
 **`COMBAT`**`FRONT`  

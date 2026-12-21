@@ -3,6 +3,8 @@
 alias: bef-benutze
 ---
 
+[](){ #cmd-use-de-id }
+
 # `BENUTZE`
 
 **`BENUTZE`**`[`*`anzahl`*`] "`*`Trank`*`" [`*`einheit-nr`*`]`  
@@ -15,6 +17,6 @@ Man kann einen Trank mehrfach benutzen, um die Wirkung auf mehr als 10 Personen 
 Bei Dumpfbackenbrot ist die Dauer auf 10 Wochen pro Person begrenzt.
 
 Es gibt noch andere Gegenstände außer Tränken, die benutzt werden können. Dazu gehören [erschaffe-antimagiekristall] und einige Parteigegenstände ([Weihnachtsgeschenke][weihnachten]).
-Diese können weitere Parameter haben, die in der Gegenstandsbeschreibung ([[bef-zeige]]) angegeben sind.
+Diese können weitere Parameter haben, die in der Gegenstandsbeschreibung ([`ZEIGE`][cmd-show-de-id]) angegeben sind.
 
 <!-- From [https://wiki.eressea.de/index.php?title=BENUTZE&oldid=16350] -->

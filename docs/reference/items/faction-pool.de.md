@@ -6,12 +6,12 @@ alias: parteipool
 # Parteipool
 
 Der Parteipool enthält einige besondere Gegenständse, die in der Regel von der Spielleitung zu besonderen Anlässen (z.B. Weihnachten, Eressea-Jubiläen) dort abgelegt werden.  
-Mit dem Befehle [`BEANSPRUCHE`][bef-beanspruche] kann eine beliebige Einheit Gegenstände aus dem Parteipool entnehmen.  
+Mit dem Befehle [`BEANSPRUCHE`][cmd-claim-de-id] kann eine beliebige Einheit Gegenstände aus dem Parteipool entnehmen.  
 Ein Zurücklegen ist nicht möglich.
 
 Sinn des Parteipools ist es, dass du selbst entscheiden kannst, welche Einheit einen bestimmten Gegenstand verwenden soll.  
 Gegenstände im Parteipool haben in den meisten Fällen besondere magische Kräfte.  
-Mittels [`ZEIGE`][bef-zeige] erhältst Informationen darüber.  
+Mittels [`ZEIGE`][cmd-show-de-id] erhältst Informationen darüber.  
 Dies funktioniert auch, wenn der Gegenstand noch im Parteipool liegt.  
 Diese Informationen sind jedoch oft nur vage und in der Regel musst du die Wirkung selbst erkunden.
 
@@ -30,6 +30,3 @@ Nicht zu verwechseln ist der Parteipool mit dem [Materialpool][materialpool] und
 Weiterlesen: [Geld][geld].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteipool&oldid=14411] -->
-
-[bef-beanspruche]: [[bef-beanspruche]]
-[bef-zeige]: [[bef-zeige]]

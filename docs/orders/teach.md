@@ -3,6 +3,8 @@
 alias: cmd-teach
 ---
 
+[](){ #cmd-teach-id }
+
 # `TEACH`
 
 *[long order][short-and-long-orders].*

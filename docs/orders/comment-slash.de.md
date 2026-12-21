@@ -3,11 +3,13 @@
 alias: bef-kommentar-mit-schraegstrichen
 ---
 
+[](){ #cmd-comment-with-slashes-de-id }
+
 # `//`
 
 **`//`**` `*`Kommentar`*
 
-Im Gegensatz zu einem Kommentar hinter einem [;][bef-kommentar] (Semikolon) wird dieser Kommentar mit in die Vorlage für den Zug der nächsten Runde mit aufgenommen.
+Im Gegensatz zu einem Kommentar hinter einem [;][cmd-comment-de-id] (Semikolon) wird dieser Kommentar mit in die Vorlage für den Zug der nächsten Runde mit aufgenommen.
 
 ```text
 EINHEIT 123;     Hundertdreiundzwanzig [20,450$]
@@ -27,5 +29,3 @@ Das `//` muß wie ein Befehl behandelt werden, man darf also nicht
     Außerdem muß ein Leerzeichen hinter den `//` sein.
 
 <!-- From  [https://wiki.eressea.de/index.php?title=KOMMENTAR&oldid=3993] -->
-
-[bef-kommentar]: [[bef-kommentar]]

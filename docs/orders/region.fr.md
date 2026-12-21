@@ -3,6 +3,8 @@
 alias: cmd-region-fr
 ---
 
+[](){ #cmd-region-fr-id }
+
 # `REGION`
 
 `REGION x,y; <Nom de la région>`  

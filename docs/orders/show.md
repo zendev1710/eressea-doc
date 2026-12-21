@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-show
 ---
+
+[](){ #cmd-show-id }
+
 # `SHOW`
 
 **`SHOW "<Spell>"`**  

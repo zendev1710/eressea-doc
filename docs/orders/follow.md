@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-follow
 ---
+
+[](){ #cmd-follow-id }
+
 # `FOLLOW`
 
 **`FOLLOW`**` UNIT `*`unit-ID`*  

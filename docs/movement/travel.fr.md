@@ -15,7 +15,7 @@ Un déplacement n'est possible que dans les six directions suivantes : nord-est
 !!! note "Note"
     Il n'est pas possible de se déplacer directement vers le nord ou le sud.  
 
-Pour se déplacer, il faudra renseigner la direction -ou les directions consécutives- à prendre, au moyen des ordres [`MOVE`][cmd-move-fr] ou [`ROUTE`][cmd-route-fr] (déplacement planifié sur plusieurs tours).  
+Pour se déplacer, il faudra renseigner la direction -ou les directions consécutives- à prendre, au moyen des ordres [`MOVE`][cmd-move-fr-id] ou [`ROUTE`][cmd-route-fr-id] (déplacement planifié sur plusieurs tours).  
 
 La vitesse de déplacement se caractérise par le nombre de régions terrestres (ou de régions océaniques pour un bateau) que peut parcourir une unité en une seule fois.  
 
@@ -63,14 +63,14 @@ Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chari
 
 <div class="sortable" markdown="1">
 
-| Bateau                                         | Capacité de transport |
-|------------------------------------------------|----------------------:|
-| [Barque][boat-fr-id]{title="Boat"}             |                    50 |
-| [Chaloupe][[longboat-fr-id]]{title="Longboat"} |                   500 |
-| [Drakkar][dragonship]{title="Dragonship"}      |            1&nbsp;000 |
-| [Trirème][trireme-fr-id]{title="Trireme"}      |            2&nbsp;000 |
-| [Caravelle][caravel-fr-id]{title="Caravel"}    |            3&nbsp;000 |
-| [Galion][galleonfr-id]{title="Galleon"}        |           20&nbsp;000 |
+| Bateau                                       | Capacité de transport |
+|----------------------------------------------|----------------------:|
+| [Barque][boat-fr-id]{title="Boat"}           |                    50 |
+| [Chaloupe][longboat-fr-id]{title="Longboat"} |                   500 |
+| [Drakkar][dragonship]{title="Dragonship"}    |            1&nbsp;000 |
+| [Trirème][trireme-fr-id]{title="Trireme"}    |            2&nbsp;000 |
+| [Caravelle][caravel-fr-id]{title="Caravel"}  |            3&nbsp;000 |
+| [Galion][galleon-fr-id]{title="Galleon"}     |           20&nbsp;000 |
 
 </div>
 
@@ -173,16 +173,16 @@ Si une unité comprend plusieurs chevaux et chariots, leur capacité de transpor
 
 ### Transport d'unités par d'autres
 
-Avec l'ordre [`CARRY <ID-du-passager>`][cmd-carry-fr], les unités peuvent transporter d'autres unités pendant leur déplacement.  
-L'unité souhaitant être transportée doit donner l'ordre [`RIDE <ID-du-transporteur>`][cmd-ride-fr] ([ordre long][ordres-courts-et-longs]).  
+Avec l'ordre [`CARRY <ID-du-passager>`][cmd-carry-fr-id], les unités peuvent transporter d'autres unités pendant leur déplacement.  
+L'unité souhaitant être transportée doit donner l'ordre [`RIDE <ID-du-transporteur>`][cmd-ride-fr-id] ([ordre long][ordres-courts-et-longs]).  
 
 Il est ainsi possible de transporter des unités (sans maîtrise de l'Équitation) sur des chevaux et dans des chariots.  
 L'unité de transport doit bien sûr avoir une capacité de transport suffisante pour les passagers et leurs possessions.  
 
-Par contre, avec [`FOLLOW UNIT <ID-unité-suivie>`][cmd-follow-fr] ou `FOLLOW SHIP <ID-bateau-suivi>`, c'est comme si l'unité avait elle-même donné un ordre [`MOVE`][cmd-move-fr], si l'unité suivie (ou le bateau) a un ordre de déplacement.  
+Par contre, avec [`FOLLOW UNIT <ID-unité-suivie>`][cmd-follow-fr-id] ou `FOLLOW SHIP <ID-bateau-suivi>`, c'est comme si l'unité avait elle-même donné un ordre [`MOVE`][cmd-move-fr-id], si l'unité suivie (ou le bateau) a un ordre de déplacement.  
 L'unité qui suit doit porter son propre poids.  
 
-Les unités en déplacement peuvent être stoppées par des unités en garde dans une région (voir [`GUARD`][cmd-guard-fr]).  
+Les unités en déplacement peuvent être stoppées par des unités en garde dans une région (voir [`GUARD`][cmd-guard-fr-id]).  
 
 Si une unité ou un bateau est trop lourdement chargé, il ne peut pas se déplacer.  
 Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les **silver** qu'elle transporte, est comparé à sa capacité de transport.  
@@ -195,10 +195,10 @@ Voir aussi : [poids des marchandises][objets].
 
 L'unité de transport doit bien sûr avoir une capacité de transport suffisante pour les passagers et leurs possessions.  
 
-Par contre, avec [`FOLLOW UNIT <ID-unité-suivie>`][cmd-follow-fr] ou `FOLLOW SHIP <ID-bateau-suivi>`, c'est comme si l'unité avait elle-même donné un ordre [`MOVE`][cmd-move-fr], si l'unité suivie (ou le bateau) a un ordre de déplacement.  
+Par contre, avec [`FOLLOW UNIT <ID-unité-suivie>`][cmd-follow-fr-id] ou `FOLLOW SHIP <ID-bateau-suivi>`, c'est comme si l'unité avait elle-même donné un ordre [`MOVE`][cmd-move-fr-id], si l'unité suivie (ou le bateau) a un ordre de déplacement.  
 L'unité qui suit doit porter son propre poids.  
 
-Les unités en déplacement peuvent être stoppées par des unités en garde dans une région (voir [`GUARD`][cmd-guard-fr]).  
+Les unités en déplacement peuvent être stoppées par des unités en garde dans une région (voir [`GUARD`][cmd-guard-fr-id]).  
 
 Si une unité ou un bateau est trop lourdement chargé, il ne peut pas se déplacer.  
 Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les **silver** qu'elle transporte, est comparé à sa capacité de transport.  
@@ -213,10 +213,3 @@ Voir aussi : [poids des marchandises][objets].
 Poursuivre la lecture : [naviguer][naviguer].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Reisen/fr&oldid=16636] -->
-
-[cmd-carry-fr]: [[cmd-carry-fr]]
-[cmd-follow-fr]: [[cmd-follow-fr]]
-[cmd-ride-fr]: [[cmd-ride-fr]]
-[cmd-move-fr]: [[cmd-move-fr]]
-[cmd-route-fr]: [[cmd-route-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]

@@ -3,6 +3,8 @@
 alias: cmd-work-fr
 ---
 
+[](){ #cmd-work-fr-id }
+
 # `WORK`
 
 **`WORK`**  
@@ -43,10 +45,6 @@ Le nombre d’arbres pouvant se trouver dans une région n'a pas de limite.
 
 </div>
 
-Les unités à bord des bateaux dans les régions gardées par des unités étrangères ne peuvent pas travailler ou s'entretenir elles-mêmes (voir [`GUARD`][cmd-guard-fr], [`HELP`][cmd-help-fr] et [`ENTERTAIN`][cmd-entertain-fr]).  
+Les unités à bord des bateaux dans les régions gardées par des unités étrangères ne peuvent pas travailler ou s'entretenir elles-mêmes (voir [`GUARD`][cmd-guard-fr-id], [`HELP`][cmd-help-fr-id] et [`ENTERTAIN`][cmd-entertain-fr-id]).  
 
 <!-- From [https://wiki.eressea.de/index.php?title=WORK/en&oldid=11713] -->
-
-[cmd-entertain-fr]: [[cmd-entertain-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-help-fr]: [[cmd-help-fr]]

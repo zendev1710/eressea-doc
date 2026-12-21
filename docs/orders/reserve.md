@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-reserve
 ---
+
+[](){ #cmd-reserve-id }
+
 # `RESERVE`
 
 **`RESERVE`**` `*`number`*` `*`Item`*  

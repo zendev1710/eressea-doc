@@ -10,7 +10,7 @@ alias: argent
 
 L'argent mène le monde - c'est aussi le cas dans Eressea.  
 
-Il y a plusieurs façons d'obtenir de l'argent : une unité peut [travailler][cmd-work-fr], [divertir][cmd-entertain-fr], [collecter les impôts][cmd-tax-fr] ou [commercer][le-commerce].  
+Il y a plusieurs façons d'obtenir de l'argent : une unité peut [travailler][cmd-work-fr-id], [divertir][cmd-entertain-fr-id], [collecter les impôts][cmd-tax-fr-id] ou [commercer][le-commerce].  
 
 Le travail (`WORK`) est plus une sorte de palliatif, les unités qui travaillent gagnent à peine de quoi se nourrir.  
 Vous pouvez gagner beaucoup d'argent avec le divertissement (`ENTERTAIN`) et les impôts (`TAX`).  
@@ -37,9 +37,9 @@ Garder empêche le recrutement (sauf en cas d'utilisation de `HELP`).
 
 Chaque joueur et chaque paysan a besoin de 10 Silver à chaque tour pour pouvoir acheter sa nourriture.  
 Les unités d'une même faction dans la même région s'aident cependant mutuellement, c'est-à-dire qu'il suffit en principe qu'une unité ait assez de Silver pour toutes les personnes présentes (ce qui peut toutefois être fatal en cas d'erreur, si personne d'autre n'a de silver !)  
-Si votre propre faction n'a pas assez d'argent, d'autres factions qui ont mis [`HELP SILVER`][cmd-help-fr] avec votre faction aident aussi (voir [Alliances][alliances-fr-id]).  
+Si votre propre faction n'a pas assez d'argent, d'autres factions qui ont mis [`HELP SILVER`][cmd-help-fr-id] avec votre faction aident aussi (voir [Alliances][alliances-fr-id]).  
 Les unités qui se déplacent doivent être ravitaillées là où elles arrivent.  
-Pour l'entretien des unités, on utilise aussi des silver, qui a été préalablement [réservé][cmd-reserve-fr].  
+Pour l'entretien des unités, on utilise aussi des silver, qui a été préalablement [réservé][cmd-reserve-fr-id].  
 Sans suffisamment de silver, les gens souffrent de la faim (voir ci-dessous).  
 
 Certains bâtiments ont également besoin de frais d'entretien hebdomadaires pour fonctionner.  
@@ -87,8 +87,8 @@ Cela peut avoir plusieurs causes :
 
 - La région est surpeuplée. Dans une plaine sans arbres, où chaque paysan gagne 12 silver, seuls 12&nbsp;000 paysans peuvent survivre à long terme, car seuls 10&nbsp;000 paysans travaillent tout en gagnant 120&nbsp;000 silver, ce qui ne suffit que pour 12&nbsp;000 paysans.
   À court terme, le nombre de paysans peut être plus élevé tant qu'il reste suffisamment de Silver dans les réserves de la région.
-- La région n'est pas surpeuplée, mais les unités des joueurs [travaillent][cmd-work-fr] et occupent donc une partie des emplois.
-- Les paysans gagnent suffisamment de silver, mais les unités de joueurs [taxent][cmd-tax-fr] avant que les paysans n'aient pu subvenir à leurs besoins.
+- La région n'est pas surpeuplée, mais les unités des joueurs [travaillent][cmd-work-fr-id] et occupent donc une partie des emplois.
+- Les paysans gagnent suffisamment de silver, mais les unités de joueurs [taxent][cmd-tax-fr-id] avant que les paysans n'aient pu subvenir à leurs besoins.
 - De plus, des rumeurs circulent sur des événements particuliers qui peuvent temporairement ou définitivement dégrader la fertilité d'une région, empêchant les paysans de subvenir à leurs besoins.
 
 Les paysans affamés peuvent ressusciter plus tard sous la forme de [morts-vivants][morts-vivants].  
@@ -97,22 +97,22 @@ Les paysans affamés peuvent ressusciter plus tard sous la forme de [morts-vivan
 
 ### Travail
 
-Une unité peut gagner de l'argent en travaillant dans l'agriculture (voir l'ordre [`WORK`][cmd-work-fr]).  
+Une unité peut gagner de l'argent en travaillant dans l'agriculture (voir l'ordre [`WORK`][cmd-work-fr-id]).  
 Cependant, plus les forêts sont denses dans une région, moins il y a de surface cultivable, et moins les paysans (et aussi les unités de joueurs) peuvent travailler : par arbre, huit paysans ou joueurs ne peuvent plus travailler et chaque pousse d'arbre occupe 4 emplois.  
-Le nombre maximal de personnes pouvant travailler (et non pas habiter) dans une région dépend également du type terrain (voir le tableau de la commande [`WORK`][cmd-work-fr]).  
+Le nombre maximal de personnes pouvant travailler (et non pas habiter) dans une région dépend également du type terrain (voir le tableau de la commande [`WORK`][cmd-work-fr-id]).  
 
 Un paysan gagne normalement 11 silver par tour.  
 Ce salaire peut augmenter jusqu'à 16 silver par paysan et par tour grâce au bonus d'une citadelle (voir aussi [ce tableau][castles-summary-table-fr-id]).  
 Par exemple, si une citadelle est construite dans une plaine et que la forêt est coupée, 10&nbsp;000 paysans peuvent se nourrir en un tour et 60&nbsp;000 silver supplémentaires sont ajoutés aux réserves de la région.  
 
 Les unités des joueurs travaillant gagnent cependant moins - après tout, ce ne sont que des ouvriers auxiliaires.  
-Le montant qu'elles peuvent gagner (1 silver de moins que les paysans) est indiqué d'une part dans le rapport, d'autre part dans le tableau de l'ordre [`WORK`][cmd-work-fr].  
+Le montant qu'elles peuvent gagner (1 silver de moins que les paysans) est indiqué d'une part dans le rapport, d'autre part dans le tableau de l'ordre [`WORK`][cmd-work-fr-id].  
 
 Garder empêche de travailler uniquement les unités se trouvant à l'intérieur d'un bateau (sauf en cas d'utilisation de `HELP`).  
 
 ### Collecter les impôts
 
-Les unités armés et entraînés peuvent extorquer 20 Silver aux paysans avec l'ordre [`TAX`][cmd-tax-fr] par personne et par niveau de compétence.  
+Les unités armés et entraînés peuvent extorquer 20 Silver aux paysans avec l'ordre [`TAX`][cmd-tax-fr-id] par personne et par niveau de compétence.  
 Pour cela, il faut bien sûr la compétence Taxation, mais aussi une arme par personne (les catapultes ne comptent pas) et la compétence correspondante pour la maîtriser.  
 
 Si le nombre de paysans est près du maximum de population, presque toutes les réserves de silver de la région seront utilisées par les paysans, de sorte qu'ils n'auront plus de Silver "à disposition" pour les impôts.  
@@ -128,7 +128,7 @@ Garder empêche la collecte des taxes (sauf en cas d'utilisation de `HELP`).
 L'argent qui reste aux paysans après les impôts est ajouté aux réserves de la région (la réserve de silver des paysans).  
 Sur cette réserve, 5 % peuvent être gagnés par le [divertissement][skill-divertissement-id]{title="Entertainment"}.  
 Les statistiques de la région indiquent également ce montant.  
-Chaque personne peut gagner jusqu'à 20 Silver par tour et niveau de compétence en divertissement avec l'ordre [divertir][cmd-entertain-fr], si les paysans ont suffisamment d'argent à disposition.  
+Chaque personne peut gagner jusqu'à 20 Silver par tour et niveau de compétence en divertissement avec l'ordre [divertir][cmd-entertain-fr-id], si les paysans ont suffisamment d'argent à disposition.  
 
 ### Exemples de possibilités de rémunération
 
@@ -160,7 +160,7 @@ Garder empêche le divertissement uniquement pour les unités se trouvant à l'i
 ### Le vol : la méthode malhonnête
 
 Outre les moyens honnêtes de gagner de l'argent, il existe une variante malhonnête : le vol.  
-Les unités qui se sont dissimulées peuvent essayer de voler des Silver à d'autres unités avec l'ordre [`STEAL`][cmd-steal-fr].  
+Les unités qui se sont dissimulées peuvent essayer de voler des Silver à d'autres unités avec l'ordre [`STEAL`][cmd-steal-fr-id].  
 
 Si la compétence de [discrétion][skill-discretion-id]{title="Stealth"} du voleur est supérieure à la [perception][skill-perception-fr-id]{title="Perception"}de la meilleure unité de la faction volée dans la région, il vole 50 silver par point de différence de compétences.  
 
@@ -177,7 +177,7 @@ Ceux qui n'ont pas peur des risques liés aux voyages peuvent gagner beaucoup d'
 
 Seule une unité ayant acquis la compétence de [commerce][commerce]{title="Trade"} (marchand) peut faire du commerce.  
 
-Un marchand peut [acheter][cmd-buy-fr]{title="BUY"} (ordre `BUY`) et/ou [vendre][cmd-sell-fr]{title="SELL"} (ordre `SELL`) au maximum 10 biens de luxe par niveau de compétence.  
+Un marchand peut [acheter][cmd-buy-fr-id]{title="BUY"} (ordre `BUY`) et/ou [vendre][cmd-sell-fr-id]{title="SELL"} (ordre `SELL`) au maximum 10 biens de luxe par niveau de compétence.  
 Les quantités respectives de biens échangés sont totalement arbitraires.  
 
 Ainsi, une unité composée d'un marchand T4 peut acheter 20 [gemmes][gemme]{title="Gem"}, et vendre 12 [soies][soie]{title="Silk"} et 8 [baumes][baume]{title="Balm"} par tour.  
@@ -243,7 +243,7 @@ Exemple :
 L'argent dépensé par les commerçants pour acheter le bien de luxe disponible dans la région bénéficie aux vendeurs.  
 Malgré cela, la région ne perd pas d'argent car les paysans possèdent des biens de luxe avec lesquels ils peuvent payer les impôts.  
 L'argent n'est pas créé à partir de rien - c'est la valeur des biens qui ont été produits dans une autre région.  
-En revanche, l'argent qui a été dépensé avec l'ordre [`BUY`][cmd-buy-fr] s'ajoute à la réserve de la région.  
+En revanche, l'argent qui a été dépensé avec l'ordre [`BUY`][cmd-buy-fr-id] s'ajoute à la réserve de la région.  
 Des gouvernants avisés peuvent le leur reprendre en les divertissant et en les taxant.  
 
 Il vaut la peine d'équiper un bateau et de prendre la mer.  
@@ -255,11 +255,15 @@ En revanche, si l'on revient d'une île étrangère avec une cargaison de marcha
 
 ### Biens de luxe
 
+[](){ #balm-fr-id }
+
 #### Baume
 
 <!-- cspell:disable -->
 *Balm (EN), Balsam (DE)*.
 <!-- cspell:enable -->
+
+[](){ #spice-fr-id }
 
 #### Épice
 
@@ -267,11 +271,15 @@ En revanche, si l'on revient d'une île étrangère avec une cargaison de marcha
 *Spice (EN), Gewürz (DE)*.
 <!-- cspell:enable -->
 
+[](){ #incense-fr-id }
+
 #### Encens
 
 <!-- cspell:disable -->
 *Incense (EN), Weihrauch (DE)*.
 <!-- cspell:enable -->
+
+[](){ #gem-fr-id }
 
 #### Gemme
 
@@ -279,19 +287,23 @@ En revanche, si l'on revient d'une île étrangère avec une cargaison de marcha
 *Gem (EN), Juwelen (DE)*.
 <!-- cspell:enable -->
 
+[](){ #oil-fr-id }
+
 #### Huile
 
 <!-- cspell:disable -->
 *Oil (EN), Öl (DE)*.
 <!-- cspell:enable -->
 
-[](){ #myrrhe-fr-id }
+[](){ #myrrh-fr-id }
 
 #### Myrrhe
 
 <!-- cspell:disable -->
 *Myrrh (EN), Myrrhe (DE)*.
 <!-- cspell:enable -->
+
+[](){ #silk-fr-id }
 
 #### Soie
 
@@ -307,32 +319,19 @@ Il est préférable de bien s'entendre avec vos colocataires s'ils sont amicaux.
 Si la région est gardée par une faction étrangère, aucune de nos propres unités ne peut collecter d'impôts ni recruter.  
 Le travail, le divertissement et le commerce sont toutefois possibles, à moins que l'unité ne se trouve sur un bateau.
 
-Si toutes les factions qui gardent ont paramétré [`HELP GUARD`][cmd-help-fr] ou [`HELP ALL`][cmd-help-fr] avec notre faction ou un ordre [`CONTACT`][cmd-contact-fr] avec notre unité ou notre faction, alors la garde n'a pas d'effet.  
+Si toutes les factions qui gardent ont paramétré [`HELP GUARD`][cmd-help-fr-id] ou [`HELP ALL`][cmd-help-fr-id] avec notre faction ou un ordre [`CONTACT`][cmd-contact-fr-id] avec notre unité ou notre faction, alors la garde n'a pas d'effet.  
 Cela s'applique également si notre unité n'est pas vue en raison d'un niveau de [discrétion][skill-discretion-id]{title="Stealth"} suffisamment bon.  
 Pour une unité `TEMP` (particulièrement pertinente lors du recrutement), l'unité "mère" compte, c'est à dire l'unité qui donne l'ordre `MAKE TEMP`.
 
 ## Voir aussi
 
-- [`GIVE`][cmd-give-fr]
-- [`RESERVE`][cmd-reserve-fr]
-- [`RECRUIT`][cmd-recruit-fr]
+- [`GIVE`][cmd-give-fr-id]
+- [`RESERVE`][cmd-reserve-fr-id]
+- [`RECRUIT`][cmd-recruit-fr-id]
 - [La réserve d'objets][reserve-d-objets-id]
 - [Discrétion][discretion-id]
-- [`GUARD`][cmd-guard-fr]
+- [`GUARD`][cmd-guard-fr-id]
 
 Poursuivre la lecture : [la réserve d'objets][reserve-d-objets-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Geld/fr&oldid=16925] -->
-
-[cmd-buy-fr]: [[cmd-buy-fr]]
-[cmd-entertain-fr]: [[cmd-entertain-fr]]
-[cmd-help-fr]: [[cmd-help-fr]]
-[cmd-reserve-fr]: [[cmd-reserve-fr]]
-[cmd-tax-fr]: [[cmd-tax-fr]]
-[cmd-work-fr]: [[cmd-work-fr]]
-[cmd-contact-fr]: [[cmd-contact-fr]]
-[cmd-give-fr]: [[cmd-give-fr]]
-[cmd-recruit-fr]: [[cmd-recruit-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-steal-fr]: [[cmd-steal-fr]]
-[cmd-sell-fr]: [[cmd-sell-fr]]

@@ -49,7 +49,7 @@ Pro Schicht gib es gerade mal ein Adamantium, so es überhaupt Adamantium in der
 
 ## Abbau von Rohstoffen
 
-Beim Abbau aller Rohstoffe ist zu beachten, dass bewachende Einheiten den Abbau verhindern, wenn die bewachende Partei weder ` `[`HELFE BEWACHE`][bef-helfe] oder [`HELFE ALLES`][bef-helfe] zur eigenen Partei gesetzt hat oder die abbauende Einheit oder Partei [kontaktiert].
+Beim Abbau aller Rohstoffe ist zu beachten, dass bewachende Einheiten den Abbau verhindern, wenn die bewachende Partei weder ` `[`HELFE BEWACHE`][cmd-help-de-id] oder [`HELFE ALLES`][cmd-help-de-id] zur eigenen Partei gesetzt hat oder die abbauende Einheit oder Partei [kontaktiert].
 Dies gilt nicht, wenn die bewachende Einheit die Produzenten nicht sieht, beispielsweise weil diese [getarnt][tarnung-id] sind.
 
 ### Vom Bergbau
@@ -66,21 +66,21 @@ Im allgemeinen werden die abbaubaren Rohstoffmengen mit steigender Schwierigkeit
 Die Entwicklung der Vegetation Eresseas wird von den Jahreszeiten bestimmt.
 Sobald im Frühjahr die ersten Sonnenstrahlen auf den Waldboden treffen, treiben die im Boden verborgenen Samen aus und die Schösslinge des letzten Jahres wachsen zu ausgewachsenen Bäumen heran.
 Bei zu wenig Sonnenlicht (keine freien Arbeitsplätze) schlummern die Samen weiterhin im Boden.
-In den Sommer- und Herbstmonaten werfen die ausgewachsenen Bäume ihre Samen herab, welche mit [`Samen`][bef-mache] bzw. `MACHE Mallornsamen` von [Kräuterkundlern][skill-krauterkunde-id] mit einem Talent von 3 bzw. 4 oder mehr eingesammelt und mit [`PFLANZE`][bef-pflanze]`Samen/Mallornsamen` anderswo eingepflanzt werden können (Mindesttalent von 6 bzw. 7).
+In den Sommer- und Herbstmonaten werfen die ausgewachsenen Bäume ihre Samen herab, welche mit [`Samen`][cmd-make-de-id] bzw. `MACHE Mallornsamen` von [Kräuterkundlern][skill-krauterkunde-id] mit einem Talent von 3 bzw. 4 oder mehr eingesammelt und mit [`PFLANZE`][cmd-plant-de-id]`Samen/Mallornsamen` anderswo eingepflanzt werden können (Mindesttalent von 6 bzw. 7).
 
 Wird Holz oder Mallorn gefällt, schrumpft der Wald und erholt sich nur sehr langsam.
 Solange noch genug Holz vorhanden ist, kann es in beliebigen Mengen gefällt werden.
 Für Mallorn, ein "magisches" Holz, welches man nur in wenigen Regionen findet, gilt Gleiches.
 Mallorn vermehrt sich zwar wie Holz, jedoch wachsen Mallornsamen nur in den dafür geeigneten Regionen an.
-In Mallornregionen kann mit dem Befehl [`MACHE`][bef-mache]`Holz` auch Holz anstelle von Mallorn gefällt werden.
+In Mallornregionen kann mit dem Befehl [`MACHE`][cmd-make-de-id]`Holz` auch Holz anstelle von Mallorn gefällt werden.
 Der Bestand an Mallornbäumen wird dabei um den gleichen Betrag reduziert, als würde man Mallorn fällen.
 
 ### Und anderswo
 
-Die in einer Region wild lebenden Pferde können von Einheiten mit dem Talent [Pferdedressur][pferdedressur] mit dem Befehl [`MACHE Pferd`][bef-mache] gefangen werden.
+Die in einer Region wild lebenden Pferde können von Einheiten mit dem Talent [Pferdedressur][pferdedressur] mit dem Befehl [`MACHE Pferd`][cmd-make-de-id] gefangen werden.
 Wildpferde vermehren sich jede Runde.
 Sie sind platz- und freiheitsliebend, und so wandern einige von ihnen in Nachbarregionen ab, wenn dort weniger Pferde leben.
-Bereits eingefangene Pferde vermehren sich nur, wenn eine Einheit mit dem Talent [Pferdedressur][pferdedressur] sie in einer [Pferdezucht][pferdezucht] mit dem Befehl [`ZÜCHTE PFERDE`][bef-zuchte-id] züchtet.
+Bereits eingefangene Pferde vermehren sich nur, wenn eine Einheit mit dem Talent [Pferdedressur][pferdedressur] sie in einer [Pferdezucht][pferdezucht] mit dem Befehl [`ZÜCHTE PFERDE`][cmd-group-de-id] züchtet.
 
 Spielererfahrung (Solthar):
 
@@ -108,8 +108,3 @@ Weiterlesen: [Waren][waren].
 <!-- From [https://wiki.eressea.de/index.php?title=Rohstoffe&oldid=16865] -->
 
 [Adamantium auf Wikipedia]: http://de.wikipedia.org/wiki/Adamantium
-
-[bef-helfe]: [[bef-helfe]]
-[bef-mache]: [[bef-mache]]
-[bef-pflanze]: [[bef-pflanze]]
-[kontaktiert]: [[bef-kontaktiere]]

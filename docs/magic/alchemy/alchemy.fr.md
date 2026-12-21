@@ -29,13 +29,13 @@ Seule une personne suffisamment compétente en [alchimie][alchimie]{title="Alche
 !!! warning "Remarque"
     Une faction compte au plus **3 alchimistes**.
 
-Les potions sont concoctées avec l'ordre [`MAKE "<nom de la potion>"`][cmd-make-fr].  
+Les potions sont concoctées avec l'ordre [`MAKE "<nom de la potion>"`][cmd-make-fr-id].  
 
 Une potion nécessite plusieurs ingrédients.  
 La recette de préparation d'une potion est dévoilée à l'alchimiste quand son niveau de compétence vient d'augmenter et qu'il correspond au niveau d'une nouvelle potion.  
 
 !!! tip "Astuce"
-    La recette peut être ensuite retrouvée à tout moment avec l'ordre [`SHOW "<nom potion>"`][cmd-show-fr].  
+    La recette peut être ensuite retrouvée à tout moment avec l'ordre [`SHOW "<nom potion>"`][cmd-show-fr-id].  
 
 Pour pouvoir concocter une potion, le niveau de l'alchimiste doit être **2 fois plus élevé** que celui de la potion.  
 Un alchimiste de niveau T pourra donc produire à chaque tour un nombre de potions N calculé ainsi :
@@ -46,11 +46,11 @@ $$
 *Ex. Un alchimiste **T6** peut produire 1 potion N3 ($6\,/\,(3\,\times\,2)=1$), 1 potion N2 ($6\,/\,(2\,\times\,2)=1$) ou 3 potions N1 ($6\,/\,(1\,\times\,2)=3$).*  
 
 !!! note "Note"
-    Les plantes peuvent être [découvertes][cmd-research-fr] dans une région puis [récoltées][cmd-make-fr] par une unité compétente en [herboristerie][herboristerie]{title="Herbalism"}.
+    Les plantes peuvent être [découvertes][cmd-research-fr-id] dans une région puis [récoltées][cmd-make-fr-id] par une unité compétente en [herboristerie][herboristerie]{title="Herbalism"}.
 
 ### Utilisation
 
-L'ordre [`USE [<quantité>] "<nom potion>" [<unit-id>]`][cmd-use-fr] permet d'utiliser une ou plusieurs potions en sa possession.  
+L'ordre [`USE [<quantité>] "<nom potion>" [<unit-id>]`][cmd-use-fr-id] permet d'utiliser une ou plusieurs potions en sa possession.  
 
 Remarque: l'identifiant d'unité `<unit-id>` est à renseigner **uniquement** pour le **[pain d'andouille][pain-dandouille]{title="Duncebun"}**.  
 
@@ -310,7 +310,7 @@ Plantes nécessaires pour concocter cette potion :
 - [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
 - [œil de chouette][il-de-chouette]{title="Owlsgaze"}
 
-[À l'utilisation][cmd-use-fr], l'effet de la potion peut durer jusqu'à **10 tours** par personne.
+[À l'utilisation][cmd-use-fr-id], l'effet de la potion peut durer jusqu'à **10 tours** par personne.
 
 !!! note
     Vous pouvez l'appliquer à une unité avec l'ordre `USE "Duncebun" <id unité cible>`.  
@@ -470,8 +470,3 @@ Poursuivre la lecture : [plantes][plantes-id].
     Si la tentative échoue, le [pain d'andouille][pain-dandouille]{title="Duncebun"} reste chez l'utilisateur et il reçoit un message d'erreur.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tränke/fr&oldid=16931] -->
-
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-show-fr]: [[cmd-show-fr]]
-[cmd-research-fr]: [[cmd-research-fr]]
-[cmd-use-fr]: [[cmd-use-fr]]

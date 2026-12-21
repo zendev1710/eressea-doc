@@ -3,6 +3,8 @@
 alias: cmd-grow
 ---
 
+[](){ #cmd-grow-id }
+
 # `GROW`
 
 *[long order][short-and-long-orders].*  

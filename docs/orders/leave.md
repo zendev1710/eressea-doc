@@ -3,6 +3,8 @@
 alias: cmd-leave
 ---
 
+[](){ #cmd-leave-id }
+
 # `LEAVE`
 
 **`LEAVE`**  

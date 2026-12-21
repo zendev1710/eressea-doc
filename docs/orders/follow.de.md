@@ -3,6 +3,8 @@
 alias: bef-folge
 ---
 
+[](){ #cmd-follow-de-id }
+
 # `FOLGE`
 
 *[Kurzer Befehl][kurze-und-lange-befehle].*  
@@ -52,16 +54,10 @@ Es wird immer nur der erste ausgeführt.
 ## Siehe auch
 
 - [Reisen][reisen]
-- [NACH][bef-nach]
-- [`ROUTE`][bef-route]
-- [`FAHRE`][bef-fahre]
-- [`TRANSPORTIERE`][bef-transportiere]
-- [`PIRATERIE`][bef-piraterie]
+- [NACH][cmd-move-de-id]
+- [`ROUTE`][cmd-route-de-id]
+- [`FAHRE`][cmd-ride-de-id]
+- [`TRANSPORTIERE`][cmd-carry-de-id]
+- [`PIRATERIE`][cmd-piracy-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=FOLGE&oldid=16723] -->
-
-[bef-fahre]: [[bef-fahre]]
-[bef-nach]: [[bef-nach]]
-[bef-piraterie]: [[bef-piraterie]]
-[bef-route]: [[bef-route]]
-[bef-transportiere]: [[bef-transportiere]]

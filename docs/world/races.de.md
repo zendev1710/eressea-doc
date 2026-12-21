@@ -29,8 +29,8 @@ Sie fressen die Bauern der Umgebung und überraschen immer wieder mit neuen Fäh
 - Alle Talente, in denen sie mindestens Talentstufe 1 haben (vor Rassenmalus), verschieben sich mit einer Wahrscheinlichkeit von 25&nbsp;% um bis zu 3 Lernwochen nach oben (mit 60&nbsp;% Chance) oder unten (mit 40&nbsp;% Chance; das Talent steigt oder sinkt also, nicht beides). Die Verschiebung erfolgt nach den langen Befehlen und der Bewegung. Negative Talentwerte entstehen dabei nicht; ein Talent kann nicht unter 0 fallen.
 - Dämonen fressen jede Runde Bauern. Ein Bauer ernährt zehn Dämonen, und Dämonen, die keine Nahrung bekommen, verlieren Trefferpunkte und unterliegen der Talenthalbierung nach der normalen [Hungerregel][starvation-de-id].
 - [Rekrutierte][rekrutieren] Dämonen werden nicht vom Bauernpool abgezogen. Aus spieltechnischen Gründen gilt aber trotzdem das Rekrutierungslimit.
-- Gibt man Dämonen mit [`GIB 0`][bef-gib] an die Bauern, kehren diese in ihre Heimatsphäre zurück, sie werden nicht zu Bauern.
-- Dämonen können sich als eine andere Rasse [tarnen][bef-tarne].
+- Gibt man Dämonen mit [`GIB 0`][cmd-give-de-id] an die Bauern, kehren diese in ihre Heimatsphäre zurück, sie werden nicht zu Bauern.
+- Dämonen können sich als eine andere Rasse [tarnen][cmd-hide-de-id].
 - Im Nahkampf bewirkt jeder Treffer eines Dämons bei einem Gegner eine "1-Personen-Panik": die betroffene Person hat -1 auf ihr Kampftalent.
 - Verwundete Dämonen regenerieren sich mit 7,5&nbsp;% ihrer Trefferpunkte.
 
@@ -54,7 +54,7 @@ Bei ihnen gilt: "Masse statt Klasse."
 
 - Wenn sie mit mindestens zehnfacher Übermacht angreifen, erhalten sie Angriffsbonus von +1 auf ihre Attacken.
 - Goblins sind mit 6 GE leichter als andere Rassen, dafür ist aber auch ihre Tragekapazität von 4,4 GE geringer.
-- Wenn Goblins mit einem Tarnungstalent von mindestens 4 [klauen], bekommen sie mindestens 50 Silber, selbst dann, wenn sie erwischt werden.
+- Wenn Goblins mit einem Tarnungstalent von mindestens 4 [klauen][cmd-steal-de-id], bekommen sie mindestens 50 Silber, selbst dann, wenn sie erwischt werden.
 - Unbewaffnete Goblins haben nicht den üblichen Malus von -2 auf ihre Verteidigung.
 - Verwundete Goblins regenerieren sich mit 10&nbsp;% ihrer Trefferpunkte.
 
@@ -66,7 +66,7 @@ Sie sind gute Baumeister, Pferde und [Schiffe][schiff] überlassen sie aber lieb
 Der Umgang mit Waffen zählt nicht gerade zu ihren Stärken.
 
 - Halblinge, die in einem Kampf versuchen zu [fliehen][die-flucht], haben dabei eine Grundchance von 50&nbsp;% (alle anderen Rassen 25&nbsp;%).
-  Die maximale Chance ist bei ihnen 90&nbsp;% (sonst 75&nbsp;%, siehe [`KÄMPFE FLIEHE`][bef-kampfe-id]).
+  Die maximale Chance ist bei ihnen 90&nbsp;% (sonst 75&nbsp;%, siehe [`KÄMPFE FLIEHE`][cmd-combat-de-id]).
 - Halblinge haben einen Angriffs- und Schadens-Bonus von je +5 im Kampf gegen [Drachen][drachen].
 - Halblinge nehmen durch Hungern mehr Schaden als andere Rassen. (Zwischen 8 und 17 Punkten (1d10+7) Schaden.)
 
@@ -80,7 +80,7 @@ Insekten sind nicht sehr geeignet für unerfahrene Eressea-Spieler!
 - Insekten können Gletscher nicht betreten und dort auch nicht rekrutiert werden, es ist ihnen zu kalt. Insekten, welche trotzdem in einen Gletscher gelangen, verlieren Trefferpunkte und unterliegen der Talenthalbierung nach der normalen [Hungerregel][starvation-de-id].
 - Insekten können in den Wintermonaten Herdfeuer, Eiswind und Schneebann nur in Wüsten rekrutieren. Es kann allerdings durch [Alchemie][alchemie-id] ein [Trank][tranke-id] (Nestwärme) hergestellt werden, der die Rekrutierung in anderem Terrain möglich macht.
 - Insekten sind automatisch durch ihren Chitinpanzer geschützt. Diese Rüstung wirkt zur Hälfte additiv zu einer Rüstung, die Insekten tragen (siehe [hier][rasseneigenschaften]).
-- Insekten bekommen einen [Taktik][taktik]-Bonus, wenn sie in Massen auftreten. Ein Insektentaktiker bekommt einen Bonus von (log<sub>10</sub> (Anzahl der Kämpfer in seinem Heer)) - 1 auf Taktik. Das kann bei sehr wenigen Kämpfern auch einen Malus ergeben! Außerdem sind Einheiten aus verschiedenen [Gruppen][bef-gruppe] in der Regel in verschiedenen Heeren!
+- Insekten bekommen einen [Taktik][taktik]-Bonus, wenn sie in Massen auftreten. Ein Insektentaktiker bekommt einen Bonus von (log<sub>10</sub> (Anzahl der Kämpfer in seinem Heer)) - 1 auf Taktik. Das kann bei sehr wenigen Kämpfern auch einen Malus ergeben! Außerdem sind Einheiten aus verschiedenen [Gruppen][cmd-group-de-id] in der Regel in verschiedenen Heeren!
 - Insekten können in Wüsten und Sümpfen auch ohne Burgen [handeln][handel].
 
 ## Katzen
@@ -97,13 +97,13 @@ Meermenschen sind im Wasser zu Hause, im Gebirge fühlen sie sich dagegen unwohl
 
 - Alle Schiffe mit Meermenschen-Kapitän einer Meermenschen-Partei können sich ein Feld weiter [bewegen][reisen].
 - Meermenschen können auch auf Schiffen [lange Befehle][befehl] ausführen. Achtung, dies hat einige implizite Folgen: Meermenschen können sich z.B. von einer an eine Landregion angrenzende Ozeanregion auf die Landregion begeben, siehe [Anschwimmen][anschwimmen].
-- Bis zu 100 Meermenschen pro Ozeanfeld können auf hoher See mit dem Befehl [`ARBEITE`][bef-arbeite] je 10 Silber verdienen.
+- Bis zu 100 Meermenschen pro Ozeanfeld können auf hoher See mit dem Befehl [`ARBEITE`][cmd-work-de-id] je 10 Silber verdienen.
 
 ## Menschen
 
 Menschen können alles ein bisschen, nichts so richtig schlecht aber auch nichts so richtig gut. Deshalb können sie die Schwächen ihrer Verbündeten oft ausgleichen und sind überall zu finden.
 
-- Eine Menschenpartei kann einige Personen anderer Rassen haben, so genannte *Migranten*. Ein Mischen von verschiedenen Rassen in einer Einheit ist aber nicht möglich. Diese Personen kann die Partei nicht selber rekrutieren, sondern muss sie sich von anderen Parteien der entsprechenden Rassen [geben lassen][bef-gib]. Es gibt keine Migranten mit [teuren Talenten][talente], also Magie, Alchemie, Kräuterkunde, Spionage und Taktik.
+- Eine Menschenpartei kann einige Personen anderer Rassen haben, so genannte *Migranten*. Ein Mischen von verschiedenen Rassen in einer Einheit ist aber nicht möglich. Diese Personen kann die Partei nicht selber rekrutieren, sondern muss sie sich von anderen Parteien der entsprechenden Rassen [geben lassen][cmd-give-de-id]. Es gibt keine Migranten mit [teuren Talenten][talente], also Magie, Alchemie, Kräuterkunde, Spionage und Taktik.
 
 Die Anzahl der Migranten errechnet sich als:
 
@@ -114,7 +114,7 @@ Die Anzahl der Migranten errechnet sich als:
 <!-- cspell:enable -->
 
 Hat man durch eine Katastrophe oder Kampf plötzlich zu viele Migranten, werden diese nicht entfernt, man kann nur keine neuen mehr aufnehmen.
-Die Maximalzahl an Migranten wird im Report angezeigt und ist für größere Parteien fast identisch zur Zahl der [Helden][bef-befordere-id].
+Die Maximalzahl an Migranten wird im Report angezeigt und ist für größere Parteien fast identisch zur Zahl der [Helden][cmd-promote-de-id].
 Die folgende Tabelle enthält einige Beispiele:
 
 *Anzahl der Migranten nach Parteigröße.*
@@ -136,9 +136,9 @@ Die folgende Tabelle enthält einige Beispiele:
 Orks sind ein recht kämpferisches Volk; schon in der Kindergrube wissen sie mit einer Waffe umzugehen. Kontakte zu anderen Völkern haben sie am liebsten mit dreifacher Übermacht.
 
 - Neu rekrutierte Orks starten mit je Talentstufe 1 in Hiebwaffen und Stangenwaffen.
-- Orks verdienen mit [`ARBEITE`][bef-arbeite] weniger als andere Rassen.
+- Orks verdienen mit [`ARBEITE`][cmd-work-de-id] weniger als andere Rassen.
 - Rekrutierte Orks werden - ähnlich dem zwergischen Eisenbonus - nur zu 50&nbsp;% von den Regionsbauern abgezogen. Ein rekrutierter Ork wird deshalb nur zur Hälfte vom Rekrutierungslimit der Region abgezogen. Es wird aufgerundet.
-- Analog gilt: Gibt man Orks mit [`GIB 0`][bef-gib] an die Bauern, so werden sie nur zur Hälfte zu den Bauern addiert. Hierbei wird allerdings abgerundet.
+- Analog gilt: Gibt man Orks mit [`GIB 0`][cmd-give-de-id] an die Bauern, so werden sie nur zur Hälfte zu den Bauern addiert. Hierbei wird allerdings abgerundet.
 - Unbewaffnete Orks kämpfen im Nahkampf nicht wie andere Rassen mit -2, sondern mit (bestes Nahkampftalent - 3). Zum Steuereintreiben benötigen sie trotzdem Waffen.
 - Orks sind langsame Denker und lernen generell alle Nicht-Waffentalente etwas langsamer als andere Rassen.
 
@@ -150,7 +150,7 @@ Trolle stapfen wandelnden Felsbrocken gleich unübersehbar durch die Lande. Mit 
 - Es gibt keine Troll-Kavallerie, d.h. Trolle erhalten keinen Pferdebonus. Auf den Warentransport und die Bewegungsgeschwindigkeit berittener Trolle hat das keine Auswirkungen.
 - Von Trollen [abgebaute Steine][vom-bergbau] werden nur zu 75&nbsp;% vom "Regionsvorrat" abgezogen. Dieser Effekt ist kumulativ zu einem [Steinbruch][steinbruch].
 - Gegen Trolle hat Kavallerie nur einen Bonus von +1.
-- Trolle sind als einzige Rasse dazu in der Lage, Wagen ohne Pferde zu benutzen. Je vier Trolle können einen Wagen ziehen, sich allerdings auch nur eine Region (ohne Straße) bewegen. Genauer wird das beim Befehl [`FAHRE`][bef-fahre] erklärt.
+- Trolle sind als einzige Rasse dazu in der Lage, Wagen ohne Pferde zu benutzen. Je vier Trolle können einen Wagen ziehen, sich allerdings auch nur eine Region (ohne Straße) bewegen. Genauer wird das beim Befehl [`FAHRE`][cmd-ride-de-id] erklärt.
 - Unbewaffnete Trolle machen 2 bis 6 Trefferpunkte Schaden.
 - Verwundete Trolle regenerieren sich mit 7,5&nbsp;% ihrer Trefferpunkte.
 
@@ -167,10 +167,3 @@ Magie ist ihnen ein Gräuel, Pferde nicht ganz geheuer und auch das Wasser ist n
 Weiterlesen: [Talentmodifikatoren][talentmodifikatoren].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Rassen&oldid=16044] -->
-
-[bef-arbeite]: [[bef-arbeite]]
-[klauen]: [[bef-beklaue]]
-[bef-fahre]: [[bef-fahre]]
-[bef-gib]: [[bef-gib]]
-[bef-gruppe]: [[bef-gruppe]]
-[bef-tarne]: [[bef-tarne]]

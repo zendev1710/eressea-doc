@@ -17,7 +17,7 @@ That's why you should always look for friends and allies, because "friends come 
 The [`ATTACK`][cmd-attack] order launches an attack against the opponent.  
 `ATTACK` orders are executed in random order.  
 During an attack, units from all sides gather in the area and fight each other individually (person by person).  
-A battle lasts a maximum of six turns: five regular combat turns and possibly also turn 0 (zero), the [tactics turn][tacticians-round].
+A battle lasts a maximum of six turns: five regular combat turns and possibly also turn 0 (zero), the [tactics turn][tactician-round-id].
 
 The attacking side consists of all units that have given `ATTACK` orders against one or more units of the defenders.
 
@@ -157,6 +157,8 @@ A ranged combatant who suddenly finds himself in the front row must, if attacked
 A unit of 20 persons has 15 swords, 10 shields and 5 chainmails.  
 So 5 people will fight with a sword, a shield and a chainmail, 5 others with a sword and a shield, 5 with a sword only and the last 5 fighters will remain unarmed.  
 A unit of 10 people with 10 swords and 10 axes will fight with swords, because they have a better bonus, even if they probably inflict less damage!
+
+[](){ #tactician-round-id }
 
 ## Tactician's round
 

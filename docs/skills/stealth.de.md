@@ -8,7 +8,7 @@ alias: tarnung
 # Tarnung
 
 Mit dem [Talent][talente] **Tarnung** kann man sich vor anderen Einheiten tarnen.  
-[Bewacht][bef-bewache] eine Einheit allerdings die Region oder befindet sie sich auf einem Schiff oder in einem Gebäude, ist sie immer sichtbar.
+[Bewacht][cmd-guard-de-id] eine Einheit allerdings die Region oder befindet sie sich auf einem Schiff oder in einem Gebäude, ist sie immer sichtbar.
 
 ## Gegenmaßnahmen
 
@@ -19,7 +19,7 @@ Dies ist die Ausgangslage wenn man das Spiel beginnt, da alle neuen Einheiten Ta
 
 ## Bewachen unterlaufen
 
-Für erfolgreich getarnte Einheiten zählen die Restriktionen von [`BEWACHE`][bef-bewache] nicht.  
+Für erfolgreich getarnte Einheiten zählen die Restriktionen von [`BEWACHE`][cmd-guard-de-id] nicht.  
 Sie können somit Steuern eintreiben, Ressourcen abbauen, Straßen zerstören und Bauern rekrutieren.
 
 ## Fluchtchance erhöhen
@@ -31,7 +31,7 @@ Die maximale Fluchtchance beträgt 75&nbsp;% (Halblinge 90&nbsp;%).
 
 ## Diebstahl von Silber
 
-Erfolgreiche Tarner können anderen Einheiten mit dem Befehl [`BEKLAUE`][bef-beklaue] Silber stehlen.  
+Erfolgreiche Tarner können anderen Einheiten mit dem Befehl [`BEKLAUE`][cmd-steal-de-id] Silber stehlen.  
 Auch hier zählt das höchste Wahrnehmungstalent der beklauten Partei in der Region.  
 Pro Talentstufe Unterschied klaut jede klauende Person 50 Silber.  
 Hierbei wird **immer** aus dem gesamten Silberpool der Partei in der Region gestohlen.  
@@ -67,19 +67,16 @@ Die Wahrscheinlichkeit dafür ist (100 − SpionageSpion x 5 + WahrnehmungOpfer 
 
 ## Einschätzung
 
-Viele Völker lagern ihre Waren bei einer sehr gut getarnten Einheit pro Region ([Kampfstatus][bef-kampfe-id]: `KÄMPFE NICHT` oder `FLIEHE`).  
+Viele Völker lagern ihre Waren bei einer sehr gut getarnten Einheit pro Region ([Kampfstatus][cmd-combat-de-id]: `KÄMPFE NICHT` oder `FLIEHE`).  
 Die Gegenstände sind so vor einer Vielzahl von Gefahren geschützt, solange kein gegnerischer Wahrnehmer den Tarner auffliegen lässt.
 
 Neben diesen passiven Anwendungen von Tarnung kann man natürlich mit gut ausgebildeten Tarnern auf Informationsbeschaffung gehen oder die Möglichkeit des Diebstahls nutzen.
 
 ## Siehe auch
 
-- [`BEWACHE`][bef-bewache]
+- [`BEWACHE`][cmd-guard-de-id]
 - [Einnahmen][diebstahl-der-unehrliche-weg]
 
 Weiterlesen: [Reisen][reisen].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tarnung&oldid=17029] -->
-
-[bef-bewache]: [[bef-bewache]]
-[bef-beklaue]: [[bef-beklaue]]

@@ -39,7 +39,7 @@ Rahel reconnut des forêts et des montagnes, de nombreux marais et quelques plai
 </div>
 
 Dans cet exemple, à l'emplacement (0,0) se trouve un marais, au nord-est à l'emplacement (0,1) une montagne.  
-Chaque faction d'Eressea a son propre système de coordonnées, qui peut être modifié avec l'ordre [`ORIGIN`][cmd-origin-fr], par exemple pour l'aligner sur celui d'une autre faction.  
+Chaque faction d'Eressea a son propre système de coordonnées, qui peut être modifié avec l'ordre [`ORIGIN`][cmd-origin-fr-id], par exemple pour l'aligner sur celui d'une autre faction.  
 
 <div class="lore-dialogue">
 "Bien, mon enfant", confirma Selen au chat, bien plus jeune qu'elle.
@@ -94,7 +94,7 @@ Le type de terrain détermine également quelles [plantes][plantes-id] peuvent p
 Un alchimiste pourra concocter des [potions][potions-fr-id] utiles à partir de différents ingrédients.  
 Certaines herbes ne poussent que dans les déserts, d'autres ont besoin du climat humide d'un marais, il y a donc pour chaque terrain des herbes qui ne peuvent pousser que là.  
 Les herbes qui y poussent ne peuvent toutefois pas être modifiées.  
-Même si toutes les herbes de la région ont été arrachées, seule l'herbe qui y poussait à l'origine peut être replantée [`PLANT`][cmd-plant-fr].  
+Même si toutes les herbes de la région ont été arrachées, seule l'herbe qui y poussait à l'origine peut être replantée [`PLANT`][cmd-plant-fr-id].  
 En cas de doute, il faut essayer de voir quelle herbe a déjà poussé ici.  
 En général, les herbes ne poussent pas dans les volcans.  
 
@@ -139,7 +139,7 @@ Pour la région suivante, les informations sont expliquées en détail :
 
 `Vîpot (3,-4), Desert, 0/1 Trees, 22 Stones/3, 190 Peasants, 5765 Silver, 36 Horses.`
 
-La région porte le nom de "Vîpot" et a les coordonnées (3,-4) vues depuis les coordonnées d'[origine][cmd-origin-fr] de la faction.  
+La région porte le nom de "Vîpot" et a les coordonnées (3,-4) vues depuis les coordonnées d'[origine][cmd-origin-fr-id] de la faction.  
 Un autre joueur - avec une autre origine - connaît la même région sous le même nom mais avec des coordonnées différentes.  
 La région est un désert.  
 Dans un désert, il y a au maximum 500 emplois libres.  
@@ -190,7 +190,7 @@ Le nombre d'arbres et de montures trouvés dans la région est également indiqu
 Les pierres et le fer n'y ont pas encore été découverts."
 </div>
 
-Les paysans vivant dans la région peuvent être recrutés dans sa faction avec l'ordre [`RECRUIT`][cmd-recruit-fr], les arbres peuvent être abattus et les chevaux domestiqués avec l'ordre [`MAKE`][cmd-make-fr].  
+Les paysans vivant dans la région peuvent être recrutés dans sa faction avec l'ordre [`RECRUIT`][cmd-recruit-fr-id], les arbres peuvent être abattus et les chevaux domestiqués avec l'ordre [`MAKE`][cmd-make-fr-id].  
 
 <div class="lore-dialogue">
 — "Très bien, Rahel. Et que disent les lignes en dessous ?"
@@ -283,17 +283,11 @@ Plus d'information : [le calendrier dans Eressea][calendrier].
 ## Voir aussi
 
 - [L'argent][argent]
-- [`RECRUIT`][cmd-recruit-fr]
-- [`ENTERTAIN`][cmd-entertain-fr]
+- [`RECRUIT`][cmd-recruit-fr-id]
+- [`ENTERTAIN`][cmd-entertain-fr-id]
 
 Poursuivre la lecture : [faction][faction].
 
 [^1]: quelque soit le nombre d'arbres.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Welt/fr&oldid=16558] -->
-
-[cmd-entertain-fr]: [[cmd-entertain-fr]]
-[cmd-origin-fr]: [[cmd-origin-fr]]
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-plant-fr]: [[cmd-plant-fr]]
-[cmd-recruit-fr]: [[cmd-recruit-fr]]

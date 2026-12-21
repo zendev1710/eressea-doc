@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-help
 ---
+
+[](){ #cmd-help-id }
+
 # `HELP`
 
 <!-- TODO: replace PARTEITARNUNG -->

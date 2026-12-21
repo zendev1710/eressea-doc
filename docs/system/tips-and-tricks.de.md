@@ -65,7 +65,7 @@ Fazit: Wer auf die Entwicklung der Bevölkerungszahl achtet, wirft damit auch ei
 ## Warenlager
 
 Ein Warenlager in einer Region besteht aus einer Einheit, die möglichst weit oben in der Zugvorlage steht (z.B. der Burgherr der ältesten Burg) und an die überschüssige Waren abgegeben werden.  
-Benötigt eine andere Einheit etwas davon, so kann sie es sich (bei eingeschaltetem Materialpool) per [`RESERVIERE`][bef-reserviere] selbst nehmen.  
+Benötigt eine andere Einheit etwas davon, so kann sie es sich (bei eingeschaltetem Materialpool) per [`RESERVIERE`][cmd-reserve-de-id] selbst nehmen.  
 Das Warenlager sollte deshalb weit oben stehen, weil `RESERVIERE` die Einheiten einer Region der Reihe nach durchgeht und sich benötigte Gegenstände von der ersten verfügbaren Einheit nimmt, die diese Gegenstände besitzt.  
 Ein weiterer Vorteil, man sieht auf einem Blick, welche Gegenstände verfügbar sind.
 
@@ -80,7 +80,7 @@ Gibt es in einer Region durch eine Unachtsamkeit oder Diebstahl nicht genug Silb
 Hungert von einer Einheit auch nur eine einzelne Person so unterliegt die ganze Einheit dem Nachteil der Talenthalbierung.  
 Die 100er Einheit Steuereintreiber ganz unten in der Region stehen zu haben ist also eventuell auch nicht so clever.  
 
-In die gewünschte Reihenfolge bekommt man die Einheiten mit dem Befehl [`SORTIERE`][bef-sortiere].
+In die gewünschte Reihenfolge bekommt man die Einheiten mit dem Befehl [`SORTIERE`][cmd-sort-de-id].
 
 ## Sichere (Schiffs-)routen
 
@@ -123,6 +123,3 @@ Im Report scheint alles okay, aber die Einheit überlädt das Schiff durch Silbe
 - [Verhaltenskodex][verhaltenskodex]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tipps\_und\_Tricks&oldid=6990] -->
-
-[bef-reserviere]: [[bef-reserviere]]
-[bef-sortiere]: [[bef-sortiere]]

@@ -9,7 +9,7 @@ alias: bateaux
 
 Les bateaux permettent de se déplacer en mer.  
 
-Ils sont construits avec l'ordre [**`MAKE`**&#91;*`niveaux`*&#93;*`type de bateau`*][cmd-make-fr].  
+Ils sont construits avec l'ordre [**`MAKE`**&#91;*`niveaux`*&#93;*`type de bateau`*][cmd-make-fr-id].  
 Les bateaux existants inachevés ou endommagés, sont construits avec **`MAKE`**&#91;*`niveaux`*&#91;&nbsp;`SHIP`&nbsp;&#91;`*`id-bateau`*&#93;.  
 
 Pour cela, il vous faut du bois. Plus le bateau est complexe, plus il est difficile à construire et à commander.
@@ -37,7 +37,7 @@ Dans le rapport, les unités qui se trouvent sur le bateau suivent la descriptio
 
 La première unité est le capitaine et a le commandement du bateau.
 Elle détermine quelles autres unités sont autorisées à monter à bord du bateau.
-Elle peut [renommer][cmd-name-fr] ou [décrire][cmd-describe-fr] le bateau et elle compte également comme équipage.
+Elle peut [renommer][cmd-name-fr-id] ou [décrire][cmd-describe-fr-id] le bateau et elle compte également comme équipage.
 
 Contrairement aux bâtiments, les bateaux ne peuvent pas être agrandis.
 Donc, si vous avez commencé à construire un Drakkar, vous ne pouvez pas le transformer en caravelle plus tard.
@@ -129,7 +129,7 @@ Vitesse du drakkar en fonction du niveau en compétence de voile du capitaine.
 De la même manière que l'on peut avoir plusieurs personnes dans une unité, les convois sont composés de plusieurs bateaux **du même type**.  
 Il n'est donc par exemple pas permis de former un convoi constitué de trirèmes et de caravelles.
 
-Pour constituer un convoi, on remet à l'unité propriétaire d'un bateau un ou plusieurs bateaux de même type avec l'ordre [`GIVE <target-captain-id> 1 SHIP`][cmd-give-fr].  
+Pour constituer un convoi, on remet à l'unité propriétaire d'un bateau un ou plusieurs bateaux de même type avec l'ordre [`GIVE <target-captain-id> 1 SHIP`][cmd-give-fr-id].  
 L'unité cible devient le commandant d'un convoi.  
 
 Les unités source et cible de l'ordre **doivent appartenir à la même faction**.
@@ -194,13 +194,8 @@ GIVE 123 ALL MEN
 ## Voir aussi
 
 - [Déplacements][deplacements]
-- [`GIVE`][cmd-give-fr]
+- [`GIVE`][cmd-give-fr-id]
 
 Poursuivre la lecture : [bâtiments][buildings-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiff/fr&oldid=16676] -->
-
-[cmd-describe-fr]: [[cmd-describe-fr]]
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-name-fr]: [[cmd-name-fr]]
-[cmd-give-fr]: [[cmd-give-fr]]

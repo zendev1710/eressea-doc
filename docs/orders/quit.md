@@ -3,6 +3,8 @@
 alias: cmd-quit
 ---
 
+[](){ #cmd-quit-id }
+
 # `QUIT`
 
 **`QUIT`**`"<password>"`  

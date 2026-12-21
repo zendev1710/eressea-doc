@@ -28,7 +28,7 @@ Il n’existe pas de moyen simple de voir à travers cette forme de camouflage.
 Pour paraître à nouveau comme appartenant à votre propre faction, vous devez passer le même ordre avec en spécifiant le paramètre `number` à la valeur de votre propre identifiant de faction.  
 La faction spécifiée doit être connue de la faction qui donne l'ordre, c'est-à-dire apparaître dans son rapport, sinon l'ordre échouera.  
 
-Les factions qui reçoivent un ordre [`HELP xyz FACTION DISGUISE`][cmd-help-fr] de la faction de l'unité (ou du groupe) peut voir la véritable affiliation de la faction de l'unité qui aura donné l'ordre.  
+Les factions qui reçoivent un ordre [`HELP xyz FACTION DISGUISE`][cmd-help-fr-id] de la faction de l'unité (ou du groupe) peut voir la véritable affiliation de la faction de l'unité qui aura donné l'ordre.  
 
 Jusqu’ici, c’est relativement simple.  
 
@@ -58,5 +58,3 @@ Avec `HIDE <peuple>` les [Démons][demons-fr-id] peuvent se déguiser en un autr
 - [Perception][skill-perception-fr-id]{title="Perception"}
 
 <!-- From [https://wiki.eressea.de/index.php?title=HIDE&oldid=15791] -->
-
-[cmd-help-fr]: [[cmd-help-fr]]

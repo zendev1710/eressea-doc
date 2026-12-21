@@ -3,6 +3,8 @@
 alias: regeln
 ---
 
+[](){ #rules-de-id }
+
 # Regeln
 
 Dies ist die Anleitung zu dem Postspiel *Eressea*.

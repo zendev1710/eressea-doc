@@ -3,6 +3,8 @@
 alias: cmd-plant-fr
 ---
 
+[](){ #cmd-plant-fr-id }
+
 # `PLANT`
 
 *Ordre [long][ordres-courts-et-longs].*  
@@ -44,9 +46,7 @@ Mais ce n’est pas recommandé.
 
 ## Voir aussi
 
-- [`GROW HORSES`][cmd-grow-fr]
+- [`GROW HORSES`][cmd-grow-fr-id]
 - [Ressources][ressources]
 
 <!-- From [https://wiki.eressea.de/index.php?title=PLANT&oldid=16730] -->
-
-[cmd-grow-fr]: [[cmd-grow-fr]]

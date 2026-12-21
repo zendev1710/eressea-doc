@@ -7,7 +7,7 @@ alias: andere-gebaeude
 
 # Andere Gebäude
 
-Gebäude werden mit dem Befehl [MACHE gebäudetyp] gebaut und mit [MACHE gebäudetyp gebäude-nr][MACHE gebäudetyp] wird an einem Gebäude weitergebaut. Beispiele: [MACHE leuchtturm][bef-mache] oder [MACHE hafen][bef-mache] xyz.
+Gebäude werden mit dem Befehl [MACHE gebäudetyp][cmd-make-de-id] gebaut und mit [MACHE gebäudetyp gebäude-nr][cmd-make-de-id] wird an einem Gebäude weitergebaut. Beispiele: [MACHE leuchtturm][cmd-make-de-id] oder [MACHE hafen][cmd-make-de-id] xyz.
 Für diese Gebäude ist ein Mindesttalentwert in Burgenbau erforderlich, der in der Tabelle angegeben ist. Außerdem können einige Gebäude nur bis zu einer bestimmten Größe ausgebaut werden.
 
 Hier zunächst eine zusammenfassende Tabelle, nähere Erklärungen folgen darunter.
@@ -121,11 +121,11 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 - Schiffe größer als ein Boot können auch in Nichtebenen anlegen, wenn ein Hafen vorhanden ist.
 - Eine Region mit Hafen kann als "Kanalregion" genutzt werden, d.h. ein Schiff in dem Hafen kann in jede beliebige andere Richtung mit Ozean davon segeln.
-- Voraussetzung ist in beiden Fällen, dass der Hafeneigner dem Kapitän [HELFE BEWACHE][bef-helfe] gesetzt hat oder der selben Partei angehört.
+- Voraussetzung ist in beiden Fällen, dass der Hafeneigner dem Kapitän [HELFE BEWACHE][cmd-help-de-id] gesetzt hat oder der selben Partei angehört.
 - Der Eigentümer erhält 10&nbsp;% aller Handelseinnahmen, zusätzlich zu eventuellen Einnahmen durch Burgen.
 - Der Eigentümer erhält (2 \* Handeln)&nbsp;% aller Luxusgüter, die sich auf einlaufenden Schiffen befinden, es sei denn, die die Gegenstände tragende Einheit ist besser getarnt als die Wahrnehmung des Hafenmeisters (Schmuggel) oder der Schiffskapitän ist mit dem Hafenmeister alliiert.
 - In Regionen mit Hafen steigen die Preise für Luxusgüter mit einer Wahrscheinlichkeit von 20&nbsp;% (normalerweise 10&nbsp;%).
-- Ein Hafen funktioniert nur, wenn er voll ausgebaut ist. Es kann nur einen Hafen pro Region geben. Wer zuerst fertig ist, hat gewonnen ... Der halbfertige Hafen kann mit dem Befehl [ZERSTÖRE][bef-zerstore-id] zerstört werden.
+- Ein Hafen funktioniert nur, wenn er voll ausgebaut ist. Es kann nur einen Hafen pro Region geben. Wer zuerst fertig ist, hat gewonnen ... Der halbfertige Hafen kann mit dem Befehl [ZERSTÖRE][cmd-destroy-de-id] zerstört werden.
 
 [](){ #buildings-caravanserai-de-id }
 
@@ -225,7 +225,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 | Größenbegrenzung:          | keine                                 |
 | Kapazität:                 | Personen entsprechend Größe           |
 
-- In einer Pferdezucht können mit dem Befehl [ZÜCHTE][bef-zuchte-id] Pferde gezüchtet werden. Hierzu braucht der Pferdezüchter das Talent Pferdezucht und mindestens zwei Pferde.
+- In einer Pferdezucht können mit dem Befehl [ZÜCHTE][cmd-group-de-id] Pferde gezüchtet werden. Hierzu braucht der Pferdezüchter das Talent Pferdezucht und mindestens zwei Pferde.
 - Die Chance ein Pferd zu züchten entspricht dem Talent des Pferdezüchters. Zusätzlich hat er entsprechend seinem Talent mehrere Versuche. Hat ein Pferdezüchter T5, so hat er 5 Versuche zu je 5&nbsp;% ein Pferd zu züchten.
 - Für jeden Zuchtversuch benötigt der Züchter ein Pferd. Sind nicht genug Pferde vorhanden, verfallen die Versuche.
 
@@ -246,7 +246,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 - Von Einheiten innerhalb des Sägewerks abgeholzte Bäume und Mallornbäume und Schösslinge werden nur zur Hälfte vom Regionsvorrat abgezogen.
 - Einheiten innerhalb eines Sägewerks fällen mit einem Talentbonus von +1.
 
-**Beispiel:** Mit [Wasser des Lebens][wasser-des-lebens] kann mit Hilfe eines Sägewerks Holz erzeugt werden: Mit [BENUTZE 1 Wasser des Lebens] werden unter Einsatz von 10 Holz 10 Schösslinge gepflanzt. Diese können dann abgeholzt werden, womit sich die Holzmenge auf 20 vergrößert hat.
+**Beispiel:** Mit [Wasser des Lebens][wasser-des-lebens] kann mit Hilfe eines Sägewerks Holz erzeugt werden: Mit [BENUTZE 1 Wasser des Lebens][cmd-use-de-id] werden unter Einsatz von 10 Holz 10 Schösslinge gepflanzt. Diese können dann abgeholzt werden, womit sich die Holzmenge auf 20 vergrößert hat.
 
 [](){ #buildings-smithy-de-id }
 
@@ -341,9 +341,3 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 - [Produktion][produktion]
 
 Weiterlesen: [Parteipool][parteipool].
-
-[BENUTZE 1 Wasser des Lebens]: [[bef-benutze]]
-[MACHE gebäudetyp]: [[bef-mache]]
-
-[bef-helfe]: [[bef-helfe]]
-[bef-mache]: [[bef-mache]]

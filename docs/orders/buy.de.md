@@ -3,9 +3,11 @@
 alias: bef-kaufe
 ---
 
+[](){ #cmd-buy-de-id }
+
 # `KAUFE`
 
-*`KAUFE` ist wie [`VERKAUFE`][bef-verkaufe] ein ["pseudolanger" Befehl][kurze-und-lange-befehle].*
+*`KAUFE` ist wie [`VERKAUFE`][cmd-sell-de-id] ein ["pseudolanger" Befehl][kurze-und-lange-befehle].*
 
 **`KAUFE`**` `*`anzahl`*` `*`luxusgut`*  
 
@@ -39,8 +41,6 @@ Im Computerreport und der [Zugvorlage][befehl] sind alle `KAUFE`- und `VERKAUFE`
 ## Siehe auch
 
 - [Handel][handel]
-- [`VERKAUFE`][bef-verkaufe]
+- [`VERKAUFE`][cmd-sell-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=KAUFE&oldid=16746] -->
-
-[bef-verkaufe]: [[bef-verkaufe]]

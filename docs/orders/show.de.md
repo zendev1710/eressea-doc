@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-zeige
 ---
+
+[](){ #cmd-show-de-id }
+
 # `ZEIGE`
 
 **`ZEIGE`**`"Zauberspruch"`  

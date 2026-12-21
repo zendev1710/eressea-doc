@@ -3,6 +3,8 @@
 alias: bef-helfe
 ---
 
+[](){ #cmd-help-de-id }
+
 # `HELFE`
 
 **`HELFE`**` `*`partei-nr`*`GIB [NICHT]`  

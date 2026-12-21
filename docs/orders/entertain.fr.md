@@ -3,6 +3,8 @@
 alias: cmd-entertain-fr
 ---
 
+[](){ #cmd-entertain-fr-id }
+
 # `ENTERTAIN`
 
 **`ENTERTAIN`**`[`*`Amount`*`]`  
@@ -24,7 +26,7 @@ Puisque seulement 60 silver sont disponibles, ceux-ci seront divisés en proport
 Ainsi, l’unité A reçoit environ 1/5 et l’unité B environ 4/5 de l’argent disponible.  
 Cela fait environ 12 silver pour A et 48 silver pour B.  
 
-Les unités à bord d'un bateau présent dans une région gardée ne peuvent ni [travailler][cmd-work-fr] ni divertir (voir [`GUARD`][cmd-guard-fr] et [`HELP`][cmd-help-fr]).
+Les unités à bord d'un bateau présent dans une région gardée ne peuvent ni [travailler][cmd-work-fr-id] ni divertir (voir [`GUARD`][cmd-guard-fr-id] et [`HELP`][cmd-help-fr-id]).
 
 La limite de collecte des impôts d'une région indique la quantité totale d'argent qui peut être retirée aux paysans (hors [commerce][le-commerce]) sans qu'ils partent.  
 Il est aussi élevé que le surplus de revenu des paysans.
@@ -34,7 +36,3 @@ Il est aussi élevé que le surplus de revenu des paysans.
 - [Argent][argent]
 
 <!-- From [https://wiki.eressea.de/index.php?title=ENTERTAIN&oldid=16748] -->
-
-[cmd-work-fr]: [[cmd-work-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-help-fr]: [[cmd-help-fr]]

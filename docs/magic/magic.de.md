@@ -13,9 +13,9 @@ Magie ist ein mystischer und machtvoller Weg, Dinge zu verändern, zu erschaffen
 
 Jede Partei muss sich für eines der fünf [[magiegebiete]] entscheiden: [Illaun][illaunzauber], [Tybied][tybiedzauber], [Gwyrrd][gwyrrdzauber], [Cerddor][cerddorzauber] oder [Draig][draigzauber].
 Das Magiegebiet der Partei wird durch die allererste Einheit bestimmt, die in der Partei Magie lernt.
-Dies geschieht mit Hilfe des Befehls [LERNE MAGIE "Magiegebiet"][bef-lerne].
-In Folge heißt der Befehl nur noch [LERNE MAGIE][bef-lerne] und alle Magier einer [Partei][factions-de-id] erlernen dann automatisch das von der Partei gewählte Magiegebiet.
-Es ist jedoch möglich, mehreren Einheiten [LERNE MAGIE "Magiegebiet"][bef-lerne] zu befehlen, falls man sich nicht sicher ist, welche Einheit zuerst kommt.
+Dies geschieht mit Hilfe des Befehls [LERNE MAGIE "Magiegebiet"][cmd-learn-de-id].
+In Folge heißt der Befehl nur noch [LERNE MAGIE][cmd-learn-de-id] und alle Magier einer [Partei][factions-de-id] erlernen dann automatisch das von der Partei gewählte Magiegebiet.
+Es ist jedoch möglich, mehreren Einheiten [LERNE MAGIE "Magiegebiet"][cmd-learn-de-id] zu befehlen, falls man sich nicht sicher ist, welche Einheit zuerst kommt.
 Ein einmal gewähltes Magiegebiet kann nicht mehr geändert werden.
 Deshalb will diese Entscheidung wohl überlegt sein!
 
@@ -59,7 +59,7 @@ Natürlich kostet Lernen durch Anwendung kein Silber.
 Mit jeder Stufe, die die Einheit in Magie erreicht, kann sie neue Sprüche bekommen.
 Es gibt zur Zeit einen Spruch in jeder Stufe, in Ausnahmefällen auch einmal mehrere oder gar keinen.
 Hat man eine neue Stufe erreicht, so werden die Sprüche in der Auswertung beschrieben.
-Hat man die Beschreibung vergessen, kann man sie sich mit dem Befehl [`ZEIGE`][bef-zeige] nochmals zeigen lassen.
+Hat man die Beschreibung vergessen, kann man sie sich mit dem Befehl [`ZEIGE`][cmd-show-de-id] nochmals zeigen lassen.
 
 Eine so angezeigte Spruchbeschreibung sieht ungefähr so aus:
 
@@ -110,13 +110,13 @@ Syntax:
 
 Es gibt Normale Zauber, Präkampfzauber, Kampfzauber und Postkampfzauber.
 
-Normale Zauber werden mit dem Befehl [`ZAUBERE`][bef-zaubere] gezaubert.
+Normale Zauber werden mit dem Befehl [`ZAUBERE`][cmd-cast-de-id] gezaubert.
 Ihre Wirkung entfaltet sich entweder sofort (siehe [Befehlsreihenfolge][befehlsreihenfolge]) oder manchmal auch erst zu einem späteren Zeitpunkt zum Beispiel zum Anfang der folgenden Runde.
 
 Die drei Arten von Kampfzaubern können niemals mit ZAUBERE gezaubert werden.
 Stattdessen werden sie gezaubert, wenn die Einheit aktiv in einen Kampf verwickelt wird.
-Alle drei Arten können mit dem Befehl [KAMPFZAUBER STUFE n "Zauber"][bef-kampfzauber] gesetzt werden.
-Löschen kann man einen bestimmten Kampfzauber mit dem Befehl [KAMPFZAUBER "Zauber" NICHT][bef-kampfzauber] oder alle gesetzten Kampfzauber mit [KAMPFZAUBER NICHT][bef-kampfzauber].
+Alle drei Arten können mit dem Befehl [KAMPFZAUBER STUFE n "Zauber"][cmd-combatspell-de-id] gesetzt werden.
+Löschen kann man einen bestimmten Kampfzauber mit dem Befehl [KAMPFZAUBER "Zauber" NICHT][cmd-combatspell-de-id] oder alle gesetzten Kampfzauber mit [KAMPFZAUBER NICHT][cmd-combatspell-de-id].
 Kampfzauber wirken in etwa wie die [KÄMPFE-Befehle][kampfreihen], d. h. einmal gesetzt, bleiben sie gespeichert.
 Eine Einheit kann maximal je einen Präkampfzauber, einen Kampfzauber und einen Postkampfzauber haben.
 Hat die Einheit beispielsweise schon einen Präkampfzauber und setzt einen neuen Präkampfzauber, so wird der alte durch den neuen ersetzt.
@@ -141,7 +141,7 @@ Syntax:
 
 Hat eine Magiereinheit Kampfzauber gesetzt, zaubert sie automatisch, sobald sie an einem Kampf teilnimmt.
 Entweder indem sie selber ATTACKIERE befiehlt oder indem sie durch einen Angriff auf ihre Seite in den Kampf gezogen wurde (siehe [Die Seiten in einer Schlacht][die-seiten-in-einer-schlacht]).
-Das kann also auch passieren, wenn sie auf KÄMPFE NICHT oder FLIEHE steht, falls sie explizit mit dem Befehl [`ATTACKIERE`][bef-attackiere] angegriffen wird!
+Das kann also auch passieren, wenn sie auf KÄMPFE NICHT oder FLIEHE steht, falls sie explizit mit dem Befehl [`ATTACKIERE`][cmd-attack-de-id] angegriffen wird!
 
 Ein Prä- oder Postkampfzauber wird einmal vor Beginn bzw. nach Ende des Kampfes gezaubert.
 Ein normaler Kampfzauber einmal in jeder Kampfrunde.
@@ -168,7 +168,7 @@ Außerdem gibt es Zauber (und möglicherweise andere Dinge), die Magier permanen
 Das heißt, dass die Einheit fortan weniger maximale Aura speichern kann.  
 In der Regel sind das sehr mächtige Zaubersprüche oder Artefaktmagie, die permanente Effekte hervorrufen.
 
-[[bef-zaubere]] ist ein pseudolanger Befehl vergleichbar mit [`ATTACKIERE`][bef-attackiere].  
+[`ZAUBERE`][cmd-cast-de-id] ist ein pseudolanger Befehl vergleichbar mit [`ATTACKIERE`][cmd-attack-de-id].  
 Eine Einheit kann also mehrmals pro Runde zaubern, allerdings keinen anderen langen Befehl ausführen.  
 Das ganze hat aber einen Haken: Die Aura-Kosten der Zauber erhöhen sich.  
 Der erste Zauber, den die Einheit in einer Runde zaubert, kostet die normale, beim Zauber angegebene Aura.  
@@ -227,7 +227,7 @@ Fernzauber werden zwar in der Region der Magiereinheit gesprochen, wirken aber i
 ZAUBERE REGION <x> <y> "<Zauber>"
 ```
 
-Der Zauber wird dann in der angegebenen Region gewirkt. Die X- und Y-Koordinaten beziehen sich dabei auf den [`URSPRUNG`][bef-ursprung]. Diese Modifikation erhöht die Kosten aller Komponenten des Zaubers allerdings exponentiell: Die Kosten für Materialkomponenten und Aura werden pro Region Entfernung zwischen dem Ort der Einheit und dem Ziel verdoppelt (Formel: 2<sup>a</sup>, wobei a die Entfernung der Zielregion zur Region der Einheit ist). Folgende Tabellen zur Illustration:
+Der Zauber wird dann in der angegebenen Region gewirkt. Die X- und Y-Koordinaten beziehen sich dabei auf den [`URSPRUNG`][cmd-origin-de-id]. Diese Modifikation erhöht die Kosten aller Komponenten des Zaubers allerdings exponentiell: Die Kosten für Materialkomponenten und Aura werden pro Region Entfernung zwischen dem Ort der Einheit und dem Ziel verdoppelt (Formel: 2<sup>a</sup>, wobei a die Entfernung der Zielregion zur Region der Einheit ist). Folgende Tabellen zur Illustration:
 
 |                                   |                                   |                                     |                                     |                                     |                                       |
 |-----------------------------------|-----------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|---------------------------------------|
@@ -267,8 +267,8 @@ Sprüche, die als **Seezauber** gekennzeichnet sind, können auch von Nicht-Meer
 ### Personen- und Objektzauber
 
 Mit einigen Zaubern kann man Personen und Objekte magisch beeinflussen.  
-Hierbei ist zu beachten, dass die allermeisten Zauber, die auf befreundete Einheiten gezaubert werden sollen, erfordern, dass die Zieleinheit mit [`KONTAKTIERE`][bef-kontaktiere] den Magier kontaktiert.  
-Teleports und andere Verzauberungen können ja gut gemeint sein, aber oft auch zu Missetaten benutzt werden, und mit [`KONTAKTIERE`][bef-kontaktiere] signalisiert das Ziel, dass es mit der Verzauberung einverstanden ist.
+Hierbei ist zu beachten, dass die allermeisten Zauber, die auf befreundete Einheiten gezaubert werden sollen, erfordern, dass die Zieleinheit mit [`KONTAKTIERE`][cmd-contact-de-id] den Magier kontaktiert.  
+Teleports und andere Verzauberungen können ja gut gemeint sein, aber oft auch zu Missetaten benutzt werden, und mit [`KONTAKTIERE`][cmd-contact-de-id] signalisiert das Ziel, dass es mit der Verzauberung einverstanden ist.
 
 ### Rang
 
@@ -382,7 +382,7 @@ Diese Tatsache mag der einzige Grund sein, dass der Astralraum überhaupt noch e
 Wer den Astralraum betritt – dies ist nur durch bestimmte [Zauber][zauberliste] möglich –, verschwindet vollständig aus der realen Welt.  
 Der Astralraum ist wie die reale Welt in Regionen mit den bekannten Himmelsrichtungen unterteilt.  
 Einheiten, die sich an einem Punkt im Astralraum befinden, tauchen wie andere Einheiten im Report auf und werden auch wie diese gespielt.  
-Sie können also Befehle wie [NACH][bef-nach] und [`ATTACKIERE`][bef-attackiere] erhalten und mit anderen Einheiten in der astralen Welt interagieren.  
+Sie können also Befehle wie [NACH][cmd-move-de-id] und [`ATTACKIERE`][cmd-attack-de-id] erhalten und mit anderen Einheiten in der astralen Welt interagieren.  
 Mit der normalen Welt können sie nur durch Zauber in Verbindung treten.
 
 Die Sinne weltlicher Geschöpfe vermögen es nicht, die Umgebung in der astralen Welt konkret wahrzunehmen.  
@@ -423,12 +423,3 @@ Deshalb gibt es nun eine [Liste aller Zauber][zauberliste] und [Zauberbeschreibu
 Weiterlesen: [[magiegebiete]].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magie/de&oldid=16363] -->
-
-[bef-attackiere]: [[bef-attackiere]]
-[bef-kampfzauber]: [[bef-kampfzauber]]
-[bef-kontaktiere]: [[bef-kontaktiere]]
-[bef-lerne]: [[bef-lerne]]
-[bef-nach]: [[bef-nach]]
-[bef-ursprung]: [[bef-ursprung]]
-[bef-zaubere]: [[bef-zaubere]]
-[bef-zeige]: [[bef-zeige]]

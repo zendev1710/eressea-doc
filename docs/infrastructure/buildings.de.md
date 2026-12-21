@@ -14,14 +14,14 @@ Außer Burgen und Monumente brauchen alle Gebäude einen laufenden Unterhalt, de
 
 ## Unterhalt
 
-Diese Unterhaltskosten sind meistens unabhängig von der Größe des Gebäudes und müssen am Anfang der Runde vom Besitzer des Gebäudes bezahlt werden, zwischen dem [GIB][bef-gib]-Befehl und den langen Befehlen (siehe [Befehlsreihenfolge][befehlsreihenfolge]).  
+Diese Unterhaltskosten sind meistens unabhängig von der Größe des Gebäudes und müssen am Anfang der Runde vom Besitzer des Gebäudes bezahlt werden, zwischen dem [GIB][cmd-give-de-id]-Befehl und den langen Befehlen (siehe [Befehlsreihenfolge][befehlsreihenfolge]).  
 Eine Einheit kann also nicht Steuern eintreiben und dann mit dem eingetriebenen Geld den Unterhalt bezahlen.  
 Ist zu diesem Zeitpunkt kein Geld da, funktioniert das Gebäude nicht.
 
 Der Unterhalt ist voll fällig, sobald an dem Gebäude gebaut wird; allerdings noch nicht in der Runde, in der es mit [`MACHE`*`Gebäude`*] angefangen wird.  
 Dies hat zur Folge, dass unterhaltspflichtige Gebäude, die in nur einer Runde fertiggestellt werden, in der Bauwoche nicht funktionieren, da zu Beginn der Woche kein Unterhalt bezahlt wurde.
 
-Wenn das Silber knapp ist, oder man in einer Woche ein bestimmtes Gebäude nicht benutzt und den Unterhalt sparen möchte, kann die Einheit, die das Kommando über das Gebäude hat (siehe nächster Abschnitt), mit dem Befehl [`BEZAHLE NICHT`] dafür sorgen, dass der Unterhalt in dieser Runde nicht bezahlt wird.  
+Wenn das Silber knapp ist, oder man in einer Woche ein bestimmtes Gebäude nicht benutzt und den Unterhalt sparen möchte, kann die Einheit, die das Kommando über das Gebäude hat (siehe nächster Abschnitt), mit dem Befehl [`BEZAHLE NICHT`][cmd-pay-not-de-id] dafür sorgen, dass der Unterhalt in dieser Runde nicht bezahlt wird.  
 Das Gebäude hat dann in dieser Woche natürlich keine Funktion.
 
 ## Einheiten und Gebäude
@@ -36,14 +36,14 @@ Einheiten, die also - auch nur teilweise - nicht mehr in die noch freie Kapazit�
 
 Sind mehrere Einheiten in einem Gebäude, werden diese der Reihe nach von oben nach unten abgefragt.  
 Die erste zu große Einheit "sperrt" das Gebäude dann für weitere, auch dann, wenn kommende Einheiten passen würden, wenn die zu große nicht dort wäre.  
-Der [`SORTIERE`][bef-sortiere]-Befehl kann hier abhelfen.
+Der [`SORTIERE`][cmd-sort-de-id]-Befehl kann hier abhelfen.
 
 ## Bau und Abriss
 
-Gebäude werden mit dem [`MACHE <Gebäude>`][bef-mache]-Befehl gebaut und erweitert.  
+Gebäude werden mit dem [`MACHE <Gebäude>`][cmd-make-de-id]-Befehl gebaut und erweitert.  
 Wie bei anderen Produktionsbefehlen ist die Bauleistung von Talent (Burgenbau) und Größe der Baumeistereinheit und vom erforderlichen Mindesttalent abhängig.  
 Eine Einheit kann pro Runde (Talentstufe x Personen / Mindesttalent) Größenpunkte bauen; du kannst also beispielsweise mit einer hinreichend guten Einheit und genug Steinen problemlos in einer Woche einen Turm bauen.  
-Gebäude können mit dem Befehl [ZERSTÖRE][bef-zerstore-id] wieder abgerissen werden.
+Gebäude können mit dem Befehl [ZERSTÖRE][cmd-destroy-de-id] wieder abgerissen werden.
 
 ## Siehe auch
 
@@ -51,13 +51,8 @@ Gebäude können mit dem Befehl [ZERSTÖRE][bef-zerstore-id] wieder abgerissen w
 - [Andere Gebäude][andere-gebaude-id]
 - [Produktion][produktion]
 - [Ausgaben][ausgaben]
-- [Zerstöre][bef-zerstore-id]
+- [Zerstöre][cmd-destroy-de-id]
 
 Weiterlesen: [Burgen][burgen].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Gebäude&oldid=16113] -->
-
-[bef-mache]:[[bef-mache]]
-[bef-sortiere]: [[bef-sortiere]]
-[`BEZAHLE NICHT`]: [[bef-bezahle-nicht]]
-[bef-gib]: [[bef-gib]]

@@ -3,6 +3,8 @@
 alias: cmd-comment-fr
 ---
 
+[](){ #cmd-comment-fr-id }
+
 # `;`
 
 Le point-virgule `;` est utilisé dans les ordres Eressea pour marquer les commentaires (temporaires).  
@@ -52,7 +54,7 @@ UNIT ub2;  Handyman [3,0$] flieht
 ```
 
 Le joueur lui-même peut également insérer des commentaires après un point-virgule.
-Cependant, comme ces commentaires ne sont pas inclus dans le modèle de la semaine suivante, les commentaires permanents après [`//`][cmd-comment-with-slashes-fr] ont généralement plus de sens.
+Cependant, comme ces commentaires ne sont pas inclus dans le modèle de la semaine suivante, les commentaires permanents après [`//`][cmd-comment-with-slashes-fr-id] ont généralement plus de sens.
 
 Pour économiser la capacité de transmission, les commentaires temporaires peuvent être supprimés avant l'envoi des ordres.
 Certains outils font cela, comme [Magellan][magellan-fr-id] ou VPP.
@@ -64,5 +66,3 @@ Certains outils font cela, comme [Magellan][magellan-fr-id] ou VPP.
 <!-- From [https://wiki.eressea.de/index.php?title=;&oldid=16702] -->
 
 [Vorlage et VPP sur Gulrak.de]: http://www.gulrak.de/eressea/tools.html
-
-[cmd-comment-with-slashes-fr]: [[cmd-comment-with-slashes-fr]]

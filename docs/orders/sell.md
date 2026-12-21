@@ -3,6 +3,8 @@
 alias: cmd-sell
 ---
 
+[](){ #cmd-sell-id }
+
 # `SELL`
 
 *`SELL` is like [`BUY`][cmd-buy], a [pseudo-long order][short-and-long-orders][^1].*  

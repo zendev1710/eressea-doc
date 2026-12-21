@@ -3,11 +3,13 @@
 alias: bef-banner
 ---
 
+[](){ #cmd-banner-de-id }
+
 # `BANNER`
 
 **`BANNER`**`"`*`text`*`"`  
 
-Hiermit kann man eine Beschreibung setzen, die in der Adressliste von [`OPTION ADRESSE`][bef-option] erscheint.
+Hiermit kann man eine Beschreibung setzen, die in der Adressliste von [`OPTION ADRESSE`][cmd-option-de-id] erscheint.
 Darin kann der Name des Spielers stehen, oder eine alternative eMail-Adresse für die Mitspieler.
 Ebenso wird hier vermerkt, wenn eine [Urlaubsvertretung][schummeln] spielt.
 
@@ -18,5 +20,3 @@ BANNER "Henning Peters, Bremen. eMail auch faroul@gmx.de"
 ```
 
 <!-- From [https://wiki.eressea.de/index.php?title=BANNER&oldid=6357] -->
-
-[bef-option]: [[bef-option]]

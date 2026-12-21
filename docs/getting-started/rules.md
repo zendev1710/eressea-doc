@@ -3,6 +3,8 @@
 alias: rules
 ---
 
+[](){ #rules-id }
+
 # Rules
 
 Eressea is a play-by-email (PBEM) game, played exclusively by e-mail.

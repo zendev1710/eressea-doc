@@ -76,7 +76,7 @@ Ohne Absprache mit der Spielleitung ist das, egal aus welchem Grund, trotzdem ei
 Ein anderer Grund ist oft, dass das Ausscheiden einer Partei zu einer starken Änderung der Kräfteverhältnisse führen würde.  
 Eine Allianz, die ein wichtiges Mitglied verliert, übernimmt die Partei des Spielers, und führt sie als Zweitpartei.  
 Das ist ebenfalls nicht okay, es sei denn es wurde mit der Spielleitung abgesprochen (es gibt mehrere Altparteien, bei denen es erlaubt wurde).  
-Zur Linderung des Phänomens haben wir den Befehl [`STIRB`][bef-stirb] mit dem Argument PARTEI, der die Einheiten der ausscheidenden Partei an eine verbündete Partei übergibt, was die Einhaltung des Einheitenlimits und der Obergrenzen für Magier, Helden, etc.  
+Zur Linderung des Phänomens haben wir den Befehl [`STIRB`][cmd-quit-de-id] mit dem Argument PARTEI, der die Einheiten der ausscheidenden Partei an eine verbündete Partei übergibt, was die Einhaltung des Einheitenlimits und der Obergrenzen für Magier, Helden, etc.  
 gewährleistet.
 
 Mehrere Spieler, die sich einen Mail-Account teilen, können zu Eressea nicht zugelassen werden - die Gefahr des Schummelns ist hier zu groß.
@@ -98,7 +98,7 @@ Die eingetragene Adresse muss existieren und der Spieler innerhalb von 14 Tagen 
 
 Das Einsenden von Befehlen für fremde Parteien ist grundsätzlich verboten.  
 Die einzige Ausnahme hiervon sind Urlaubsvertretungen.  
-Damit diese legal sind, muss die zu vertretende Partei im [`BANNER`][bef-banner] die E-Mail-Adresse und die genaue Dauer der Vertretung angeben.  
+Damit diese legal sind, muss die zu vertretende Partei im [`BANNER`][cmd-banner-de-id] die E-Mail-Adresse und die genaue Dauer der Vertretung angeben.  
 Eine kurzzeitige Übernahme zum Zweck der "Auflösung" der Partei ist keine Urlaubsvertretung! Urlaubsvertretungen von mehr als 3 Wochen sind vorher bei der Spielleitung anzumelden.  
 **Missachtung dieser Regel führt zur Löschung der Partei.**
 
@@ -119,6 +119,3 @@ Weiterlesen: [Anfängertipps][anfangertipps-id].
 [diesen Link]: https://www.eressea.de/?page_id=186
 [Mantis]: http://bugs.eressea.de/
 [Discord]: https://discord.gg/KT5Fffh
-
-[bef-banner]: [[bef-banner]]
-[bef-stirb]: [[bef-stirb]]

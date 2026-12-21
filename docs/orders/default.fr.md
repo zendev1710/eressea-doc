@@ -3,6 +3,8 @@
 alias: cmd-default-fr
 ---
 
+[](){ #cmd-default-fr-id }
+
 # `DEFAULT`
 
 **`DEFAULT`**`"`*`order`*`"`  
@@ -17,7 +19,7 @@ Ils seront exécutés le tour suivant si vous n'envoyez pas d'ordre **pour une u
 
 <!-- TODO: clarify (bad from german translation) -->
 
-Vous recevrez les ordres par défaut avec le rapport sous forme de fichier texte (également appelé modèle d'ordres), si vous ne les utilisez pas avec l'ordre [`OPTION ZUGVORLAGE NOT`][cmd-option-fr] désactivé.  
+Vous recevrez les ordres par défaut avec le rapport sous forme de fichier texte (également appelé modèle d'ordres), si vous ne les utilisez pas avec l'ordre [`OPTION ZUGVORLAGE NOT`][cmd-option-fr-id] désactivé.  
 Ils sont également inclus dans le rapport informatique (CR).
 Le rapport normal (NR) ne contient toujours que le premier ordre long par défaut.  
 Vous ne pouvez donc pas y voir tous les ordres par défaut.
@@ -25,7 +27,7 @@ Vous ne pouvez donc pas y voir tous les ordres par défaut.
 Tous les [ordres longs][ordres-courts-et-longs] sont normalement inclus dans les ordres par défaut d'une unité.
 Les exceptions sont `ATTACK`, `FOLLOW` et `MOVE`.  
 
-De plus, tous les [`//`][cmd-comment-with-slashes-fr] et tous les ordres commençant par `@` sont adoptés.
+De plus, tous les [`//`][cmd-comment-with-slashes-fr-id] et tous les ordres commençant par `@` sont adoptés.
 L'orthographe peut être standardisée.  
 
 Ordres envoyés :
@@ -202,6 +204,3 @@ Les langages de script tels que [Vorlage][vorlage-fr-id], [ExtendedCommands][ext
 - [[sending-orders]]
 
 <!-- From [https://wiki.eressea.de/index.php?title=DEFAULT&oldid=16788] -->
-
-[cmd-option-fr]: [[cmd-option-fr]]
-[cmd-comment-with-slashes-fr]: [[cmd-comment-with-slashes-fr]]

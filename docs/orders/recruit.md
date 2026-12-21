@@ -3,6 +3,8 @@
 alias: cmd-recruit
 ---
 
+[](){ #cmd-recruit-id }
+
 # `RECRUIT`
 
 **`RECRUIT`**` `*`number`*  

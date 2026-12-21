@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: cmd-follow-fr
 ---
+
+[](){ #cmd-follow-fr-id }
+
 # `FOLLOW`
 
 **`FOLLOW`**` UNIT `*`unit-ID`*  
@@ -51,16 +54,10 @@ Seul le premier est toujours exécuté.
 ## Voir aussi
 
 - [Déplacements][deplacements]
-- [`MOVE`][cmd-move-fr]
-- [`ROUTE`][cmd-route-fr]
-- [`RIDE`][cmd-ride-fr]
-- [`CARRY`][cmd-carry-fr]
-- [`PIRACY`][cmd-piracy-fr]
+- [`MOVE`][cmd-move-fr-id]
+- [`ROUTE`][cmd-route-fr-id]
+- [`RIDE`][cmd-ride-fr-id]
+- [`CARRY`][cmd-carry-fr-id]
+- [`PIRACY`][cmd-piracy-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=FOLLOW/fr&oldid=8283] -->
-
-[cmd-carry-fr]: [[cmd-carry-fr]]
-[cmd-move-fr]: [[cmd-move-fr]]
-[cmd-piracy-fr]: [[cmd-piracy-fr]]
-[cmd-route-fr]: [[cmd-route-fr]]
-[cmd-ride-fr]: [[cmd-ride-fr]]

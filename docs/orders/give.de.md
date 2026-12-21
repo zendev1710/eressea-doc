@@ -3,6 +3,8 @@
 alias: bef-gib
 ---
 
+[](){ #cmd-give-de-id }
+
 # `GIB`
 
 ` `**`GIB`**` `*`einheit-nr anzahl gegenstand`*  
@@ -25,7 +27,7 @@ Die Einheit übergibt Gegenstände, das Kommando über Schiffe oder Gebäude, Pe
 
 Mit `GIB` können Einheiten alle Waren, die sie haben, an andere Einheiten geben.
 Bedingung ist, dass die angegebene Einheit Sachen annimmt.
-Dies tut sie nur, wenn sie zur eigenen oder einer alliierten Partei gehört (`HELFE GIB`), oder wenn sie diese Runde den Befehl [`KONTAKTIERE`][bef-kontaktiere] für die Gebereinheit gegeben hat.
+Dies tut sie nur, wenn sie zur eigenen oder einer alliierten Partei gehört (`HELFE GIB`), oder wenn sie diese Runde den Befehl [`KONTAKTIERE`][cmd-contact-de-id] für die Gebereinheit gegeben hat.
 Einheiten der Monsterpartei und manche Spielereinheiten mit Monsterrassen nehmen ebenfalls nichts an.
 Wer Gegenstände einfach nur los werden will, kann diese auch an die Bauern übergeben oder im Ozean versenken (`GIB 0`*`anzahl gegenstand`*).
 Personen, Silber und Pferde vergrößern den Bauern-, Silber- bzw. Pferdevorrat einer Landregion.
@@ -126,12 +128,9 @@ Boote können keine Konvois bilden und die Schiffe müssen an der gleichen Küst
 
 ## Siehe auch
 
-- [`RESERVIERE`][bef-reserviere]
+- [`RESERVIERE`][cmd-reserve-de-id]
 - [Materialpool][materialpool]
 - [Schiff][schiff]
 - [Gebäude][buildings-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=GIB&oldid=16897] -->
-
-[bef-kontaktiere]: [[bef-kontaktiere]]
-[bef-reserviere]: [[bef-reserviere]]

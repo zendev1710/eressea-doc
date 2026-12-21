@@ -7,7 +7,7 @@ alias: reisen
 
 In Eressea gibt es mehrere Möglichkeiten, sich fortzubewegen: zu Fuß gehen, auf Pferden reiten oder auf Schiffen über Ozeane segeln.  
 Einige wenige können sogar schwimmen oder fliegen.  
-Für alle Varianten wird der Befehl [NACH][bef-nach] oder [`ROUTE`][bef-route] benutzt.
+Für alle Varianten wird der Befehl [NACH][cmd-move-de-id] oder [`ROUTE`][cmd-route-de-id] benutzt.
 
 ## Reisen: Zu Land und zur See
 
@@ -17,14 +17,14 @@ Sind die aneinanderliegenden Regionen durch Straßen verbunden, können sich die
 
 Bewegung ist nur in die sechs Richtungen Nordost, Nordwest, Osten, Westen, Südost und Südwest möglich. Eine direkte Bewegung nach Norden oder Süden geht nicht.
 
-Mit dem Befehl [`TRANSPORTIERE`][bef-transportiere]` `*`fahrgast-einheit`* können Einheiten andere Einheiten mitnehmen.  
-Die zu transportierende Einheit muss dazu den Befehl [`FAHRE transporter-einheit`][bef-fahre] geben.  
+Mit dem Befehl [`TRANSPORTIERE`][cmd-carry-de-id]` `*`fahrgast-einheit`* können Einheiten andere Einheiten mitnehmen.  
+Die zu transportierende Einheit muss dazu den Befehl [`FAHRE transporter-einheit`][cmd-ride-de-id] geben.  
 Durch diesen Befehl ist es z.B. möglich, Einheiten, die nicht reiten können, auf Pferden oder Wagen mitzunehmen.  
 Die transportierende Einheit muss dazu natürlich Tragekapazität für die Passagiere und deren Besitztümer haben.  
-Mit [`FOLGE`][bef-folge]` EINHEIT `*`verfolgte-einheit`* oder `FOLGE SCHIFF`*`verfolgtes-schiff`* ist es hingegen so, als hätte die Einheit selber einen NACH-Befehl gegeben, wenn die verfolgte Einheit oder das Schiff einen Bewegungsbefehl haben.  
+Mit [`FOLGE`][cmd-follow-de-id]` EINHEIT `*`verfolgte-einheit`* oder `FOLGE SCHIFF`*`verfolgtes-schiff`* ist es hingegen so, als hätte die Einheit selber einen NACH-Befehl gegeben, wenn die verfolgte Einheit oder das Schiff einen Bewegungsbefehl haben.  
 Sie muss also ihr Gewicht selber tragen.
 
-Reisende Einheiten können von bewachenden Einheiten in einer Region gestoppt werden (siehe [`BEWACHE`][bef-bewache]).
+Reisende Einheiten können von bewachenden Einheiten in einer Region gestoppt werden (siehe [`BEWACHE`][cmd-guard-de-id]).
 
 Wenn eine Einheit oder ein Schiff zu schwer beladen ist, können sie sich nicht fortbewegen.  
 Dazu wird das Gesamtgewicht der zu transportierenden Einheit samt mitgeführten Waren und Silber mit der Tragekapazität verglichen (siehe [diese Tabelle][waren] für die Gewichte).
@@ -110,10 +110,3 @@ So passen z.B. auf drei Wagen sieben Steine, obwohl auf einen Wagen nur ein Stei
 Weiterlesen: [Schiffsreise][schiffsreise].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Reisen&oldid=16133] -->
-
-[bef-bewache]: [[bef-bewache]]
-[bef-fahre]: [[bef-fahre]]
-[bef-folge]: [[bef-folge]]
-[bef-nach]: [[bef-nach]]
-[bef-route]: [[bef-route]]
-[bef-transportiere]: [[bef-transportiere]]

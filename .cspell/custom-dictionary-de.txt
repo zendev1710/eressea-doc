@@ -85,6 +85,7 @@ Draigmagier
 Draigs
 Draigzauber
 Dumpfbackenbrot
+durchlernen
 Ebensowenig
 einheit
 Einheitengröße
@@ -114,6 +115,7 @@ Eresseanische
 Eresseanischer
 Eresseas
 Erfüllungsbonus
+Erlenwäldchen
 erschummeln
 erstmal
 Extendedcommands
@@ -135,6 +137,7 @@ gefolt
 gegengecheckt
 Gegenstandsbeschreibung
 Gegenständse
+gekritzelte
 genausogut
 Gestaltwandlung
 gestaret
@@ -278,6 +281,7 @@ Rechenfaule
 regeltechnisch
 Regionsalter
 Regionsbauern
+Regionsbesitzers
 Regionsbewohnern
 Regionsboni
 Regionsdetails
@@ -286,6 +290,8 @@ Regionslimit
 Regionsmeldung
 Regionsreport
 Regionssilber
+Regionssilbers
+Regionstyp
 Regionstypen
 Regionsvorrat
 Regionsvorrats
@@ -352,6 +358,7 @@ Steingolems
 Steuereintreibenlimit
 Steuereintriben
 Stringattribute
+stufenabhängige
 Syntaxcheck
 Taktikbonus
 Taktikeranzahl
@@ -441,6 +448,8 @@ Weltenportale
 Weltenportalen
 Weltenspirale
 wiedererweckt
+wieviel
+wieviele
 zeichen
 Zeitfluß
 zueigen

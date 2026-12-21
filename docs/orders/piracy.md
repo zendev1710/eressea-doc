@@ -3,6 +3,8 @@
 alias: cmd-piracy
 ---
 
+[](){ #cmd-piracy-id }
+
 # `PIRACY`
 
 *[long order][short-and-long-orders].*  

@@ -8,7 +8,7 @@ alias: burgen
 Burgen erhöhen den Verdienst der Bauern, sie ermöglichen den Handel mit Luxusgütern und schließlich bieten sie ihren Insassen Schutz bei Angriffen.  
 Außerdem verringern sie die Wahrscheinlichkeit, dass [Pest][pest] auftritt.  
 
-Burgen werden mit dem Befehl [MACHE BURG] aus Steinen gebaut.  
+Burgen werden mit dem Befehl [MACHE BURG][cmd-make-de-id] aus Steinen gebaut.  
 Ab welcher Größe eine Burg in eine neue Kategorie aufsteigt, steht in der Tabelle weiter unten.  
 Je größer die Burg, um so schwieriger ist sie zu erweitern.  
 Um an einer Burg weiterzubauen, braucht man mindestens das angegebene Talent Burgenbau.  
@@ -104,4 +104,3 @@ Burgenbau - Baumaterial, Mindesttalent, Bonus und Erlösanteil
 Weiterlesen: [Andere Gebäude][andere-gebaude-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Burg&oldid=17012] -->
-[MACHE BURG]: [[bef-mache]]

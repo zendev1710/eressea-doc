@@ -2,11 +2,14 @@
 # cSpell:locale fr
 alias: cmd-end-fr
 ---
+
+[](){ #cmd-end-fr-id }
+
 # `END`
 
 **`END`**
 
-Cette instruction clôt les ordres d'une unité temporaire créée par [`MAKE TEMP`][cmd-make-fr].
+Cette instruction clôt les ordres d'une unité temporaire créée par [`MAKE TEMP`][cmd-make-fr-id].
 
 ```text
 MAKE TEMP 1
@@ -17,5 +20,3 @@ END
  ```
 
 <!-- From [https://wiki.eressea.de/index.php?title=END&oldid=3999] -->
-
-[cmd-make-fr]: [[cmd-make-fr]]

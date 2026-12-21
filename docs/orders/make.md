@@ -3,6 +3,8 @@
 alias: cmd-make
 ---
 
+[](){ #cmd-make-id }
+
 # `MAKE`
 
 **`MAKE`**`[`*`amount`*`]`*`item`*  

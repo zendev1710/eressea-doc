@@ -69,8 +69,8 @@ Conclusion : quiconque s'intéresse aux tendances démographiques jette égaleme
 ## Entrepôt
 
 Dans une région, un entrepôt est géré par une unité prioritaire (par exemple, le seigneur du plus ancien château) qui reçoit les marchandises excédentaires.  
-Si une autre unité a besoin de ces marchandises, elle peut les récupérer (avec la réserve de ressources activée) grâce à l'ordre [`RESERVE`][cmd-reserve-fr].  
-Il est important que l'entrepôt soit prioritaire car [`RESERVE`][cmd-reserve-fr] parcourt les unités de la région et prélève les objets nécessaires auprès de la première unité disponible qui les possède.  
+Si une autre unité a besoin de ces marchandises, elle peut les récupérer (avec la réserve de ressources activée) grâce à l'ordre [`RESERVE`][cmd-reserve-fr-id].  
+Il est important que l'entrepôt soit prioritaire car [`RESERVE`][cmd-reserve-fr-id] parcourt les unités de la région et prélève les objets nécessaires auprès de la première unité disponible qui les possède.  
 De plus, cela permet de visualiser en un coup d'œil les objets disponibles.  
 
 !!! tip
@@ -89,13 +89,13 @@ Si une région manque d'argent pour nourrir tout le monde, par négligence ou vo
 Si un seul membre d'une unité souffre de la faim, l'unité entière subit le désavantage de voir ses compétences réduites de moitié.  
 Par conséquent, placer une unité de 100 collecteurs d'impôts tout en bas d'une région n'est peut-être pas la meilleure stratégie.  
 
-Les unités peuvent être triées dans l'ordre souhaité à l'aide de l'ordre' [`SORT`][cmd-sort-fr].
+Les unités peuvent être triées dans l'ordre souhaité à l'aide de l'ordre' [`SORT`][cmd-sort-fr-id].
 
 ## Routes maritimes sûres
 
 Avec de grandes factions, il est facile de perdre le fil dans la gestion de sa flotte.  
-Un oubli d'ordre [`ROUTE`][cmd-route-fr] (ou NMR) peut facilement entraîner la poursuite du trajet d'un bateau déjà arrivé à destination, et qui finira par s'échouer contre une montagne au tour suivant.  
-Pour éviter cela, termine les ordres [`ROUTE`][cmd-route-fr] par une double `PAUSE`, par exemple :
+Un oubli d'ordre [`ROUTE`][cmd-route-fr-id] (ou NMR) peut facilement entraîner la poursuite du trajet d'un bateau déjà arrivé à destination, et qui finira par s'échouer contre une montagne au tour suivant.  
+Pour éviter cela, termine les ordres [`ROUTE`][cmd-route-fr-id] par une double `PAUSE`, par exemple :
 
 `ROUTE NE NE NE NE E E E E E E NW NW NW SE PAUSE PAUSE`
 
@@ -133,7 +133,3 @@ Tout semble normal dans le rapport, mais l'unité surcharge le bateau en argent,
 - [Code de conduite][code-de-conduite]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tipps\_und\_Tricks&oldid=6990] -->
-
-[cmd-reserve-fr]: [[cmd-reserve-fr]]
-[cmd-route-fr]: [[cmd-route-fr]]
-[cmd-sort-fr]: [[cmd-sort-fr]]

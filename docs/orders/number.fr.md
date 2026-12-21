@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: cmd-number-fr
 ---
+
+[](){ #cmd-number-fr-id }
+
 # `NUMBER`
 
 **`NUMBER UNIT`**`[`*`<nouvel identifiant>`*`]`  

@@ -3,6 +3,8 @@
 alias: cmd-guard-fr
 ---
 
+[](){ #cmd-guard-fr-id }
+
 # `GUARD`
 
 **`GUARD`**`[NOT]`
@@ -16,13 +18,13 @@ Pour cela, elles doivent être [armées][armed-fr-id], c'est à dire équipées 
 
 ## Garde d'une région par une faction non alliée
 
-Lorsqu'une faction garde une région, les unités qui ne lui sont pas alliées sont soumises aux [alliances][alliances-fr-id] ([`HELP GUARD`][cmd-help-fr] ou [`CONTACT`][cmd-contact-fr]).  
+Lorsqu'une faction garde une région, les unités qui ne lui sont pas alliées sont soumises aux [alliances][alliances-fr-id] ([`HELP GUARD`][cmd-help-fr-id] ou [`CONTACT`][cmd-contact-fr-id]).  
 Ainsi, si vos unités sont dans cette situation (non alliées), les restrictions suivantes s'appliquent :
 
 1. Il n'est plus possible de collecter les taxes, d'extraire des matières premières, de [faire du commerce][le-commerce] ou de recruter des paysans dans cette région
 2. Il y a une certaine probabilité que vos unités en mouvement soient stoppées
-3. Si votre unité est sur un bateau, elle ne pourra pas [travailler][cmd-work-fr], [divertir][cmd-entertain-fr], ou [attaquer][cmd-attack-fr], ni se déplacer immédiatement par voie terrestre.
-  Afin de pouvoir réaliser ces actions la semaine suivante, elle devra d'abord [quitter][cmd-leave-fr] le bateau
+3. Si votre unité est sur un bateau, elle ne pourra pas [travailler][cmd-work-fr-id], [divertir][cmd-entertain-fr-id], ou [attaquer][cmd-attack-fr-id], ni se déplacer immédiatement par voie terrestre.
+  Afin de pouvoir réaliser ces actions la semaine suivante, elle devra d'abord [quitter][cmd-leave-fr-id] le bateau
 
 Si l'unité n'est pas visible, parce qu'elle possède une compétence de [discrétion][skill-discretion-id]{title="Stealth"} de niveau supérieur à la meilleure compétence de perception de la faction de garde dans la région, les deux premières restrictions ne s'appliquent pas.
 
@@ -44,7 +46,7 @@ Les factions avec **au moins un garde allié** peuvent encore exécuter des ordr
 Avec `GUARD NOT`, le statut de garde d'une unité est dissout.
 Cela se produit également lorsque l'unité est en mouvement.  
 
-Les unités avec le statut de combat [`COMBAT FLEE`][cmd-combat-fr] ne peuvent pas garder, et les unités dont tous les survivants fuient pendant le combat cessent également de garder.  
+Les unités avec le statut de combat [`COMBAT FLEE`][cmd-combat-fr-id] ne peuvent pas garder, et les unités dont tous les survivants fuient pendant le combat cessent également de garder.  
 
 ## Garde et mouvement
 
@@ -74,16 +76,8 @@ Au cours des [premieres tours][puppy-protection], une faction ne peut pas encore
 
 ## Voir aussi
 
-- [`HELP GUARD`][cmd-help-fr]
+- [`HELP GUARD`][cmd-help-fr-id]
 - [Les alliances][alliances-fr-id]
-- [`CONTACT`][cmd-contact-fr]
+- [`CONTACT`][cmd-contact-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=GUARD&oldid=16839] -->
-
-[cmd-attack-fr]: [[cmd-attack-fr]]
-[cmd-combat-fr]: [[cmd-combat-fr]]
-[cmd-contact-fr]: [[cmd-contact-fr]]
-[cmd-entertain-fr]: [[cmd-entertain-fr]]
-[cmd-help-fr]: [[cmd-help-fr]]
-[cmd-leave-fr]: [[cmd-leave-fr]]
-[cmd-work-fr]: [[cmd-work-fr]]

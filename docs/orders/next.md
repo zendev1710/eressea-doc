@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-next
 ---
+
+[](){ #cmd-next-id }
+
 # `NEXT`
 
 **`NEXT`**  

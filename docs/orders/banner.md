@@ -3,6 +3,8 @@
 alias: cmd-banner
 ---
 
+[](){ #cmd-banner-id }
+
 # `BANNER`
 
 **BANNER**&nbsp;"&lt;*text*&gt;"  

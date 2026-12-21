@@ -3,6 +3,8 @@
 alias: cmd-route
 ---
 
+[](){ #cmd-route-id }
+
 # `ROUTE`
 
 *[long order][short-and-long-orders].*  

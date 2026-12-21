@@ -28,7 +28,7 @@ Les monstres invoqués par un mage peuvent également chasser les paysans.
 ### Surpopulation
 
 Les paysans émigrent à cause de la surpopulation.  
-S'il y a plus de paysans que [d'emplois][cmd-work-fr] dans une région, une partie des paysans sans emploi émigre vers les régions voisines.
+S'il y a plus de paysans que [d'emplois][cmd-work-fr-id] dans une région, une partie des paysans sans emploi émigre vers les régions voisines.
 
 ## Pauvreté
 
@@ -45,5 +45,3 @@ Les paysans émigrent également à cause de la pauvreté.
 ## Peste
 
 <!-- TODO add documentation for this file that was initially empty -->
-
-[cmd-work-fr]: [[cmd-work-fr]]

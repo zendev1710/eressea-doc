@@ -1,10 +1,8 @@
 ---
 # cSpell:locale fr
-alias: 
-    - cmd-language-fr
-    - cmd-language_fr
-    - cmd-languagefr
 ---
+
+[](){ #cmd-language-fr-id }
 
 # `LANGUAGE`
 
@@ -22,8 +20,6 @@ Le serveur essaie de traduire les [ordres][ordres] dans la nouvelle langue, mais
 
 ## Voir aussi
 
-- [`LOCALE`][cmd-locale-fr]
+- [`LOCALE`][cmd-locale-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=LANGUAGE&oldid=16697] -->
-
-[cmd-locale-fr]: [[cmd-locale-fr]]

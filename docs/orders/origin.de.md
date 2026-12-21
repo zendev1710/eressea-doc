@@ -3,6 +3,8 @@
 alias: bef-ursprung
 ---
 
+[](){ #cmd-origin-de-id }
+
 # `URSPRUNG`
 
 **`URSPRUNG`**` `*`x y`*  

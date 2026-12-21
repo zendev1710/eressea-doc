@@ -39,7 +39,7 @@ Mit diesem Talent können [Gebäude und Burgen][buildings-de-id] gebaut werden.
 
 ## Handeln
 
-In Regionen mit einer Burg: Luxusgüter kaufen und verkaufen. Pro Person und Talentstufe können 10 Güter gehandelt werden (siehe [Handel][handel] und [`KAUFE`][bef-kaufe]).
+In Regionen mit einer Burg: Luxusgüter kaufen und verkaufen. Pro Person und Talentstufe können 10 Güter gehandelt werden (siehe [Handel][handel] und [`KAUFE`][cmd-buy-de-id]).
 
 ## Hiebwaffen
 
@@ -58,7 +58,7 @@ Zusammen mit einem Katapult und Katapultmunition: kämpfen. Mit Katapulten kann 
 ## Kräuterkunde
 
 Finden von [Kräutern][krauter-id] zur Herstellung von [alchemistischen Tränken][tranke-id].  
-Lernen kostet 200 Silber pro Runde und Person. Ab höheren Talentwerten ist auch [`FORSCHE KRÄUTER`], [`MACHE SAMEN`] (siehe [Produktion][produktion]) und [`PFLANZE`][bef-pflanze] möglich.  
+Lernen kostet 200 Silber pro Runde und Person. Ab höheren Talentwerten ist auch [`FORSCHE KRÄUTER`][cmd-research-de-id], [`MACHE SAMEN`][cmd-make-de-id] (siehe [Produktion][produktion]) und [`PFLANZE`][cmd-plant-de-id] möglich.  
 Trotz hoher Talentwerte kann man durchaus wenige oder gar keine Kräuter finden.
 
 ## [Magie][magie-de-id]
@@ -70,8 +70,8 @@ Das Lernen von Magie kostet abhängig von der Stufe [Silber][magie-de-id].
 
 Das Talent wird benötigt um an [Pferde][pferd-und-wagen] zu gelangen. Man kann es auf zwei Arten anwenden:
 
-- Mit [`MACHE`][bef-mache][`MACHE SAMEN`]`[`*`anzahl`*`] Pferd` fängt man Pferde aus der Region und zwar 1 Pferd pro Person und Talentstufe Pferdedressur. Natürlich maximal soviele Pferde wie in der Region sind.
-- Mit [`ZÜCHTE PFERDE`][bef-zuchte-id] kann man aus bestehenden Pferden neue züchten, dazu muss man sich jedoch in einer [Pferdezucht][pferdezucht] befinden.
+- Mit [`MACHE`][cmd-make-de-id][`MACHE SAMEN`][cmd-make-de-id] `[`*`anzahl`*`] Pferd` fängt man Pferde aus der Region und zwar 1 Pferd pro Person und Talentstufe Pferdedressur. Natürlich maximal soviele Pferde wie in der Region sind.
+- Mit [`ZÜCHTE PFERDE`][cmd-group-de-id] kann man aus bestehenden Pferden neue züchten, dazu muss man sich jedoch in einer [Pferdezucht][pferdezucht] befinden.
 
 ## Reiten
 
@@ -95,7 +95,7 @@ Alle Personen auf dem Schiff mit dem Segeln Talent zählen als Matrosen.
 
 ## Spionage
 
-Wird benötigt um den Befehl [`SPIONIERE`][bef-spioniere] anzuwenden und damit an Informationen über Einheiten anderer Parteien zu bekommen die normalerweise nicht sichtbar sind (Talente, wahre Parteizugehörigkeit...).  
+Wird benötigt um den Befehl [`SPIONIERE`][cmd-spy-de-id] anzuwenden und damit an Informationen über Einheiten anderer Parteien zu bekommen die normalerweise nicht sichtbar sind (Talente, wahre Parteizugehörigkeit...).  
 Spionage lernen kostet 100 Silber pro Person und Woche.
 
 ## Stangenwaffen
@@ -157,11 +157,3 @@ Dadurch kann man z.B. Dieben "vorbeugen" (siehe [Wahrnehmung][tarnung-id]).
 Weiterlesen: [Tarnung][tarnung-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Liste\_der\_Talente&oldid=15200] -->
-
-[bef-kaufe]: [[bef-kaufe]]
-[`FORSCHE KRÄUTER`]: [[bef-forsche]]
-[`MACHE SAMEN`]: [[bef-mache]]
-[bef-pflanze]: [[bef-pflanze]]
-[bef-spioniere]: [[bef-spioniere]]
-[Bewachungen]: [[bef-bewache]]
-[bef-mache]:[[bef-mache]]

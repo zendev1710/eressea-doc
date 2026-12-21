@@ -3,6 +3,8 @@
 alias: cmd-move
 ---
 
+[](){ #cmd-move-id }
+
 # `MOVE`
 
 *[long order][short-and-long-orders].*  

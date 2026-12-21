@@ -32,7 +32,7 @@ Chaque unité ne peut effectuer qu'un seul [ordre long][ordres-courts-et-longs] 
 
 ## La bataille
 
-Les combats dans des régions que vous ne [gardez pas][cmd-guard-fr]{title="GUARD"} sont toujours longs, même si toute votre faction est attaquée par un seul éclaireur, il empêche **TOUTES** les unités qu'il [attaque][cmd-attack-fr]{title="ATTACK"} d'exécuter leur ordre long.  
+Les combats dans des régions que vous ne [gardez pas][cmd-guard-fr-id]{title="GUARD"} sont toujours longs, même si toute votre faction est attaquée par un seul éclaireur, il empêche **TOUTES** les unités qu'il [attaque][cmd-attack-fr-id]{title="ATTACK"} d'exécuter leur ordre long.  
 Vous devez donc vous assurer que vous gardez vos régions au plus tôt, dès que votre faction est susceptible d'être attaquée.  
 
 [](){ #basics-starvation-fr-id }
@@ -44,7 +44,7 @@ Chaque personne a besoin de 10 silver par tour pour ne pas avoir faim.
 
 ## Les finances
 
-Le [divertissement][skill-divertissement-id]{title="Entertainment"} et la [collecte d'impôts][skill-taxation-fr-id]{title="Taxation"} s'apprennent plus rapidement que le commerce, ne [travaillez][cmd-work-fr]{title="WORK"} **qu'en cas d'urgence** pour éviter la famine.  
+Le [divertissement][skill-divertissement-id]{title="Entertainment"} et la [collecte d'impôts][skill-taxation-fr-id]{title="Taxation"} s'apprennent plus rapidement que le commerce, ne [travaillez][cmd-work-fr-id]{title="WORK"} **qu'en cas d'urgence** pour éviter la famine.  
 
 ## Mage
 
@@ -73,7 +73,7 @@ Les unités qui ont de l'argent ou qui reçoivent de l'argent utilisent toujours
 
 <!-- TODO: add orders example otherwise it"s unclear  -->
 Par exemple, vous créez une nouvelle unité, recrutez un [Chat][chats]{"title=Cat"} (coûte 90 silver).  
-Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr]{title="LEARN"} le [divertissement][skill-divertissement-id]{title="Entertainment"} le tour suivant (coûtera 10 silver de plus d'entretien).  
+Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr-id]{title="LEARN"} le [divertissement][skill-divertissement-id]{title="Entertainment"} le tour suivant (coûtera 10 silver de plus d'entretien).  
 
 Dans cette situation, il ne suffit pas de lui donner 20 silver pour le temps de trajet et le tour d'apprentissage.  
 Il faudra en fait lui donner en plus 90 silver pour votre propre recrutement, sinon, l'unité arrivera [affamée][starvation-fr-id] dans la région voisine.  
@@ -85,8 +85,3 @@ Sécurisez les régions voisines importantes, mais seulement si vous en avez les
 En règle générale, il ne suffit pas de placer un artiste (unité de divertissement) dans la montagne voisine si elle ne peut pas la garder.  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Grundlagen&oldid=17000] -->
-
-[cmd-attack-fr]: [[cmd-attack-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-learn-fr]: [[cmd-learn-fr]]
-[cmd-work-fr]: [[cmd-work-fr]]

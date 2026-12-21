@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: cmd-email-fr
 ---
+
+[](){ #cmd-email-fr-id }
+
 # `EMAIL`
 
 **`EMAIL`**`"`*`mon-adresse-email@example.com`*`"`  

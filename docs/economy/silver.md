@@ -194,14 +194,14 @@ Every type of trade good has a certain base price (see table below). The number 
 <div class="sortable" markdown="1">
 
 | Luxury good | Base price | Weight UW/lbs |
-|-------------|------------|---------------|
-| balm        | 4          | 2             |
-| oil         | 3          | 3             |
-| spice       | 5          | 2             |
-| silk        | 6          | 3             |
-| gem         | 7          | 1             |
-| incense     | 4          | 2             |
-| myrrh       | 5          | 2             |
+|-------------|:----------:|:-------------:|
+| balm        |     4      |       2       |
+| oil         |     3      |       3       |
+| spice       |     5      |       2       |
+| silk        |     6      |       3       |
+| gem         |     7      |       1       |
+| incense     |     4      |       2       |
+| myrrh       |     5      |       2       |
 
 </div>
 
@@ -223,17 +223,31 @@ It's worth equipping a ship and setting sail. Although it is possible to trade w
 
 ### Luxury goods
 
+[](){ #balm-id }
+
 #### Balm
+
+[](){ #gem-id }
 
 #### Gem
 
+[](){ #incense-id }
+
 #### Incense
+
+[](){ #oil-id }
 
 #### Oil
 
+[](){ #myrrh-id }
+
 #### Myrrh
 
+[](){ #silk-id }
+
 #### Silk
+
+[](){ #spice-id }
 
 #### Spice
 

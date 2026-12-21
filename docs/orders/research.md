@@ -3,6 +3,8 @@
 alias: cmd-research
 ---
 
+[](){ #cmd-research-id }
+
 # `RESEARCH`
 
 *[long order][short-and-long-orders].*  

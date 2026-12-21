@@ -16,10 +16,10 @@ Ablegen können Schiffe überall, man kann also Schiffe in allen Küstenregionen
 Schiffe können aber nicht direkt - ohne über eine Ozeanregion zu segeln - von einer Küste in die benachbarte Küstenregion gelangen.  
 Ebenso können sie nicht in alle Richtungen ablegen, sondern nur in die Richtung, aus der sie kamen und deren Nachbarrichtungen.  
 Ein Schiff, welches aus Osten kam (im Report steht dann auch "Ostküste"), kann also nach Osten, Nordosten und Südosten ablegen.  
-Verfügt eine Region jedoch über einen Hafen, dann können Schiffe des Hafeneigners und von Parteien, die vom Hafeneigner [HELFE][bef-helfe] BEWACHE haben, auch in andere Richtungen ablegen, sofern es sich um Ozeanregionen handelt.
+Verfügt eine Region jedoch über einen Hafen, dann können Schiffe des Hafeneigners und von Parteien, die vom Hafeneigner [HELFE][cmd-help-de-id] BEWACHE haben, auch in andere Richtungen ablegen, sofern es sich um Ozeanregionen handelt.
 
 Auf hoher See - das sind Ozeanregionen, an die keine Landregion grenzt - können Schiffe durch Stürme in eine Nachbarregion abtreiben und Schaden nehmen.  
-Die gilt nicht für Schiffe die [`FOLGE`][bef-folge] oder [Piraterie][piraterie-de-id] ausführen.
+Die gilt nicht für Schiffe die [`FOLGE`][cmd-follow-de-id] oder [Piraterie][piraterie-de-id] ausführen.
 
 Um ein Schiff segeln zu können, braucht eine ausgebildete Crew, sprich Einheiten, die das Talent Segeln erlernt haben.  
 In der folgenden Tabelle steht unter "Kapitän" die Talentstufe, den der Kapitän oder die Kapitänin (die erste Einheit auf dem Schiff im Report) des Schiffes in Segeln haben muss.  
@@ -74,26 +74,26 @@ Die Gewichte der Gegenstände sind im Abschnitt über [Waren][waren] zu finden, 
 Es ist möglich, mehrere Schiffe zu einem [Konvoi][konvoi-id] zusammenzufassen.  
 Die Details hierzu sind im Kapitel über [Schiffe][schiff] beschrieben.
 
-Reguläre Personen, die sich auf einem Ozeanfeld befinden, können keine langen Befehle ausführen (Ausnahme sind die Meermenschen) - außer der Besitzereinheit natürlich, die das Schiff mit [NACH][bef-nach] oder [`ROUTE`][bef-route] steuert.  
-Bis zu 100 Meermenschen können in einer Ozean-Region mit dem Befehl [`ARBEITE`][bef-arbeite] je 10 Silber verdienen.  
+Reguläre Personen, die sich auf einem Ozeanfeld befinden, können keine langen Befehle ausführen (Ausnahme sind die Meermenschen) - außer der Besitzereinheit natürlich, die das Schiff mit [NACH][cmd-move-de-id] oder [`ROUTE`][cmd-route-de-id] steuert.  
+Bis zu 100 Meermenschen können in einer Ozean-Region mit dem Befehl [`ARBEITE`][cmd-work-de-id] je 10 Silber verdienen.  
 Trotzdem verbrauchen alle Einheiten auf dem Schiff den wöchentlichen Unterhalt, es sollte also stets genug Silber an Bord haben.
 
 Befindet sich das Schiff an Land, können alle Einheiten an Bord etwas tun; sie gehen sozusagen zur Arbeit an Land.  
 Dies können sie auch noch dann, wenn das Schiff in derselben Runde ablegt.  
 Zusätzlich zur normalen Wirkung von Bewachung können sie, wenn die Region von einer nicht-alliierten Partei bewacht wird, jedoch kein [Geld verdienen][geld] auch nicht mit Arbeiten, Unterhalten oder Handeln.
 
-Wollen Einheiten ein Schiff verlassen, so müssen sie dies erst mit [`VERLASSE`][bef-verlasse] tun.  
+Wollen Einheiten ein Schiff verlassen, so müssen sie dies erst mit [`VERLASSE`][cmd-leave-de-id] tun.  
 Sofern die Region nicht von einer nicht-alliierten Partei bewacht wird, können die Einheiten sich dann mit NACH sofort bewegen, ansonsten erst in der kommenden Runde.  
-Dies gilt natürlich genauso für [`FAHRE`][bef-fahre] und [`TRANSPORTIERE`][bef-transportiere].
+Dies gilt natürlich genauso für [`FAHRE`][cmd-ride-de-id] und [`TRANSPORTIERE`][cmd-carry-de-id].
 
 ## Anschwimmen
 
 [Meermenschen][meermenschen] können von einem Schiff, welches sich in einer Ozean-Regionen direkt neben Land-Regionen befindet, an Land schwimmen, nicht aber umgekehrt.  
-Dies funktioniert wie die normale Bewegung mit [NACH][bef-nach] und nur dann, wenn die Einheit nicht überladen ist.  
+Dies funktioniert wie die normale Bewegung mit [NACH][cmd-move-de-id] und nur dann, wenn die Einheit nicht überladen ist.  
 Dabei können sie zwar Gegenstände mitnehmen, aber keine Pferde, selbst wenn die anschwimmende Einheit diese normalerweise tragen könnte.  
-Auch [Transportieren][bef-transportiere] von Personen anderer Rassen ist so nicht möglich, Meermenschen können sich aber gegenseitig transportieren.  
+Auch [Transportieren][cmd-carry-de-id] von Personen anderer Rassen ist so nicht möglich, Meermenschen können sich aber gegenseitig transportieren.  
 Diese Bewegung findet vor der Bewegung von Schiffen statt, ein Schiff kann also Einheiten absetzen und dann weiterfahren.  
-[`VERLASSE`][bef-verlasse] ist beim Anschwimmen nicht notwendig, beziehungsweise sogar ein Fehler.
+[`VERLASSE`][cmd-leave-de-id] ist beim Anschwimmen nicht notwendig, beziehungsweise sogar ein Fehler.
 
 ## Schiffsschaden
 
@@ -120,7 +120,7 @@ Bei folgenden Ereignissen nimmt ein Schiff Schaden:
 - ist das Schiff ohne Besitzer, nimmt es 5&nbsp;% Schaden
 - treibt das Schiff ab, nimmt es 2&nbsp;% Schaden
 
-Ein Schaden am Schiff kann mit [`MACHE [`*`stufen`*`] SCHIFF [`*`schiff-nr`*`]`][1] ausgebessert werden, genau so, als sei das Schiff noch nicht fertig gebaut.
+Ein Schaden am Schiff kann mit [`MACHE [`*`stufen`*`] SCHIFF [`*`schiff-nr`*`]`][cmd-make-de-id] ausgebessert werden, genau so, als sei das Schiff noch nicht fertig gebaut.
 
 Spielererfahrung: Schiff im Sturm abgetrieben; was ist passiert?
 
@@ -137,14 +137,3 @@ Dann bekommt es einen Schubs zur Seite und führt danach noch die restlichen Bew
 Weiterlesen: [Produktion][produktion].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiffsreise&oldid=15813] -->
-
-[1]: [[bef-mache]]
-
-[bef-arbeite]: [[bef-arbeite]]
-[bef-fahre]: [[bef-fahre]]
-[bef-folge]: [[bef-folge]]
-[bef-helfe]: [[bef-helfe]]
-[bef-nach]: [[bef-nach]]
-[bef-route]: [[bef-route]]
-[bef-transportiere]: [[bef-transportiere]]
-[bef-verlasse]: [[bef-verlasse]]

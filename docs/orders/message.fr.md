@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: cmd-message-fr
 ---
+
+[](){ #cmd-message-fr-id }
+
 # `MESSAGE`
 
 **`MESSAGE`**` UNIT `*`unit id`*`"`*`text`*`"`  

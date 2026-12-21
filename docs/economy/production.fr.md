@@ -12,7 +12,7 @@ Diverses choses peuvent être produites dans Eressea.
 Il existe des [ressources][ressources] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][bateaux-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][routes-id] et des [potions][alchimie].  
 Pour pouvoir produire, il faut posséder les compétences appropriées.  
 
-La plupart des productions s"effectuent avec l'ordre [`MAKE`*`<number>`*` `*`item`*][cmd-make-fr], par exemple `MAKE Iron`, `MAKE Sword` ou `MAKE 15 Elvenbow`.  
+La plupart des productions s"effectuent avec l'ordre [`MAKE`*`<number>`*` `*`item`*][cmd-make-fr-id], par exemple `MAKE Iron`, `MAKE Sword` ou `MAKE 15 Elvenbow`.  
 
 Selon l'objet, un niveau de compétence différent est requis pour pouvoir le produire.  
 La majorité des [ressources][ressources] ne nécessitent qu'une connaissance de base des compétences correspondantes (niveau 1), tandis que la plupart des [objets][objets] nécessitent des niveaux de compétence plus élevés.  
@@ -80,5 +80,3 @@ Pour faciliter la collecte, il existe une [réserve d'objets][reserve-d-objets-i
 Poursuivre la lecture : [ressources][ressources].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Produktion&oldid=16875] -->
-
-[cmd-make-fr]: [[cmd-make-fr]]

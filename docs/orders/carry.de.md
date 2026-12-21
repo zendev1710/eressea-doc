@@ -3,6 +3,8 @@
 alias: bef-transportiere
 ---
 
+[](){ #cmd-carry-de-id }
+
 # `TRANSPORTIERE`
 
 *`FAHRE` ist ein [langer Befehl][kurze-und-lange-befehle]*.  
@@ -39,10 +41,7 @@ Partei 300:
 ## Siehe auch
 
 - [Reisen][reisen]
-- [NACH][bef-nach]
-- [`ROUTE`][bef-route]
+- [NACH][cmd-move-de-id]
+- [`ROUTE`][cmd-route-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=FAHRE&oldid=16721] -->
-
-[bef-nach]: [[bef-nach]]
-[bef-route]: [[bef-route]]

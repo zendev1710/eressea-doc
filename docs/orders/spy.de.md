@@ -3,6 +3,8 @@
 alias: bef-spioniere
 ---
 
+[](){ #cmd-spy-de-id }
+
 # `SPIONIERE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*  

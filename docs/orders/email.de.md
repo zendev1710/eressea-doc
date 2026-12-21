@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-email
 ---
+
+[](){ #cmd-email-de-id }
+
 # `EMAIL`
 
 **`EMAIL`**`"`*`adresse@example.com`*`"`  

@@ -3,6 +3,8 @@
 alias: cmd-cast
 ---
 
+[](){ #cmd-cast-id }
+
 # `CAST`
 
 *[Short order][short-and-long-orders][^1].*  

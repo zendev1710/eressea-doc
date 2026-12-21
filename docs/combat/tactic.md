@@ -19,12 +19,12 @@ There are also some racial bonuses to the Tactics skill that depend on the terra
 
 <div class="sortable" markdown="1">
 
-| Race   | Terrain           | Bonus/Malus |
-|--------|-------------------|:-----------:|
-| Elf    | Forest            | +2          |
-| Dwarf  | Mountain, Glacier | +1          |
-| Insect | Swamps, Desert    | +1          |
-|        | Mountain, Glacier | -1          |
+| Race   | Terrain           | +/- |
+|--------|-------------------|:---:|
+| Elf    | Forest            | +2  |
+| Dwarf  | Mountain, Glacier | +1  |
+| Insect | Swamps, Desert    | +1  |
+|        | Mountain, Glacier | -1  |
 
 </div>
 
@@ -32,26 +32,28 @@ Insects also receive an additional bonus to the Tactics skill when they appear e
 
 <div class="sortable" markdown="1">
 
-|                    |     |       |         |            |               |                 |     |
-|--------------------|-----|-------|---------|------------|---------------|-----------------|-----|
-| Number of fighters | 1-9 | 10-99 | 100-999 | 1000-9.999 | 10.000-99.999 | 100.000-999.999 | ... |
-| bonus              | -1  | 0     | +1      | +2         | +3            | +4              | ... |
+| Number of insects fighters | 1-9 | 10-99 | 100-999 | 1000-9.999 | 10.000-99.999 | 100.000-999.999 |
+|----------------------------|:---:|:-----:|:-------:|:----------:|:-------------:|:---------------:|
+| +/-Tactics                 | -1  |   0   |   +1    |     +2     |      +3       |       +4        |
 
 </div>
->
+
+<!-- TODO: formula -->
+
 ## Inspiration
 
-To allow for a little "inspiration" and luck, each tactician receives a random bonus that starts at 0 and can become very large, with the probability of this becoming smaller and smaller the larger the bonus is. If a tactician unit consists of several people, the dice are rolled once for each person.
+To allow for a little "inspiration" and luck, each tactician receives a random bonus that starts at 0 and can become very large, with the probability of this becoming smaller and smaller the larger the bonus is.
+If a tactician unit consists of several people, the dice are rolled once for each person.
 
 <div class="sortable" markdown="1">
 
-| Probability | Bonus | Other      |
-|------------:|:-----:|------------|
-|         40% |  +0   |            |
-|         30% |  +1   |            |
-|         20% |  +2   |            |
-|          7% |  +3   |            |
-|          3% |  +3   | roll again |
+| Probability | +Tactics | Other      |
+|------------:|:--------:|------------|
+|         40% |    +0    |            |
+|         30% |    +1    |            |
+|         20% |    +2    |            |
+|          7% |    +3    |            |
+|          3% |    +3    | roll again |
 
 </div>
 
@@ -71,7 +73,7 @@ You can therefore (also) replace a lack of class in Tacticians with mass, but it
 
 ## See also
 
-- [The war][tacticians-round]
+- [Tactician's round][tactician-round-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Taktik/en&oldid=9952] -->
 

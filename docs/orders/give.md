@@ -3,6 +3,8 @@
 alias: cmd-give
 ---
 
+[](){ #cmd-give-id }
+
 # `GIVE`
 
 `GIVE <unit-id> <amount> <item>`  

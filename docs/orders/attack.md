@@ -3,6 +3,8 @@
 alias: cmd-attack
 ---
 
+[](){ #cmd-attack-id }
+
 # `ATTACK`
 
 **`ATTACK <unit-id>`**  

@@ -3,6 +3,8 @@
 alias: bef-lerne
 ---
 
+[](){ #cmd-learn-de-id }
+
 # `LERNE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*
@@ -20,11 +22,8 @@ Mit `LERNE`*`Taktik`*`200` kann man Tools wie [ECheck][echeck-de-id] mitteilen, 
 
 - [Talente erlernen][talente-erlernen]
 
-- Durch den Einsatz von [Lehrern][bef-lehre] kann man die benötigten Lernzeiten halbieren.
+- Durch den Einsatz von [Lehrern][cmd-teach-de-id] kann man die benötigten Lernzeiten halbieren.
 
-- Durch den Befehl [LERNE AUTO][bef-lerne-auto] versucht der Server das Lernen und Lehren in einer Region innerhalb einer Partei zu automatisieren. Eine Mischung von `LEHRE` und `LERNE AUTO` ist allerdings nicht möglich.
+- Durch den Befehl [LERNE AUTO][cmd-learn-auto-de-id] versucht der Server das Lernen und Lehren in einer Region innerhalb einer Partei zu automatisieren. Eine Mischung von `LEHRE` und `LERNE AUTO` ist allerdings nicht möglich.
 
 <!-- From [https://wiki.eressea.de/index.php?title=LERNE&oldid=16727] -->
-
-[bef-lehre]: [[bef-lehre]]
-[bef-lerne-auto]: [[bef-lerne-auto]]

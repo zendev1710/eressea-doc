@@ -3,6 +3,8 @@
 alias: cmd-option-fr
 ---
 
+[](){ #cmd-option-fr-id }
+
 # `OPTION`
 
 **OPTION**&nbsp;ADDRESSES|COMPUTER|PLAINTEXT|SCORE|SHOWSKCHANGE|STATISTICS|TEMPLATE&nbsp;&#91;NOT&#93;  
@@ -94,8 +96,6 @@ Avant d'être envoyé par email par le serveur au joueur, le fichier corresponda
 La [réserve d'objets][reserve-d-objets-id] et la [réserve d'argent][reserve-d-argent-id] sont donc toujours actives.  
 
 !!! note "rappel"
-    Les unités peuvent utiliser l'ordre [`RESERVE`][cmd-reserve-fr] pour sécuriser des objets, empêchant ainsi d'autres unités de les prendre et de les consommer.  
+    Les unités peuvent utiliser l'ordre [`RESERVE`][cmd-reserve-fr-id] pour sécuriser des objets, empêchant ainsi d'autres unités de les prendre et de les consommer.  
 
 <!-- From [https://wiki.eressea.de/index.php?title=OPTION&oldid=16703] -->
-
-[cmd-reserve-fr]: [[cmd-reserve-fr]]

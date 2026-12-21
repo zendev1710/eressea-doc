@@ -3,6 +3,8 @@
 alias: bef-forsche
 ---
 
+[](){ #cmd-research-de-id }
+
 # `FORSCHE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*  

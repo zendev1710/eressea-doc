@@ -7,7 +7,7 @@ alias: conseils-pour-debutants
 
 Lorsque vous renseignez les ordres, assurez-vous d'avoir utilisé l'identifiant de faction et les identifiants d'unité corrects.  
 
-[Définissez un mot de passe][cmd-password-fr] et n'oubliez pas de le mémoriser.  
+[Définissez un mot de passe][cmd-password-fr-id] et n'oubliez pas de le mémoriser.  
 
 C'est plus intéressant pour tout le monde si vous donnes des noms originaux à votre faction et à toutes vos unités.  
 N'oubliez pas qu'Eressea est un jeu de rôle fantastique : des noms comme « Les tortionnaires télécommandés de Barney » (oui, ça a vraiment existé !) ne correspondent pas à l'ambiance d'Eressea.  
@@ -36,14 +36,14 @@ Envoyez donc quelques unités composées d'un seul soldat et donnez-leur suffisa
 
 Créez davantage d'unités et apprenez certaines compétences dont vous pensez avoir besoin lors des trois ou quatre prochains tours.  
 
-Le [divertissement][cmd-entertain-fr] est essentiel pour gagner de l'argent.  
+Le [divertissement][cmd-entertain-fr-id] est essentiel pour gagner de l'argent.  
 Sans suffisamment d'argent, votre faction ne pourra pas se développer.  
-Les [collecteurs d'impôts][cmd-tax-fr] constituent également une bonne source de revenus;  
+Les [collecteurs d'impôts][cmd-tax-fr-id] constituent également une bonne source de revenus;  
 pour cela, il vous faut, par exemple, des métaux ([exploitation minière][ressources-minieres]) ou du bois ([exploitation forestière][ressources-forestieres]) pour fabriquer des armes comme des épées ou des lances;  
 et bien sûr, les collecteurs d'impôts doivent posséder les compétences d'armes appropriées ([collecte d'impôts][collecter-les-impots], [compétences d'armes][competences-de-combat]).  
 
 La [perception][skill-perception-fr-id]{title="Perception"} est une compétence essentielle, souvent sous-estimée par les débutants.  
-Seuls les [percepteurs][cmd-tax-fr] peuvent repérer les unités camouflées et les empêcher de [piller][le-vol-la-methode-malhonnete] !  
+Seuls les [percepteurs][cmd-tax-fr-id] peuvent repérer les unités camouflées et les empêcher de [piller][le-vol-la-methode-malhonnete] !  
 Il est donc judicieux de recruter et d'entraîner au moins un percepteur par région dès le début.  
 Il est également conseillé de construire des [châteaux][chateaux]{title="Castle"} rapidement, au moins au niveau 2, ainsi que des comptoirs commerciaux (compétences requises : [maconnerie][maconnerie]{title="Masonry"} et [extraction minière][extraction-miniere]{title="Mining"} pour la pierre et [la construction des châteaux][batiments]) afin de pouvoir [commercer][le-commerce].  
 Bien sûr, il est également indispensable de former les marchands et les transports nécessaires (généralement de la cavalerie) et de les équiper [de chevaux et de chariots][horse-and-carriage-fr-id].  
@@ -79,7 +79,7 @@ UNIT sjur;          Fuhrmann Sjur [2;243$]
     ROUTE SW W PAUSE E NE PAUSE
 ```
 
-Le commentaire suivant l'ordre [`UNIT`][cmd-unit-fr] est inséré dans le modèle d'évaluation par le programme ;  
+Le commentaire suivant l'ordre [`UNIT`][cmd-unit-fr-id] est inséré dans le modèle d'évaluation par le programme ;  
 après le nom de l'unité, entre crochets, figurent le nombre de personnes qui la composent et la somme d'argent dont elle dispose (ici, 4 personnes avec 100 pièces d'argent et 2 personnes avec 243 pièces d'argent).  
 
 Attention aux coûts d'entretien.  
@@ -101,8 +101,8 @@ En cas de conflit, sachez que vous n'êtes pas seul.
 Les contacts vous permettent d'échanger des informations, comme des données cartographiques;  
 ils vous permettent de partager vos expériences et vos astuces, et l'apprentissage mutuel est particulièrement précieux.  
 
-Pour contacter d'autres factions, obtenez la liste de celles de votre région à l'aide de l'ordre [`OPTION ADDRESSES`][cmd-option-fr] et contactez-les directement.  
-Utilisez l'ordre [`MESSAGE REGION`][cmd-message-fr] pour signaler votre présence aux autres factions.  
+Pour contacter d'autres factions, obtenez la liste de celles de votre région à l'aide de l'ordre [`OPTION ADDRESSES`][cmd-option-fr-id] et contactez-les directement.  
+Utilisez l'ordre [`MESSAGE REGION`][cmd-message-fr-id] pour signaler votre présence aux autres factions.  
 
 Pour atteindre vos objectifs, ne lésinez pas sur les dépenses.  
 Le capital de départ est destiné à l'investissement.  
@@ -119,10 +119,10 @@ Pour cela, vous aurez besoin de marchands et de chariots.
 Achetez un chariot et 2 chevaux au seigneur du château, ou construisez-en un vous-même.  
 
 Il n'est pas nécessaire d'être allié à des partenaires commerciaux.  
-Utilisez l'ordre [`CONTACT`][cmd-contact-fr] pour échanger des marchandises et de l'argent avec d'autres factions sans être allié.  
+Utilisez l'ordre [`CONTACT`][cmd-contact-fr-id] pour échanger des marchandises et de l'argent avec d'autres factions sans être allié.  
 
 L'un des tableaux les plus importants de ce guide est la [séquence des ordres][sequence-des-ordres], qui indique l'ordre de traitement des ordres par le serveur.  
-Il illustre, par exemple, que vous pouvez tout à fait donner des matières premières à un forgeron le tour précédant le début de sa production ([`GIVE`][cmd-give-fr] est en position 14, [`MAKE`][cmd-make-fr] en position 22), mais vous ne pouvez pas lui donner de potions ni les utiliser immédiatement ([`USE`][cmd-use-fr] est en position 7).
+Il illustre, par exemple, que vous pouvez tout à fait donner des matières premières à un forgeron le tour précédant le début de sa production ([`GIVE`][cmd-give-fr-id] est en position 14, [`MAKE`][cmd-make-fr-id] en position 22), mais vous ne pouvez pas lui donner de potions ni les utiliser immédiatement ([`USE`][cmd-use-fr-id] est en position 7).
 
 Il n'y a pas de gagnants dans ce jeu.  
 La partie dure jusqu'à ce que vous perdiez espoir ou que vos ennemis vous aient anéantis.  
@@ -144,14 +144,3 @@ Poursuivre la lecture : [Xontormia Express][xontormia-express-fr-id].
 
 [serveur Discord d'Eressea]: https://discord.gg/JyAeYJw%7CDiscord
 [forum des Jeux PbEm]: https://web.archive.org/web/20260722020118/http://www.pbem-spiele.de/
-
-[cmd-contact-fr]: [[cmd-contact-fr]]
-[cmd-entertain-fr]: [[cmd-entertain-fr]]
-[cmd-give-fr]: [[cmd-give-fr]]
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-message-fr]: [[cmd-message-fr]]
-[cmd-option-fr]: [[cmd-option-fr]]
-[cmd-password-fr]: [[cmd-password-fr]]
-[cmd-tax-fr]: [[cmd-tax-fr]]
-[cmd-unit-fr]: [[cmd-unit-fr]]
-[cmd-use-fr]: [[cmd-use-fr]]

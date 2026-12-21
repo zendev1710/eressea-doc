@@ -3,6 +3,8 @@
 alias: cmd-learn
 ---
 
+[](){ #cmd-learn-id }
+
 # `LEARN`
 
 *[long order][short-and-long-orders].*

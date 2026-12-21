@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: bef-nummer
 ---
+
+[](){ #cmd-number-de-id }
+
 # `NUMMER`
 
 **`NUMMER EINHEIT`**`[`*`neue-nr`*`]`  

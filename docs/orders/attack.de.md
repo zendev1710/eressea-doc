@@ -3,6 +3,8 @@
 alias: bef-attackiere
 ---
 
+[](){ #cmd-attack-de-id }
+
 # `ATTACKIERE`
 
 *Pseudolanger Befehl [^1].*  
@@ -12,14 +14,14 @@ alias: bef-attackiere
 Dieser Befehl attackiert die betreffende Einheit in der aktuellen Region.
 Pro Einheit, die angegriffen werden soll, muß ein Befehl gegeben werden.
 
-Einheiten, die nicht vorne (KÄMPFE oder KÄMPFE AGGRESSIV) oder hinten (KÄMPFE HINTEN oder KÄMPFE DEFENSIV) [kämpfen][bef-kampfe-id], können auch nicht attackieren.
+Einheiten, die nicht vorne (KÄMPFE oder KÄMPFE AGGRESSIV) oder hinten (KÄMPFE HINTEN oder KÄMPFE DEFENSIV) [kämpfen][cmd-combat-de-id], können auch nicht attackieren.
 
 In den ersten Wochen ist deine Partei [immun][welpenschutz] gegen Angriffe.
 
 ## Siehe auch
 
 - [[krieg]]
-- [`KÄMPFE`][bef-kampfe-id]
+- [`KÄMPFE`][cmd-combat-de-id]
 
 [^1]: Der `ATTACKIERE`-Befehl ist ein [pseudolanger Befehl][kurze-und-lange-befehle].
 Er ist kurz in der Hinsicht, dass man mehrere `ATTACKIERE`-Befehle geben kann.

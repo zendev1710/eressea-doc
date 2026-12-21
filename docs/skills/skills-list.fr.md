@@ -5,9 +5,9 @@ alias: liste-des-competences
 
 # Liste des compétences
 
-Les compétence s'acquièrent progressivement avec l'ordre [`LEARN`][cmd-learn-fr].  
+Les compétence s'acquièrent progressivement avec l'ordre [`LEARN`][cmd-learn-fr-id].  
 
-Elles peuvent être acquises plus rapidement à l'aide d'un [maître enseignant][cmd-teach-fr]{title="TEACH"}.  
+Elles peuvent être acquises plus rapidement à l'aide d'un [maître enseignant][cmd-teach-fr-id]{title="TEACH"}.  
 
 Une unité peut apprendre une ou plusieurs des compétences décrites ci-dessous, à l'exception du [combat à mains nues][skill-combat-a-mains-nues-id]{title="Unarmed combat"}.
 
@@ -31,8 +31,8 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un alchimis
 Plus d'information :
 
 - Chapitre dédié : [l'alchimie][alchimie]
-- Ordre [`MAKE`][cmd-make-fr]
-- Ordre [`USE`][cmd-use-fr]
+- Ordre [`MAKE`][cmd-make-fr-id]
+- Ordre [`USE`][cmd-use-fr-id]
 
 ## Apprivoisement
 
@@ -44,10 +44,10 @@ Cette compétence permet d'obtenir des [chevaux][chevaux]{title="Horses"}.
 
 On peut l'utiliser de deux façons.  
 
-L'ordre [`MAKE HORSE`][cmd-make-fr] permet de capturer des chevaux présents dans la région, à raison d'un cheval par personne et par niveau.  
+L'ordre [`MAKE HORSE`][cmd-make-fr-id] permet de capturer des chevaux présents dans la région, à raison d'un cheval par personne et par niveau.  
 Bien sûr, il n'est possible de capturer qu'au maximum le nombre de chevaux présents dans la région.  
 
-L'ordre [`GROW HORSES`][cmd-grow-fr], donné par une unité se trouvant dans un [haras][haras]{title="Stable"}, permet la reproduction de chevaux.  
+L'ordre [`GROW HORSES`][cmd-grow-fr-id], donné par une unité se trouvant dans un [haras][haras]{title="Stable"}, permet la reproduction de chevaux.  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un dresseur (de chevaux).  
 
@@ -59,7 +59,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un dresseur
 
 Cette compétence permet de se battre avec une [arme d'hast][armes-dhast].  
 
-Une unité ayant acquis cette compétence et équipée d'arme(s) d'hast peut [collecter les impôts][cmd-tax-fr], à condition d'avoir également acquis la compétence de [taxation][skill-taxation-fr-id].  
+Une unité ayant acquis cette compétence et équipée d'arme(s) d'hast peut [collecter les impôts][cmd-tax-fr-id], à condition d'avoir également acquis la compétence de [taxation][skill-taxation-fr-id].  
 
 [](){ #skill-combat-a-mains-nues-id }
 
@@ -90,8 +90,8 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un marchand
 Plus d'information :
 
 - [Le commerce][le-commerce]
-- Ordre [`BUY`][cmd-buy-fr]
-- Ordre [`SELL`][cmd-sell-fr]
+- Ordre [`BUY`][cmd-buy-fr-id]
+- Ordre [`SELL`][cmd-sell-fr-id]
 
 ## Construction de routes
 
@@ -126,7 +126,7 @@ Cette compétence augmente la furtivité d'une unité.
 Une unité ayant acquis cette compétence est visible uniquement pour celles ayant un niveau de [perception][skill-perception-fr-id]{title="Perception"} supérieur ou égal à son niveau de discrétion.  
 Elle n'est pas visible des autres unités.  
 
-Une unité dissimulée grâce à sa discrétion peut aussi [voler][vol-de-silver] ou déjouer la [vigilance][cmd-guard-fr] des gardes de région.  
+Une unité dissimulée grâce à sa discrétion peut aussi [voler][vol-de-silver] ou déjouer la [vigilance][cmd-guard-fr-id] des gardes de région.  
 
 Plus d'information :  [compétence de discrétion en détail][discretion-id].  
 
@@ -184,7 +184,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un cavalier
 *Espionage (EN), Spionage (DE)*.
 <!-- cspell:enable -->
 
-Nécessaire pour utiliser l'ordre [`SPY`][cmd-spy-fr] et ainsi obtenir des informations secrètes sur les unités des autres factions (compétences, véritable appartenance à une faction...).  
+Nécessaire pour utiliser l'ordre [`SPY`][cmd-spy-fr-id] et ainsi obtenir des informations secrètes sur les unités des autres factions (compétences, véritable appartenance à une faction...).  
 
 Apprendre l'espionnage coûte 100 Silver par personne pour chaque tentative d'apprentissage.  
 
@@ -273,7 +273,7 @@ Permet de récolter des [plantes][plantes-id] pour concocter des [potions][alchi
 
 Le coût d'apprentissage est de **200 silver par semaine et par personne**.  
 
-À un niveau élevé on peut aussi utiliser les ordres [`RESEARCH HERBS`][cmd-research-fr] et [`MAKE SEEDS`][cmd-make-fr] (voir [Production][production-fr-id]) et [`PLANT`][cmd-plant-fr].  
+À un niveau élevé on peut aussi utiliser les ordres [`RESEARCH HERBS`][cmd-research-fr-id] et [`MAKE SEEDS`][cmd-make-fr-id] (voir [Production][production-fr-id]) et [`PLANT`][cmd-plant-fr-id].  
 Même avec un niveau élevé on peut ne trouver que peu ou pas de plantes.  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un herboriste.  
@@ -310,7 +310,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un mage.
 
 Capacité à se battre avec une arme de mêlée (épée, claymore, hache de guerre, épée en laen).  
 
-Une unité ayant acquis cette compétence et équipée d'arme(s) de mêlée peut [collecter les impôts][cmd-tax-fr], à condition d'avoir également acquis la compétence de [taxation][skill-taxation-fr-id].  
+Une unité ayant acquis cette compétence et équipée d'arme(s) de mêlée peut [collecter les impôts][cmd-tax-fr-id], à condition d'avoir également acquis la compétence de [taxation][skill-taxation-fr-id].  
 
 [](){ #skill-perception-fr-id }
 
@@ -335,7 +335,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un guetteur
 Capacité à abattre des arbres et des mallorns pour faire du [bois][bois]{title="Wood"}.  
 
 !!! note "Note"
-    Veillez à bien gérer les [ressources forestières][ressources-forestieres] des régions que vous [gardez][cmd-guard-fr].
+    Veillez à bien gérer les [ressources forestières][ressources-forestieres] des régions que vous [gardez][cmd-guard-fr-id].
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un bûcheron.  
 
@@ -420,16 +420,3 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un marin.
 Tous les marins sont pris en compte dans le calcul du niveau de compétence pour l'équipage.  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Liste\_der\_Talente/fr&oldid=15211] -->
-
-[cmd-buy-fr]: [[cmd-buy-fr]]
-[cmd-grow-fr]: [[cmd-grow-fr]]
-[cmd-guard-fr]: [[cmd-guard-fr]]
-[cmd-make-fr]: [[cmd-make-fr]]
-[cmd-research-fr]: [[cmd-research-fr]]
-[cmd-tax-fr]: [[cmd-tax-fr]]
-[cmd-teach-fr]: [[cmd-teach-fr]]
-[cmd-learn-fr]: [[cmd-learn-fr]]
-[cmd-use-fr]: [[cmd-use-fr]]
-[cmd-sell-fr]: [[cmd-sell-fr]]
-[cmd-plant-fr]: [[cmd-plant-fr]]
-[cmd-spy-fr]: [[cmd-spy-fr]]

@@ -16,7 +16,7 @@ La magie est un moyen mystique et puissant de changer et de créer des choses et
 Chaque faction doit choisir l'une des cinq [écoles de magie][ecoles-de-magie-id] parmi [Illaun][sorts-illaun], [Tybied][sorts-tybied], [Gwyrrd][sorts-gwyrrd], [Cerddor][sorts-cerddor] ou [Draig][sorts-draig].  
 
 L'École de Magie de la faction est déterminée par la toute première unité qui apprend la magie dans la faction.
-Cela se fait à l'aide de l'ordre [`LEARN MAGIC "<école de magie>"`][cmd-learn-fr].  
+Cela se fait à l'aide de l'ordre [`LEARN MAGIC "<école de magie>"`][cmd-learn-fr-id].  
 En conséquence, l'ordre est maintenant simplement appelé `LEARN MAGIC <école de magie>"` et tous les mages d'une [faction][faction] apprennent alors automatiquement l'École de Magie choisie par la faction.  
 Il est cependant possible de passer l'ordre `LEARN MAGIC "<école de magie>"` pour plusieurs unités si vous ne savez pas quelle unité viendra en premier.  
 
@@ -61,7 +61,7 @@ Un mage Draig ne peut donc pas enseigner à un mage Illaun.
 
 Si une unité de mage n'a pas assez d'argent pour apprendre, elle n'apprendra que proportionnellement à la quantité d'argent qu'elle peut payer chaque tour.  
 
-La magie peut également être [apprise par la pratique][skills-progression-by-use-fr-id] (avec l'ordre [`CAST`][cmd-cast-fr]).  
+La magie peut également être [apprise par la pratique][skills-progression-by-use-fr-id] (avec l'ordre [`CAST`][cmd-cast-fr-id]).  
 Peu importe que l'unité lance un ou plusieurs sorts par tour.  
 Bien entendu, l’apprentissage par l’application ne coûte pas d’argent.  
 
@@ -70,7 +70,7 @@ Bien entendu, l’apprentissage par l’application ne coûte pas d’argent.
 À chaque niveau que l'unité gagne en magie, elle peut acquérir de nouveaux sorts.  
 Il y a actuellement un sort dans chaque niveau, dans des cas exceptionnels plusieurs voire aucun.  
 Une fois que vous avez atteint un nouveau niveau, les paroles sont décrites dans l'évaluation.  
-Si vous avez oublié la description, vous pouvez la faire afficher à nouveau à l'aide de l'ordre [`SHOW`][cmd-show-fr].
+Si vous avez oublié la description, vous pouvez la faire afficher à nouveau à l'aide de l'ordre [`SHOW`][cmd-show-fr-id].
 <!-- TODO: translate -->
 ```text
                                      Wunderdoktor
@@ -120,13 +120,13 @@ ou alors
 
 Il existe des sorts normaux, des sorts de pré-combat, des sorts de combat et des sorts d'après-combat.
 
-Les sorts normaux sont lancés à l'aide de la commande [`CAST`][cmd-cast-fr].  
+Les sorts normaux sont lancés à l'aide de la commande [`CAST`][cmd-cast-fr-id].  
 Leur effet se produit soit [immédiatement][sequence-des-ordres] soit parfois plus tard, par exemple au début du tour suivant.  
 
 Les trois types de sorts de combat ne peuvent jamais être lancés en utilisant `CAST`.  
 Au lieu de cela, ils sont lancés lorsque l’unité est activement engagée dans un combat.  
-Les trois types peuvent être définis avec l'ordre [`COMBATSPELL LEVEL n "<sort>"`][cmd-combatspell-fr].  
-Vous pouvez supprimer un sort de combat spécifique avec l'ordre `COMBATSPELL "<sort>" NOT`, ou supprimer tous les sorts de combat définis, avec [`COMBATSPELL NOT`][cmd-combatspell-fr].  
+Les trois types peuvent être définis avec l'ordre [`COMBATSPELL LEVEL n "<sort>"`][cmd-combatspell-fr-id].  
+Vous pouvez supprimer un sort de combat spécifique avec l'ordre `COMBATSPELL "<sort>" NOT`, ou supprimer tous les sorts de combat définis, avec [`COMBATSPELL NOT`][cmd-combatspell-fr-id].  
 Les sorts de combat fonctionnent un peu comme les ordres [`COMBAT`][lignes-de-combat], c'est-à-dire qu'une fois définis, ils restent enregistrés.  
 Une unité peut avoir au maximum un sort de pré-combat, un sort de combat et un sort de post-combat.  
 Par exemple, si l'unité possède déjà un sort de pré-combat et qu'elle lance un nouveau sort de pré-combat, l'ancien est remplacé par le nouveau.
@@ -150,7 +150,7 @@ Syntax:
 ```
 <!-- TODO check if below is what german text meant -->
 Si un mage active des sorts de combat, ceux-ci sont automatiquement lancés dès qu'il participe au combat : soit en donnant l'ordre `ATTACK` lui-même, soit en étant entraîné dans la bataille par une attaque ciblant son camp (voir [Les camps dans une bataille][les-camps-dans-une-bataille]).  
-Cela peut également se produire même s'il est au statut de combat `COMBAT NOT` ou `FLEE`, dès lors qu'il est explicitement attaqué avec l'ordre [`ATTACK`][cmd-attack-fr] !
+Cela peut également se produire même s'il est au statut de combat `COMBAT NOT` ou `FLEE`, dès lors qu'il est explicitement attaqué avec l'ordre [`ATTACK`][cmd-attack-fr-id] !
 
 Un sort de pré-combat ou de post-combat est lancé une fois avant ou après le début du combat.  
 Un sort de combat normal une fois par round de combat, à condition que l'unité ait encore suffisamment d'aura (voir [aura][aura-fr-id]) et qu'elle soit encore en vie.
@@ -178,7 +178,7 @@ D'autre part, il existe des sorts (et éventuellement d'autres choses) qui coût
 Cela signifie que l'unité peut alors stocker moins d'aura maximale.  
 Il s’agit généralement de sorts ou d’artefacts magiques très puissants qui provoquent des effets permanents.
 
-[`CAST`][cmd-cast-fr] est un ordre pseudo-long comparable à [`ATTACK`][cmd-attack-fr].  
+[`CAST`][cmd-cast-fr-id] est un ordre pseudo-long comparable à [`ATTACK`][cmd-attack-fr-id].  
 Une unité peut donc lancer des sorts plusieurs fois par tour, mais ne peut exécuter aucun autre ordre long.  
 Mais il y a un hic : les coûts d’aura des sorts augmentent.  
 Le premier sort lancé par l'unité au cours d'un round coûte l'aura normale spécifiée dans le sort.  
@@ -247,7 +247,7 @@ CAST REGION <x> <y> "<Sort>"
 ```
 
 Le sort est ensuite lancé dans la région spécifiée.  
-Les coordonnées X et Y font référence au [`ORIGIN`][cmd-origin-fr].  
+Les coordonnées X et Y font référence au [`ORIGIN`][cmd-origin-fr-id].  
 Cependant, cette modification augmente le coût de tous les composants du sort de façon exponentielle.  
 Le **coût** des composants matériels et de l'aura **est doublé par région de distance** entre l'emplacement de l'unité et la cible.  
 
@@ -303,8 +303,8 @@ D'autres sorts, désignés spécifiquement comme sorts de **Magie en mer** marqu
 ### Magie sur les gens et les objets
 
 Certains sorts peuvent être utilisés pour influencer avec la magie des personnes et des objets.  
-Il est à noter que la grande majorité des sorts à lancer sur des unités amies nécessitent que l'unité cible contacte le mage avec [`CONTACT`][cmd-contact-fr].  
-Les téléportations et autres enchantements peuvent être bien intentionnés, mais peuvent souvent être utilisés pour des méfaits, et avec [`CONTACT`][cmd-contact-fr], la cible signale qu'elle accepte l'enchantement.  
+Il est à noter que la grande majorité des sorts à lancer sur des unités amies nécessitent que l'unité cible contacte le mage avec [`CONTACT`][cmd-contact-fr-id].  
+Les téléportations et autres enchantements peuvent être bien intentionnés, mais peuvent souvent être utilisés pour des méfaits, et avec [`CONTACT`][cmd-contact-fr-id], la cible signale qu'elle accepte l'enchantement.  
 
 ### Rang
 
@@ -431,7 +431,7 @@ Ce fait est peut-être la seule raison pour laquelle l'Astral est resté une app
 Quiconque pénètre dans l'Astral - cela n'est possible que grâce à certains [sorts][liste-des-sorts] - disparaît complètement du monde réel.  
 Comme le monde réel, l’Astral est divisé en régions dont les points cardinaux sont connus.  
 Les unités situées en un point de l'Astral apparaissent dans le rapport et sont jouées comme les autres unités.  
-Vous pouvez ainsi recevoir des ordres comme [`MOVE`][cmd-move-fr] et [`ATTACK`][cmd-attack-fr] et interagir avec d'autres entités de l'Astral.  
+Vous pouvez ainsi recevoir des ordres comme [`MOVE`][cmd-move-fr-id] et [`ATTACK`][cmd-attack-fr-id] et interagir avec d'autres entités de l'Astral.  
 Ils ne peuvent communiquer avec le monde normal que par magie.  
 
 Les sens des créatures du monde sont incapables de percevoir concrètement l'environnement de l'Astral.  
@@ -474,12 +474,3 @@ C'est pourquoi il existe désormais une [liste des sorts][liste-des-sorts] et un
 Poursuivre la lecture : [écoles de magie][ecoles-de-magie-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magie/de&oldid=16363] -->
-
-[cmd-attack-fr]: [[cmd-attack-fr]]
-[cmd-cast-fr]: [[cmd-cast-fr]]
-[cmd-combatspell-fr]: [[cmd-combatspell-fr]]
-[cmd-contact-fr]: [[cmd-contact-fr]]
-[cmd-learn-fr]: [[cmd-learn-fr]]
-[cmd-move-fr]: [[cmd-move-fr]]
-[cmd-show-fr]: [[cmd-show-fr]]
-[cmd-origin-fr]: [[cmd-origin-fr]]

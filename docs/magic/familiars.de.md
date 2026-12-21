@@ -20,7 +20,7 @@ Auch solche Vertraute besitzen jedoch zusätzlich die Fähigkeit, auf die Zauber
 Außerdem können viele Vertraute bestimmte Talente lernen oder haben besondere Fähigkeiten.
 Aufgrund ihrer grundlegend anderen Sichtweise, können sie jedoch ihr Wissen nicht durch Lehren weitergeben.
 Der Vertraute verleiht dem Magier einen Bonus in Höhe des halben Talentwertes auf jedes Talent (ausgenommen Magie), welches der Vertraute beherrscht.
-Einem Magier sei jedenfalls angeraten, sich diese Fähigkeiten seines Vertrauten über ein [`ZEIGE`][bef-zeige] genau in Erinnerung zu rufen.
+Einem Magier sei jedenfalls angeraten, sich diese Fähigkeiten seines Vertrauten über ein [`ZEIGE`][cmd-show-de-id] genau in Erinnerung zu rufen.
 
 ## Vertrautenrassen
 
@@ -248,5 +248,3 @@ Spielererfahrung: Ein Meermensch sollte sich nicht unbedingt neben einen Binnens
 Allerdings ist bisher auch nicht gut verstanden, inwieweit man in einer Region ohne Zugang zu einem Ozeanfeld (See oder Meer) einen schwimmenden Vertrauten rufen kann, oder wie das die Chancen verändert eine andere Vertrautenrasse zu bekommen.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Vertraute&oldid=15826] -->
-
-[bef-zeige]: [[bef-zeige]]

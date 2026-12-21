@@ -13,12 +13,12 @@ Du scheidest aus dem Spiel aus, wenn deine Partei keine Mitglieder mehr hat - we
 ## Einheiten
 
 Das Spiel beginnt die Partei mit einer **Einheit**, bestehend aus einer Person mit 2&nbsp;500 Silber, 10 Holz, 4 Steinen und einem [rassenspezifischen Startgeschenk][start-der-6-welt].  
-Ein Tip: Wenn du nicht weißt, was du da hast, probiere mal [`ZEIGE "`*`Gegenstand`*`"`].  
+Ein Tip: Wenn du nicht weißt, was du da hast, probiere mal [`ZEIGE "`*`Gegenstand`*`"`][cmd-show-de-id].  
 Diese erste Person ist in keiner Weise speziell; es ist einfach die erste Person, die zur neuen Partei gehört.  
 Du kannst nun weitere Personen [rekrutieren][rekrutieren], später dann [Gegenstände produzieren][waren], [Gebäude][buildings-de-id] und [Schiffe][schiff] bauen, [Pferde][pferd-und-wagen] zähmen, [Waffen][kriegstabellen] schmieden und so weiter.
 
-Neue Einheiten werden gemacht, indem du mit einer bestehenden Einheit eine neue generierst ([`MACHE TEMP`]).  
-Eine neue Einheit enthält noch keine Leute; diese müssen entweder von einer bestehenden in die neue Einheit [transferiert][bef-gib] oder frisch rekrutiert werden, wozu die Einheit dann das notwendige [Geld][ausgaben] bekommen muss.  
+Neue Einheiten werden gemacht, indem du mit einer bestehenden Einheit eine neue generierst ([`MACHE TEMP`][cmd-make-de-id]).  
+Eine neue Einheit enthält noch keine Leute; diese müssen entweder von einer bestehenden in die neue Einheit [transferiert][cmd-give-de-id] oder frisch rekrutiert werden, wozu die Einheit dann das notwendige [Geld][ausgaben] bekommen muss.  
 Einheiten, die von Einheiten auf Schiffen oder in Gebäuden gemacht werden, starten dort, also auf dem Schiff bzw. in dem Gebäude.
 
 Eine Partei kann nicht mehr als eine bestimmte Zahl von Einheiten, bekannt als das **Einheitenlimit**, haben.  
@@ -54,13 +54,13 @@ Zudem werden Besitz und, falls die Information verfügbar ist, Talente angezeigt
 Diese erste Einheit des Beispiels ist die Einheit der Partei, die diesen Report bekam.  
 Sie besteht aus einem Menschen der eigenen Partei (wird nicht angezeigt), hat 20 Silber und kann mit Hiebwaffen kämpfen: in diesem Talent hat die Einheit die Stufe 1.  
 Das Talent [Steuereintreiben][skill-steuereintreiben-id] beherrscht sie auf Stufe 2 (näheres im Kapitel [zu den Talenten][talente]).  
-Wie man sieht, hat Konrad Rabenhelm ein Schwert. "TREIBE" ist der so genannte [Defaultbefehl]. Bekommt diese Einheit keine neuen Befehle für die nächste Runde, so wird sie weiterhin Steuern eintreiben.  
+Wie man sieht, hat Konrad Rabenhelm ein Schwert. "TREIBE" ist der so genannte [Defaultbefehl][cmd-default-de-id]. Bekommt diese Einheit keine neuen Befehle für die nächste Runde, so wird sie weiterhin Steuern eintreiben.  
 Im NR wird immer nur ein Defaultbefehl angezeigt, aber die Einheit kann unter Umständen mehrere haben, die nur im CR oder in der Zugvorlage sichtbar sind.  
 Das wird im Kapitel über [Befehle][befehl] weiter erklärt.
 
-Einheiten haben einen "Kampfstatus", in diesem Fall "vorne". Die Einzelheiten kannst du im Kapital [Krieg][krieg] im Abschnitt [Kampfreihen][die-schlacht] sowie in der Erklärung zum Befehl [KÄMPFE][bef-kampfe-id] nachlesen.
+Einheiten haben einen "Kampfstatus", in diesem Fall "vorne". Die Einzelheiten kannst du im Kapital [Krieg][krieg] im Abschnitt [Kampfreihen][die-schlacht] sowie in der Erklärung zum Befehl [KÄMPFE][cmd-combat-de-id] nachlesen.
 
-Eine Einheit kann eine Region bewachen (zu den Auswirkungen siehe [`BEWACHE`][bef-bewache]).  
+Eine Einheit kann eine Region bewachen (zu den Auswirkungen siehe [`BEWACHE`][cmd-guard-de-id]).  
 In diesem Fall steht bei ihr zusätzlich "bewacht die Region".
 
 Schlussendlich kann eine Einheit durch einen [Kampf][krieg] oder durch [Hunger][starvation-de-id] verwundet sein.  
@@ -70,8 +70,8 @@ Die nächste Einheit hat die Nummer 2ow, besteht aus einem [Zwergen][zwerge] und
 Das heißt, dass sie mehr als 500 Silber bei sich hat.  
 Hätte sie gar mehr als 5&nbsp;000 Silber bei sich, sähe man eine Silberkassette.  
 Hätte sie nur 500 Silber oder weniger, würde man bei einer fremden Einheit gar nichts sehen.  
-Welcher Partei die fremde Einheit angehört, kann man nicht sehen, denn sie hat sich [parteigetarnt], verbirgt also ihre Parteizugehörigkeit.  
-Dies ist bei Botschaftern natürlich keine besonders kluge Wahl, da die anderen Spielenden so auch nicht an die E-Mail-Adresse der Partei kommen. Du kannst einer solchen Einheit höchstens eine [`BOTSCHAFT`][bef-botschaft] zukommen lassen.
+Welcher Partei die fremde Einheit angehört, kann man nicht sehen, denn sie hat sich [parteigetarnt][cmd-hide-de-id], verbirgt also ihre Parteizugehörigkeit.  
+Dies ist bei Botschaftern natürlich keine besonders kluge Wahl, da die anderen Spielenden so auch nicht an die E-Mail-Adresse der Partei kommen. Du kannst einer solchen Einheit höchstens eine [`BOTSCHAFT`][cmd-message-de-id] zukommen lassen.
 
 Schließlich siehst du ein paar befreundete [Trolle][trolle], die Juwelen geladen haben.  
 Neben [Menschen][menschen], [Zwergen][zwerge] und [Trollen][trolle] gibt es noch viele andere Rassen in Eressea.  
@@ -84,7 +84,7 @@ Die meisten Gegenstände sind sichtbar, aber Silber, Kräuter und magische Gegen
 ### Auflösung von Einheiten
 
 Sollte eine Einheit am [Ende der Runde][befehlsreihenfolge] einmal keine Personen mehr haben (sei es durch Hunger, Übergabe oder weil sie nie welche bekommen hat), wird sie aufgelöst.  
-Ihre Gegenstände fallen dann an eine Einheit der eigenen Partei, falls vorhanden, ansonsten an eine befreundete Einheit (zu der sie [`HELFE Silber`][bef-helfe] hat und die zu ihr `HELFE GIB` hat).  
+Ihre Gegenstände fallen dann an eine Einheit der eigenen Partei, falls vorhanden, ansonsten an eine befreundete Einheit (zu der sie [`HELFE Silber`][cmd-help-de-id] hat und die zu ihr `HELFE GIB` hat).  
 Dabei wird wahrscheinlich die erste Einheit der Reportreihenfolge ausgewählt.  
 Falls beides nicht geht, fallen Silber und Pferde an die Region, alle anderen Gegenstände gehen verloren.
 
@@ -99,12 +99,3 @@ Diese sind dann aber nicht mehr unter der Kontrolle ihrer ehemaligen Partei.
 Weiterlesen: [Rassen][races-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteien&oldid=16699] -->
-
-[`ZEIGE "`*`Gegenstand`*`"`]: [[bef-zeige]]
-[`MACHE TEMP`]: [[bef-mache]]
-[Defaultbefehl]: [[bef-default]]
-[parteigetarnt]: [[bef-tarne]]
-[bef-bewache]: [[bef-bewache]]
-[bef-botschaft]: [[bef-botschaft]]
-[bef-gib]: [[bef-gib]]
-[bef-helfe]: [[bef-helfe]]

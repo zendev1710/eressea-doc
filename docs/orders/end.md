@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: cmd-end
 ---
+
+[](){ #cmd-end-id }
+
 # `END`
 
 **`END`**

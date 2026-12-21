@@ -9,7 +9,7 @@ alias: geld
     In Eressea ist die Grundeinheit des Währungssystems **Silber**.
 
 Geld regiert die Welt - das ist auch in Eressea der Fall.  
-Es gibt verschiedene Möglichkeiten, an Geld heranzukommen: [Arbeiten][bef-arbeite], [Unterhalten][bef-unterhalte], [Steuern eintreiben][skill-steuereintreiben-id] oder [handel][handel] treiben.
+Es gibt verschiedene Möglichkeiten, an Geld heranzukommen: [Arbeiten][cmd-work-de-id], [Unterhalten][cmd-entertain-de-id], [Steuern eintreiben][skill-steuereintreiben-id] oder [handel][handel] treiben.
 
 Während Arbeiten eher eine Notlösung ist, kann mit Unterhaltung und dem Eintreiben von Steuern schon recht viel Geld verdient werden.  
 Der Handel kann in Eressea, Regionen mit entsprechenden Luxusgütern vorausgesetzt, besonders am Anfang die größte Einnahmequelle sein.
@@ -24,7 +24,7 @@ Ein Boot (50 GE Tragekapazität) kann z.B. eine Person (10 GE bei den meisten [R
 
 ### Rekrutieren
 
-Um Personen zu [rekrutieren][bef-rekrutiere], benötigst du nichts weiter als genügend Kleingeld, denn die Rekrutierungswilligen sind oft besonders durstig.  
+Um Personen zu [rekrutieren][cmd-recruit-de-id], benötigst du nichts weiter als genügend Kleingeld, denn die Rekrutierungswilligen sind oft besonders durstig.  
 Pro angeheuerter Person musst du je nach Rasse zwischen 40 und 150 Silber an Rekrutierungskosten ausgeben.  
 Die Höhe der Rekrutierungskosten hängt von der Rasse ab und ist in der [Tabelle der Rasseneigenschaften][talentmodifikatoren] nachzulesen.
 
@@ -34,9 +34,9 @@ Rekrutieren wird durch Bewachung verhindert.
 
 Jede Person der Spieler und jeder Bauer benötigen jede Runde 10 Silber, um sich die nötigen Vorräte kaufen zu können.  
 Einheiten einer Partei in derselben Region helfen sich allerdings gegenseitig mit Silber aus, d.h. es reicht prinzipiell, wenn eine Einheit genug Silber für alle anwesenden Personen hat (was aber bei Fehlern sehr fatal sein kann, wenn sonst keiner Silber hat!).  
-Sollte die eigene Partei nicht genügen Silber haben, so helfen auch andere Parteien, die [HELFE SILBER][bef-helfe] zur eigenen Partei gesetzt haben (siehe [hier][allianz]).  
+Sollte die eigene Partei nicht genügen Silber haben, so helfen auch andere Parteien, die [HELFE SILBER][cmd-help-de-id] zur eigenen Partei gesetzt haben (siehe [hier][allianz]).  
 Einheiten, die sich bewegen, müssen dort versorgt werden, wo sie ankommen.  
-Für den Einheitenunterhalt wird auch Silber genutzt, das vorher [reserviert][bef-reserviere] wurde.  
+Für den Einheitenunterhalt wird auch Silber genutzt, das vorher [reserviert][cmd-reserve-de-id] wurde.  
 Ohne ausreichend Silber leiden die Leute Hunger (siehe unten).
 
 Auch einige Gebäude brauchen wöchentliche Unterhaltskosten, um zu funktionieren.  
@@ -67,8 +67,8 @@ Beherrscht sie das [Ausdauertalent][skill-ausdauer-id] auf hohem Niveau, so kann
 Auch Bauern benötigen Unterhalt, den sie normalerweise selbst verdienen und dem Regionsvorrat entnehmen. Ist der Regionsvorrat erschöpft, hungern die Bauern und sterben. Dies kann verschiedene Ursachen haben:
 
 - Die Region ist überbevölkert. In einer Ebene ohne Bäume, in der jeder Bauer 12 Silber verdient, können langfristig nur 12&nbsp;000 Bauern überleben, weil nur 10&nbsp;000 Bauern arbeiten, dabei 120&nbsp;000 verdienen, was nur für 12&nbsp;000 Bauern ausreicht. Kurzfristig kann die Zahl der Bauern höher liegen, so lange noch genügend Silber im Regionsvorrat ist.
-- Die Region ist zwar nicht überbevölkert, aber [arbeitende][bef-arbeite] Spieler-Einheiten belegen einen Teil der Arbeitsplätze.
-- Die Bauern verdienen zwar genug Silber, aber Spieler-Einheiten [treiben][bef-treibe] dieses Silber ein, bevor sich die Bauern damit selbst versorgen können.
+- Die Region ist zwar nicht überbevölkert, aber [arbeitende][cmd-work-de-id] Spieler-Einheiten belegen einen Teil der Arbeitsplätze.
+- Die Bauern verdienen zwar genug Silber, aber Spieler-Einheiten [treiben][cmd-tax-de-id] dieses Silber ein, bevor sich die Bauern damit selbst versorgen können.
 - Des weiteren gibt es Gerüchte über besondere Ereignisse, die zeitweilig oder dauerhaft die Fruchtbarkeit einer Region verschlechtern können, wodurch die Bauern nicht mehr ihren eigenen Unterhalt erarbeiten können.
 
 Verhungerte Bauern können später als [Untote][untote] wiederauferstehen.
@@ -77,15 +77,15 @@ Verhungerte Bauern können später als [Untote][untote] wiederauferstehen.
 
 ### Arbeiten
 
-Geld können Einheiten mit dem Befehl [`ARBEITE`][bef-arbeite] in der Landwirtschaft verdienen.  
+Geld können Einheiten mit dem Befehl [`ARBEITE`][cmd-work-de-id] in der Landwirtschaft verdienen.  
 Je größer allerdings die Wälder in einer Region sind, um so weniger bebaubare Fläche gibt es, und um so weniger Bauern (und auch Spielereinheiten) können arbeiten: pro Baum können acht Bauern oder Spieler nicht mehr arbeiten, jeder Schössling belegt 4 Arbeitsplätze.  
-Wie viele Personen maximal, d.h. ohne jeglichen Wald, in einer Region arbeiten (nicht wohnen) können, hängt vom Terrain ab (siehe die Tabelle beim Befehl [`ARBEITE`][bef-arbeite]).  
+Wie viele Personen maximal, d.h. ohne jeglichen Wald, in einer Region arbeiten (nicht wohnen) können, hängt vom Terrain ab (siehe die Tabelle beim Befehl [`ARBEITE`][cmd-work-de-id]).  
 
 Ein Bauer verdient normalerweise 11 Silber pro Runde.  
 Dieser Lohn kann sich durch den Bonus einer Zitadelle bis auf 16 Silber pro Bauer und Runde erhöhen (s.a. die [Burgen-Tabelle][ubersicht]). Wird z.B. eine Zitadelle in einer Ebene errichtet und ist der Wald abgeholzt, können 10&nbsp;000 Bauern in einer Runde sich selber ernähren und weitere 60&nbsp;000 Silber werden dem Regionssilber hinzugefügt.  
 
 Arbeitende Einheiten von Spielern verdienen jedoch weniger - schließlich sind sie nur Hilfsarbeiter.  
-Wie viel sie verdienen können (meist 1 Silber weniger als Bauern), ist zum einen im Report angegeben, zum anderen kann man das in der Tabelle beim Befehl [`ARBEITE`][bef-arbeite] nachlesen.
+Wie viel sie verdienen können (meist 1 Silber weniger als Bauern), ist zum einen im Report angegeben, zum anderen kann man das in der Tabelle beim Befehl [`ARBEITE`][cmd-work-de-id] nachlesen.
 
 Arbeiten wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
@@ -93,7 +93,7 @@ Arbeiten wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
 ### Steuereintreiben
 
-Bewaffnete und trainierte Schergen können mit dem Befehl [`TREIBE`][bef-treibe] pro Person und Talentstufe Steuereintreiben 20 Silber an Steuern aus den Bauern herausquetschen.  
+Bewaffnete und trainierte Schergen können mit dem Befehl [`TREIBE`][cmd-tax-de-id] pro Person und Talentstufe Steuereintreiben 20 Silber an Steuern aus den Bauern herausquetschen.  
 Hierzu brauchen sie natürlich das Talent Steuereintreiben, außerdem pro Person eine Waffe (Katapulte zählen nicht) und die entsprechenden Talente Hiebwaffen, Stangenwaffen, Bogen- oder Armbrustschießen.
 
 Wenn die Bauern nahe am Maximum der Bevölkerungsdichte leben, werden fast alle Geldreserven von den Bauern selber aufgebraucht, so dass sie kein Silber mehr für Steuern "übrig" haben.  
@@ -107,7 +107,7 @@ Steuereintriben wird durch Bewachung verhindert.
 Das Geld, das den Bauern nach den Steuern noch übrig bleibt, ist das Regionssilber (quasi der Silbervorrat der Bauern).  
 Von diesem Silber sind 5&nbsp;% durch Unterhaltung zu erwirtschaften.  
 In der Statistik der Region ist dieser Betrag auch angegeben.  
-Jede Person kann pro Runde und Talentstufe Unterhaltung mit dem Befehl [`UNTERHALTE`][bef-unterhalte] bis zu 20 Silber verdienen, falls die Bauern genügend Geld zur Verfügung haben.
+Jede Person kann pro Runde und Talentstufe Unterhaltung mit dem Befehl [`UNTERHALTE`][cmd-entertain-de-id] bis zu 20 Silber verdienen, falls die Bauern genügend Geld zur Verfügung haben.
 
 ### Beispiele zu den Verdienstmöglichkeiten
 
@@ -149,7 +149,7 @@ In allen Regionen, die dieses Produkt nicht produzieren, besteht eine ständig s
 Wer die Risiken der Reisen nicht scheut, kann durch den Handel sehr viel Geld verdienen.
 
 Um Handel zu treiben, braucht man das Talent Handeln.  
-Pro Talentstufe kann eine Person maximal 10 Luxusgüter [kaufen][bef-kaufe] bzw. [verkaufen][bef-verkaufe].  
+Pro Talentstufe kann eine Person maximal 10 Luxusgüter [kaufen][cmd-buy-de-id] bzw. [verkaufen][cmd-sell-de-id].  
 Die jeweiligen Anzahlen an gehandelten Waren sind dabei völlig frei wählbar.  
 So kann eine Einheit aus einer Person mit Talentstufe 4 in Handeln in einer Runde z. B. 20 Juwelen kaufen und 12 Seide sowie 8 Balsam verkaufen.
 
@@ -173,7 +173,7 @@ Grundpreise von Luxusgütern
 <div class="sortable" markdown="1">
 
 | Luxusgut  | Grundpreis |
-|-----------|------------|
+|-----------|:----------:|
 | Balsam    | 4          |
 | Öl        | 3          |
 | Gewürz    | 5          |
@@ -220,19 +220,31 @@ Solche Expeditionen sollten dafür ausgerüstet sein, in der neuen Welt eine Nie
 
 ### Luxusgütern
 
+[](){ #balm-de-id }
+
 #### Balsam
+
+[](){ #spice-de-id }
 
 #### Gewürz
 
+[](){ #incense-de-id }
+
 #### Weihrauch
+
+[](){ #gem-de-id }
 
 #### Juwelen
 
+[](){ #oil-de-id }
+
 #### Öl
 
-[](){ #myrrhe-de-id }
+[](){ #myrrh-de-id }
 
 #### Myrrhe
+
+[](){ #silk-de-id }
 
 #### Seide
 
@@ -244,31 +256,19 @@ Am besten solltest du dich mit deinen Mitbewohnern gut absprechen, falls sie fre
 Wird die Region von einer fremden Partei bewacht, kann eine eigene Einheit keine Steuern eintreiben und nicht rekrutieren.  
 Arbeit, Unterhaltung und Handel sind aber möglich, es sei denn die eigene Einheit befindet sich auf einem Schiff.
 
-Falls alle bewachenden Parteien [`HELFE BEWACHE`][bef-helfe] oder [`HELFE ALLES`][bef-helfe] zu unserer Partei gesetzt haben oder [`KONTAKTIERE`][bef-kontaktiere] zu unserer Einheit oder unserer Partei, dann hat das Bewachen keinen Effekt.  
+Falls alle bewachenden Parteien [`HELFE BEWACHE`][cmd-help-de-id] oder [`HELFE ALLES`][cmd-help-de-id] zu unserer Partei gesetzt haben oder [`KONTAKTIERE`][cmd-contact-de-id] zu unserer Einheit oder unserer Partei, dann hat das Bewachen keinen Effekt.  
 Die gilt auch, falls unsere Einheit wegen genügend guter Tarnung nicht gesehen wird.  
 Für eine TEMP-Einheit (besonders relevant beim Rekrutieren) zählt die "Mutter"-Einheit, also die Einheit, die den Befehl `MACHE TEMP` gibt.
 
 ## Siehe auch
 
-- [`GIB`][bef-gib]
-- [`RESERVIERE`][bef-reserviere]
-- [`REKRUTIERE`][bef-rekrutiere]
+- [`GIB`][cmd-give-de-id]
+- [`RESERVIERE`][cmd-reserve-de-id]
+- [`REKRUTIERE`][cmd-recruit-de-id]
 - [Materialpool][materialpool]
 - [Tarnung][skill-tarnung-id]
-- [`BEWACHE`][bef-bewache]
+- [`BEWACHE`][cmd-guard-de-id]
 
 Weiterlesen: [Materialpool][materialpool].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Geld&oldid=16840] -->
-
-[bef-arbeite]: [[bef-arbeite]]
-[bef-bewache]: [[bef-bewache]]
-[bef-gib]: [[bef-gib]]
-[bef-helfe]: [[bef-helfe]]
-[bef-kaufe]: [[bef-kaufe]]
-[bef-kontaktiere]: [[bef-kontaktiere]]
-[bef-rekrutiere]: [[bef-rekrutiere]]
-[bef-reserviere]: [[bef-reserviere]]
-[bef-treibe]: [[bef-treibe]]
-[bef-unterhalte]: [[bef-unterhalte]]
-[bef-verkaufe]: [[bef-verkaufe]]

@@ -3,7 +3,7 @@
 alias: bef-befoerdere
 ---
 
-[](){ #bef-befordere-id }
+[](){ #cmd-promote-de-id }
 
 # `BEFÖRDERE`
 

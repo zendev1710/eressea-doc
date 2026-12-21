@@ -15,7 +15,7 @@ This site reproduces the rules of the game described in the wiki, **fully transl
 
 ## What is here?
 
-- The [rules][rules]
+- The [rules][rules-id]
 - [Registering for the game][registration]
 - [E-Announce]: mailing list for rules changes — IMPORTANT!
 - [Tools][what-you-need-to-play-eressea]
@@ -81,7 +81,7 @@ A game started by Solthar in 2017 that featured E3 rules with a few tweaks and 3
 - [Who is Who of Eressea (in the Internet Archive, in German)]
 - [Generator of excuses for war]
 
-Continue reading: [rules][rules].
+Continue reading: [rules][rules-id].
 
 [Eressea]: [[cmd-eressea]]
 

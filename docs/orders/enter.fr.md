@@ -3,6 +3,8 @@
 alias: cmd-enter-fr
 ---
 
+[](){ #cmd-enter-fr-id }
+
 # `ENTER`
 
 **`ENTER`**` BUILDING `*`building-id`*  
@@ -11,13 +13,9 @@ alias: cmd-enter-fr
 Permet d'entrer dans le [bâtiment][buildings-fr-id] ou le [bateau][bateaux-id] spécifié.  
 
 L'unité qui [contrôle][unites-et-batiments] le bâtiment ou le bateau doit autoriser l'accès.  
-L'entrée réussit si l'unité propriétaire appartient à une autre faction mais a défini [`HELP GUARD`][cmd-help-fr] pour la faction demandant l'entrée, ou si elle donne l'ordre [`CONTACT`][cmd-contact-fr] pour l'unité requérante au même tour de jeu.  
+L'entrée réussit si l'unité propriétaire appartient à une autre faction mais a défini [`HELP GUARD`][cmd-help-fr-id] pour la faction demandant l'entrée, ou si elle donne l'ordre [`CONTACT`][cmd-contact-fr-id] pour l'unité requérante au même tour de jeu.  
 Dans le cas contraire, l'accès sera refusé.
 
-Un ordre `ENTER` nécessite au préalable un ordre [`LEAVE`][cmd-leave-fr] si l'unité requérante est déjà sur un bateau ou dans un bâtiment.
+Un ordre `ENTER` nécessite au préalable un ordre [`LEAVE`][cmd-leave-fr-id] si l'unité requérante est déjà sur un bateau ou dans un bâtiment.
 
 <!-- From [https://wiki.eressea.de/index.php?title=ENTER&oldid=7174] -->
-
-[cmd-contact-fr]: [[cmd-contact-fr]]
-[cmd-help-fr]: [[cmd-help-fr]]
-[cmd-leave-fr]: [[cmd-leave-fr]]

@@ -3,6 +3,8 @@
 alias: cmd-destroy-fr
 ---
 
+[](){ #cmd-destroy-fr-id }
+
 # `DESTROY`
 
 *Ordre [long][ordres-courts-et-longs]*.

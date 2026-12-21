@@ -3,13 +3,15 @@
 alias: bef-route
 ---
 
+[](){ #cmd-route-de-id }
+
 # `ROUTE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*  
 
 **`ROUTE`**` `*`himmelsrichtung`*`[`*`himmelsrichtung`*`...]`  
 
-Mit diesem Befehl bewegt sich die Einheit genauso wie mit dem Befehl [NACH][bef-nach] durch die Welt von Eressea.
+Mit diesem Befehl bewegt sich die Einheit genauso wie mit dem Befehl [NACH][cmd-move-de-id] durch die Welt von Eressea.
 
 Mit dem `ROUTE`-Befehl kann jedoch eine Bewegungskette erstellen, so dass eine Einheit immer zwischen zwei oder mehr Punkten pendelt oder eine lange Route abarbeitet bis sie am Ziel ist. Alle Bewegungen, die abgearbeitet wurden, werden wieder hinten an den `ROUTE`-Befehl angehängt.
 
@@ -36,10 +38,7 @@ Und schließlich wieder wie am Anfang.
 ## Siehe auch
 
 - [Reisen][reisen]
-- [`NACH`][bef-nach]
-- [`FOLGE`][bef-folge]
+- [`NACH`][cmd-move-de-id]
+- [`FOLGE`][cmd-follow-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=ROUTE&oldid=16732] -->
-
-[bef-folge]: [[bef-folge]]
-[bef-nach]: [[bef-nach]]

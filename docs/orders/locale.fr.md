@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: cmd-locale-fr
 ---
+
+[](){ #cmd-locale-fr-id }
+
 # `LOCALE`
 
 **`LOCALE`**`en`  
@@ -17,5 +20,3 @@ En revanche, s'il est donné **par une unité**, c'est un synonyme de [`LANGUAGE
 Il est préférable que cet ordre soit passé.
 
 <!-- From [https://wiki.eressea.de/index.php?title=LOCALE&oldid=6692] -->
-
-[language]: [[cmd-language-fr]]

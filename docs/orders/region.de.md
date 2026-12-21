@@ -3,6 +3,8 @@
 alias: bef-region
 ---
 
+[](){ #cmd-region-de-id }
+
 # `REGION`
 
 `REGION x,y; Name der Region`  

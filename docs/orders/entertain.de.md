@@ -3,6 +3,8 @@
 alias: bef-unterhalte
 ---
 
+[](){ #cmd-entertain-de-id }
+
 # `UNTERHALTE`
 
 **`UNTERHALTE`**`[`*`betrag`*`]`
@@ -18,7 +20,7 @@ Betrachten wir nun zwei Einheiten: A hat 1 Person mit Unterhaltung 1, und B 2 Pe
 Da aber nur 60 Silber zur Verfügung stehen, werden diese 60 Silber ungefähr im Verhältnis 20:80 aufgeteilt.  
 Einheit A bekommt also ca. 1/5 und Einheit B ca. 4/5 des vorhandenen Geldes. Das macht für A ca. 12 Silber und für B ca. 48 Silber.
 
-Einheiten an Bord von Schiffen in bewachten Regionen können weder arbeiten noch unterhalten (siehe [`ARBEITE`][bef-arbeite], [`BEWACHE`][bef-bewache] und [HELFE][bef-helfe]).
+Einheiten an Bord von Schiffen in bewachten Regionen können weder arbeiten noch unterhalten (siehe [`ARBEITE`][cmd-work-de-id], [`BEWACHE`][cmd-guard-de-id] und [HELFE][cmd-help-de-id]).
 
 Das Steuereintreibenlimit einer Region gibt jeweils an, wie viel Silber den Bauern insgesamt (ausgenommen [Handel][handel]) abgenommen werden kann, ohne dass diese abwandern.  
 Es ist so hoch, wie die überschüssigen Einnahmen der Bauern.
@@ -28,7 +30,3 @@ Es ist so hoch, wie die überschüssigen Einnahmen der Bauern.
 - [Geld][geld]
 
 <!-- From [https://wiki.eressea.de/index.php?title=UNTERHALTE&oldid=16748] -->
-
-[bef-arbeite]: [[bef-arbeite]]
-[bef-bewache]: [[bef-bewache]]
-[bef-helfe]: [[bef-helfe]]

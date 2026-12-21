@@ -3,6 +3,8 @@
 alias: cmd-guard
 ---
 
+[](){ #cmd-guard-id }
+
 # `GUARD`
 
 **`GUARD`**`[NOT]`

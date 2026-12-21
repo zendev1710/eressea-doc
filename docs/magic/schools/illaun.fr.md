@@ -7,7 +7,7 @@ alias: sorts-illaun
 
 Les sorts de l'École de magie **Illaun** sont décrits ci-dessous par ordre de niveau croissant.  
 
-*Note : Dans les descriptions ci-dessous N représente le niveau spécifié sur les ordres [`CAST`][cmd-cast-fr] ou [`COMBATSPELL`][cmd-combatspell-fr] lancés.*
+*Note : Dans les descriptions ci-dessous N représente le niveau spécifié sur les ordres [`CAST`][cmd-cast-fr-id] ou [`COMBATSPELL`][cmd-combatspell-fr-id] lancés.*
 
 ## Niveau 1
 
@@ -400,7 +400,7 @@ Les sorts de l'École de magie **Illaun** sont décrits ci-dessous par ordre de 
 
 ## Niveau 14
 
-### Créer un [[dreameye]]
+### Créer un [Œil des rêves][dreameye-fr-id]
 
 <!-- cspell:disable -->
 *Create a Visioneye (EN), Erschaffe ein Traumauge (DE)*.
@@ -419,6 +419,3 @@ Les sorts de l'École de magie **Illaun** sont décrits ci-dessous par ordre de 
 `CAST "Create a Visioneye"`  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Illaunzauber&oldid=7014] -->
-
-[cmd-cast-fr]: [[cmd-cast-fr]]
-[cmd-combatspell-fr]: [[cmd-combatspell-fr]]

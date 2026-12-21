@@ -3,6 +3,8 @@
 alias: cmd-use
 ---
 
+[](){ #cmd-use-id }
+
 # `USE`
 
 **`USE`**`[`*`<amount>`*`] "`*`<Potion>`*`" [`*`<unit-id>`*`]`  

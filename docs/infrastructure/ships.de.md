@@ -5,7 +5,7 @@ alias: schiff
 
 # Schiff
 
-Schiffe werden dem Befehl [**`MACHE`**&#91;*`stufen`*&#93;*`Schiffstyp`*][bef-mache] gebaut.  
+Schiffe werden dem Befehl [**`MACHE`**&#91;*`stufen`*&#93;*`Schiffstyp`*][cmd-make-de-id] gebaut.  
 Existierende, unfertige oder beschädigte Schiffe werden mit **`MACHE`**&#91;*`stufen`*&#93;&nbsp;`SCHIFF`&nbsp;&#91;*`schiff-nr`*&#93; weitergebaut.  
 Dafür braucht man Holz.  
 Je komplexer das Schiff, um so schwerer ist es zu erbauen und zu kommandieren.  
@@ -30,7 +30,7 @@ Bei eigenen Schiffen steht hinter dem Schiffstyp die Beladung und die Kapazität
 Unter einem Schiff sind die Einheiten eingerückt, die sich auf dem Schiff befinden.
 Die erste Einheit ist Kapitänin und hat das Kommando über das Schiff.
 Sie bestimmt, welche anderen Einheiten das Schiff betreten dürfen.
-Sie darf das Schiff [umbenennen] oder [beschreiben] und sie zählt auch als Besatzung.
+Sie darf das Schiff [umbenennen][cmd-name-de-id] oder [beschreiben][cmd-describe-de-id] und sie zählt auch als Besatzung.
 
 Im Gegensatz zu Gebäuden können Schiffe nicht erweitert werden.
 Wer also einmal begonnen hat, ein Langboot zu bauen, kann dies später nicht zu einer Karavelle umbauen.
@@ -103,7 +103,7 @@ Analog dazu, wie man mehrere Personen in einer Einheit haben kann, bestehen Konv
 Karavelle (2seh), 73 Karavellen, (12776/85410), 61% beschädigt.
 ```
 
-Dafür [übergibt][bef-gib] man der Besitzereinheit eines Schiffes ein oder mehr Schiffe des gleichen Typs mit dem Befehl `GIB capt 1 SCHIFF`.  
+Dafür [übergibt][cmd-give-de-id] man der Besitzereinheit eines Schiffes ein oder mehr Schiffe des gleichen Typs mit dem Befehl `GIB capt 1 SCHIFF`.  
 Die empfangende Einheit wird Kommandant eines Konvois.  
 Die übergebende und empfangende Einheit müssen derselben Partei angehören, HELFE ALLES oder KONTAKTIERE genügt nicht.  
 Die Besitzereinheit eines Konvois kommandiert alle ihre Schiffe gemeinsam und muss dafür das Mindesttalent für den Schiffstyp haben und eine Person pro Schiff.  
@@ -158,13 +158,8 @@ GIB 123 ALLES PERSONEN
 ## Siehe auch
 
 - [Schiffsreise][reisen]
-- [GIB][bef-gib]
+- [GIB][cmd-give-de-id]
 
 Weiterlesen: [Gebäude][buildings-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiff&oldid=16111] -->
-
-[bef-mache]: [[bef-mache]]
-[umbenennen]: [[bef-benenne]]
-[beschreiben]: [[bef-beschreibe]]
-[bef-gib]: [[bef-gib]]

@@ -3,6 +3,8 @@
 alias: bef-mache
 ---
 
+[](){ #cmd-make-de-id }
+
 # `MACHE`
 
 *[Langer Befehl][kurze-und-lange-befehle].*

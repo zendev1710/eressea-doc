@@ -2,11 +2,14 @@
 # cSpell:locale de
 alias: bef-ende
 ---
+
+[](){ #cmd-end-de-id }
+
 # `ENDE`
 
 **`ENDE`**  
 
-Dieser Befehl beendet die Eingabe der Befehle für eine temporäre Einheit, die mit [`MACHE TEMP`] erschaffen wurde.
+Dieser Befehl beendet die Eingabe der Befehle für eine temporäre Einheit, die mit [`MACHE TEMP`][cmd-make-de-id] erschaffen wurde.
 
 ```text
 MACHE TEMP 1
@@ -17,5 +20,3 @@ ENDE
 ```
 
 <!-- From [https://wiki.eressea.de/index.php?title=ENDE&oldid=3999] -->
-
-[`MACHE TEMP`]: [[bef-mache]]

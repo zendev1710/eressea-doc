@@ -3,6 +3,8 @@
 alias: monsters
 ---
 
+[](){ #monsters-id }
+
 # Monsters
 
 The faction of monsters is currently the only non-player character (NPC) faction in Eressea.  

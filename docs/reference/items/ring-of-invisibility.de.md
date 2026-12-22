@@ -4,7 +4,7 @@ alias: ring-der-unsichtbarkeit
 title: Ring der Unsichtbarkeit
 ---
 
-[](){ #ring-der-unsichtbarkeit-id }
+[](){ #ring-of-invisibility-de-id }
 
 <!-- markdownlint-disable MD025 -->
 # Ring der Unsichtbarkeit

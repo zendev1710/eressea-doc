@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: sternenstaub
 ---
+
+[](){ #stardust-de-id }
+
 # Sternenstaub
 
 <div class="lore-dialogue">

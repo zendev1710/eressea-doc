@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: production-fr
 ---
 
 [](){ #production-fr-id }
@@ -9,7 +8,7 @@ alias: production-fr
 
 Diverses choses peuvent être produites dans Eressea.  
 
-Il existe des [ressources][ressources] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][bateaux-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][routes-id] et des [potions][alchimie].  
+Il existe des [ressources][ressources] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][bateaux-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][routes-id] et des [potions][alchemy-fr-id].  
 Pour pouvoir produire, il faut posséder les compétences appropriées.  
 
 La plupart des productions s"effectuent avec l'ordre [`MAKE`*`<number>`*` `*`item`*][cmd-make-fr-id], par exemple `MAKE Iron`, `MAKE Sword` ou `MAKE 15 Elvenbow`.  

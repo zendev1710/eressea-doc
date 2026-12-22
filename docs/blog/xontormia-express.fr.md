@@ -40,7 +40,7 @@ Un article doit se terminer par le nom de l'auteur.
 
 Jeudi 14h00 est la date limite pour la publication des articles pour le prochain tour.
 
-L'adresse email à laquelle chaque joueur peut envoyer des articles est [[express@eressea.de](mailto:express@eressea.de)].
+L'adresse email à laquelle chaque joueur peut envoyer des articles est [express@eressea.de](mailto:express@eressea.de).
 
 Un **Exemple d'article** pourrait ressembler à ceci :
 
@@ -68,7 +68,7 @@ Gibli the Scribe Goblin
 
 Les archives des numéros passés peuvent être trouvées [à cet emplacement][archives].
 
-Poursuivre la lecture : [[remerciements]].
+Poursuivre la lecture : [Remerciements][thanks-fr-id].
 
 ## Références
 
@@ -78,4 +78,3 @@ Poursuivre la lecture : [[remerciements]].
 
 [Annonce du nouveau XE]: https://web.archive.org/web/20200926183847/http://www.pbem-spiele.de/forum/viewtopic.php?f=16&t=4025
 [archives]: https://wiki.eressea.de/Kategorie:Xontormia_Express
-[express@eressea.de]: mailto:express@eressea.de

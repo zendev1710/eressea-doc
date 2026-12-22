@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-transportiere
 ---
 
 [](){ #cmd-carry-de-id }

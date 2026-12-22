@@ -3,6 +3,8 @@
 alias: monster
 ---
 
+[](){ #monsters-de-id }
+
 # Monster
 
 Die Partei der Monster ist derzeit die einzige NPC-Partei in Eressea.

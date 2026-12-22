@@ -3,7 +3,7 @@
 alias: anneau-de-pouvoir
 ---
 
-[](){ #anneau-de-pouvoir-id }
+[](){ #ring-of-power-fr-id }
 
 # Anneau de Pouvoir
 

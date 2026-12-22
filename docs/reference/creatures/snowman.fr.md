@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: bonhomme-de-neige
 ---
+
+[](){ #snowman-fr-id }
+
 # Bonhomme de neige
 
 <div class="lore-dialogue">

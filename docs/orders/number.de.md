@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-nummer
 ---
 
 [](){ #cmd-number-de-id }

@@ -49,7 +49,7 @@ und mit diesen Worten schlug Selen ein großes schweres Buch auf, welches neben 
 Wir sammeln diese Berichte, denn sie helfen uns sehr bei unseren Entscheidungen."
 </div>
 
-In der Welt von Eressea gibt es verschiedene [Geländearten][gelandearten-id] (Berge, Ebene, Wald, Gletscher, Hochland, Sumpf, Wüste und Vulkan) mit unterschiedlichen Eigenschaften.  
+In der Welt von Eressea gibt es verschiedene [Geländearten][terrain-types-de-id] (Berge, Ebene, Wald, Gletscher, Hochland, Sumpf, Wüste und Vulkan) mit unterschiedlichen Eigenschaften.  
 Ein Forschungsreisender, der die weiten Ozeane nicht scheut, wird auf seinen Erkundungsreisen eventuell noch andere, exotische Regionstypen entdecken.  
 Als ein Beispiel sei hier nur die "Feuerwand" erwähnt, die ein unüberwindbares Hindernis darstellt.  
 Feuerwände grenzen in der Regel die Welten in Eressea ab.  

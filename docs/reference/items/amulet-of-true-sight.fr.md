@@ -3,7 +3,7 @@
 alias: amulette-de-vision-decuplee
 ---
 
-[](){ #amulette-de-vision-decuplee-id }
+[](){ #amulet-of-true-sight-fr-id }
 
 # Amulette de vision décuplée
 

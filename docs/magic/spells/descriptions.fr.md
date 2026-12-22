@@ -737,13 +737,13 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 [](){ #creer-un-anneau-d-invisibilite-id }
 
-### Créer un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}
+### Créer un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}
 
 <!-- cspell:disable -->
 *Create A Ring of Invisibility (EN), Erschaffe einen Ring der Unsichtbarkeit (DE)*.
 <!-- cspell:enable -->
 
-:   Avec ce sort, le sorcier peut créer un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}.  
+:   Avec ce sort, le sorcier peut créer un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
     Le porteur de l'anneau devient invisible pour toutes les unités des autres partis, quelle que soit la qualité de leur perception.  
     Dans une unité invisible, chaque personne doit porter une bague.
 
@@ -753,15 +753,15 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create A Ring of Invisibility"`  
 
-[](){ #creer-un-anneau-de-pouvoir-id }
+[](){ #creer-un-ring-of-power-fr-id }
 
-### Créer un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"}
+### Créer un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"}
 
 <!-- cspell:disable -->
 *Ring of Power (EN), Erschaffe einen Ring der Macht (DE)*.
 <!-- cspell:enable -->
 
-:   Ce rituel puissant crée un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"}.  
+:   Ce rituel puissant crée un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"}.  
     Celui-ci augmente la puissance de tout sort lancé par son porteur, comme si le mage était supérieur d'un niveau.
 
 | Éc. |                Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
@@ -772,7 +772,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 [](){ #creer-un-cristal-d-antimagie-id }
 
-### Créer un [Cristal d'Antimagie][cristal-d-anti-magie-id]{title="Antimagic Crystal"}
+### Créer un [Cristal d'Antimagie][antimagic-crystal-fr-id]{title="Antimagic Crystal"}
 
 <!-- cspell:disable -->
 *Create An Antimagic Crystal (EN), Erschaffe Antimagiekristall (DE)*.
@@ -809,7 +809,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 [](){ #creer-un-sac-a-herbes-magique-id }
 
-### Créer un [[sac-a-herbes-magique]]
+### Créer un [sac à herbes magique][magical-herb-pouch-fr-id]
 
 <!-- cspell:disable -->
 *Create A magical Herb Pouch (EN), Erschaffe einen magischen Kräuterbeutel (DE)*.
@@ -826,7 +826,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 [](){ #creer-un-sac-sans-fond-id }
 
-### Créer un [[sac-sans-fond]]
+### Créer un [sac sans fond][sack-of-holding-fr-id]
 
 <!-- cspell:disable -->
 *Create A Bag of Holding (EN), Erschaffe einen Beutel des Negativen Gewichts (DE)*.
@@ -842,16 +842,16 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create A Bag of Holding"`
 
-[](){ #creer-une-amulette-de-vision-decuplee-id }
+[](){ #creer-une-amulet-of-true-sight-fr-id }
 
-### Créer une [amulette de vision décuplée][amulette-de-vision-decuplee-id]{title="Amulet of True Sight"}
+### Créer une [amulette de vision décuplée][amulet-of-true-sight-fr-id]{title="Amulet of True Sight"}
 
 <!-- cspell:disable -->
 *Create An Amulet of True Sight (EN), Erschaffe ein Amulett des wahren Sehens (DE)*.
 <!-- cspell:enable -->
 
-:   Le sort permet à un mage de créer une [amulette de vision décuplée][amulette-de-vision-decuplee-id]{title="Amulet of True Sight"}.
-    L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}.  
+:   Le sort permet à un mage de créer une [amulette de vision décuplée][amulet-of-true-sight-fr-id]{title="Amulet of True Sight"}.
+    L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
     Cependant, les unités qui utilisent leur compétence de [discrétion][skill-discretion-id]{title="Stealth"} pour se cacher ne sont toujours pas détectées.
 
 |  Éc.   |               Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
@@ -860,9 +860,9 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create An Amulet of True Sight"`  
 
-[](){ #creer-une-ceinture-de-force-de-troll-id }
+[](){ #create-a-belt-of-troll-strength-fr-id }
 
-### Créer une [[ceinture-de-force-de-troll]]
+### Créer une [ceinture de force de troll][belt-of-troll-strength-fr-id]
 
 <!-- cspell:disable -->
 *Create A Belt of Troll Strength (EN), Erschaffe einen Gürtel der Trollstärke (DE)*.
@@ -879,7 +879,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 [](){ #creer-une-epee-de-flammes-id }
 
-### Créer une [[epee-de-flammes]]
+### Créer une [Épée de Flammes][flaming-sword-fr-id]
 
 <!-- cspell:disable -->
 *Create A Flaming Sword (EN), Erschaffe ein Flammenschwert (DE)*.
@@ -898,13 +898,13 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 [](){ #creer-une-sphere-d-invisibilit-id }
 
-### Créer une [Sphère d'Invisibilité][sphere-d-invisibilite-id]{title="Sphere of Invisibility"}
+### Créer une [Sphère d'Invisibilité][sphere-of-invisibility-fr-id]{title="Sphere of Invisibility"}
 
 <!-- cspell:disable -->
 *Create A Sphere of Invisibility (EN), Erschaffe eine Sphäre der Unsichtbarkeit (DE)*.
 <!-- cspell:enable -->
 
-:   Avec ce sort, le mage peut créer une [Sphère d'Invisibilité][sphere-d-invisibilite-id]{title="Sphere of Invisibility"}.  
+:   Avec ce sort, le mage peut créer une [Sphère d'Invisibilité][sphere-of-invisibility-fr-id]{title="Sphere of Invisibility"}.  
     Celle-ci rend invisibles son porteur et quatre-vingt-dix-neuf autres personnes de la même unité.
 
 | Éc. |                 Composants                 | Niv. |  Type  | Rang |            Bateau            | Dist. |
@@ -1293,9 +1293,9 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 :   Avec ce sombre rituel, le mage noir peut provoquer une rupture dans le tissu magique, qui arrachera tout pouvoir magique de la région.  
     Toutes les personnes douées pour la magie dans la région perdront une grande partie de leur aura.
 
-| Éc. |          Composants           | Niv. |  Type  | Rang | Bateau | Dist. |
-|:---:|:-----------------------------:|:----:|:------:|:----:|:------:|:-----:|
-|  D  | 35 aura, 1 [[sang-de-dragon]] |  9   | Normal |  3   |        |       |
+| Éc. |                             Composants                              | Niv. |  Type  | Rang | Bateau | Dist. |
+|:---:|:-------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
+|  D  | 35 aura, 1 [sang de dragon][dragonblood-fr-id]{title="Dragonblood"} |  9   | Normal |  3   |        |       |
 
 `CAST "Astral Leak"`  
 
@@ -1751,7 +1751,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
     Les insectes soumis à l'enchantement peuvent entrer dans les glaciers et y agir normalement.  
     Le nombre d'insectes concernés est de **10 par niveau**.  
 
-    Un [Anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"} augmente de 10 le nombre d'insectes supplémentaires soumis à l'enchantement.
+    Un [Anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"} augmente de 10 le nombre d'insectes supplémentaires soumis à l'enchantement.
 
 |  Éc.   | Composants | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:------:|:----------:|:----:|:------:|:----:|:----------------------------:|:-----:|
@@ -2247,9 +2247,9 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 :   À l'aide de ce rituel élaboré, le druide canalise de façon permanente une partie de son pouvoir dans le sol et les forêts de la région.  
     Cela modifiera à jamais l’équilibre naturel de la région et, à l’avenir, seuls les arbres mallorns exigeants mais robustes pourront y prospérer.
 
-| Éc. |                        Composants                        | Niv. |  Type  | Rang | Bateau |              D               |
-|:---:|:--------------------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
-|  G  | 250 aura, 10 aura permanents, 1  [[pot-of-toadslime-fr]] |  16  | Normal |  5   |        | :material-check:{ .success } |
+| Éc. |                                                 Composants                                                  | Niv. |  Type  | Rang | Bateau |              D               |
+|:---:|:-----------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
+|  G  | 250 aura, 10 aura permanents, 1  [pot de bave de crapaud][pot-of-toadslime-fr-id]{title="Pot of Toadslime"} |  16  | Normal |  5   |        | :material-check:{ .success } |
 
 `CAST [REGION x y] "Roots of Magic"`  
 
@@ -2647,7 +2647,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 ## Voir aussi
 
-- [[list-of-spells]]
+- [Liste des sorts][list-of-spells-fr-id]
 
 [^1]: toutes les Écoles de Magie permettent de lancer le sort
 [^2]: le niveau du sort varie selon l'École de Magie. C : 9, D : 13, G : 10, I : 10, T : 12

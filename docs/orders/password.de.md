@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-passwort
 ---
 
 [](){ #cmd-password-de-id }

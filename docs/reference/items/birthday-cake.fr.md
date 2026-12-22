@@ -3,7 +3,7 @@
 alias: gateau-d-anniversaire
 ---
 
-[](){ #gateau-d-anniversaire-id }
+[](){ #birthday-cake-fr-id }
 
 # Gâteau d'anniversaire
 

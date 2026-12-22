@@ -3,6 +3,8 @@
 alias: types-de-terrain
 ---
 
+[](){ #terrain-types-fr-id }
+
 # Types de terrain
 
 <!-- TODO reorganize info. Some are partially duplicated in world.md -->
@@ -21,6 +23,8 @@ Pour y construire des [routes][routes-id] et ainsi faciliter les déplacements, 
 Un caravansérail permet également d'y doubler le volume de commerce.  
 
 Les plantes qui poussent dans le désert sont le [tamaris][tamaris]{title="Waterfinder"}, le [peyote][herbs-peyote-fr-id]{title="Peyote"}, et la [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}.  
+
+[](){ #forest-fr-id }
 
 ## Forêt
 
@@ -41,6 +45,8 @@ Ces mêmes plantes poussent dans les plaines.
 
 Les plantes qui poussent sur les glaciers sont le [bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}, le [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"} et le [tsuga blanc][tsuga-blanc]{title="White hemlocks"}.  
 
+[](){ #highlands-fr-id }
+
 ## Haut-plateau
 
 <!-- cspell:disable -->
@@ -48,6 +54,8 @@ Les plantes qui poussent sur les glaciers sont le [bégonia des glaces][begonia-
 <!-- cspell:enable -->
 
 Les plantes qui poussent sur les hauts-plateaux sont le [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}, la [mandragore][mandragore]{title="Mandrake"} et la [gousse][gousse]{title="Windbag"}.  
+
+[](){ #swamp-fr-id }
 
 ## Marais
 
@@ -57,6 +65,8 @@ Les plantes qui poussent sur les hauts-plateaux sont le [champignon des fjords][
 
 Les plantes qui poussent dans les marais sont l'[herbe de clairon][herbe-de-clairon]{title="Bugleweed"}, la [morille][morille]{title="Bubblemorel"} et la [racine de nœud][racine-de-nud]{title="Knotroot"}.  
 
+[](){ #mountain-fr-id }
+
 ## Montagne
 
 <!-- cspell:disable -->
@@ -64,6 +74,8 @@ Les plantes qui poussent dans les marais sont l'[herbe de clairon][herbe-de-clai
 <!-- cspell:enable -->
 
 Les plantes qui poussent dans les montagnes sont la [cire fissurée][cire-fissuree]{title="Gapgrowth"}, l'[herbe de roche][herbe-de-roche]{title="Rock weed"} et le [lichen des cavernes][lichen-des-cavernes]{title="Cave lichen"}.  
+
+[](){ #plain-fr-id }
 
 ## Plaine
 
@@ -74,6 +86,8 @@ Les plantes qui poussent dans les montagnes sont la [cire fissurée][cire-fissur
 Les plantes qui poussent dans les plaines sont l'[amour d'Elfes][amour-delfes]{title="Elvendear"}, le [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}, l'[œil de chouette][il-de-chouette]{title="Owlsgaze"}, le [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, la [racine plate][racine-plate]{title="Flatroot"} et la [témérité piquante][temerite-piquante]{title="Tangy temerity"}.  
 Ces mêmes plantes poussent dans les forêts.  
 
+[](){ #volcano-fr-id }
+
 ## Volcan
 
 <!-- cspell:disable -->
@@ -83,20 +97,22 @@ Ces mêmes plantes poussent dans les forêts.
 !!! note "Note"
     Aucune plante ne pousse sur les volcans.
 
+[](){ #table-terrains-fr-id }
+
 ## Terrains - Synthèse
 
 <div class="sortable" markdown="1">
 
-| Terrain                                        | max. travailleurs | min. travailleurs [^1] | max. arbres | Pierres pour routes |
-|------------------------------------------------|------------------:|-----------------------:|------------:|--------------------:|
-| [Glacier][glacier-fr-id]{title="Glacier"}      |               100 |                     10 |          13 |                 250 |
-| [Désert][desert-fr-id]{title="Desert"}         |               500 |                     50 |          63 |                 100 |
-| [Volcan][volcan]{title="Volcano"}              |               500 |                     50 |          63 |                 250 |
-| [Montagne][montagne]{title="Mountain"}         |        1&nbsp;000 |                    100 |         125 |                 250 |
-| [Marais][marais]{title="Swamp"}                |        2&nbsp;000 |                    200 |         250 |                  75 |
-| [Haut-plateau][haut-plateau]{title="Highland"} |        4&nbsp;000 |                    200 |         500 |                 100 |
-| [Forêt][foret]{title="Forest"}[^2]             |       10&nbsp;000 |                    200 |  1&nbsp;250 |                  50 |
-| [Plaine][plaine]{title="Plain"}[^2]            |       10&nbsp;000 |                    200 |  1&nbsp;250 |                  50 |
+| Terrain                                           | max. travailleurs | min. travailleurs [^1] | max. arbres | Pierres pour routes |
+|---------------------------------------------------|------------------:|-----------------------:|------------:|--------------------:|
+| [Glacier][glacier-fr-id]{title="Glacier"}         |               100 |                     10 |          13 |                 250 |
+| [Désert][desert-fr-id]{title="Desert"}            |               500 |                     50 |          63 |                 100 |
+| [Volcan][volcano-fr-id]{title="Volcano"}          |               500 |                     50 |          63 |                 250 |
+| [Montagne][mountain-fr-id]{title="Mountain"}      |        1&nbsp;000 |                    100 |         125 |                 250 |
+| [Marais][swamp-fr-id]{title="Swamp"}              |        2&nbsp;000 |                    200 |         250 |                  75 |
+| [Haut-plateau][highlands-fr-id]{title="Highland"} |        4&nbsp;000 |                    200 |         500 |                 100 |
+| [Forêt][forest-fr-id]{title="Forest"}[^2]         |       10&nbsp;000 |                    200 |  1&nbsp;250 |                  50 |
+| [Plaine][plain-fr-id]{title="Plain"}[^2]          |       10&nbsp;000 |                    200 |  1&nbsp;250 |                  50 |
 
 </div>
 

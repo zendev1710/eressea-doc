@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: automatisierung-transport
 ---
+
+[](){ #transport-automation-de-id }
+
 # Automatisierung Transport
 
 Die Logistikabläufe bei Eressea lassen sich grob diesen 3 Bereichen zuordnen:

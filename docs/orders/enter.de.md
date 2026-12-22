@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-betrete
 ---
 
 [](){ #cmd-enter-de-id }

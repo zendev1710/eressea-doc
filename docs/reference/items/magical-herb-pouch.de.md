@@ -3,7 +3,7 @@
 alias: magischer-kraeuterbeutel
 ---
 
-[](){ #magischer-krauterbeutel-id }
+[](){ #magical-herb-pouch-de-id }
 
 # Magischer Kräuterbeutel
 

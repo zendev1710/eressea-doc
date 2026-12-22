@@ -3,7 +3,9 @@
 alias: extended-commands-fr
 ---
 
-# `Extended Commands`
+[](){ #extended-commands-fr-id }
+
+# Extension `Extended Commands`
 
 `Extended Commands` est un plugin pour [Magellan][magellan-fr-id] inclus dans la distribution standard et permettant d'automatiser les ordres.  
 

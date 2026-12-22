@@ -3,6 +3,8 @@
 alias: tete-de-serpent-de-mer
 ---
 
+[](){ #sea-serpent-head-fr-id }
+
 # Tête de serpent de mer
 
 <!-- cspell:disable -->

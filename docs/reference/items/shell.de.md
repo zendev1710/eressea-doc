@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: muschel
 ---
+
+[](){ #shell-de-id }
+
 # Muschel
 
 Muschelplateau wurde als Botschafterregion des "Rat von Podina" im Norden der 10. Welt gegründet.  

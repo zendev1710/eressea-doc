@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: golem-de-pierre
 ---
+
+[](){ #stone-golem-fr-id }
+
 # Golem de Pierre
 
 <!-- cspell:disable -->

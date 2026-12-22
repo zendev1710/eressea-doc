@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: stardust
 ---
+
+[](){ #stardust-id }
+
 # Stardust
 
 <div class="lore-dialogue">

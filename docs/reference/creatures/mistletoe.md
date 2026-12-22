@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: mistletoe
 ---
+
+[](){ #mistletoe-id }
+
 # Mistletoe
 
 <div class="lore-dialogue">

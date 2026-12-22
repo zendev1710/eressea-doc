@@ -3,6 +3,8 @@
 alias: skills
 ---
 
+[](){ #skills-id }
+
 # Skills
 <!-- TODO: translate page in english -->
 

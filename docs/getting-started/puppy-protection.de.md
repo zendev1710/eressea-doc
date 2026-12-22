@@ -3,6 +3,8 @@
 alias: welpenschutz
 ---
 
+[](){ #puppy-protection-de-id }
+
 # Welpenschutz
 
 Normalerweise findet sich in den ersten Reports einer Partei ein Hinweis der Form "`Deine Partei ist noch die nächsten 3 Wochen immun gegen Angriffe`".  

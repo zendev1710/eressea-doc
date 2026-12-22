@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-mache
 ---
 
 [](){ #cmd-make-de-id }
@@ -18,7 +17,7 @@ alias: bef-mache
 **`MACHE TEMP`**` `*`unit-alias-nr`*`["`*`name`*`"]`  (Kurzer Befehl)
 
 Der Befehl `MACHE` ist der allgemeine Produktionsbefehl.
-Mehr dazu auch im Kapitel [Produktion][produktion].
+Mehr dazu auch im Kapitel [Produktion][production-de-id].
 
 ## Gegenstände
 
@@ -30,7 +29,7 @@ Rohstoffe es ihr ermöglichen.
 ### Tränke
 
 Das Herstellen eines Trankes ist sehr aufwendig und kann nur von besonders talentierten Alchemisten durchgeführt werden.
-Details dazu findest du im [Alchemie-Kapitel][alchemie-id].
+Details dazu findest du im [Alchemie-Kapitel][alchemy-de-id].
 
 ### Kräuter
 
@@ -118,7 +117,7 @@ Um in einer Region das Durchreisen durch Straßen und Brücken zu erleichtern, v
 Um [Straßen][strassen-id] zu bauen, braucht die Einheit das Talent [Straßenbau][straenbau] und [Steine][stein].
 In Gletschern benötigt sie dazu vorher einen [Tunnel][buildings-tunnel-de-id], in Wüsten eine [Karawanserei][karawanserei] und in Sümpfen einen [Damm][damm].
 Pro Talentpunkt Straßenbau wird ein Stein verbaut.
-Für jede gewünschte Richtung werden zwischen 50 und 250 Steine benötigt, abhängig von den [Geländearten][gelandearten-id].
+Für jede gewünschte Richtung werden zwischen 50 und 250 Steine benötigt, abhängig von den [Geländearten][terrain-types-de-id].
 Straßen funktionieren nur wenn sie vollständig sind.
 
 Spielererfahrung: Solthar Außer beim Neubau eines Gebäudes kannst du derzeit bei MACHE gebäudetyp xyz den Typ auch durch BURG oder jeden anderen Gebäudetyp ersetzen.
@@ -152,7 +151,7 @@ MACHE Gebäude xyz ; falsch: nur Burg oder Gebäudetyp erlaubt
 
 ## Siehe auch
 
-- [Produktion][produktion]
-- [Alchemie][alchemie-id]
+- [Produktion][production-de-id]
+- [Alchemie][alchemy-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=MACHE&oldid=16728] -->

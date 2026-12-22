@@ -47,7 +47,7 @@ Ratsam ist auch das frühe Bauen von [Burgen][burgen], zumindest auf Stufe 2, "H
 Natürlich die Ausbildung der nötigen Händler und Transporteure (in der Regel Reiter) sowie deren Ausstattung ([Pferde und ggf. Wägen][pferd-und-wagen]).
 Handel zu verstehen ist für Anfänger nicht ganz leicht, aber es lohnt sich.
 
-Einheiten mit teuren Talenten wie [Taktiker][taktik], [Alchemisten][skill-alchemie-id] usw. sollte man erst später ausbilden, da ihre Ausbildung sehr viel Silber verschlingt (200 Silber pro Runde).
+Einheiten mit teuren Talenten wie [Taktiker][taktik], [Alchemisten][skill-alchemy-de-id] usw. sollte man erst später ausbilden, da ihre Ausbildung sehr viel Silber verschlingt (200 Silber pro Runde).
 [Magier][magie-de-id] auszubilden kostet noch mehr Silber, doch ein Magier mit Kampfzaubern kann im Konfliktfall große Vorteile bringen.
 Und Magier aller Magiegebiete können bereits sehr früh einen Zauber zum Silberverdienen sprechen, sodass sich hier eine frühe Investition (vor allem für Rassen mit +1 in Magie) lohnt.
 

@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: sac-sans-fond
 ---
+
+[](){ #sack-of-holding-fr-id }
+
 # Sac sans fond
 
 <!-- cspell:disable -->

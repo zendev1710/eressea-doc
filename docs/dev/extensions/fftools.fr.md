@@ -30,4 +30,4 @@ En plus des pages d'aide, il existe une chaîne FFTools supplémentaire sur le s
 
 <!-- From [https://wiki.eressea.de/index.php?title=FFTools2&oldid=16883] -->
 
-[site officiel]: http://fftools2.fietefietz.de/
+[site officiel]: https://github.com/FieteFietz/FFTools

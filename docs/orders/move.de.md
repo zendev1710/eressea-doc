@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-nach
 ---
 
 [](){ #cmd-move-de-id }

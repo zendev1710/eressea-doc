@@ -21,7 +21,7 @@ Vous pouvez utiliser une potion plusieurs fois pour étendre les effets à plus 
 
 Avec cet ordre, d'autres objets que les potions peuvent être utilisés, par exemple :
 
-- Un [Cristal d'Antimagie][cristal-d-anti-magie-id]
+- Un [Cristal d'Antimagie][antimagic-crystal-fr-id]
 - Certains objets de la réserve de faction (voir [Noël][noel-id])
 
 Ceux-ci peuvent avoir des paramètres supplémentaires, qui sont spécifiés dans la [description][cmd-show-fr-id] de l'item à utiliser.  

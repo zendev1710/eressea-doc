@@ -30,7 +30,7 @@ Sans préciser la *quantité*, l'unité produira autant d'items que de personnes
 ### Potions
 
 Concocter une potion est très complexe et ne peut être réalisé que par des alchimistes particulièrement talentueux.  
-Les détails peuvent être trouvés dans le chapitre sur [l'alchimie][alchimie].
+Les détails peuvent être trouvés dans le chapitre sur [l'alchimie][alchemy-fr-id].
 
 [](){ #make-plantes-id }
 
@@ -127,7 +127,7 @@ Pour faciliter les déplacements dans une région comportant des routes et des p
 Pour construire des [routes][routes-id], l'unité a besoin de la compétence [construction de routes][construction-de-routes]{title="Roadwork"} et des [pierres][objets].  
 Dans les glaciers, il faut au préalable un [tunnel][buildings-tunnel-fr-id], dans les déserts un [caravansérail][caravanserail] et dans les marais un [barrage][barrage]{title="Dam"}.  
 Une pierre est utilisée par point de compétence en construction de route.
-Entre 50 et 250 pierres sont nécessaires pour chaque direction souhaitée, selon les [[terrain-types]].  
+Entre 50 et 250 pierres sont nécessaires pour chaque direction souhaitée, selon les [types de terrain][terrain-types-fr-id].  
 Les routes ne fonctionnent que si elles sont complètes.
 
 Expérience de jeu (Solthar) :
@@ -160,6 +160,6 @@ MAKE building xyz ; incorrect : only CASTLE or building type is allowed
 ## Voir aussi
 
 - [Production][production-fr-id]
-- [Alchimie][alchimie]
+- [Alchimie][alchemy-fr-id]{title="Alchemy"}
 
 <!-- From [https://wiki.eressea.de/index.php?title=MAKE/fr&oldid=16448] -->

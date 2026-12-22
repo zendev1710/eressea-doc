@@ -172,10 +172,10 @@ Bien entendu, cela comporte le risque que vous manquiez des erreurs auxquelles v
 
 ## Voir aussi
 
-- [Séquence des ordres][sequence-des-ordres]
-- [[tableau-recapitulatif-des-ordres]]
+- [Séquence des ordres][orders-sequence-fr-id]
+- [Tableau récapitulatif des ordres][list-of-orders-fr-id]
 - [`DEFAULT`][cmd-default-fr-id]
 
-Poursuivre la lecture : [séquence des ordres][sequence-des-ordres].
+Poursuivre la lecture : [séquence des ordres][orders-sequence-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehl&oldid=16787] -->

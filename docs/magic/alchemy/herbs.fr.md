@@ -15,7 +15,7 @@ Les plantes repoussent comme les arbres;
 si l'on ne fait pas attention, on peut très bien cueillir toutes les plantes d'une région et devoir alors en replanter grâce à l'ordre [`GROW HERBS`][cmd-grow-fr-id].  
 Dans ce cas, seule la plante qui y poussait à l'origine pourra être replantée. En cas de doute, il faut essayer de savoir quelle plante a déjà poussé dans la région.
 
-Les plantes sont surtout utilisées en [alchimie][alchimie].  
+Les plantes sont surtout utilisées en [alchimie][alchemy-fr-id]{title="Alchemy"}.  
 Certains [sorts][magie] ont également besoin de plantes comme composants.  
 
 Avec [`RESEARCH HERBS`][cmd-research-fr-id] vous pouvez savoir approximativement combien de plantes poussent dans la région;  
@@ -44,7 +44,7 @@ Une plante ne pèse rien.
 *Elvendear (EN), Elfenlieb (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine]{title="Plain"}.  
+Cette plante pousse dans les [forêts][forest-fr-id]{title="Forest"} et les [plaines][plain-fr-id]{title="Plain"}.  
 
 [](){ #herbs-ice-begonia-fr-id }
 
@@ -64,7 +64,7 @@ Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"
 *Cobalt fungus (EN), Blauer Baumringel (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
+Cette plante pousse dans les [forêts][forest-fr-id]{title="Forest"} et les [plaines][plain-fr-id].  
 
 [](){ #herbs-fjord-fungus-fr-id }
 
@@ -74,7 +74,7 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 *Fjord fungus (EN), Fjordwuchs (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Highland"}.  
+Cette plante pousse uniquement sur les [hauts-plateaux][highlands-fr-id]{title="Highland"}.  
 
 [](){ #herbs-waterfinder-fr-id }
 
@@ -94,7 +94,7 @@ Cette plante indicatrice d’humidité en milieu aride pousse uniquement dans le
 *Gapgrowth (EN), Spaltwachs (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
+Cette plante pousse uniquement dans les [montagnes][mountain-fr-id]{title="Mountain"}.  
 
 [](){ #herbs-windbag-fr-id }
 
@@ -104,7 +104,7 @@ Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.
 *Windbag (EN), Windbeutel (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Highland"}.  
+Cette plante pousse uniquement sur les [hauts-plateaux][highlands-fr-id]{title="Highland"}.  
 
 [](){ #herbs-bugleweed-fr-id }
 
@@ -114,7 +114,7 @@ Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Hig
 *Bugleweed (EN), Gurgelkraut (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.  
+Cette plante pousse uniquement dans les [marais][swamp-fr-id]{title="Swamp"}.  
 
 [](){ #herbs-rock-weed-fr-id }
 
@@ -124,7 +124,7 @@ Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.
 *Rock weed (EN), Steinbeißer (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
+Cette plante pousse uniquement dans les [montagnes][mountain-fr-id]{title="Mountain"}.  
 
 [](){ #herbs-cave-lichen-fr-id }
 
@@ -134,7 +134,7 @@ Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.
 *Cave lichen (EN), Höhlenglimm (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.  
+Cette plante pousse uniquement dans les [montagnes][mountain-fr-id]{title="Mountain"}.  
 
 [](){ #herbs-spider-ivy-fr-id }
 
@@ -144,7 +144,7 @@ Cette plante pousse uniquement dans les [montagnes][montagne]{title="Mountain"}.
 *Spider ivy (EN), Grüner Spinnerich (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
+Cette plante pousse dans les [forêts][forest-fr-id]{title="Forest"} et les [plaines][plain-fr-id].  
 
 [](){ #herbs-mandrake-fr-id }
 
@@ -154,7 +154,7 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 *Mandrake (EN), Alraune (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Highland"}.  
+Cette plante pousse uniquement sur les [hauts-plateaux][highlands-fr-id]{title="Highland"}.  
 
 [](){ #herbs-bubblemorel-fr-id }
 
@@ -164,7 +164,7 @@ Cette plante pousse uniquement sur les [hauts-plateaux][haut-plateau]{title="Hig
 *Bubblemorel (EN), Blasenmorchel (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.  
+Cette plante pousse uniquement dans les [marais][swamp-fr-id]{title="Swamp"}.  
 
 [](){ #herbs-owlsgaze-fr-id }
 
@@ -174,7 +174,7 @@ Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.
 *Owlsgaze (EN), Eulenauge (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
+Cette plante pousse dans les [forêts][forest-fr-id]{title="Forest"} et les [plaines][plain-fr-id].  
 
 [](){ #herbs-peyote-fr-id }
 
@@ -214,7 +214,7 @@ Cette plante pousse uniquement dans le [désert][desert-fr-id]{title="Desert"}.
 *Knotroot (EN), Knotiger Saugwurz (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.  
+Cette plante pousse uniquement dans les [marais][swamp-fr-id]{title="Swamp"}.  
 
 [](){ #herbs-flatroot-fr-id }
 
@@ -224,7 +224,7 @@ Cette plante pousse uniquement dans les [marais][marais]{title="Swamp"}.
 *Flatroot (EN), Flachwurz (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
+Cette plante pousse dans les [forêts][forest-fr-id]{title="Forest"} et les [plaines][plain-fr-id].  
 
 [](){ #herbs-tangy-temerity-fr-id }
 
@@ -234,7 +234,7 @@ Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][p
 *Tangy temerity (EN), Würziger Wagemut (DE)*.
 <!-- cspell:enable -->
 
-Cette plante pousse dans les [forêts][foret]{title="Forest"} et les [plaines][plaine].  
+Cette plante pousse dans les [forêts][forest-fr-id]{title="Forest"} et les [plaines][plain-fr-id].  
 
 [](){ #herbs-white-hemlocks-fr-id }
 
@@ -254,16 +254,16 @@ Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"
 
 <div class="sortable" markdown="1">
 
-| Région                                         | Plantes                                                                                                                                                                                                                                                                                                                                         |
-|------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [Désert][desert-fr-id]{title="Desert"}         | [tamaris][tamaris]{title="Waterfinder"}, [peyote][herbs-peyote-fr-id]{title="Peyote"}, [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}                                                                                                                                                                                          |
-| [Forêt][foret]{title="Forest"}                 | [amour d'Elfes][amour-delfes]{title="Elvendear"}, [champignon-cobalt][champignon-cobalt]{title="Cobalt fungus"}, [œil de chouette][il-de-chouette]{title="Owlsgaze"}, [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, [racine plate][racine-plate]{title="Flatroot"}, [témérité piquante][temerite-piquante]{title="Tangy temerity"} |
-| [Glacier][glacier-fr-id]{title="Glacier"}      | [bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}, [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"}, [tsuga blanc][tsuga-blanc]{title="White hemlocks"}                                                                                                                                          |
-| [Haut-plateau][haut-plateau]{title="Highland"} | [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}, [mandragore][mandragore]{title="Mandrake"}, [gousse][gousse]{title="Windbag"}                                                                                                                                                                                             |
-| [Marais][marais]{title="Swamp"}                | [herbe de clairon][herbe-de-clairon]{title="Bugleweed"}, [morille][morille]{title="Bubblemorel"}, [racine de nœud][racine-de-nud]{title="Knotroot"}                                                                                                                                                                                             |
-| [Montagne][montagne]{title="Mountain"}         | [cire fissurée][cire-fissuree]{title="Gapgrowth"}, [herbe de roche][herbe-de-roche]{title="Rock weed"}, [lichen des cavernes][lichen-des-cavernes]{title="Cave lichen"}                                                                                                                                                                         |
-| [Plaine][plaine]{title="Plain"}                | [amour d'Elfes][amour-delfes]{title="Elvendear"}, [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}, [œil de chouette][il-de-chouette]{title="Owlsgaze"}, [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, [racine plate][racine-plate]{title="Flatroot"}, [témérité piquante][temerite-piquante]{title="Tangy temerity"} |
-| [Volcan][volcan]{title="Volcano"}              | --                                                                                                                                                                                                                                                                                                                                              |
+| Région                                            | Plantes                                                                                                                                                                                                                                                                                                                                         |
+|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Désert][desert-fr-id]{title="Desert"}            | [tamaris][tamaris]{title="Waterfinder"}, [peyote][herbs-peyote-fr-id]{title="Peyote"}, [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}                                                                                                                                                                                          |
+| [Forêt][forest-fr-id]{title="Forest"}             | [amour d'Elfes][amour-delfes]{title="Elvendear"}, [champignon-cobalt][champignon-cobalt]{title="Cobalt fungus"}, [œil de chouette][il-de-chouette]{title="Owlsgaze"}, [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, [racine plate][racine-plate]{title="Flatroot"}, [témérité piquante][temerite-piquante]{title="Tangy temerity"} |
+| [Glacier][glacier-fr-id]{title="Glacier"}         | [bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}, [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"}, [tsuga blanc][tsuga-blanc]{title="White hemlocks"}                                                                                                                                          |
+| [Haut-plateau][highlands-fr-id]{title="Highland"} | [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}, [mandragore][mandragore]{title="Mandrake"}, [gousse][gousse]{title="Windbag"}                                                                                                                                                                                             |
+| [Marais][swamp-fr-id]{title="Swamp"}              | [herbe de clairon][herbe-de-clairon]{title="Bugleweed"}, [morille][morille]{title="Bubblemorel"}, [racine de nœud][racine-de-nud]{title="Knotroot"}                                                                                                                                                                                             |
+| [Montagne][mountain-fr-id]{title="Mountain"}      | [cire fissurée][cire-fissuree]{title="Gapgrowth"}, [herbe de roche][herbe-de-roche]{title="Rock weed"}, [lichen des cavernes][lichen-des-cavernes]{title="Cave lichen"}                                                                                                                                                                         |
+| [Plaine][plain-fr-id]{title="Plain"}              | [amour d'Elfes][amour-delfes]{title="Elvendear"}, [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}, [œil de chouette][il-de-chouette]{title="Owlsgaze"}, [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, [racine plate][racine-plate]{title="Flatroot"}, [témérité piquante][temerite-piquante]{title="Tangy temerity"} |
+| [Volcan][volcano-fr-id]{title="Volcano"}          | --                                                                                                                                                                                                                                                                                                                                              |
 
 </div>
 

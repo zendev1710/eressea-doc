@@ -3,6 +3,8 @@
 alias: competences
 ---
 
+[](){ #skills-fr-id }
+
 # Compétences
 
 Les compétences sont un élément essentiel qui définit une [unité][cmd-unit-fr-id] dans Eressea.  
@@ -77,7 +79,7 @@ L'unité s2 n'est enseignée qu'à moitié en endurance et n'apprend donc que 50
     Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr-id], le serveur tente d'automatiser l'apprentissage et l'enseignement dans une région.  
     Cependant, comme cela est dû à une simple heuristique, il n’est pas garanti qu’une chaîne d’apprentissage optimale (à long terme) soit créée.  
 
-[La magie][magie-fr-id], [l'alchimie][alchimie]{title="Alchemy"}, [l'herboristerie][herboristerie]{title="Herbalism"}, [l'espionnage][skill-espionnage-id]{title="Espionage"} et [la tactique][tactique] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
+[La magie][magie-fr-id], [l'alchimie][alchemy-fr-id]{title="Alchemy"}, [l'herboristerie][herboristerie]{title="Herbalism"}, [l'espionnage][skill-espionnage-id]{title="Espionage"} et [la tactique][tactique] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
 Apprendre l'espionnage coûte 100 Silver par personne et par tour; 200 Silver par personne et par semaine pour l'alchimie, l'herboristerie et la tactique.  
 Apprendre la magie coûte facilement plusieurs milliers de Silver à des niveaux élevés (voir ce [tableau][magie]).  
 L'unité qui apprend une de ces compétences doit avoir en sa possession cette somme.  
@@ -138,7 +140,7 @@ Il s'agit du plus grand groupe de compétences.
 Ces compétences permettent de fabriquer des objets, des bâtiments, des bateaux ou des routes.  
 Les compétences de production sont les suivantes :
 
-- [Alchimie][alchimie]{title="Alchemy"} (fabrication de potions)
+- [Alchimie][alchemy-fr-id]{title="Alchemy"} (fabrication de potions)
 - [Apprivoisement][apprivoisement]{title="Taming"}  (obtention de chevaux)
 - [Construction navale][construction-navale]{title="Shipcraft"}
 - [Construction de routes][construction-de-routes]{title="Roadwork"}
@@ -154,7 +156,7 @@ Les compétences de production sont les suivantes :
 Plus d'information :
 
 - [Production][production-fr-id]
-- [L'alchimie][alchimie-id]
+- [L'alchimie][alchemy-fr-id]
 
 ### Compétences de gain d'argent
 
@@ -172,7 +174,7 @@ Plus d'information: [la discrétion][discretion].
 
 La [voile][voile]{title="Sailing"} et l'[équitation][equitation]{title="Riding"} sont des compétences expliquées dans le chapitre sur les [déplacements][deplacements].  
 
-L'équitation est également abordée dans [les tableaux de combat][tableaux-combat-fr-id].
+L'équitation est également abordée dans [les tableaux de combat][tables-war-fr-id].
 
 ### La magie
 

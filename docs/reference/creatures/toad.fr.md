@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: crapaud
 ---
+
+[](){ #toad-fr-id }
+
 # Crapaud
 
 Le crapaud est l'un des peuples les plus rares d'Eressea.  

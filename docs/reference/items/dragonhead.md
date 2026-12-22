@@ -3,6 +3,8 @@
 alias: dragonhead
 ---
 
+[](){ #dragonhead-id }
+
 # Dragonhead
 
 A dragon's head can be obtained when a [dragon][dragons-id] is killed.

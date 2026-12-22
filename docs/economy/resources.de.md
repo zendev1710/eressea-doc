@@ -98,7 +98,7 @@ Zur Zuordnung siehe die [Kräuterliste][krauterliste].
 
 ## Siehe auch
 
-- [Produktion][produktion]
+- [Produktion][production-de-id]
 - [Waren][waren]
 - [Straßen][strassen-id]
 - [Gebäude][buildings-de-id]

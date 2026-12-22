@@ -2,7 +2,10 @@
 # cSpell:locale fr
 alias: commerce-automatise
 ---
-# Commerce automatisé
+
+[](){ #trading-automation-fr-id }
+
+# Automatisation du commerce
 
 Le commerce n’a qu’un seul objectif : maximiser le rendement de l’argent.  
 Cela signifie que le grand objectif est défini très simplement.  

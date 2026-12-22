@@ -3,7 +3,7 @@
 alias: sphere-dinvisibilite
 ---
 
-[](){ #sphere-d-invisibilite-id }
+[](){ #sphere-of-invisibility-fr-id }
 
 # Sphère d'invisibilité
 

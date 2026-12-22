@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: schneemann
 ---
+
+[](){ #snowman-de-id }
+
 # Schneemann
 
 <div class="lore-dialogue">

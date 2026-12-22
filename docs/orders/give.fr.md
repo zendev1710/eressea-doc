@@ -93,7 +93,7 @@ END
 ## Transfert d'unités
 
 Pour réunir des personnes de différentes unités, il faut utiliser l'ordre `GIVE`*`unit-id`*`<quantité> MEN`.  
-Les [compétences][competences] sont alors **mélangées**.
+Les [compétences][skills-fr-id] sont alors **mélangées**.
 
 !!! warning "Attention"
     **Pensez à gérer le transfert des objets**, qui pourraient aller vers les paysans (donc être perdus) si l'unité cible manque de personnes.

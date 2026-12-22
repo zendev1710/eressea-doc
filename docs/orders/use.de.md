@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-benutze
 ---
 
 [](){ #cmd-use-de-id }

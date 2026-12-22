@@ -5,7 +5,7 @@ alias: accueil
 
 # Accueil
 
-Bienvenue dans [[eressea]] !
+Bienvenue dans [Eressea][eressea-fr-id] !
 
 !!! warning "Important"
     Les règles décrites sur ce site **ne font pas autorité**.  
@@ -25,10 +25,10 @@ Ce site reprend les règles du jeu décrites dans le wiki, **entièrement tradui
 
 ## Liens utiles
 
-- [Séquence des ordres][sequence-des-ordres] : **la page la plus importante** des règles !
+- [Séquence des ordres][orders-sequence-fr-id] : **la page la plus importante** des règles !
 - [Tactique][tactique] - Combien de tacticiens pour quels bonus
 - [Familiers][familiers-id] - Tout sur ces créatures magiques
-- [[developpement]] d'outils et de scripts
+- [Développement][development-fr-id] d'outils et de scripts
 - [Xontormia Express] - La gazette et ses [numéros archivés]
 - Les archives des [annonces] des changements de règles
 - [Les pages des joueurs][joueurs]

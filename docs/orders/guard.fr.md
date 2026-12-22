@@ -64,7 +64,7 @@ La probabilité que l'unité soit stoppée décroît avec :
 
 - Le nombre de gardes alliés
 - La compétence de furtivité de l'unité en mouvement
-- L'utilisation d'un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}
+- L'utilisation d'un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}
 
 ## Particularités
 

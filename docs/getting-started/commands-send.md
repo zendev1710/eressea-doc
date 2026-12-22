@@ -3,6 +3,8 @@
 alias: sending-orders
 ---
 
+[](){ #sending-orders-id }
+
 # Sending orders
 
 ## What you need to play Eressea

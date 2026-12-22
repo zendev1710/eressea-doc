@@ -32,6 +32,6 @@ Si vous souhaitez empêcher les factions non alliées de collecter l'impôt, vou
 
 ## Voir aussi
 
-- [[money]]
+- [L'argent][money-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=TAX&oldid=16747] -->

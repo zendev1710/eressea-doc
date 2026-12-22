@@ -166,7 +166,7 @@ Plus d'information : [ordres][ordres].
 ## Voir aussi
 
 - [Ordres][ordres]
-- [Séquence des ordres][sequence-des-ordres]
+- [Séquence des ordres][orders-sequence-fr-id]
 
 Poursuivre la lecture : [premier tour][premier-tour].
 

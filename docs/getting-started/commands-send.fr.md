@@ -3,6 +3,8 @@
 alias: envoi-des-ordres
 ---
 
+[](){ #sending-orders-fr-id }
+
 # Envoi des ordres
 
 ## Ce dont vous avez besoin pour jouer à Eressea
@@ -26,7 +28,7 @@ Voici une liste des plus utilisés :
 - [ECheck][echeck-fr-id]
 - [ehmv][ehmv-fr-id]
 - [Magellan][magellan-fr-id]
-  - [[extended-commands]]
+  - [`Extended Commands`][extended-commands-fr-id]
   - [fftools][fftools-id]
 - [Vorlage][vorlage-fr-id]
 
@@ -46,7 +48,7 @@ Il existe divers [outils][comment-soumettre-des-ordres-et-ce-que-vous-obtenez-en
 Soyez prudent lorsque vous utilisez des interfaces web telles que GMX ou GMail !  
 Ceux-ci se sont avérés problématiques dans le passé car les e-mails étaient mal formatés.  
 
-Les utilisateurs de [Magellan][magellan-fr-id] peuvent très facilement [envoyer des ordres directement depuis le programme][envoi-des-ordres-depuis-magellan], sans avoir à passer par des programmes de messagerie ou des outils de messagerie web.
+Les utilisateurs de [Magellan][magellan-fr-id] peuvent très facilement [envoyer des ordres directement depuis le programme][sending-orders-from-magellan-fr-id], sans avoir à passer par des programmes de messagerie ou des outils de messagerie web.
 
 Les ordres doivent toujours être envoyés à [eressea-server@kn-bremen.de], avec, en objet, l'intitulé **ERESSEA ORDERS 2**.
 Si l'objet de l'email est différent, les emails ne seront pas reconnus par le serveur de jeu et seront ignorés.  

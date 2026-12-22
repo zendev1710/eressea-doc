@@ -3,6 +3,8 @@
 alias: voile-solaire
 ---
 
+[](){ #solar-sail-fr-id }
+
 # Voile Solaire
 
 <!-- cspell:disable -->

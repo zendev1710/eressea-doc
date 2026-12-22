@@ -1,6 +1,6 @@
 ---
 # cSpell:locale fr
-alias: sequence-des-ordres
+alias: orders-sequence-fr-id
 ---
 
 [](){ #orders-sequence-fr-id }
@@ -96,7 +96,7 @@ Cela ne signifie pas que les unités qui quittent un bateau peuvent attaquer dan
 
 - [Ordres][ordres]
 
-Poursuivre la lecture : [Tableau récapitulatif des ordres][tableau-recapitulatif-des-ordres].
+Poursuivre la lecture : [tableau récapitulatif des ordres][list-of-orders-fr-id].
 
 [^1]: ordres divisés "équitablement"; voir les [notes explicatives][notes-explicatives].
 

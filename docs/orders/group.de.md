@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-gruppe
 ---
 
 [](){ #cmd-group-de-id }

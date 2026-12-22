@@ -3,6 +3,8 @@
 alias: zauberliste
 ---
 
+[](){ #list-of-spells-de-id }
+
 # Zauberliste
 
 ## Alle Zauber

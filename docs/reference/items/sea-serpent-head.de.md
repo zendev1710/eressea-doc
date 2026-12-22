@@ -3,6 +3,8 @@
 alias: seeschlangenkopf
 ---
 
+[](){ #sea-serpent-head-de-id }
+
 # Seeschlangenkopf
 
 <!-- TODO: translate into german -->

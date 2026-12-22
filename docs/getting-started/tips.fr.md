@@ -121,7 +121,7 @@ Achetez un chariot et 2 chevaux au seigneur du château, ou construisez-en un vo
 Il n'est pas nécessaire d'être allié à des partenaires commerciaux.  
 Utilisez l'ordre [`CONTACT`][cmd-contact-fr-id] pour échanger des marchandises et de l'argent avec d'autres factions sans être allié.  
 
-L'un des tableaux les plus importants de ce guide est la [séquence des ordres][sequence-des-ordres], qui indique l'ordre de traitement des ordres par le serveur.  
+L'un des tableaux les plus importants de ce guide est la [séquence des ordres][orders-sequence-fr-id], qui indique l'ordre de traitement des ordres par le serveur.  
 Il illustre, par exemple, que vous pouvez tout à fait donner des matières premières à un forgeron le tour précédant le début de sa production ([`GIVE`][cmd-give-fr-id] est en position 14, [`MAKE`][cmd-make-fr-id] en position 22), mais vous ne pouvez pas lui donner de potions ni les utiliser immédiatement ([`USE`][cmd-use-fr-id] est en position 7).
 
 Il n'y a pas de gagnants dans ce jeu.  

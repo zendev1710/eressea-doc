@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-fahre
 ---
 
 [](){ #cmd-ride-de-id }

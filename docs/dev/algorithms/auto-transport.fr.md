@@ -2,7 +2,10 @@
 # cSpell:locale fr
 alias: transport-automatise
 ---
-# Transport automatisé
+
+[](){ #transport-automation-fr-id }
+
+# Automatisation du transport
 
 Les processus logistiques dans Eressea peuvent être grossièrement divisés en ces 3 domaines :
 

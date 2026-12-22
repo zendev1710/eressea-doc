@@ -338,6 +338,6 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 - [Gebäude][buildings-de-id]
 - [Burgen][burgen]
-- [Produktion][produktion]
+- [Produktion][production-de-id]
 
 Weiterlesen: [Parteipool][parteipool].

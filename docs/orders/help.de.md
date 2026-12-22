@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-helfe
 ---
 
 [](){ #cmd-help-de-id }

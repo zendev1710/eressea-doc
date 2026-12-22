@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-attackiere
 ---
 
 [](){ #cmd-attack-de-id }

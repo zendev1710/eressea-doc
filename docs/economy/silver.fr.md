@@ -3,6 +3,8 @@
 alias: argent
 ---
 
+[](){ #money-fr-id }
+
 # Argent
 
 !!! note "Note"

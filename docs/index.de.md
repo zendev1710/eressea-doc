@@ -5,7 +5,7 @@ alias: hauptseite
 
 # Hauptseite
 
-Willkommen auf [[eressea]]!
+Willkommen auf [Eressea][eressea-de-id]!
 
 !!! warning "Wichtig"
     Die auf dieser Seite beschriebenen Regeln **sind nicht offiziel**.  
@@ -29,7 +29,7 @@ Diese Seite gibt die im Wiki beschriebenen Spielregeln wieder.
 - [Befehlsreihenfolge][befehlsreihenfolge] – die wichtigste Seite der Regeln
 - [Taktik][taktik] – Wieviele Taktiker brauche ich für welchen Bonus?
 - [Vertraute][vertraute] – alle Informationen rund um diese magischen Wesen
-- [Entwicklung][entwicklung] von Tools oder toolbasierten Skripten
+- [Entwicklung][development-de-id] von Tools oder toolbasierten Skripten
 - [Xontormia Express] mit [Archiv alter Ausgaben]
 - Archiv mit [Ankündigungen] von Regeländerungen
 - [Spielerseiten][spielerseiten]

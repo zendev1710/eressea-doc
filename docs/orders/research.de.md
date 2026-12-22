@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-forsche
 ---
 
 [](){ #cmd-research-de-id }

@@ -81,9 +81,9 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
 
 *Autres compétences.*
 
-| [Équitation][equitation]{title="Riding"} | [Voile][voile]{title="Sailing"} | [Commerce][commerce]{title="Trade"} | [Divertissement][skill-divertissement-id]{title="Entertainment"} | [Taxation][skill-taxation-fr-id]{title="Taxation"} | [Alchimie][skill-alchimie-id]{title="Alchemy"} | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} |
-|:----------------------------------------:|:-------------------------------:|:-----------------------------------:|:----------------------------------------------------------------:|:--------------------------------------------------:|:----------------------------------------------:|:---------------------------------------------------------:|
-|                    0                     |               -1                |                  0                  |                                0                                 |                         0                          |                       -1                       |                            +2                             |
+| [Équitation][equitation]{title="Riding"} | [Voile][voile]{title="Sailing"} | [Commerce][commerce]{title="Trade"} | [Divertissement][skill-divertissement-id]{title="Entertainment"} | [Taxation][skill-taxation-fr-id]{title="Taxation"} | [Alchimie][skill-alchemy-fr-id]{title="Alchemy"} | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} |
+|:----------------------------------------:|:-------------------------------:|:-----------------------------------:|:----------------------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------------:|:---------------------------------------------------------:|
+|                    0                     |               -1                |                  0                  |                                0                                 |                         0                          |                        -1                        |                            +2                             |
 
 | Poids  | Capacité |
 |:------:|:--------:|
@@ -171,7 +171,7 @@ Les insectes ne peuvent normalement pas entrer dans les glaciers, et ne peuvent 
 Ceux qui pénètrent malgré tout dans un glacier perdent des points de vie et voient leur compétence réduite de moitié selon la règle normale de la [famine][starvation-fr-id].
 
 Durant les **mois d'hiver** ([Feu du Foyer][feu-du-foyer]{title="Hearth Fire"}, [Vent des Glaces][vent-des-glaces]{title="Icewind"} et [Neiges Envoûtantes][neiges-envoutantes]{title="Snowbane"}), les insectes peuvent **recruter uniquement dans les déserts**.  
-Il est cependant possible grâce à l'[alchimie][alchimie]{title="Alchemy"} de [créer][make-potions-fr-id] une [potion de chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"} qui permet de recruter dans d'autres types de région.
+Il est cependant possible grâce à l'[alchimie][alchemy-fr-id]{title="Alchemy"} de [créer][make-potions-fr-id] une [potion de chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"} qui permet de recruter dans d'autres types de région.
 
 Les insectes sont automatiquement protégés par leur armure naturelle de chitine.  
 Cette [armure naturelle][peuples-et-leurs-caracteristiques-pour-le-combat] sera réduite de moitié si les insectes portent une armure additionnelle.  
@@ -239,7 +239,7 @@ Ils construisent et dirigent des bateaux de main de maître, alors que d'autres 
 
 Les humains peuvent tout faire un peu. Ils n'ont aucune compétence vraiment mauvaise mais aucune de vraiment bonne non plus. Ils peuvent donc assez facilement combler les faiblesses d'autres peuples alliés, bien qu'ils n'aient aucune spécialisation.
 
-- Immigrants : les factions d'humains sont les seules à être autorisées à avoir des personnes d'un autre peuple dans leurs rangs, bien que mélanger différents peuples dans une même unité ne soit pas possible. Cependant, ils ne peuvent pas les recruter eux-mêmes, mais doivent les [récupérer][cmd-give-fr-id] depuis d'autres factions. Il n'y a pas d'immigrants avec des [compétences payantes][competences], c'est-à-dire magie, alchimie, herboristerie, espionnage et tactique.
+- Immigrants : les factions d'humains sont les seules à être autorisées à avoir des personnes d'un autre peuple dans leurs rangs, bien que mélanger différents peuples dans une même unité ne soit pas possible. Cependant, ils ne peuvent pas les recruter eux-mêmes, mais doivent les [récupérer][cmd-give-fr-id] depuis d'autres factions. Il n'y a pas d'immigrants avec des [compétences payantes][skills-fr-id], c'est-à-dire magie, alchimie, herboristerie, espionnage et tactique.
 
 Le nombre d'immigrants se calcule ainsi :
 

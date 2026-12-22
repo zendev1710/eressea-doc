@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-zerstoere
 ---
 
 [](){ #cmd-destroy-de-id }

@@ -7,9 +7,9 @@ alias: liste-der-talente
 
 Hier die Liste aller Talente, die Einheiten in Eressea erlernen können. Dies ist nur eine kurze Übersicht, weitere Details enthalten die jeweiligen Kapitel.
 
-[](){ #skill-alchemie-id }
+[](){ #skill-alchemy-de-id }
 
-## [Alchemie][alchemie-id]
+## [Alchemie][alchemy-de-id]
 
 Herstellen von [Tränken][tranke-id] aus [Kräutern][krauter-id]. Lernen kostet 200 Silber Person. Pro Partei darf es maximal drei Alchemisten geben.
 
@@ -58,7 +58,7 @@ Zusammen mit einem Katapult und Katapultmunition: kämpfen. Mit Katapulten kann 
 ## Kräuterkunde
 
 Finden von [Kräutern][krauter-id] zur Herstellung von [alchemistischen Tränken][tranke-id].  
-Lernen kostet 200 Silber pro Runde und Person. Ab höheren Talentwerten ist auch [`FORSCHE KRÄUTER`][cmd-research-de-id], [`MACHE SAMEN`][cmd-make-de-id] (siehe [Produktion][produktion]) und [`PFLANZE`][cmd-plant-de-id] möglich.  
+Lernen kostet 200 Silber pro Runde und Person. Ab höheren Talentwerten ist auch [`FORSCHE KRÄUTER`][cmd-research-de-id], [`MACHE SAMEN`][cmd-make-de-id] (siehe [Produktion][production-de-id]) und [`PFLANZE`][cmd-plant-de-id] möglich.  
 Trotz hoher Talentwerte kann man durchaus wenige oder gar keine Kräuter finden.
 
 ## [Magie][magie-de-id]

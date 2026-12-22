@@ -2,7 +2,10 @@
 # cSpell:locale en-GB
 alias: cr-format
 ---
-# CR Format
+
+[](){ #cr-format-id }
+
+# CR format
 
 The CR consists of blocks, attributes and list entries.  
 A block usually corresponds to an object, an attribute to a variable of the object. Blocks can have subblocks.  

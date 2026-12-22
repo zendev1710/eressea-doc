@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: garde-des-montagnes
 ---
+
+[](){ #mountain-guard-fr-id }
+
 # Garde des Montagnes
 
 <!-- cspell:disable -->

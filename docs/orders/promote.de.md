@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-befoerdere
 ---
 
 [](){ #cmd-promote-de-id }

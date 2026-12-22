@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-tarne
 ---
 
 [](){ #cmd-hide-de-id }

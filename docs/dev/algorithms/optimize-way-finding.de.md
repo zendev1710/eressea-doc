@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: optimierung-wegfindung
 ---
+
+[](){ #pathfinding-optimisation-de-id }
+
 # Optimierung Wegfindung
 
 Die generelle Funktionsweise eine Routenberechnung dürfte vielen bekannt sein.  

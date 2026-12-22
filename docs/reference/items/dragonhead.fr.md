@@ -3,6 +3,8 @@
 alias: tete-de-dragon
 ---
 
+[](){ #dragonhead-fr-id }
+
 # Tête de dragon
 
 Une tête de dragon peut être obtenue lorsqu'un [dragon][dragons-fr-id] est tué.

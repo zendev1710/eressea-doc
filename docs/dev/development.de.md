@@ -3,6 +3,8 @@
 alias: entwicklung
 ---
 
+[](){ #development-de-id }
+
 # Entwicklung
 
 Diese Seite soll Entwickler verschiedener Tools oder Skriptentwickler zusammenführen bzw. auf Fragestellungen eingehen die sich immer wieder stellen.
@@ -45,7 +47,7 @@ Natürlich sind aber auch Links auf (toolspezifische) Skriptsammlungen hilfreich
 - [[automatisierung-handel]]
 - [[automatisierung-transport]]
 - [[automatisierung-lernketten]]
-- [[produktion]]
+- [Produktion][production-de-id]
 - [[automatisierung-wegfindung]]
 - [[automatisierung-ereignissreaktion]]
 
@@ -69,7 +71,7 @@ Für (angehende) Informatiker genau das richtige sich in der Praxis mit Alorithm
 [vorlage-ext]: https://gulrak.de/pbemtools/
 [crtools]: http://sourceforge.net/project/showfiles.php?group_id=91825&package_id=128120
 [ExtendedCommands Plugin]: https://web.archive.org/web/20080407210540/http://magellan.log-out.net/extcmds/
-[FFTools 2]: http://fftools2.fietefietz.de/
+[FFTools 2]: https://github.com/FieteFietz/FFTools
 [Skriptsammlung]: https://web.archive.org/web/20081019033601/http://www.gulrak.net/wiki/view/Gulrak/VorlageSkripte
 [Rucksackproblem]: https://de.wikipedia.org/wiki/Rucksackproblem
 [A*-Algorithmus]: https://de.wikipedia.org/wiki/A*-Algorithmus

@@ -3,7 +3,7 @@
 alias: anneau-dinvisibilite
 ---
 
-[](){ #anneau-d-invisibilite-id }
+[](){ #ring-of-invisibility-fr-id }
 
 # Anneau d'Invisibilité
 
@@ -18,6 +18,6 @@ Il rend en effet celui qui le porte invisible, même à l'œil le plus perçant.
 
 Un Anneau d'Invisibilité peut être créé avec [ce sort de magie][creer-un-anneau-d-invisibilite-id].  
 
-L'individu dissimulé ne peut être découvert [qu'avec la magie][creer-une-amulette-de-vision-decuplee-id].  
+L'individu dissimulé ne peut être découvert [qu'avec la magie][creer-une-amulet-of-true-sight-fr-id].  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Ring\_der\_Unsichtbarkeit&oldid=15823] -->

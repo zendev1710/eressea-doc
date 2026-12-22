@@ -3,6 +3,8 @@
 alias: pot-of-toadslime
 ---
 
+[](){ #pot-of-toadslime-id }
+
 # Pot of Toadslime
 
 <!-- TODO : fill info -->

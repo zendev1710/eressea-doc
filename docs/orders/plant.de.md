@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-pflanze
 ---
 
 [](){ #cmd-plant-de-id }

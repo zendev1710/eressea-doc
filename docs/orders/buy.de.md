@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-kaufe
 ---
 
 [](){ #cmd-buy-de-id }

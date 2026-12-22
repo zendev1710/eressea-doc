@@ -12,7 +12,7 @@ Une unité est considérée comme armée si elle possède une [compétence de co
 
     Une unité **doit être armée** pour :
 
-    - [[cmd-guard-fr|Garder]] une région
+    - [Garder][cmd-guard-fr-id] une région
     - [Collecter des taxes][skill-taxation-fr-id]{title="Taxation"}
 
 Les [monstres][monstres] et autres unités maîtrisant le [combat à mains nues][skill-combat-a-mains-nues-id]{title="Unarmed combat"} sont considérés comme armés, bien qu'ils ne portent pas d'arme.

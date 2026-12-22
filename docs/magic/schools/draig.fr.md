@@ -128,14 +128,14 @@ Les sorts de l'École de magie **Draig** sont décrits ci-dessous par ordre de n
 
 ## Niveau 6
 
-### Créer une [amulette de vision décuplée][amulette-de-vision-decuplee-id]{title="Amulet of True Sight"}
+### Créer une [amulette de vision décuplée][amulet-of-true-sight-fr-id]{title="Amulet of True Sight"}
 
 <!-- cspell:disable -->
 *Create An Amulet of True Sight (EN), Erschaffe ein Amulett des wahren Sehens (DE)*.
 <!-- cspell:enable -->
 
-:   Le sort permet à un mage de créer une [amulette de vision décuplée][amulette-de-vision-decuplee-id]{title="Amulet of True Sight"}.  
-    L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}.  
+:   Le sort permet à un mage de créer une [amulette de vision décuplée][amulet-of-true-sight-fr-id]{title="Amulet of True Sight"}.  
+    L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
     Cependant, les unités qui utilisent leur compétence de [discrétion][skill-discretion-id]{title="Stealth"} pour se cacher ne sont toujours pas détectées.
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
@@ -144,13 +144,13 @@ Les sorts de l'École de magie **Draig** sont décrits ci-dessous par ordre de n
 
 `CAST "Create An Amulet of True Sight"`  
 
-### Créer un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}
+### Créer un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}
 
 <!-- cspell:disable -->
 *Create A Ring of Invisibility (EN), Erschaffe einen Ring der Unsichtbarkeit (DE)*.
 <!-- cspell:enable -->
 
-:   Avec ce sort, le sorcier peut créer un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}.  
+:   Avec ce sort, le sorcier peut créer un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
     Le porteur de l'anneau devient invisible pour toutes les unités des autres partis, quelle que soit la qualité de leur perception.  
     Dans une unité invisible, chaque personne doit porter une bague.
 
@@ -280,9 +280,9 @@ Les sorts de l'École de magie **Draig** sont décrits ci-dessous par ordre de n
 :   Avec ce sombre rituel, le mage noir peut provoquer une rupture dans le tissu magique, qui arrachera tout pouvoir magique de la région.  
     Toutes les personnes douées pour la magie dans la région perdront une grande partie de leur aura.
 
-|          Composants           | Niv. |  Type  | Rang | B | D |
-|:-----------------------------:|:----:|:------:|:----:|:-:|:-:|
-| 35 aura, 1 [[sang-de-dragon]] |  9   | Normal |  3   |   |   |
+|                             Composants                              | Niv. |  Type  | Rang | B | D |
+|:-------------------------------------------------------------------:|:----:|:------:|:----:|:-:|:-:|
+| 35 aura, 1 [sang de dragon][dragonblood-fr-id]{title="Dragonblood"} |  9   | Normal |  3   |   |   |
 
 `CAST "Astral Leak"`  
 
@@ -300,7 +300,7 @@ Les sorts de l'École de magie **Draig** sont décrits ci-dessous par ordre de n
 
 `COMBATSPELL [LEVEL n] "Astral Chaos"`  
 
-### Créer une [[ceinture-de-force-de-troll]]
+### Créer une [ceinture de force de troll][belt-of-troll-strength-fr-id]
 
 <!-- cspell:disable -->
 *Create A Belt of Troll Strength (EN), Erschaffe einen Gürtel der Trollstärke (DE)*.
@@ -416,7 +416,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Summon Shadowmasters"`  
 
-### Créer une [[epee-de-flammes]]
+### Créer une [Épée de Flammes][flaming-sword-fr-id]
 
 <!-- cspell:disable -->
 *Create A Flaming Sword (EN), Erschaffe ein Flammenschwert (DE)*.

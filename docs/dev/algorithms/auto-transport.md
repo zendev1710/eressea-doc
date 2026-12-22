@@ -2,7 +2,10 @@
 # cSpell:locale en-GB
 alias: auto-transport
 ---
-# Automated transport
+
+[](){ #transport-automation-id }
+
+# Transport automation
 
 The logistics processes at Eressea can be roughly divided into these 3 areas:
 

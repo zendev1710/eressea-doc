@@ -3,6 +3,8 @@
 alias: optimierung-lernketten
 ---
 
+[](){ #learning-chain-optimisation-de-id }
+
 # Optimierung Lernketten
 
 ## Vorüberlegungen

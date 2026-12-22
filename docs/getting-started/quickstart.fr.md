@@ -40,7 +40,7 @@ UNIT vdko
 ```
 
 Une unité ne peut effectuer qu'**un seul ordre long** par semaine, mais peut donner autant d'ordres courts qu'elle le souhaite.  
-Voir les [ordres longs et courts][armed-fr-id] et la [liste des ordres][tableau-recapitulatif-des-ordres].
+Voir les [ordres longs et courts][armed-fr-id] et le [tableau récapitulatif des ordres][list-of-orders-fr-id].
 
 !!! warning "Attention"
     Le [combat][guerre] peut constituer une action longue, même si vous n'avez pas attaqué vous-même : une bataille dans une région que vous ne [gardez][cmd-guard-fr-id] bloque l'ordre long de **toutes** les unités attaquées. Gardez vos régions dès la première semaine où votre faction peut être attaquée.
@@ -61,5 +61,5 @@ Voir les [ordres longs et courts][armed-fr-id] et la [liste des ordres][tableau-
 
 - [Le premier tour][premier-tour] — un exemple complet avec un véritable rapport et un fichier d'ordres.
 - [Conseils aux débutants][conseils-pour-debutants] — que faire (et éviter) pendant les premières semaines.
-- [Séquence des ordres][sequence-des-ordres] — l'ordre fixe dans lequel le serveur évalue vos ordres.
-- [Compétences][competences] — comment fonctionnent l'apprentissage et l'enseignement.
+- [Séquence des ordres][orders-sequence-fr-id] — l'ordre fixe dans lequel le serveur évalue vos ordres.
+- [Compétences][skills-fr-id] — comment fonctionnent l'apprentissage et l'enseignement.

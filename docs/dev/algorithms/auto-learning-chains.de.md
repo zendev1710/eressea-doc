@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: automatisierung-lernketten
 ---
+
+[](){ #automation-of-learning-chains-de-id }
+
 # Automatisierung Lernketten
 
 Für Magellan gibt es das für jeden einsetzbare Teacher Plugin, welches nach ein wenig Vorarbeit Automatisch Lehrer und Schüler zuordnet.

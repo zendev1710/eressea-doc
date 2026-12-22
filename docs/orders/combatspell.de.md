@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-kampfzauber
 ---
 
 [](){ #cmd-combatspell-de-id }

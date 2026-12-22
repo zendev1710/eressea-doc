@@ -15,7 +15,7 @@ Il existe différents types de bâtiments dans Eressea qui offrent de multiples 
 
 À l'exception des [châteaux][chateaux]{title="Castles"} et des [monuments][buildings-monument-fr-id]{title="Monuments"}, tous les bâtiments ont un coût de maintenance récurrent pour assurer leur fonctionnement.  
 
-Ces coûts de maintenance sont généralement indépendants de la taille du bâtiment et doivent être acquittés au début du tour par le propriétaire du bâtiment, entre l'ordre [`GIVE`][cmd-give-fr-id] et les ordres longs (voir [Séquence des ordres][sequence-des-ordres]).  
+Ces coûts de maintenance sont généralement indépendants de la taille du bâtiment et doivent être acquittés au début du tour par le propriétaire du bâtiment, entre l'ordre [`GIVE`][cmd-give-fr-id] et les ordres longs (voir [Séquence des ordres][orders-sequence-fr-id]).  
 Une unité ne peut donc pas collecter des impôts puis ensuite s'acquitter des coûts de maintenance d'un bâtiment dont il est propriétaire avec l'argent ainsi collecté.  
 S'il n'y a pas suffisamment d'argent avant la collecte des impôts, le bâtiment ne fonctionnera pas.  
 

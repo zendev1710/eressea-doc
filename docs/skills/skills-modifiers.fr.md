@@ -7,7 +7,7 @@ alias: modificateurs-de-competences
 
 # Modificateurs de compétences
 
-Les différents [peuples][races-fr-id] ont, en plus de leurs capacités spéciales, des coûts de recrutement (silver) et des modificateurs différents sur les [compétences][competences]  
+Les différents [peuples][races-fr-id] ont, en plus de leurs capacités spéciales, des coûts de recrutement (silver) et des modificateurs différents sur les [compétences][skills-fr-id]  
 Les caractéristiques et modificateurs de compétences sont répertoriés dans le tableau ci-dessous.  
 
 <div class="sortable" markdown="1">
@@ -35,7 +35,7 @@ Les caractéristiques et modificateurs de compétences sont répertoriés dans l
 | [Maçonnerie][maconnerie]{title="Masonry"}                              |                              +2 |                               +1 |                            -1 |                           -1 |                                      0 |                                        +1 |                                  0 |                                    +1 |                                    +2 |                                     +2 |                                        -1 |
 | [Tir à la catapulte][tir-a-la-catapulte]{title="Catapult"}             |                              +2 |                                0 |                            -2 |                           -1 |                                      0 |                                        -1 |                                  0 |                                    +1 |                                     0 |                                     +2 |                                         0 |
 | **Armure naturelle**                                                   |                               0 |                                0 |                             0 |                            0 |                                      2 |                                         0 |                                  0 |                                     0 |                                     2 |                                      1 |                                         0 |
-| [Alchimie][skill-alchimie-id]{title="Alchemy"}                         |                               0 |                               +1 |                            -1 |                           -1 |                                     +2 |                                         0 |                                  0 |                                    +1 |                                     0 |                                      0 |                                         0 |
+| [Alchimie][skill-alchemy-fr-id]{title="Alchemy"}                       |                               0 |                               +1 |                            -1 |                           -1 |                                     +2 |                                         0 |                                  0 |                                    +1 |                                     0 |                                      0 |                                         0 |
 | [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"}        |                               0 |                                0 |                             0 |                            0 |                                     +1 |                                        -1 |                                  0 |                                     0 |                                    +1 |                                      0 |                                         0 |
 | [Endurance][skill-endurance-fr-id]{title="Endurance"}                  |                               0 |                                0 |                             0 |                            0 |                                      0 |                                         0 |                                  0 |                                     0 |                                     0 |                                      0 |                                         0 |
 | [Espionnage][skill-espionnage-id]{title="Espionage"}                   |                               0 |                               -1 |                             0 |                           +2 |                                      0 |                                        +1 |                                  0 |                                     0 |                                     0 |                                     -3 |                                         0 |
@@ -53,6 +53,6 @@ Les caractéristiques et modificateurs de compétences sont répertoriés dans l
 !!! note
     Dans le rapport, ces modificateurs sont déjà pris en compte, ce qui signifie que le niveau effectif est toujours affiché.
 
-Poursuivre la lecture : [compétences][competences].
+Poursuivre la lecture : [compétences][skills-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Talentmodifikatoren/fr&oldid=14952] -->

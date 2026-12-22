@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: automatisierung-ereignissreaktion
 ---
+
+[](){ #event-response-automation-de-id }
+
 # Automatisierung Ereignissreaktion
 
 Viele Ereignisse in Eressea sind zufällig oder durch andere Spieler beeinflusst.

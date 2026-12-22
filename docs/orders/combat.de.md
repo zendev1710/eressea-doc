@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-kaempfe
 ---
 
 [](){ #cmd-combat-de-id }

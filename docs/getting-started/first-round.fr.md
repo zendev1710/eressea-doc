@@ -247,7 +247,7 @@ NEXT
 
 - Un autre [Tutoriel Eressea] (actuellement seulement en allemand)
 
-Poursuivre la lecture : [[protection-du-chiot]].
+Poursuivre la lecture : [protection du chiot][puppy-protection-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Der\_erste\_Zug&oldid=7430] -->
 

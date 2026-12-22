@@ -117,9 +117,9 @@ Aucune ressource n'est nécessaire pour cela.
 
 ## Production des autres objets
 
-| Objet    | compétence requise                    | Niv. | ressources | Poids |
-|----------|:-------------------------------------:|-----:|-----------:|------:|
-| Potions  | [Alchimie][alchimie]{title="Alchemy"} |   T2 |    Plantes |     0 |
+| Objet   |             compétence requise             | Niv. | ressources | Poids |
+|---------|:------------------------------------------:|-----:|-----------:|------:|
+| Potions | [Alchimie][alchemy-fr-id]{title="Alchemy"} |   T2 |    Plantes |     0 |
 
 !!! note
 
@@ -177,7 +177,7 @@ Aucune ressource n'est nécessaire pour cela.
 | [Bouclier en laen][bouclier-en-laen]{title="Laen shield"}                    | [Fabrication d'armures][fabrication-darmures]{title="Armoursmithing"}  |   T7 |               1 laen |     0 |
 | [Cotte de mailles en laen][cotte-de-mailles-en-laen]{title="Laen chainmail"} | [Fabrication d'armures][fabrication-darmures]{title="Armoursmithing"}  |   T9 |               3 laen |     1 |
 | [Armure en adamantium][armure-en-adamantium]{title="Adamantium plate"}       | [Fabrication d'armures][fabrication-darmures]{title="Armoursmithing"}  |  T10 |         3 adamantium |     1 |
-| Potions                                                                      | [Alchimie][alchimie]{title="Alchemy"}                                  |   T2 |              Plantes |     0 |
+| Potions                                                                      | [Alchimie][alchemy-fr-id]{title="Alchemy"}                             |   T2 |              Plantes |     0 |
 
 </div>
 
@@ -190,6 +190,6 @@ Aucune ressource n'est nécessaire pour cela.
 - [Ressources][ressources]
 - [Routes][routes-id]
 - [Bâtiments][buildings-fr-id]
-- [Tableaux de combat][tableaux-combat-fr-id]
+- [Tableaux de combat][tables-war-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Waren/fr&oldid=16666] -->

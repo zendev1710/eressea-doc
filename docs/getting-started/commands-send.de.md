@@ -3,6 +3,8 @@
 alias: befehle-einschicken
 ---
 
+[](){ #sending-orders-de-id }
+
 # Befehle einschicken
 
 ## Was man braucht, um Eressea zu spielen

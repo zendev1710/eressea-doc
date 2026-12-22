@@ -1,8 +1,10 @@
 ---
 # cSpell:locale en-GB
-alias: auto-event-response
 ---
-# Automated event response
+
+[](){ #event-response-automation-id }
+
+# Event response automation
 
 Many events in Eressea are random or influenced by other players.  
 To avoid missing such events, or better yet, to react appropriately to them, you first need to decide which events you want to discover and how to do so.  

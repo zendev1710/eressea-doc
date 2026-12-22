@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-kommentar
 ---
 
 [](){ #cmd-comment-de-id }

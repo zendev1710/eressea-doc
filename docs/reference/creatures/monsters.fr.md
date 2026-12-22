@@ -3,6 +3,8 @@
 alias: monstres
 ---
 
+[](){ #monsters-fr-id }
+
 # Monstres
 
 La Faction des Monstres est actuellement la seule faction de PNJ dans Eressea.  
@@ -142,7 +144,7 @@ Dans le monde normal, on ne les rencontre que lorsqu'ils ont été éjectés de 
 Les Morts-Vivants constituent la plus grande partie des monstres.  
 
 Ils apparaissent là où les paysans meurent (de [famine][starvation-fr-id] et de maladie, ou victimes de [dragons][dragons-connus]), ou là où les guerriers tombent au cours d'une [bataille][guerre].  
-Les Morts-Vivants peuvent acquérir diverses [[competences]], ce qui les rend plus dangereux.  
+Les Morts-Vivants peuvent acquérir diverses [compétences][skills-fr-id], ce qui les rend plus dangereux.  
 
 Ils peuvent également muter, ce qui les rend nettement plus forts.  
 Les Morts-Vivants (comme tous les monstres) peuvent attaquer les unités de faction.  

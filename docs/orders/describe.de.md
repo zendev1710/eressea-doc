@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-beschreibe
 ---
 
 [](){ #cmd-describe-de-id }

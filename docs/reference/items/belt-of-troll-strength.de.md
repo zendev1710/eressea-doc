@@ -3,7 +3,7 @@
 alias: guertel-der-trollstaerke
 ---
 
-[](){ #gurtel-der-trollstarke-id }
+[](){ #belt-of-troll-strength-de-id }
 
 # Gürtel der Trollstärke
 

@@ -3,6 +3,8 @@
 alias: bottes-de-fee
 ---
 
+[](){ #fairy-boots-fr-id }
+
 # Bottes de fée
 
 <!-- cspell:disable -->

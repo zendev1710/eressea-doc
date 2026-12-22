@@ -121,7 +121,7 @@ ou alors
 Il existe des sorts normaux, des sorts de pré-combat, des sorts de combat et des sorts d'après-combat.
 
 Les sorts normaux sont lancés à l'aide de la commande [`CAST`][cmd-cast-fr-id].  
-Leur effet se produit soit [immédiatement][sequence-des-ordres] soit parfois plus tard, par exemple au début du tour suivant.  
+Leur effet se produit soit [immédiatement][orders-sequence-fr-id] soit parfois plus tard, par exemple au début du tour suivant.  
 
 Les trois types de sorts de combat ne peuvent jamais être lancés en utilisant `CAST`.  
 Au lieu de cela, ils sont lancés lorsque l’unité est activement engagée dans un combat.  
@@ -205,7 +205,7 @@ Avec ces sorts variables, vous pouvez spécifier un niveau auquel le sort doit �
 Celui-ci doit être égal ou inférieur au niveau en magie de l'unité, mais il peut être supérieur ou inférieur au niveau normal du sort.  
 Cela vous permet de lancer le sort à un niveau inférieur à votre propre compétence.
 
-En utilisant un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"}, une [Tour de mage][magic-mage-tower-fr-id]{title="Magic Tower"} ou un [Cercle de pierres bénies][cercle-de-pierres], la force peut être augmentée d'un point supplémentaire.  
+En utilisant un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"}, une [Tour de mage][magic-mage-tower-fr-id]{title="Magic Tower"} ou un [Cercle de pierres bénies][cercle-de-pierres], la force peut être augmentée d'un point supplémentaire.  
 Ce bonus est ajouté au niveau spécifié.
 
 Si le niveau n'est pas précisé, le sort est lancé au niveau maximum possible, c'est à dire le niveau de compétence de l'unité (les modifications comme les bonus raciaux ou les bonus spéciaux comme ceux des Insectes dans les déserts sont pris en compte).  
@@ -226,7 +226,7 @@ CAST LEVEL 4 "Miracle doctor"
 ```
 
 Ce sort [Tybied][tybied] coûtera 4 aura et rapportera 200 silver.  
-Avec un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power'}, cela coûtera toujours 4 auras, mais rapportera 250 silver.
+Avec un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power'}, cela coûtera toujours 4 auras, mais rapportera 250 silver.
 
 ### Composants
 
@@ -407,7 +407,7 @@ Par exemple, une boule de feu qui ferait 50 dégâts (5d10 + 15) ne fait que (90
 
 ## Tour de Mage
 
-Une [Tour de Mage][buildings-mage-tower-fr-id]{title="Mage Tower"} augmente la régénération de l'aura de 75 % et augmente le niveau effectif de tout sort lancé en son sein de 1, le cas échéant, en plus d'un [anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"} sans augmenter le coût.  
+Une [Tour de Mage][buildings-mage-tower-fr-id]{title="Mage Tower"} augmente la régénération de l'aura de 75 % et augmente le niveau effectif de tout sort lancé en son sein de 1, le cas échéant, en plus d'un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"} sans augmenter le coût.  
 De plus, la probabilité d’un échec du sort est considérablement réduite.  
 
 [](){ #magic-familiers-id }

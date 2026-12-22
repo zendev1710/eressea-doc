@@ -3,7 +3,7 @@
 alias: ring-der-macht
 ---
 
-[](){ #ring-der-macht-id }
+[](){ #ring-of-power-de-id }
 
 # Ring der Macht
 

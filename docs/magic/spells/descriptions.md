@@ -509,7 +509,7 @@ alias: description-of-spells
 
 [](){ #create-a-belt-of-troll-strength-id }
 
-### Create a [[belt-of-troll-strength]]
+### Create a [belt of troll strength][belt-of-troll-strength-id]
 
 :   This magical artifact grants the wearer the strength of a full-grown cave troll.  
     Its carrying capacity increases 50 times and the increased strength and troll-tough skin will also have a positive effect in combat.
@@ -2055,7 +2055,7 @@ With the help of this spell, the mage can transfer his own aura at a ratio of 2:
 
 ## See also
 
-- [[list-of-spells]]
+- [List of spells][list-of-spells-id]
 
 [^1]: this spell is avaialble for all Magic Schools
 [^2]: spell level depends on the Magic School. C: 9, D: 13, G: 10, I: 10, T: 12

@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: weihnachtsbaum
 ---
+
+[](){ #christmas-tree-fr-id }
+
 # Weihnachtsbaum
 
 Der **Weihnachtsbaum** war das Eresseanische Weihnachtsgeschenk des Jahres 2006.  

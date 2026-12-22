@@ -3,7 +3,7 @@
 alias: bourse-d-argent
 ---
 
-[](){ #bourse-d-argent-id }
+[](){ #silverbag-fr-id }
 
 # Bourse d’argent
 

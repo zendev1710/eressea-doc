@@ -3,6 +3,8 @@
 alias: befehle-von-magellan-verschicken
 ---
 
+[](){ #sending-orders-from-magellan-de-id }
+
 # Befehle von Magellan verschicken
 
 [Magellan][magellan-de-id] bietet die Möglichkeit des [E-Mail-Versands][befehle-einschicken] der Befehle direkt aus dem Programm.

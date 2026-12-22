@@ -1,8 +1,10 @@
 ---
 # cSpell:locale en-GB
-alias: optimizing-way-finding
 ---
-# Optimizing way finding
+
+[](){ #pathfinding-optimisation-id }
+
+# Pathfinding optimisation
 
 Many people are probably familiar with the general functionality of route calculation.  
 Fortunately, not all routes to Rome are sought, but only those that obviously go in the general direction.  

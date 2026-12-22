@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: coquillage
 ---
+
+[](){ #shell-fr-id }
+
 # Coquillage
 
 Le plateau des Coquillages a été fondé en tant que région ambassadrice du « Conseil de Podina » au nord du 10ème Monde.  

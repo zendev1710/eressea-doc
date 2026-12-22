@@ -134,6 +134,6 @@ Dann bekommt es einen Schubs zur Seite und führt danach noch die restlichen Bew
 - [Reisen][reisen]
 - [Schiff][schiff]
 
-Weiterlesen: [Produktion][produktion].
+Weiterlesen: [Produktion][production-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiffsreise&oldid=15813] -->

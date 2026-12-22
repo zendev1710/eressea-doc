@@ -2,7 +2,10 @@
 # cSpell:locale fr
 alias: reponse-automatisee-a-un-evenement
 ---
-# Réponse automatisée à un événement
+
+[](){ #event-response-automation-fr-id }
+
+# Automatisation de la réaction aux événements
 
 De nombreux événements d'Eressea sont aléatoires ou influencés par d'autres joueurs.  
 Pour ne pas les manquer, ou mieux encore, pour y réagir de manière appropriée, vous devez d'abord décider quels événements vous souhaitez découvrir et comment procéder.  

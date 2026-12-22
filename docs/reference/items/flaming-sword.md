@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: flaming-sword
 ---
+
+[](){ #flaming-sword-id }
+
 # Flaming Sword
 
 A flaming sword gives the wielder, who does not need to be a mage, a small fireball attack per combat round in addition to their normal attack (3d6+10), dealing 2d6 magic damage for 1-10 victims.  

@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: mistelzweig
 ---
+
+[](){ #mistletoe-de-id }
+
 # Mistelzweig
 
 <div class="lore-dialogue">

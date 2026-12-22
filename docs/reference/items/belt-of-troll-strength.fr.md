@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: ceinture-de-force-de-troll
 ---
+
+[](){ #belt-of-troll-strength-fr-id }
+
 # Ceinture de force de troll
 
 <!-- cspell:disable -->

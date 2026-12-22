@@ -323,7 +323,7 @@ Für Draigmagier sind es 10&nbsp;% mehr. Mögliche Folgen (in absteigender Häuf
 
 Spezielle Effekte betreffen vor allem Gwyrrd (wütende Ents entstehen) und Draig (Bauernmobs oder andere Folgen).
 
-[Kröte][krote-id].
+[Kröte][toad-de-id].
 
 [](){ #magic-magieresistenz-id }
 

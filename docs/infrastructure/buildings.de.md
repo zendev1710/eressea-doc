@@ -49,7 +49,7 @@ Gebäude können mit dem Befehl [ZERSTÖRE][cmd-destroy-de-id] wieder abgerissen
 
 - [Burgen][burgen]
 - [Andere Gebäude][andere-gebaude-id]
-- [Produktion][produktion]
+- [Produktion][production-de-id]
 - [Ausgaben][ausgaben]
 - [Zerstöre][cmd-destroy-de-id]
 

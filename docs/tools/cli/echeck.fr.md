@@ -80,7 +80,7 @@ Usage: ./echeck [options] <orders file>
 
 ## Voir aussi
 
-- [[envoi-des-ordres]]
+- [Envoi des ordres][sending-orders-fr-id]
 
 ## Liens externes et téléchargements
 

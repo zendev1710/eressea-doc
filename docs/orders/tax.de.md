@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-treibe
 ---
 
 [](){ #cmd-tax-de-id }

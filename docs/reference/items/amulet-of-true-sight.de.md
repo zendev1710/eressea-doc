@@ -2,8 +2,7 @@
 # cSpell:locale de
 alias: amulett-des-wahren-sehens
 ---
-
-[](){ #amulett-des-wahren-sehens-id }
+[](){ #amulet-of-true-sight-de-id }
 
 # Amulett des wahren Sehens
 

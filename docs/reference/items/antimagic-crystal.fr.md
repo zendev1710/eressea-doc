@@ -3,7 +3,7 @@
 alias: cristal-dantimagie
 ---
 
-[](){ #cristal-d-anti-magie-id }
+[](){ #antimagic-crystal-fr-id }
 
 # Cristal d'Antimagie
 

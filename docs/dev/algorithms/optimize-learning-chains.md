@@ -1,9 +1,10 @@
 ---
 # cSpell:locale en-GB
-alias: optimize-learning-chains
 ---
 
-# Optimization of learning chains
+[](){ #learning-chain-optimisation-id }
+
+# Learning chain optimisation
 
 ## Preliminary considerations
 

@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: remerciements
 ---
+
+[](){ #thanks-fr-id }
+
 # Remerciements
 
 Je (Christian Schlittchen) tiens à remercier de nombreuses personnes qui ont contribué au développement du jeu.  

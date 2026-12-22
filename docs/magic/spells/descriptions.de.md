@@ -186,7 +186,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 [](){ #spell-bergwachter-id }
 
-### [Bergwächter][bergwachter-id]
+### [Bergwächter][mountain-guard-de-id]
 
 :   Erschafft einen Wächtergeist, der in Gletschern und Bergen Eisen- und Laenabbau durch nichtalliierte Parteien (HELFE BEWACHE) verhindert, solange er die Region bewacht.  
     Der Bergwächter ist an den Ort der Beschwörung gebunden.  
@@ -396,7 +396,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 `ZAUBERE [STUFE n] 'Erschaffe Steingolems'`  
 
-[](){ #erschaffe-ein-amulett-des-wahren-sehens-id }
+[](){ #erschaffe-ein-amulet-of-true-sight-de-id }
 
 ### Erschaffe ein [Amulett des wahren Sehens][amulett-des-wahren-sehens]
 
@@ -442,9 +442,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 [](){ #erschaffe-eine-sph-re-der-unsichtbarkeit-id }
 
-### Erschaffe eine [Sphäre der Unsichtbarkeit][sphare-der-unsichtbarkeit-id]
+### Erschaffe eine [Sphäre der Unsichtbarkeit][sphere-of-invisibility-de-id]
 
-:   Mit diesem Spruch kann der Zauberer eine [Sphäre der Unsichtbarkeit][sphare-der-unsichtbarkeit-id] erschaffen.  
+:   Mit diesem Spruch kann der Zauberer eine [Sphäre der Unsichtbarkeit][sphere-of-invisibility-de-id] erschaffen.  
     Die Sphäre macht ihren Träger sowie neunundneunzig weitere Personen in derselben Einheit unsichtbar.  
 
 | Mag. |                   Komponenten                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
@@ -470,7 +470,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 [](){ #erschaffe-einen-g-rtel-der-trollst-rke-id }
 
-### Erschaffe einen [Gürtel der Trollstärke][gurtel-der-trollstarke-id]
+### Erschaffe einen [Gürtel der Trollstärke][belt-of-troll-strength-de-id]
 
 :   Dieses magische Artefakt verleiht dem Träger die Stärke eines ausgewachsenen Höhlentrolls.  
     Seine Tragkraft erhöht sich auf das 50fache und auch im Kampf werden sich die erhöhte Kraft und die trollisch zähe Haut positiv auswirken.  
@@ -481,7 +481,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe einen Gürtel der Trollstärke'`  
 
-[](){ #erschaffe-einen-ring-der-macht-id }
+[](){ #erschaffe-einen-ring-of-power-de-id }
 
 ### Erschaffe einen [Ring der Macht][ring-der-macht]
 
@@ -496,7 +496,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 [](){ #erschaffe-einen-ring-der-unsichtbarkeit-id }
 
-### Erschaffe einen [Ring der Unsichtbarkeit][ring-der-unsichtbarkeit-id]
+### Erschaffe einen [Ring der Unsichtbarkeit][ring-of-invisibility-de-id]
 
 :   Mit diesem Spruch kann der Zauberer einen Ring der Unsichtbarkeit erschaffen.  
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  
@@ -510,7 +510,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 [](){ #erschaffe-einen-magischen-kr-uterbeutel-id }
 
-### Erschaffe einen [magischen Kräuterbeutel][magischer-krauterbeutel-id]
+### Erschaffe einen [magischen Kräuterbeutel][magical-herb-pouch-de-id]
 
 :   Der Druide nehme etwas präpariertes Leder, welches er in einem großen Ritual der Reinigung von allen unreinen Geistern befreie, und binde dann einige kleine Geister der Luft und des Wassers in das Material.  
     Aus dem so vorbereiteten Leder fertige er nun ein kleines Beutelchen, welches in ihm aufbewahrte Kräuter besser zu konservieren vermag.  

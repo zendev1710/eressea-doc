@@ -1,8 +1,10 @@
 ---
 # cSpell:locale en-GB
-alias: optimizing-transport
 ---
-# Optimizing transport
+
+[](){ #transport-optimisation-id }
+
+# Transport optimisation
 
 ## Travelling salesman
 

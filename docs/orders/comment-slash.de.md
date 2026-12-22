@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-kommentar-mit-schraegstrichen
 ---
 
 [](){ #cmd-comment-with-slashes-de-id }

@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: produktion
 ---
+
+[](){ #production-de-id }
 
 # Produktion
 

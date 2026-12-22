@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: shell
 ---
+
+[](){ #shell-id }
+
 # Shell
 
 Shell Plateau was founded as an ambassadorial region of the "Council of Podina" in the north of the 10th world.  

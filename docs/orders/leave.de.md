@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-verlasse
 ---
 
 [](){ #cmd-leave-de-id }

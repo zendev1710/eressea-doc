@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-verkaufe
 ---
 
 [](){ #cmd-sell-de-id }

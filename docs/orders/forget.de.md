@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-vergiss
 ---
 
 [](){ #cmd-forget-de-id }

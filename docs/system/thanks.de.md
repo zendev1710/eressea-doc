@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: danksagung
 ---
+
+[](){ #thanks-de-id }
+
 # Danksagung
 
 Ich (Christian Schlittchen) habe allerlei Personen zu danken, die mir bei der Weiterentwicklung des Spieles geholfen haben.  

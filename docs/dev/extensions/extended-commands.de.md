@@ -2,7 +2,10 @@
 # cSpell:locale de
 alias: extended-commands-de
 ---
-# Extended Commands
+
+[](){ #extended-commands-de-id }
+
+# Extended-Commands-Plugin
 
 `Extended Commands` sind ein Plugin für [Magellan], das im Standardlieferumfang enthalten ist und mit dem man Befehle automatisieren kann.
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-praefix
 ---
 
 [](){ #cmd-prefix-de-id }

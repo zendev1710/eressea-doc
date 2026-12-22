@@ -72,16 +72,16 @@ Ainsi, il est possible de transformer une forêt en plaine en coupant du bois ou
 
 <div class="sortable" markdown="1">
 
-| Terrain                                        | max. travailleurs | min. travailleurs [^1] | Pierres pour routes | Plantes                                                                                               |
-|------------------------------------------------|------------------:|-----------------------:|--------------------:|-------------------------------------------------------------------------------------------------------|
-| [Montagne][montagne]{title="Mountain"}         |        1&nbsp;000 |                    100 |                 250 | cire fissurée, herbe de roche, lichen des cavernes                                                    |
-| [Forêt][foret]{title="Forest"}                 |       10&nbsp;000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
-| [Plaine][plaine]{title="Plain"}                |       10&nbsp;000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
-| [Glacier][glacier-fr-id]{title="Glacier"}      |               100 |                     10 |                 250 | bégonia des glaces, pétale de cristal de neige tsuga blanc                                            |
-| [Marais][marais]{title="Swamp"}                |        2&nbsp;000 |                    200 |                  75 | herbe de clairon, morille, racine de nœud                                                             |
-| [Haut-plateau][haut-plateau]{title="Highland"} |        4&nbsp;000 |                    200 |                 100 | champignon des fjords, mandragore, gousse                                                             |
-| [Désert][desert-fr-id]{title="Desert"}         |               500 |                     50 |                 100 | tamaris, peyote, pourriture de sable                                                                  |
-| [Volcan][volcan]{title="Volcano"}              |               500 |                     50 |                 250 | --                                                                                                    |
+| Terrain                                           | max. travailleurs | min. travailleurs [^1] | Pierres pour routes | Plantes                                                                                               |
+|---------------------------------------------------|------------------:|-----------------------:|--------------------:|-------------------------------------------------------------------------------------------------------|
+| [Glacier][glacier-fr-id]{title="Glacier"}         |               100 |                     10 |                 250 | bégonia des glaces, pétale de cristal de neige tsuga blanc                                            |
+| [Désert][desert-fr-id]{title="Desert"}            |               500 |                     50 |                 100 | tamaris, peyote, pourriture de sable                                                                  |
+| [Volcan][volcano-fr-id]{title="Volcano"}          |               500 |                     50 |                 250 | --                                                                                                    |
+| [Montagne][mountain-fr-id]{title="Mountain"}      |        1&nbsp;000 |                    100 |                 250 | cire fissurée, herbe de roche, lichen des cavernes                                                    |
+| [Forêt][forest-fr-id]{title="Forest"}             |       10&nbsp;000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
+| [Plaine][plain-fr-id]{title="Plain"}              |       10&nbsp;000 |                    200 |                  50 | amour d'Elfes, champignon cobalt, œil de chouette, lierre d'araignée, racine plate, témérité piquante |
+| [Marais][swamp-fr-id]{title="Swamp"}              |        2&nbsp;000 |                    200 |                  75 | herbe de clairon, morille, racine de nœud                                                             |
+| [Haut-plateau][highlands-fr-id]{title="Highland"} |        4&nbsp;000 |                    200 |                 100 | champignon des fjords, mandragore, gousse                                                             |
 
 </div>
 

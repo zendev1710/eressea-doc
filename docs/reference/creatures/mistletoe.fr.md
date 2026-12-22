@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: gui
 ---
+
+[](){ #mistletoe-fr-id }
+
 # Gui
 
 <div class="lore-dialogue">

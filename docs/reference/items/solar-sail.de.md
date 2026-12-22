@@ -3,6 +3,8 @@
 alias: sonnensegel
 ---
 
+[](){ #solar-sail-de-id }
+
 # Sonnensegel
 
 Das **Sonnensegel** war das Eresseanische[ [weihnachten|Weihnachtsgeschenk]] des Jahres 2004.  

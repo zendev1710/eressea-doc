@@ -11,7 +11,7 @@ Les sorts de l'École de magie **Gwyrrd** sont décrits ci-dessous par ordre de 
 
 ## Niveau 1
 
-### Créer des [[stone-golem]]
+### Créer des [Golems de Pierre][stone-golem-fr-id]
 
 <!-- cspell:disable -->
 *Create Stone Golems (EN), Erschaffe Steingolems (DE)*.
@@ -66,7 +66,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 ## Niveau 2
 
-### Créer des [[golem-de-fer]]
+### Créer des [Golems de Fer][iron-golem-fr-id]
 
 <!-- cspell:disable -->
 *Create Iron Golems (EN), Erschaffe Eisengolems (DE)*.
@@ -123,7 +123,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
     Les insectes soumis à l'enchantement peuvent entrer dans les glaciers et y agir normalement.  
     Le nombre d'insectes concernés est de **10 par niveau**.  
 
-    Un [Anneau de Pouvoir][anneau-de-pouvoir-id]{title="Ring of Power"} augmente de 10 le nombre d'insectes supplémentaires soumis à l'enchantement.
+    Un [Anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"} augmente de 10 le nombre d'insectes supplémentaires soumis à l'enchantement.
 
 | Composants | Niv. |  Type  | Rang |              B               | D |
 |:----------:|:----:|:------:|:----:|:----------------------------:|:-:|
@@ -246,7 +246,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `COMBATSPELL [LEVEL n] "Astral Guardian Spirits"`  
 
-### Créer un [[sac-a-herbes-magique]]
+### Créer un [sac à herbes magique][magical-herb-pouch-fr-id]
 
 <!-- cspell:disable -->
 *Create A magical Herb Pouch (EN), Erschaffe einen magischen Kräuterbeutel (DE)*.
@@ -293,14 +293,14 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 ## Niveau 6
 
-### Créer une [amulette de vision décuplée][amulette-de-vision-decuplee-id]{title="Amulet of True Sight"}
+### Créer une [amulette de vision décuplée][amulet-of-true-sight-fr-id]{title="Amulet of True Sight"}
 
 <!-- cspell:disable -->
 *Create An Amulet of True Sight (EN), Erschaffe ein Amulett des wahren Sehens (DE)*.
 <!-- cspell:enable -->
 
 :   Le sort permet à un mage de créer une [amulette de vision décuplée].  
-    L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}.  
+    L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
     Cependant, les unités qui utilisent leur compétence de [discrétion][skill-discretion-id]{title="Stealth"} pour se cacher ne sont toujours pas détectées.
 
 |               Composants                | Niv. |  Type  | Rang |              B               | D |
@@ -309,13 +309,13 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create An Amulet of True Sight"`  
 
-### Créer un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}
+### Créer un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}
 
 <!-- cspell:disable -->
 *Create A Ring of Invisibility (EN), Erschaffe einen Ring der Unsichtbarkeit (DE)*.
 <!-- cspell:enable -->
 
-:   Avec ce sort, le sorcier peut créer un [anneau d'Invisibilité][anneau-d-invisibilite-id]{title="Ring of Invisibility"}.  
+:   Avec ce sort, le sorcier peut créer un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
     Le porteur de l'anneau devient invisible pour toutes les unités des autres partis, quelle que soit la qualité de leur perception.  
     Dans une unité invisible, chaque personne doit porter une bague.
 
@@ -614,9 +614,9 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 :   À l'aide de ce rituel élaboré, le druide canalise de façon permanente une partie de son pouvoir dans le sol et les forêts de la région.  
     Cela modifiera à jamais l’équilibre naturel de la région et, à l’avenir, seuls les arbres mallorns exigeants mais robustes pourront y prospérer.
 
-|                       Composants                        | Niv. |  Type  | Rang | B |              D               |
-|:-------------------------------------------------------:|:----:|:------:|:----:|:-:|:----------------------------:|
-| 250 aura, 10 aura permanents, 1 [[pot-of-toadslime-fr]] |  16  | Normal |  5   |   | :material-check:{ .success } |
+|                                                 Composants                                                 | Niv. |  Type  | Rang | B |              D               |
+|:----------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:-:|:----------------------------:|
+| 250 aura, 10 aura permanents, 1 [pot de bave de crapaud][pot-of-toadslime-fr-id]{title="Pot of Toadslime"} |  16  | Normal |  5   |   | :material-check:{ .success } |
 
 `CAST [REGION x y] "Roots of Magic"`  
 

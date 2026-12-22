@@ -12,7 +12,7 @@ alias: cmd-learn-fr
 **`LEARN`**` `*`<compétence>`*  
 **`LEARN`**`Magic "`*`<École de Magie>`*`"`  
 
-Avec cet ordre, l'unité passe un tour à [apprendre][apprendre-des-competences] une [compétence][competences] donnée parmi cette [liste de compétences][liste-des-competences]).  
+Avec cet ordre, l'unité passe un tour à [apprendre][apprendre-des-competences] une [compétence][skills-fr-id] donnée parmi cette [liste de compétences][liste-des-competences]).  
 
 En moyenne, accéder à un nouveau niveau de compétence par apprentissage pur prend environ un nombre de semaines correspondant au niveau de compétence visé, sans tenir compte des modifications dues au peuple ou au terrain.  
 
@@ -21,7 +21,7 @@ Par exemple, passer du niveau 2 au niveau 3 prend environ 3 semaines.
 Généralement, un niveau de compétence de 2 est deux fois plus efficace qu'un niveau de compétence de 1;  
 un niveau de compétence de 3 est trois fois plus efficace, et ainsi de suite.  
 
-Avec un ordre de la forme `LEARN <Compétence> 200`, vous pouvez indiquer à des outils tiers (comme [ECheck][echeck-id]) les [coûts d'apprentissage][competences] de la compétence (ici 200 silver).  
+Avec un ordre de la forme `LEARN <Compétence> 200`, vous pouvez indiquer à des outils tiers (comme [ECheck][echeck-id]) les [coûts d'apprentissage][skills-fr-id] de la compétence (ici 200 silver).  
 Ce type d'ordre ne sera pas pris en compte par le serveur lors de la phase d'évaluation (d'exécution des ordres).
 
 ## Apprentissage accéléré

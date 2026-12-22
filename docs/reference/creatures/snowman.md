@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: snowman
 ---
+
+[](){ #snowman-id }
+
 # Snowman
 
 <div class="lore-dialogue">

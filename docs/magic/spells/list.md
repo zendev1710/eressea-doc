@@ -3,6 +3,8 @@
 alias: list-of-spells
 ---
 
+[](){ #list-of-spells-id }
+
 # List of spells
 
 ## All spells

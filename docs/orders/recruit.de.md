@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-rekrutiere
 ---
 
 [](){ #cmd-recruit-de-id }

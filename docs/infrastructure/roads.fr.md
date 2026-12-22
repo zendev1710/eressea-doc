@@ -41,16 +41,16 @@ Ensuite, une unité peut voyager à pied de (0,0) à (1,1) en un tour avec `MOVE
 
 *Construction de routes.*
 
-| Terrain                                        | Pierres | Bâtiment                                                            |
-|------------------------------------------------|--------:|---------------------------------------------------------------------|
-| [Désert][desert-fr-id]{title="Desert"}         |     100 | [Caravansérail][buildings-caravanserai-fr-id]{title="Caravanserai"} |
-| [Forêt][foret]{title="Forest"}                 |      50 | -                                                                   |
-| [Glacier][glacier-fr-id]{title="Glacier"}      |     250 | [Tunnel][buildings-tunnel-fr-id]{title="Tunnel"}                    |
-| [Haut-plateau][haut-plateau]{title="Highland"} |     100 | -                                                                   |
-| [Marais][marais]{title="Swamp"}                |      75 | [Barrage][buildings-dam-fr-id]{title="Dam"}                         |
-| [Montagne][montagne]{title="Mountain"}         |     250 | -                                                                   |
-| [Plaine][plaine]{title="Plain"}                |      50 | -                                                                   |
-| [Volcan][volcan]{title="Volcano"}              |     250 | -                                                                   |
+| Terrain                                           | Pierres | Bâtiment                                                            |
+|---------------------------------------------------|--------:|---------------------------------------------------------------------|
+| [Désert][desert-fr-id]{title="Desert"}            |     100 | [Caravansérail][buildings-caravanserai-fr-id]{title="Caravanserai"} |
+| [Forêt][forest-fr-id]{title="Forest"}             |      50 | -                                                                   |
+| [Glacier][glacier-fr-id]{title="Glacier"}         |     250 | [Tunnel][buildings-tunnel-fr-id]{title="Tunnel"}                    |
+| [Haut-plateau][highlands-fr-id]{title="Highland"} |     100 | -                                                                   |
+| [Marais][swamp-fr-id]{title="Swamp"}              |      75 | [Barrage][buildings-dam-fr-id]{title="Dam"}                         |
+| [Montagne][mountain-fr-id]{title="Mountain"}      |     250 | -                                                                   |
+| [Plaine][plain-fr-id]{title="Plain"}              |      50 | -                                                                   |
+| [Volcan][volcano-fr-id]{title="Volcano"}          |     250 | -                                                                   |
 
 Poursuivre la lecture : [bateaux][bateaux-id].
 

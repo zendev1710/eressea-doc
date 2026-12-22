@@ -1,11 +1,8 @@
 ---
 # cSpell:locale de
-alias: alchemie
-title: Alchemie
 ---
 
-<!-- markdownlint-disable MD025 -->
-[](){ #alchemie-id }
+[](){ #alchemy-de-id }
 
 # Alchemie
 
@@ -18,7 +15,7 @@ In Eressea ist Alchemie die Kunst, natürliche Substanzen (Kräuter) in Tränke 
 In der Welt von Eressea sind alchemistische Tränke nicht nur einfache Gebräue.  
 Sie sind mächtige Werkzeuge, die das Blatt wenden und das Schicksal eines Volkes stark beeinflussen können, zum Beispiel zur Unterstützung der Produktion, zur Stärkung der Truppen im Kampf oder um ein Volk besser gedeihen zu lassen.  
 
-Tränke werden mit Hilfe von [Kräutern][krauter] und anderen Zutaten gebraut und können dann von jeder Einheit benutzt werden. Um einen Trank herstellen zu können, braucht man das Talent [Alchemie][alchemie-id].  
+Tränke werden mit Hilfe von [Kräutern][krauter] und anderen Zutaten gebraut und können dann von jeder Einheit benutzt werden. Um einen Trank herstellen zu können, braucht man das Talent [Alchemie][alchemy-de-id].  
 
 Um die benötigten Kräuter finden zu können, braucht man das Talent [Kräuterkunde][krauterkunde].
 

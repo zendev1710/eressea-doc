@@ -3,6 +3,9 @@
 alias: war-tables
 ---
 
+
+[](){ #tables-war-id }
+
 # War tables
 
 Aggregate combat values only. Rules and formulas are in [War][war-id].

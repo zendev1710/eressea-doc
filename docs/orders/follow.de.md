@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-folge
 ---
 
 [](){ #cmd-follow-de-id }

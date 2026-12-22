@@ -332,7 +332,7 @@ Voir aussi : [tables de combat][bonus-et-malus].
 
 #### Bonus de cavalerie
 
-:   Dans les [plaines][plaine]{title="Plain"}, les [désert][desert-fr-id]{title="Desert"} et les [haut-plateaux][haut-plateau]{title="Highland"}, les combattants en première ligne en terrain découvert peuvent utiliser un cheval.  
+:   Dans les [plaines][plain-fr-id]{title="Plain"}, les [désert][desert-fr-id]{title="Desert"} et les [haut-plateaux][highlands-fr-id]{title="Highland"}, les combattants en première ligne en terrain découvert peuvent utiliser un cheval.  
     Pour monter un cheval au combat, il faut être T2 en [équitation][equitation]{title="Riding"} et posséder un cheval.  
     Les cavaliers bénéficient d'un bonus de +2 à l'attaque et à la parade, car ils sont plus rapides et plus agiles.  
     Les cavaliers à l'intérieur d'un château, et bénéficiant du bonus du château, n'ont pas le bonus cavalerie si ils sont attaqués.  
@@ -527,7 +527,7 @@ Cela fonctionne aussi si vous avez attaqué vous-même (si vous avez donné l'or
 
 Si aucune unité amie ou alliée ne gardait la région au début du combat, les unités participantes ne pourront plus exécuter d'ordres longs après le combat.
 
-L'ordre `GUARD` n'est [traité qu'après][sequence-des-ordres]{title="séquence des ordres"} `ATTACK`, une région gardée pour la première fois pendant le même tour ne compte donc pas : la garde devait déjà être active au début du combat.
+L'ordre `GUARD` n'est [traité qu'après][orders-sequence-fr-id]{title="séquence des ordres"} `ATTACK`, une région gardée pour la première fois pendant le même tour ne compte donc pas : la garde devait déjà être active au début du combat.
 La garde prend également fin dès que l'unité de garde se déplace.
 
 Les seules exceptions concernent les unités avec le statut de combat [`COMBAT FLEE`][cmd-combat-fr-id], les unités dont au moins une personne a fui pendant le combat et les unités en mer.  
@@ -538,7 +538,7 @@ Après une bataille en mer, vous pouvez toujours exécuter des ordres longs.
 ## Voir aussi
 
 - [Tactique][tactique]
-- [[war-tables]]
+- [Tableaux de combat][tables-war-fr-id]
 
 Poursuivre la lecture : [alliances][alliances-fr-id].
 

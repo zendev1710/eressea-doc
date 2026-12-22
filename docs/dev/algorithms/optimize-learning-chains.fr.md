@@ -3,7 +3,9 @@
 alias: chaines-d-apprentissage-optimisees
 ---
 
-# Chaînes d'apprentissage optimisées
+[](){ #learning-chain-optimisation-fr-id }
+
+# Optimisation des chaînes d'apprentissage
 
 ## Considérations préliminaires
 
@@ -132,7 +134,7 @@ Certaines chaînes typiques enseignant-élève sont présentées et discutées c
   Inconvénient : rythme d'apprentissage lent, avantages : seulement deux unités sont nécessaires, facile à automatiser.
   Utile pour les unités où l'apprentissage n'est pas une priorité, par ex. pour les mineurs qui apprennent principalement à atteindre des couches de minerai plus profondes, ou pour les collecteurs d'impôts qui augmentent progressivement leurs compétences de combat afin de pouvoir combattre de manière indépendante de plus petits groupes de monstres.
 - **Pyramide** --Poursuite du développement de la chaîne simple enseignant-élève, composée d'une unité enseignant (L) et de plusieurs couches d'unités élèves (S1, S2,...) avec 10*|L|=|S1|, 10*|S1|=|S2|...
-  Si l'objectif est de minimiser les coûts d'apprentissage des [compétences coûteuses][competences], alors l'enseignant apprend puis enseigne à la première unité d'élèves (S1).
+  Si l'objectif est de minimiser les coûts d'apprentissage des [compétences coûteuses][skills-fr-id], alors l'enseignant apprend puis enseigne à la première unité d'élèves (S1).
   Ceux-ci enseignent ensuite S2, etc. Les étudiants n'apprennent que lorsqu'on leur enseigne.
   Même si cela minimise les coûts, cela est plus rapide si les élèves des classes intermédiaires apprennent même s'ils n'ont pas d'enseignant.
   Cependant, cela n'a aucun sens si cela aussi*le plus bas*Les étudiants apprennent sans professeur.

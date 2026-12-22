@@ -3,6 +3,8 @@
 alias: pot-of-toadslime-fr
 ---
 
+[](){ #pot-of-toadslime-fr-id }
+
 # Pot de bave de crapaud
 
 <!-- cspell:disable -->

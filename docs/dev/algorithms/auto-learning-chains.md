@@ -2,7 +2,10 @@
 # cSpell:locale en-GB
 alias: auto-learning-chains
 ---
-# Automated learning chains
+
+[](){ #automation-of-learning-chains-id }
+
+# Automation of learning chains
 
 Magellan offers a user-friendly *Teacher Plugin* that automatically assigns teachers and students after a little initial setup.
 It uses a [genetic algorithm] to calculate teacher-student relationships.

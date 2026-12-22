@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-banner
 ---
 
 [](){ #cmd-banner-de-id }

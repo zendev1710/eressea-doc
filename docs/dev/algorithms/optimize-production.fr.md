@@ -2,7 +2,10 @@
 # cSpell:locale fr
 alias: production-optimisee
 ---
-# Production optimisée
+
+[](){ #production-optimisation-fr-id }
+
+# Optimisation de la production
 
 Par optimisation de la production, j'entends principalement l'utilisation économique des unités,  
 C'est-à-dire J'ai un groupe d'unités dans une région avec la même tâche et je dois produire une quantité définie (argent, commerce, objets, bateaux et bâtiments).

@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: christmas-tree
 ---
+
+[](){ #christmas-tree-id }
+
 # Christmas Tree
 
 The **Christmas tree** was the Eressean Christmas present of 2006.

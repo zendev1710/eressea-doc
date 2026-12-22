@@ -11,9 +11,9 @@ Elles peuvent être acquises plus rapidement à l'aide d'un [maître enseignant]
 
 Une unité peut apprendre une ou plusieurs des compétences décrites ci-dessous, à l'exception du [combat à mains nues][skill-combat-a-mains-nues-id]{title="Unarmed combat"}.
 
-[](){ #skill-alchimie-id }
+[](){ #skill-alchemy-fr-id }
 
-## [Alchimie][alchimie-id]
+## [Alchimie][alchemy-fr-id]
 
 <!-- cspell:disable -->
 *Alchemy (EN), Alchemie (DE)*.
@@ -30,7 +30,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un alchimis
 
 Plus d'information :
 
-- Chapitre dédié : [l'alchimie][alchimie]
+- Chapitre dédié : [l'alchimie][alchemy-fr-id]
 - Ordre [`MAKE`][cmd-make-fr-id]
 - Ordre [`USE`][cmd-use-fr-id]
 
@@ -269,7 +269,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un charron.
 *Herbalism (EN), Kräuterkunde (DE)*.
 <!-- cspell:enable -->
 
-Permet de récolter des [plantes][plantes-id] pour concocter des [potions][alchimie].  
+Permet de récolter des [plantes][plantes-id] pour concocter des [potions][alchemy-fr-id].  
 
 Le coût d'apprentissage est de **200 silver par semaine et par personne**.  
 

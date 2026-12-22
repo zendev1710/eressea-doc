@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-ursprung
 ---
 
 [](){ #cmd-origin-de-id }

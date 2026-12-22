@@ -63,7 +63,7 @@ Quand quelque chose est utilisé, par exemple pour fabriquer un objet ou pour re
 
 Un [déplacement][deplacements] échouera si la [capacité de chargement][capacite-de-transport] du transporteur est inférieure au poids total des personnes, des objets, des équipements etc.  
 
-N'hésitez pas à vérifier l'emplacement de l'ordre `MOVE` dans la [séquence des ordres][sequence-des-ordres].  
+N'hésitez pas à vérifier l'emplacement de l'ordre `MOVE` dans la [séquence des ordres][orders-sequence-fr-id].  
 
 Par exemple, l'ordre `ENTERTAIN` s'exécute avant; avec l'argent potentiellement gagné, un bateau ou une unité pourrait être surchargé.  
 

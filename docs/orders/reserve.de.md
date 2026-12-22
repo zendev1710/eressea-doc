@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-reserviere
 ---
 
 [](){ #cmd-reserve-de-id }

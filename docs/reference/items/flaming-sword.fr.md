@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: epee-de-flammes
 ---
+
+[](){ #flaming-sword-fr-id }
+
 # Épée de Flammes
 
 <!-- cspell:disable -->

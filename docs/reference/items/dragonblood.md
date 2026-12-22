@@ -3,4 +3,6 @@
 alias: dragonblood
 ---
 
+[](){ #dragonblood-id }
+
 # Dragonblood

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-kontaktiere
 ---
 
 [](){ #cmd-contact-de-id }

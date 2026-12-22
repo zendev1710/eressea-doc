@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-einheit
 ---
 
 [](){ #cmd-unit-de-id }

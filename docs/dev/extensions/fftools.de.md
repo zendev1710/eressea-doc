@@ -29,4 +29,4 @@ Ergänzend zu den Hilfeseiten gibt es einen extra FFTools-Channel auf dem Eresse
 <!-- From [https://wiki.eressea.de/index.php?title=FFTools2&oldid=16883] -->
 
 [Magellan]: http://magellan-client.sf.net
-[offiziellen Seite]: http://fftools2.fietefietz.de/
+[offiziellen Seite]: https://github.com/FieteFietz/FFTools

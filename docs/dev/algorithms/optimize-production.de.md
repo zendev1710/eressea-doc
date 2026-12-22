@@ -1,7 +1,9 @@
 ---
 # cSpell:locale de
-alias: optimierung-produktion
 ---
+
+[](){ #production-optimisation-de-id }
+
 # Optimierung Produktion
 
 Unter der Optimierung der Produktion verstehe ich hauptsächlich die sparsame Verwendung von Einheiten.  

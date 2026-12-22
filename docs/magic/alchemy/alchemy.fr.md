@@ -1,11 +1,8 @@
 ---
 # cSpell:locale fr
-alias: alchimie
-title: Alchimie
 ---
 
-<!-- markdownlint-disable MD025 -->
-[](){ #alchimie-id }
+[](){ #alchemy-fr-id }
 
 # Alchimie
 
@@ -24,7 +21,7 @@ Une potion ne pèse rien.
 
 ### Fabrication
 
-Seule une personne suffisamment compétente en [alchimie][alchimie]{title="Alchemy"}, appelée alchimiste, peut fabriquer une potion.  
+Seule une personne suffisamment compétente en [alchimie][alchemy-fr-id]{title="Alchemy"}, appelée alchimiste, peut fabriquer une potion.  
 
 !!! warning "Remarque"
     Une faction compte au plus **3 alchimistes**.
@@ -378,12 +375,12 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [amour d'Elfes][amour-delfes]{title="Elvendear"}
-- [gousse][gousse]{title="Windbag"}
-- [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
-- [morille][morille]{title="Bubblemorel"}
-- [sang de dragon][sang-de-dragon]{title="Dragonblood"}
-- [tamaris][tamaris]{title="Waterfinder"}
+- [Amour d'Elfes][amour-delfes]{title="Elvendear"}
+- [Gousse][gousse]{title="Windbag"}
+- [Lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
+- [Morille][morille]{title="Bubblemorel"}
+- [Sang de dragon][dragonblood-fr-id]{title="Dragonblood"}
+- [Tamaris][tamaris]{title="Waterfinder"}
 
 [](){ #potions-healing-potion-fr-id }
 
@@ -401,11 +398,11 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [amour d'Elfes][amour-delfes]{title="Elvendear"}
-- [bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}
-- [cire fissurée][cire-fissuree]{title="Gapgrowth"}
-- [gousse][gousse]{title="Windbag"}
-- [herbe de clairon][herbe-de-clairon]{title="Bugleweed"}
+- [Amour d'Elfes][amour-delfes]{title="Elvendear"}
+- [Bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}
+- [Cire fissurée][cire-fissuree]{title="Gapgrowth"}
+- [Gousse][gousse]{title="Windbag"}
+- [Herbe de clairon][herbe-de-clairon]{title="Bugleweed"}
 
 ## Potions - Synthèse
 

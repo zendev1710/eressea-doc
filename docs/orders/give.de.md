@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-gib
 ---
 
 [](){ #cmd-give-de-id }

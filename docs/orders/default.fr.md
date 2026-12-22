@@ -196,11 +196,11 @@ Est-il possible d'imbriquer des ordres `DEFAULT` pour passer des ordres plusieur
 
 Eh bien, quelque chose comme `DEFAULT "DEFAULT 'LEARN Endurance'"` fonctionne apparemment comme prévu, mais la Direction du Jeu préfère ne donner aucune garantie à ce sujet.  
 Veuillez ne pas soumettre de rapports de bogues si quelque chose comme ceci ne fonctionne pas comme prévu.
-Les langages de script tels que [Vorlage][vorlage-fr-id], [ExtendedCommands][extended-commands] ou [fftools][fftools-fr-id] sont plus adaptés à de tels projets.
+Les langages de script tels que [Vorlage][vorlage-fr-id], [`Extended Commands`][extended-commands-fr-id] ou [fftools][fftools-fr-id] sont plus adaptés à de tels projets.
 
 ## Voir aussi
 
 - [Ordres][ordres]
-- [[sending-orders]]
+- [Envoi des ordres][sending-orders-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=DEFAULT&oldid=16788] -->

@@ -2,7 +2,10 @@
 # cSpell:locale fr
 alias: chaines-d-apprentissage-automatisees
 ---
-# Chaînes d'apprentissage automatisées
+
+[](){ #automation-of-learning-chains-fr-id }
+
+# Automatisation des chaînes d’apprentissage
 
 Magellan propose un [plugin d'enseignement] convivial qui attribue automatiquement les enseignants et les élèves après une configuration initiale rapide.
 Il utilise un [algorithme génétique] pour calculer les correspondances enseignant-élève.

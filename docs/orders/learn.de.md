@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-lerne
 ---
 
 [](){ #cmd-learn-de-id }

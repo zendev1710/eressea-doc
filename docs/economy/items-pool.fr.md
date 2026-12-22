@@ -72,7 +72,7 @@ UNIT c; pour stockage, n'a pas de fer
 
 ## `RESERVE` et `GIVE`
 
-Il y a quelques particularités à noter à propos de [`RESERVE`][cmd-reserve-fr-id] et [`GIVE`][cmd-give-fr-id], qui précèdent la plupart des autres ordres de la [[orders-sequence]].  
+Il y a quelques particularités à noter à propos de [`RESERVE`][cmd-reserve-fr-id] et [`GIVE`][cmd-give-fr-id], qui précèdent la plupart des autres ordres de la [séquence des ordres][orders-sequence-fr-id].  
 Celles-ci s'appliquent autant à la réserve d'argent qu'à la réserve de matériaux.
 
 Premièrement, les items remis ou réservés ne sont plus disponibles dans la réserve.  

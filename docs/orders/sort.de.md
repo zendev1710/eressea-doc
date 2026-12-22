@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-sortiere
 ---
 
 [](){ #cmd-sort-de-id }

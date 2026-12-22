@@ -2,6 +2,9 @@
 # cSpell:locale de
 alias: automatisierung-handel
 ---
+
+[](){ #trading-automation-de-id }
+
 # Automatisierung Handel
 
 Handel hat ja nur einen Zweck: Maximierung des Silberertrages.  

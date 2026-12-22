@@ -32,16 +32,16 @@ Le nombre d’arbres pouvant se trouver dans une région n'a pas de limite.
 
 <div class="sortable" markdown="1">
 
-| Terrain                                        | max. jobs de paysans | max. arbres | min. jobs de paysans |
-|------------------------------------------------|---------------------:|------------:|---------------------:|
-| [Désert][desert-fr-id]{title="Desert"}         |                  500 |          63 |                   50 |
-| [Forêt][foret]{title="Forest"}                 |          10&nbsp;000 |  1&nbsp;250 |                  200 |
-| [Glacier][glacier-fr-id]{title="Glacier"}      |                  100 |          13 |                   10 |
-| [Haut-plateau][haut-plateau]{title="Highland"} |           4&nbsp;000 |         500 |                  200 |
-| [Marais][marais]{title="Swamp"}                |           2&nbsp;000 |         250 |                  200 |
-| [Montagne][montagne]{title="Mountain"}         |           1&nbsp;000 |         125 |                  100 |
-| [Plaine][plaine]{title="Plain"}                |          10&nbsp;000 |  1&nbsp;250 |                  200 |
-| [Volcan][volcan]{title="Volcano"}              |                  500 |          63 |                   50 |
+| Terrain                                           | max. jobs de paysans | max. arbres | min. jobs de paysans |
+|---------------------------------------------------|---------------------:|------------:|---------------------:|
+| [Désert][desert-fr-id]{title="Desert"}            |                  500 |          63 |                   50 |
+| [Forêt][forest-fr-id]{title="Forest"}             |          10&nbsp;000 |  1&nbsp;250 |                  200 |
+| [Glacier][glacier-fr-id]{title="Glacier"}         |                  100 |          13 |                   10 |
+| [Haut-plateau][highlands-fr-id]{title="Highland"} |           4&nbsp;000 |         500 |                  200 |
+| [Marais][swamp-fr-id]{title="Swamp"}              |           2&nbsp;000 |         250 |                  200 |
+| [Montagne][mountain-fr-id]{title="Mountain"}      |           1&nbsp;000 |         125 |                  100 |
+| [Plaine][plain-fr-id]{title="Plain"}              |          10&nbsp;000 |  1&nbsp;250 |                  200 |
+| [Volcan][volcano-fr-id]{title="Volcano"}          |                  500 |          63 |                   50 |
 
 </div>
 

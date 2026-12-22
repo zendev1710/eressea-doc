@@ -1,8 +1,10 @@
 ---
 # cSpell:locale fr
-alias: orientation-optimisee
 ---
-# Orientation optimisée
+
+[](){ #pathfinding-optimisation-fr-id }
+
+# Optimisation de la recherche de chemin
 
 De nombreuses personnes connaissent probablement la fonctionnalité générale du calcul d’itinéraire.  
 Heureusement, tous les chemins vers Rome ne sont pas recherchés, mais seulement ceux qui vont évidemment dans la direction générale.  

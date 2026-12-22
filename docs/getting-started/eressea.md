@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: eressea
 ---
+
+[](){ #eressea-id }
+
 # Eressea
 
 Eressea is a turn-based strategy game played via email and takes place in a fictional fantasy world.  

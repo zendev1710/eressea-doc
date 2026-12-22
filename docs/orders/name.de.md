@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-benenne
 ---
 
 [](){ #cmd-name-de-id }

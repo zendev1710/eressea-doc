@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-zaubere
 ---
 
 [](){ #cmd-cast-de-id }

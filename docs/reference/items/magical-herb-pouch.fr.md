@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: sac-a-herbes-magique
 ---
+
+[](){ #magical-herb-pouch-fr-id }
+
 # Sac à herbes magique
 
 <!-- cspell:disable -->

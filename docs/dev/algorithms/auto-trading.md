@@ -2,7 +2,10 @@
 # cSpell:locale en-GB
 alias: auto-trading
 ---
-# Automation trading
+
+[](){ #trading-automation-id }
+
+# Trading automation
 
 Trading has only one purpose: maximizing the silver yield. This means that the big goal is defined very simply.
 

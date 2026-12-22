@@ -140,7 +140,9 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | Bonus/malus en défense |     -1 |
 | Bonus/malus total      |     -2 |
 
-### [[epee-de-flammes]]
+[](){ #weapons-flaming-sword-fr-id }
+
+### [Épée de Flammes][flaming-sword-fr-id]
 
 <!-- cspell:disable -->
 *Flaming sword (EN),  (DE)*.

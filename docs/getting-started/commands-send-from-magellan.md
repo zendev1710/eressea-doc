@@ -3,6 +3,8 @@
 alias: sending-orders-from-magellan
 ---
 
+[](){ #sending-orders-from-magellan-id }
+
 # Sending orders from Magellan
 
 [Magellan][magellan-id] offers the possibility of [emailing][sending-orders] the orders directly from the program.  

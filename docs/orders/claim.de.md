@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-beanspruche
 ---
 
 [](){ #cmd-claim-de-id }

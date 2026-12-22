@@ -5,7 +5,7 @@ alias: home
 
 # Home
 
-Welcome to [[eressea]]!
+Welcome to [Eressea][eressea-id]!
 
 !!! warning "important"
     The rules described on this site **are not authoritative**.  
@@ -29,7 +29,7 @@ This site reproduces the rules of the game described in the wiki, **fully transl
 - [Orders sequence][orders-sequence] - the most important rules page
 - [Tactics][tactics-id] - How many tacticians for which bonus
 - [Familiars][familiars] - All about those magical creatures
-- [Development][development] of tools or tool-based scripts
+- [Development][development-id] of tools or tool-based scripts
 - [Xontormia Express] - a gazette and its [archived issues]
 - Archive of [announcements] of rules changes
 - [Players pages][players]
@@ -82,8 +82,6 @@ A game started by Solthar in 2017 that featured E3 rules with a few tweaks and 3
 - [Generator of excuses for war]
 
 Continue reading: [rules][rules-id].
-
-[Eressea]: [[cmd-eressea]]
 
 [Discord]: https://discord.gg/KT5Fffh
 [E-Announce]: https://lists.kn-bremen.de/mailman3/postorius/lists/eressea-announce.kn-bremen.de/

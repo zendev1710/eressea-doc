@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: thanks
 ---
+
+[](){ #thanks-id }
+
 # Thanks
 
 I (Christian Schlittchen) have many people to thank who helped me with the further development of the game.  

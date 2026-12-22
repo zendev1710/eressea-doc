@@ -3,11 +3,15 @@
 alias: terrain-types
 ---
 
+[](){ #terrain-types-id }
+
 # Terrain types
 
 [](){ #desert-id }
 
 ## Desert
+
+[](){ #forest-id }
 
 ## Forest
 
@@ -15,15 +19,27 @@ alias: terrain-types
 
 ## Glacier
 
+[](){ #highlands-id }
+
 ## Highlands
+
+[](){ #mountain-id }
 
 ## Mountain
 
+[](){ #plain-id }
+
 ## Plain
+
+[](){ #swamp-id }
 
 ## Swamp
 
+[](){ #volcano-id }
+
 ## Volcano
+
+[](){ #table-terrains-id }
 
 ## Terrains - Summary
 

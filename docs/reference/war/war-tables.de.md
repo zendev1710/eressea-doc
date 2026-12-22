@@ -3,7 +3,7 @@
 alias: kriegstabellen
 ---
 
-[](){ #tabellen-kampf-id }
+[](){ #tables-war-de-id }
 
 # Kriegstabellen
 

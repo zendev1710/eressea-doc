@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-piraterie
 ---
 
 [](){ #cmd-piracy-de-id }

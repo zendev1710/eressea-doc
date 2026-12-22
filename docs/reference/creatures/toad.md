@@ -2,6 +2,9 @@
 # cSpell:locale en-GB
 alias: toad
 ---
+
+[](){ #toad-id }
+
 # Toad
 
 The toad is one of Eressea's rarest breeds.  

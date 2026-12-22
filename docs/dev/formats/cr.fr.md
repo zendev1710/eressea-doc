@@ -2,6 +2,9 @@
 # cSpell:locale fr
 alias: format-cr
 ---
+
+[](){ #cr-format-fr-id }
+
 # Format CR
 
 Le CR se compose de blocs, d'attributs et d'entrées de liste.  

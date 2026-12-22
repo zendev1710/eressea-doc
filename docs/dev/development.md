@@ -3,6 +3,8 @@
 alias: development
 ---
 
+[](){ #development-id }
+
 # Development
 
 This page is intended to bring developers of different tools or script developers together or to address questions that arise again and again.
@@ -25,7 +27,7 @@ A good starting point for discussions is the [E-Client List] and the Magellan De
 
 ## Format
 
-- [[cr-format]]
+- [CR format][cr-format-id]
 
 ## Scripts
 
@@ -42,12 +44,12 @@ Of course, links to (tool-specific) script collections are also helpful.
 
 ### Recurring questions
 
-- [[auto-trading]]
-- [[auto-transport]]
-- [[auto-learning-chains]]
+- [Trading automation][trading-automation-id]
+- [Transport automation][transport-automation-id]
+- [Automation of learning chains][automation-of-learning-chains-id]
 - [Production][production-id]
-- [[auto-way-finding]]
-- [[auto-event-response]]
+- [Pathfinding automation][pathfinding-automation-id]
+- [Event response automation][event-response-automation-id]
 
 ### Optimization problems
 
@@ -56,10 +58,10 @@ You will encounter many fundamental optimization problems.
 
 This is exactly the right thing for (prospective) computer scientists to deal with algorithms in practice that solve such optimization problems in a reasonable amount of time.
 
-- [Way finding / Route calculation][optimizing-way-finding] ([A* search algorithm])
-- [[optimize-learning-chains]] (A* search algorithm, [backpack problem])
-- [Transportation and trading systems][optimizing-transport] (travelling salesman, Backpack problem)
-- [[optimize-production]] (backpack problem)
+- [Way finding / Route calculation][pathfinding-optimisation-id] ([A* search algorithm])
+- [Learning chain optimisation][learning-chain-optimisation-id] (A* search algorithm, [backpack problem])
+- [Transportation and trading systems][transport-optimisation-id] (travelling salesman, Backpack problem)
+- [Production optimisation][production-optimisation-id] (backpack problem)
 
 <!-- From [https://wiki.eressea.de/index.php?title=Entwicklung&oldid=8216] -->
 
@@ -69,7 +71,7 @@ This is exactly the right thing for (prospective) computer scientists to deal wi
 [vorlage-ext]: https://gulrak.de/pbemtools/
 [crtools]: http://sourceforge.net/project/showfiles.php?group_id=91825&package_id=128120
 [ExtendedCommands Plugin]: https://web.archive.org/web/20080407210540/http://magellan.log-out.net/extcmds/
-[FFTools 2]: http://fftools2.fietefietz.de/
+[FFTools 2]: https://github.com/FieteFietz/FFTools
 [Script collection]: https://web.archive.org/web/20081019033601/http://www.gulrak.net/wiki/view/Gulrak/VorlageSkripte
 [backpack problem]: https://en.wikipedia.org/wiki/Knapsack_problem
 [A* search algorithm]: https://en.wikipedia.org/wiki/A*_search_algorithm

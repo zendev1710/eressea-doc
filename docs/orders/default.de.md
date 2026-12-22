@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bef-default
 ---
 
 [](){ #cmd-default-de-id }

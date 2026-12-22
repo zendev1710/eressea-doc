@@ -3,6 +3,8 @@
 alias: geld
 ---
 
+[](){ #money-de-id }
+
 # Geld
 
 !!! note "Hinweis"

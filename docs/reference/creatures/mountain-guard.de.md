@@ -3,7 +3,7 @@
 alias: bergwaechter
 ---
 
-[](){ #bergwachter-id }
+[](){ #mountain-guard-de-id }
 
 # Bergwächter
 

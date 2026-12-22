@@ -1,10 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: optimize-production
 ---
-# Optimizing production
 
-By optimizing production I mainly mean the economical use of units.  
+[](){ #production-optimisation-id }
+
+# Production optimisation
+
+By optimising production I mainly mean the economical use of units.  
 I.e. I have a group of units in a region with the same task and should produce a set amount (silver, trade, items, ships and buildings).
 
 It is relatively clear that this is the so-called backpack problem.  

@@ -3,7 +3,7 @@
 alias: poussiere-d-etoiles
 ---
 
-[](){ #poussiere-d-etoiles-id }
+[](){ #stardust-fr-id }
 
 # Poussière d'étoiles
 

@@ -3,6 +3,8 @@
 alias: eressea-fr
 ---
 
+[](){ #eressea-fr-id }
+
 # Avant-propos
 
 ## Vue d'ensemble du jeu

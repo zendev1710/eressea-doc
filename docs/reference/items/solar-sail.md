@@ -3,6 +3,8 @@
 alias: solar-sail
 ---
 
+[](){ #solar-sail-id }
+
 # Solar Sail
 
 The **Solar Sail** was the Eressians' [Christmas Gift][christmas] in 2004.  

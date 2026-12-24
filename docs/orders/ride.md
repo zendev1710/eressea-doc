@@ -40,11 +40,8 @@ Partei 300:
 
 ## See also
 
-- [[movement]]
-- [`MOVE`][cmd-move]
-- [`ROUTE`][cmd-route]
+- [Movement][movement-id]
+- [`MOVE`][cmd-move-id]
+- [`ROUTE`][cmd-promote-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=RIDE&oldid=16721] -->
-
-[cmd-move]: [[cmd-move]]
-[cmd-route]: [[cmd-route]]

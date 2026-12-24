@@ -188,7 +188,7 @@ Les chevaux sauvages aiment l'espace et la liberté, c'est pourquoi certains d'e
 
 Expérience de jeu (Solthar):
 
-Le nombre maximal de chevaux dans une région est égal au **nombre d'[emplois][le-monde-d-eressea-id] / 10**.
+Le nombre maximal de chevaux dans une région est égal au **nombre d'[emplois][world-fr-id] / 10**.
 
 Dans une plaine relativement vide, leur croissance est de 4 %.
 À mesure qu’ils approchent de la limite supérieure, la croissance ralentit.  
@@ -198,7 +198,7 @@ Dans une plaine de 25 chevaux, il y a 1 mise bas par tour.
 Avec 500 chevaux, il y a 10 nouveaux chevaux par tour.  
 Avec 1&nbsp;000 chevaux il n'y a plus de croissance.  
 
-[](){ #resources-plantes-id }
+[](){ #resources-herbs-fr-id }
 
 #### Plantes
 

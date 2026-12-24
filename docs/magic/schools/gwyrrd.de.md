@@ -430,9 +430,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 :   Mit Hilfe dieses aufwändigen Rituals läßt der Druide einen Teil seiner Kraft dauerhaft in den Boden und die Wälder der Region fliessen.  
     Dadurch wird das Gleichgewicht der Natur in der Region für immer verändert, und in Zukunft werden nur noch die anspruchsvollen, aber kräftigen Mallorngewächse in der Region gedeihen.  
 
-|                       Komponenten                        | Stufe |  Art   | Rang | Schiff | Fern.                        |
-|:--------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
-| 250 aura, 10 permanente aura, 1  [[pot-of-toadslime-de]] |  16   | Normal |  5   |        | :material-check:{ .success } |
+|                                     Komponenten                                     | Stufe |  Art   | Rang | Schiff | Fern.                        |
+|:-----------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
+| 250 aura, 10 permanente aura, 1  [Tiegel mit Krötenschleim][pot-of-toadslime-de-id] |  16   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] 'Wurzeln der Magie'`  
 

@@ -3,6 +3,8 @@
 alias: liste-des-competences
 ---
 
+[](){ #list-of-skills-fr-id }
+
 # Liste des compétences
 
 Les compétence s'acquièrent progressivement avec l'ordre [`LEARN`][cmd-learn-fr-id].  
@@ -19,7 +21,7 @@ Une unité peut apprendre une ou plusieurs des compétences décrites ci-dessous
 *Alchemy (EN), Alchemie (DE)*.
 <!-- cspell:enable -->
 
-Cette compétence permet de concocter des [potions][potions-fr-id] à partir de [plantes][plantes-id]{title="Herbs"}.  
+Cette compétence permet de concocter des [potions][potions-fr-id] à partir de [plantes][herbs-fr-id]{title="Herbs"}.  
 
 L'apprentissage de l'alchimie coûte 200 silver par tour et par personne.  
 
@@ -269,7 +271,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un charron.
 *Herbalism (EN), Kräuterkunde (DE)*.
 <!-- cspell:enable -->
 
-Permet de récolter des [plantes][plantes-id] pour concocter des [potions][alchemy-fr-id].  
+Permet de récolter des [plantes][herbs-fr-id] pour concocter des [potions][alchemy-fr-id].  
 
 Le coût d'apprentissage est de **200 silver par semaine et par personne**.  
 

@@ -80,7 +80,7 @@ Insekten sind nicht sehr geeignet für unerfahrene Eressea-Spieler!
 - Insekten können Gletscher nicht betreten und dort auch nicht rekrutiert werden, es ist ihnen zu kalt. Insekten, welche trotzdem in einen Gletscher gelangen, verlieren Trefferpunkte und unterliegen der Talenthalbierung nach der normalen [Hungerregel][starvation-de-id].
 - Insekten können in den Wintermonaten Herdfeuer, Eiswind und Schneebann nur in Wüsten rekrutieren. Es kann allerdings durch [Alchemie][alchemy-de-id] ein [Trank][tranke-id] (Nestwärme) hergestellt werden, der die Rekrutierung in anderem Terrain möglich macht.
 - Insekten sind automatisch durch ihren Chitinpanzer geschützt. Diese Rüstung wirkt zur Hälfte additiv zu einer Rüstung, die Insekten tragen (siehe [hier][rasseneigenschaften]).
-- Insekten bekommen einen [Taktik][taktik]-Bonus, wenn sie in Massen auftreten. Ein Insektentaktiker bekommt einen Bonus von (log<sub>10</sub> (Anzahl der Kämpfer in seinem Heer)) - 1 auf Taktik. Das kann bei sehr wenigen Kämpfern auch einen Malus ergeben! Außerdem sind Einheiten aus verschiedenen [Gruppen][cmd-group-de-id] in der Regel in verschiedenen Heeren!
+- Insekten bekommen einen [Taktik][skill-tactics-de-id]-Bonus, wenn sie in Massen auftreten. Ein Insektentaktiker bekommt einen Bonus von (log<sub>10</sub> (Anzahl der Kämpfer in seinem Heer)) - 1 auf Taktik. Das kann bei sehr wenigen Kämpfern auch einen Malus ergeben! Außerdem sind Einheiten aus verschiedenen [Gruppen][cmd-group-de-id] in der Regel in verschiedenen Heeren!
 - Insekten können in Wüsten und Sümpfen auch ohne Burgen [handeln][handel].
 
 ## Katzen
@@ -161,7 +161,7 @@ Ihre Schmiedekünste sind viel gerühmt, ihre Bauten weltbekannt.
 Magie ist ihnen ein Gräuel, Pferde nicht ganz geheuer und auch das Wasser ist nicht gerade ihr Element.
 
 - Von Zwergen abgebautes Eisen wird nur zu 60&nbsp;% vom "Regionsvorrat" abgezogen. Dieser Effekt ist kumulativ zu einem Bergwerk (siehe [hier][bergwerk] und [hier][vom-bergbau]).
-- Zwerge haben im Gebirge in Gletschern und in Eisbergen +1 auf [Taktik][taktik].
+- Zwerge haben im Gebirge in Gletschern und in Eisbergen +1 auf [Taktik][skill-tactics-de-id].
 - [Zwergenmagier][magie-de-id] regenerieren Aura 50&nbsp;% langsamer.
 
 Weiterlesen: [Talentmodifikatoren][talentmodifikatoren].

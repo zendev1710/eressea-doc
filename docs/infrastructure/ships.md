@@ -9,7 +9,7 @@ title: Ships
 
 # Ships
 
-Ships are built using the [**`MAKE`**&#91;*`levels`*&#93;*`ship type`*][cmd-make] order.  
+Ships are built using the [**`MAKE`**&#91;*`levels`*&#93;*`ship type`*][cmd-make-id] order.  
 Existing, unfinished, or damaged ships can be further built using **`MAKE`**&#91;*`levels`*&#93;&nbsp;`SHIP`&nbsp;&#93;*`ship-id`*&#93;.  
 
 Wood is needed for this. The more complex the ship, the harder it is to build and command.  
@@ -37,7 +37,7 @@ In the report, the units that are on the ship are indented under the ship.
 
 The first unit is a captain and has command of the ship.  
 The captain determines which other units are allowed to board the ship.  
-He may [rename][cmd-name] or [describe][cmd-describe] the ship, and also counts as crew.
+He may [rename][cmd-name-id] or [describe][cmd-describe-id] the ship, and also counts as crew.
 
 Unlike buildings, ships cannot be expanded.  
 So once you start building a [longboat][longboat-id], you won't be able to convert it into a [caravel][caravel-id] later.
@@ -107,7 +107,7 @@ Dragon ship speed.
 In the same way that you can have several people in a unit, convoys are made up of several ships **of the same type**.  
 It is therefore not permitted, for example, to form a convoy made up of triremes and caravels.
 
-To form a convoy, the unit owning a ship is given one or more ships of the same type with the [`GIVE <target-captain-id> 1 SHIP`][cmd-give] order.  
+To form a convoy, the unit owning a ship is given one or more ships of the same type with the [`GIVE <target-captain-id> 1 SHIP`][cmd-give-id] order.  
 The target unit becomes the commander of a convoy.  
 
 Source and target units **must belong to the same faction**.
@@ -171,14 +171,9 @@ GIVE 123 ALL MEN
 
 ## See also
 
-- [[movement]]
-- [`GIVE`][cmd-give]
+- [Movement][movement-id]
+- [`GIVE`][cmd-give-id]
 
 Continue reading: [Buildings][buildings-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiff/fr&oldid=16676] -->
-
-[cmd-describe]: [[cmd-describe]]
-[cmd-give]: [[cmd-give]]
-[cmd-make]: [[cmd-make]]
-[cmd-name]: [[cmd-name]]

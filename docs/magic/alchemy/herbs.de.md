@@ -3,7 +3,7 @@
 alias: kraeuter
 ---
 
-[](){ #krauter-id }
+[](){ #herbs-de-id }
 
 # Kräuter
 
@@ -32,45 +32,85 @@ sehr viele = Ab 90
     gepflückte Kräuter halten nicht ewig.  
     Sie verrotten im Laufe der Zeit.  
 
+[](){ #herbs-mandrake-de-id }
+
 ## Alraune
+
+[](){ #herbs-bubblemorel-de-id }
 
 ## Blasenmorchel
 
+[](){ #herbs-cobalt-fungus-de-id }
+
 ## Blauer Baumringel
+
+[](){ #herbs-ice-begonia-de-id }
 
 ## Eisblume
 
+[](){ #herbs-elvendear-de-id }
+
 ## Elfenlieb
+
+[](){ #herbs-owlsgaze-de-id }
 
 ## Eulenauge
 
+[](){ #herbs-fjord-fungus-de-id }
+
 ## Fjordwuchs
+
+[](){ #herbs-flatroot-de-id }
 
 ## Flachwurz
 
+[](){ #herbs-spider-ivy-de-id }
+
 ## Grüner Spinnerich
+
+[](){ #herbs-bugleweed-de-id }
 
 ## Gurgelkraut
 
+[](){ #herbs-cave-lichen-de-id }
+
 ## Höhlenglimm
+
+[](){ #herbs-peyote-de-id }
 
 ## Kakteenschwitz
 
+[](){ #herbs-knotroot-de-id }
+
 ## Knotiger Saugwurz
+
+[](){ #herbs-sand-reeker-de-id }
 
 ## Sandfäule
 
 ## Schneekristall
 
+[](){ #herbs-gapgrowth-de-id }
+
 ## Spaltwachs
+
+[](){ #herbs-snowcrystal-petal-de-id }
 
 ## Steinbeißer
 
+[](){ #herbs-waterfinder-de-id }
+
 ## Wasserfinder
+
+[](){ #herbs-white-hemlocks-de-id }
 
 ## Weißer Wüterich
 
+[](){ #herbs-windbag-de-id }
+
 ## Windbeutel
+
+[](){ #herbs-tangy-temerity-de-id }
 
 ## Würziger Wagemut
 

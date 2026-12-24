@@ -3,7 +3,7 @@
 alias: histoire-d-eressea
 ---
 
-[](){ #histoire-d-eressea-id }
+[](){ #history-of-eressea-fr-id }
 
 # Eressea depuis ses débuts
 

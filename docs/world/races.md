@@ -7,11 +7,11 @@ alias: races
 
 # Races
 
-As well as humans, there are many other races (faction types) in Eressea. You need to choose one for your faction. Each race has advantages and disadvantages which translate into [bonuses and penalties][skills-modifiers] in certain skills, and sometimes special abilities; each race has different [recruitment costs][skills-modifiers]. As a general rule, a person weighs 10 weight units (lbs) and can carry 5.4 lbs. Trolls, goblins and various monsters are exceptions.
+As well as humans, there are many other races (faction types) in Eressea. You need to choose one for your faction. Each race has advantages and disadvantages which translate into [bonuses and penalties][skills-modifiers-id] in certain skills, and sometimes special abilities; each race has different [recruitment costs][skills-modifiers-id]. As a general rule, a person weighs 10 weight units (lbs) and can carry 5.4 lbs. Trolls, goblins and various monsters are exceptions.
 
 At the start of the game, you must choose the race you want to play. This race is chosen when you register and cannot be changed afterwards. So think carefully before making your choice.
 
-For a quick overview, see the [table of racial modifiers][skills-modifiers].
+For a quick overview, see the [table of racial modifiers][skills-modifiers-id].
 
 [](){ #demons-id }
 
@@ -24,8 +24,8 @@ Demons are cruel and unpredictable. They devour the local peasants and always su
 - Volatility: All skills with at least one skill level (before racial malus) have a 25% chance of shifting. The skill can lose up to 3 weeks of learning (40%), or rise up to 3 weeks of learning (60%). No skill can ever fall below level 0.
 - Infernal Hunger: Demons eat peasants every turn. Demons that do not receive food (not enough peasants) lose hit points and are subject to skill reduction according to the normal [starvation rule][starvation].
 - Ethereal Creature: Demons are not [recruited][recruiting] from the peasant population (they aren't deducted from the peasant pool). However, the normal recruitment limits still apply for balance reasons.
-- Ethereal Creature: When a demon unit gives away men with [`GIVE 0`][cmd-give], these people are not added to the peasant population in the region.
-- Intrinsic Disguise: Demons can [change their appearance][cmd-hide] to become that of any other player race.
+- Ethereal Creature: When a demon unit gives away men with [`GIVE 0`][cmd-give-id], these people are not added to the peasant population in the region.
+- Intrinsic Disguise: Demons can [change their appearance][cmd-hide-id] to become that of any other player race.
 - Panic: In close combat, taking a hit from a demon causes panic in the victim. The person receives a modifier of −1 to all combat skills (not the unit).
 - Regeneration: Wounded demons regenerate 7,5% of their hit points per turn.
 
@@ -56,7 +56,7 @@ Goblins are small and weak on their own; they prefer to rely on cunning or super
 
 Halflings are small fellows with hairy feet. They are good traders and know how to entertain the peasants. They are good builders, but prefer to leave horses and [ships][ships-id] to others. Weaponry is not one of their strengths.
 
-- Halflings who try to [flee][fleeing] in a fight have a basic chance of 50% (all other races 25%). The maximum chance for them is 90% (otherwise 75%, see [`COMBAT FLEE`][cmd-combat]).
+- Halflings who try to [flee][fleeing] in a fight have a basic chance of 50% (all other races 25%). The maximum chance for them is 90% (otherwise 75%, see [`COMBAT FLEE`][cmd-combat-id]).
 - Dragonslayers: Halflings get a +5 bonus on attack and damage when fighting against [Dragons][known-dragons].
 - Always Hungry : Halflings suffer more damage from starvation than other races (between 8 and 17 hit points (1d10+7)).
 
@@ -71,7 +71,7 @@ Most insect warriors live in organized hives. They hate the cold and prefer the 
 - Hibernation: During the winter months of hearth fire, icewind and snowbane, insects can only recruit in deserts. However, [alchemists][skill-alchemy-id] can [produce][make-potions-id] a [potion of nest warmth][potion-of-nest-warmth] that makes recruitment in other terrains possible.
 - Carapace armour: Insects are protected by their natural armour. This natural armour will be halved if the insects are wearing additional armour. (see this [combat table][races-and-their-characteristics]).
 - Tacticians: Insects get a bonus on the [tactics][skill-tactics-id] skill when appearing in large numbers. An insect tactician gets (log<sub>10</sub> (amount of fighters in their army)) - 1 to their tactics skill. This can also result in a penalty if there are very few fighters!  
-  Mind that fighters in different [groups] usually appear in different armies!
+  Mind that fighters in different [groups][cmd-group-id] usually appear in different armies!
 - Nomad Traders: Insects can [trade][silver-trade-id]  in deserts and swamps without needing castles.
 
 ## Cats
@@ -88,13 +88,13 @@ Aquarians are at home in the water, but they feel uncomfortable in the mountains
 
 - Expert Sailors: All ships commanded by an Aquarian captain belonging to an Aquarian faction [move][movement] by 1 extra region per week.
 - Sea dwellers: Aquarians can issue [long orders][orders] while on a ship sailing on the ocean. Attention, this has some implicit consequences: for example, aquarians on a ship in an ocean region adjacent to a land region can move to the land region, see [swimming][swimming].
-- Fishermen: Up to 100 aquarians per ocean region can earn 10 silver each per turn with the [`WORK`][cmd-work] order.
+- Fishermen: Up to 100 aquarians per ocean region can earn 10 silver each per turn with the [`WORK`][cmd-work-id] order.
 
 ## Humans
 
 Humans can do a bit of everything. They don't have any really bad skills, but they don't really excel at anything either. They can therefore make up for the weaknesses of their allies, even though they have no specialization.
 
-- Migrants: Human factions are the only ones who are allowed to have people of another race in their ranks, although mixing different races in one unit is not possible. However they cannot recruit these themselves, but must [get them][cmd-give] from other factions. There are no migrants with [expensive skills][skills] like magic, alchemy, herbalism, espionage, or tactics.
+- Migrants: Human factions are the only ones who are allowed to have people of another race in their ranks, although mixing different races in one unit is not possible. However they cannot recruit these themselves, but must [get them][cmd-give-id] from other factions. There are no migrants with [expensive skills][skills] like magic, alchemy, herbalism, espionage, or tactics.
 
 The number of migrants is calculated as the following:
 
@@ -104,7 +104,7 @@ The number of migrants is calculated as the following:
     $$
 <!-- cspell:enable -->
 
-If you have to many migrants, for example after a battle, they are not removed, but you cannot add any more either. The maximum number of migrants is shown in your report. It is almost identical to the number of [heroes] for large factions. The following table has some examples.
+If you have to many migrants, for example after a battle, they are not removed, but you cannot add any more either. The maximum number of migrants is shown in your report. It is almost identical to the number of [heroes][cmd-promote-id] for large factions. The following table has some examples.
 
 *Number of immigrants according to faction size.*
 
@@ -127,9 +127,9 @@ If you have to many migrants, for example after a battle, they are not removed, 
 Orcs start their life as fighters, and usually end it as fighters. They intuitively know how to wield weapons. They like contacting other factions with triple superiority.
 
 - Born Fighters: All newly recruited orcs start out with a level in the melee and polearm skills.
-- Laziness: Orcs earn less silver than other races with the [`WORK`][cmd-work] order.
+- Laziness: Orcs earn less silver than other races with the [`WORK`][cmd-work-id] order.
 - Easy Recruits: For two recruited orcs only one peasant is subtracted from the peasant pool of the region. Thus you can recruit twice the recruitment limit of a region. Fractions are rounded up.
-- Likewise, for every two orcs given to the peasants (see the [`GIVE 0`][cmd-give] order) only one peasant is added to the peasant pool of the region (rounded down this time).
+- Likewise, for every two orcs given to the peasants (see the [`GIVE 0`][cmd-give-id] order) only one peasant is added to the peasant pool of the region (rounded down this time).
 - Dangerous: Unarmed orcs do not fight with a -2 penalty in close combat like other races, but with (best close combat skill - 3). They still need weapons to collect taxes.
 - Orcs are slow thinkers and generally learn all non-weapon skills somewhat slower than other races.
 
@@ -143,7 +143,7 @@ These walking boulders are among the strongest creatures of Eressea. They love t
 - Foot Soldiers: While technically trolls can ride, there is no troll cavalry, and thus no bonus for riding in combat (This has no effect on the transport of goods and the movement speed of mounted trolls).
 - Quarrying: Only 75% of the stones [quarried][about-mining] by trolls are subtracted from the amount of stones available in a region. This effect is cumulative with a [quarry][quarry].
 - The enemy's cavalry only gets a +1 bonus against trolls instead of the normal +2.
-- Horsepower: Trolls are the only race able to use carts without horses. Four trolls can pull a cart, making them less dependent on horses, but they can only move one region (without a road). This is explained with the [`RIDE`][cmd-ride] order.
+- Horsepower: Trolls are the only race able to use carts without horses. Four trolls can pull a cart, making them less dependent on horses, but they can only move one region (without a road). This is explained with the [`RIDE`][cmd-ride-id] order.
 - Unarmed Combat: Unarmed trolls cause 2−6 points of damage.
 - Regeneration: Wounded trolls regenerate at 7,5% of their hit points.
 
@@ -155,18 +155,6 @@ Their homes are the mountains, their weapons are famous, and their fortresses ar
 - Mountain Dwellers: In mountains, glaciers and ice bergs, dwarves get +1 to their [tactics][skill-tactics-id] skill.
 - Dwarves [mages][magic-id] regenerate aura 50% slower.
 
-Continue reading: [skills-modifiers].
+Continue reading: [Skills modifiers][skills-modifiers-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Rassen/en&oldid=16644] -->
-
-[skills-modifiers]: [[skills-modifiers]]
-
-[cmd-combat]: [[cmd-combat]]
-[cmd-give]: [[cmd-give]]
-[cmd-hide]: [[cmd-hide]]
-
-[groups]: [[cmd-group]]
-[heroes]: [[cmd-promote]]
-
-[cmd-ride]: [[cmd-ride]]
-[cmd-work]: [[cmd-work]]

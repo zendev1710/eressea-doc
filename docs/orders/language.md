@@ -17,12 +17,10 @@ The new language only becomes active with the following evaluation.
 The orders in which you send the `LANGUAGE` order are still in the old language.
 The evaluation and orders template are then received in the new language.  
 
-The server is trying to translate the [[orders]] into the new language, but it is not guaranteed that this will work completely in all cases.
+The server is trying to translate the  [orders][orders-id] into the new language, but it is not guaranteed that this will work completely in all cases.
 
 ## See also
 
-- [`LOCALE`][cmd-locale]
+- [`LOCALE`][cmd-locale-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=LANGUAGE&oldid=16697] -->
-
-[cmd-locale]: [[cmd-locale]]

@@ -305,9 +305,9 @@ alias: illaunzauber
     Dies kann dem Anwender einen großen Vorteil im kommenden Kampf geben.  
     Aber Vorsicht: Die Interpretation von Träumen ist eine schwierige Angelegenheit.  
 
-|             Komponenten              | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 1 [[drachenkopf]], 5 permanente aura |  14   | Normal |  5   | :material-check:{ .success } |       |
+|                     Komponenten                      | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 1 [drachenkopf][dragonhead-de-id], 5 permanente aura |  14   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Traumauge'`  
 

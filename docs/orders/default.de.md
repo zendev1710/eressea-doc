@@ -8,7 +8,7 @@
 
 **`DEFAULT`**`"`*`befehl`*`"`
 
-`DEFAULT` ändert den [[befehl]], den eine Einheit normalerweise *in der nächsten Woche* ausführen würde:
+`DEFAULT` ändert den [Befehl][orders-de-id], den eine Einheit normalerweise *in der nächsten Woche* ausführen würde:
 
 ## Zugvorlage und Defaultbefehle
 
@@ -190,11 +190,11 @@ Spielererfahrung (Solthar):
 Ist es möglich, `DEFAULT`-Befehle zu schachteln, um für mehrere Wochen im Voraus Befehle zu machen?
 Nun, so etwas wie `DEFAULT "DEFAULT 'LERNE Ausdauer'"` funktioniert anscheinend, wie man es erwarten würde, aber die Spielleitung möchte lieber keine Garantien dafür abgeben.
 Bitte schicke keine Bugreports ein, falls so etwas nicht so klappt, wie du erwartet hast.
-Für solche Vorhaben sind Scriptsprachen wie [Vorlage][vorlage-de-id], [[extended-commands-de]] oder [fftools][fftools-de-id] besser geeignet.
+Für solche Vorhaben sind Scriptsprachen wie [Vorlage][vorlage-de-id], [Extended-Commands-Plugin][extended-commands-de-id] oder [fftools][fftools-de-id] besser geeignet.
 
 ## Siehe auch
 
-- [[befehl]]
-- [[befehle-einschicken]]
+- [Befehl][orders-de-id]
+- [Befehle einschicken][sending-orders-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=DEFAULT&oldid=16788] -->

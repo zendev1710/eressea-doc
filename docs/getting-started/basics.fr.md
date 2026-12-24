@@ -69,7 +69,7 @@ Par exemple, l'ordre `ENTERTAIN` s'exécute avant; avec l'argent potentiellement
 
 ## Nouvelles unités
 
-Les unités qui ont de l'argent ou qui reçoivent de l'argent utilisent toujours cet argent en premier avant d'accéder à la [réserve d'objets][reserve-d-objets-id].  
+Les unités qui ont de l'argent ou qui reçoivent de l'argent utilisent toujours cet argent en premier avant d'accéder à la [réserve d'objets][items-pool-fr-id].  
 
 <!-- TODO: add orders example otherwise it"s unclear  -->
 Par exemple, vous créez une nouvelle unité, recrutez un [Chat][chats]{"title=Cat"} (coûte 90 silver).  

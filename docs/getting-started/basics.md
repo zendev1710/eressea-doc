@@ -32,7 +32,7 @@ A unit can only perform one [long order][short-and-long-orders] per week, but ca
 
 ## Battle
 
-Battle in regions that you don't [guard][cmd-guard] are always long, even if your entire faction is attacked by just one scout, he prevents ALL units he [attacked][cmd-attack] from carrying out their long order.  
+Battle in regions that you don't [guard][cmd-guard-id] are always long, even if your entire faction is attacked by just one scout, he prevents ALL units he [attacked][cmd-attack-id] from carrying out their long order.  
 So you should make sure that you are guarding your regions from the first week in which your faction can be attacked at the latest.  
 
 [](){ #basics-hunger-id }
@@ -44,7 +44,7 @@ Each person needs 10 silver maintenance per week in order not to go hungry
 
 ## Finance
 
-Entertainment and taxes are learned quicker than trading, only do [`WORK`][cmd-work] in an emergency to avoid starvation.  
+Entertainment and taxes are learned quicker than trading, only do [`WORK`][cmd-work-id] in an emergency to avoid starvation.  
 
 ## Mage
 
@@ -69,7 +69,7 @@ For example, the `ENTERTAIN` order executes before it; with the potential earnin
 
 ## New units
 
-Units that have silver or are given silver always use this silver first before accessing the [[items-pool]].  
+Units that have silver or are given silver always use this silver first before accessing the [items pool][items-pool-id].  
 If you create a new unit, recruit a cat (costs 90 silver) and let it run into the neighbouring region (10 silver maintenance) in order to let it learn entertainment there the following week (another 10 silver maintenance) and then entertain it (from here on it takes care of itself) it is not enough to give it 20 silver for the travel time and the learning week, you also have to give it the 90 silver for your own recruiting.  
 Otherwise the unit will arrive in the neighbouring region starving.
 
@@ -80,7 +80,3 @@ Secure important neighbouring regions, but only if you can afford it.
 As a rule, it is not enough to place an entertainer unit in the neighbouring mountain if it cannot guard it.  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Grundlagen&oldid=17000] -->
-
-[cmd-attack]: [[cmd-attack]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-work]: [[cmd-work]]

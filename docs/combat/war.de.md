@@ -3,6 +3,8 @@
 alias: krieg
 ---
 
+[](){ #war-de-id }
+
 # Krieg
 
 Konflikte werden in Eressea nicht zu vermeiden sein. Es wird Streit um Silber, um Regionen, um Steuerrechte, um Handelsrouten und so weiter geben. Deswegen muss man sich immer nach Freunden und Alliierten umschauen, denn: "Freunde kommen und gehen, Feinde mehren sich."
@@ -115,7 +117,7 @@ Eine Einheit mit 10 Personen und 10 Schwertern und 10 Kriegsäxten wird mit Schw
 
 ## Die Taktikerrunde
 
-Vor der Schlacht wird der beste [Taktiker][taktik] aller teilnehmenden Einheiten bestimmt.
+Vor der Schlacht wird der beste [Taktiker][skill-tactics-de-id] aller teilnehmenden Einheiten bestimmt.
 Ein Taktiker, der in der ersten Reihe kämpft, bekommt einen Bonus von +1 auf sein Taktik-Talent.
 Steht er in der 3. oder 4. Reihe, reduziert sich sein Talent um 1. Um ein wenig "Tagesform" und Glück einfließen zu lassen, erhält jeder Taktiker einen zufälligen Bonus, der bei 0 startet und rein theoretisch sehr groß werden kann, wobei die Wahrscheinlichkeit dafür immer geringer wird, je größer der Bonus ist.
 
@@ -387,7 +389,7 @@ Nach der Schlacht ist es den Einheiten möglich, weitere lange Befehle auszufüh
 
 Ist ein Schiff in eine Schlacht verwickelt, so bekommt es pro Kampfrunde 5&nbsp;% Schaden, wenn mindestens eine Person Schaden erleidet, die auf dem Schiff ist oder zu Beginn der Runde auf dem Schiff war.
 Es hilft also nicht, das Schiff vor Kampfbeginn zu verlassen.
-Die [Taktikrunde][taktik] und die erste Runde wird nicht mitgezählt, so dass es immer nur maximal 20&nbsp;% Schaden geben kann.
+Die [Taktikrunde][skill-tactics-de-id] und die erste Runde wird nicht mitgezählt, so dass es immer nur maximal 20&nbsp;% Schaden geben kann.
 
 Zu größeren Schäden kann es kommen, wenn Seeschlangen in den Kampf verwickelt sind.
 Diese Monster haben, wie auch einige Vertraute, einen Angriff der jede Kampfrunde Strukturschaden an Schiffen verursachen kann.
@@ -444,8 +446,8 @@ Nach Kämpfen auf See kann man stets noch lange Befehle ausführen.
 
 ## Siehe auch
 
-- [[taktik]]
-- [[kriegstabellen]]
+- [Taktik][tactics-de-id]
+- [Kriegstabellen][tables-war-de-id]
 
 Weiterlesen: [allianz][allianz].
 

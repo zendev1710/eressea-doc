@@ -21,10 +21,10 @@ Manchmal bringt er sogar Geschenke mit, wobei man dann erst mal grübelt, was ma
 Hier eine kleine Übersicht über die Weihnachtsgeschenke der letzten Jahre:
 
 - 1999 -- Apfel, Keks, Nuß oder Mandelkern
-- 2001 -- ein [[mistelzweig]]
-- 2002 -- Runde 314 -- ein Schneeball oder ein [[schneemann]]
-- 2004 -- Runde 407 -- ein [[sonnensegel]]
-- 2005 -- Runde 454 -- eine Phiole mit [[sternenstaub]]
-- 2006 -- Runde 504 -- eine wundervoll geschmueckter [[weihnachtsbaum]]
+- 2001 -- ein [Mistelzweig][mistletoe-de-id]
+- 2002 -- Runde 314 -- ein Schneeball oder ein [Schneemann][snowman-de-id]
+- 2004 -- Runde 407 -- ein [Sonnensegel][solar-sail-de-id]
+- 2005 -- Runde 454 -- eine Phiole mit [Sternenstaub][stardust-de-id]
+- 2006 -- Runde 504 -- eine wundervoll geschmueckter [Weihnachtsbaum][christmas-tree-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Weihnachten&oldid=4853] -->

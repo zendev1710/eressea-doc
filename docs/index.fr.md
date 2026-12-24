@@ -20,14 +20,14 @@ Ce site reprend les règles du jeu décrites dans le wiki, **entièrement tradui
 - [E-Announce] : la mailing list pour les modifications de règles — **IMPORTANT** !
 - [Les outils indispensables pour jouer][ce-que-vous-devez-considerer-lors-de-la-saisie-des-ordres]
 - [Conseils pour les nouveaux joueurs][conseils-pour-debutants]
-- [L'histoire d'Eressea][histoire-d-eressea-id] : Eressea provient d'[Atlantis][atlantis-fr-id]
+- [L'histoire d'Eressea][history-of-eressea-fr-id] : Eressea provient d'[Atlantis][atlantis-fr-id]
 - [Questions fréquentes (FAQ)][questions-frequentes]
 
 ## Liens utiles
 
 - [Séquence des ordres][orders-sequence-fr-id] : **la page la plus importante** des règles !
 - [Tactique][tactique] - Combien de tacticiens pour quels bonus
-- [Familiers][familiers-id] - Tout sur ces créatures magiques
+- [Familiers][familiars-fr-id] - Tout sur ces créatures magiques
 - [Développement][development-fr-id] d'outils et de scripts
 - [Xontormia Express] - La gazette et ses [numéros archivés]
 - Les archives des [annonces] des changements de règles

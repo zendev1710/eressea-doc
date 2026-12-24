@@ -7,7 +7,7 @@ alias: sonnensegel
 
 # Sonnensegel
 
-Das **Sonnensegel** war das Eresseanische[ [weihnachten|Weihnachtsgeschenk]] des Jahres 2004.  
+Das **Sonnensegel** war das Eresseanische[Weihnachtsgeschenke][weihnachten] des Jahres 2004.  
 
 Ursprünglich diente es der *einmaligen, extremen* Beschleunigung eines [Schiffes][schiff] (+50 Regionen Reichweite).  
 Der Hintergedanke dieses Geschenkes war es, die (friedliche) Kontaktaufnahme zwischen verschiedenen Völkern über eine große Entfernung hinweg zu ermöglichen.  

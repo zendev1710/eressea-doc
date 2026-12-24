@@ -3,6 +3,8 @@
 alias: world
 ---
 
+[](){ #world-id }
+
 # World
 
 ## Geography
@@ -37,7 +39,7 @@ Rahel recognized forests and mountains, many swamps and some woodless plains.
 </div>
 
 In this example, a swamp is located at (0,0); in its north-east at (0,1) you can find a mountain.  
-Every faction in Eressea has its own coordinate system, which can be shifted with the order [`ORIGIN`][cmd-origin] in order to adjust it to the one of another faction.  
+Every faction in Eressea has its own coordinate system, which can be shifted with the order [`ORIGIN`][cmd-origin-id] in order to adjust it to the one of another faction.  
 
 <div class="lore-dialogue">
 "Well done my child", Selen assured the much younger cat.
@@ -49,7 +51,7 @@ Selen opened a big, heavy book beside the map
 We gather these reports, because they are important for our decisions."
 </div>
 
-In the world of Eressea there are various [[terrain-types]] (mountain, plain, forest, glacier, highland, swamp, desert and volcano) with different characteristics.  
+In the world of Eressea there are various [terrain types][terrain-types-id] (mountain, plain, forest, glacier, highlands, swamp, desert and volcano) with different characteristics.  
 An explorer who does not shy away from the vast oceans may discover other, exotic region types on his exploratory journeys.  
 One example is the "wall of fire", which represents an insurmountable obstacle.  
 As a rule, walls of fire demarcate the worlds in Eressea.  
@@ -92,13 +94,13 @@ The terrain type also determines which [herbs][herbs-id] can grow in the region.
 An alchemist will be able to brew helpful [potions][potions-id] from different ingredients.  
 Some herbs only thrive in deserts, others need the swampy climate of a bog, so there are herbs for every terrain that can only grow there.  
 However, the herbs that grow there cannot be changed.  
-Even if all herbs have been plucked from the region, only the herb that originally grew there can be [replanted][cmd-plant].  
+Even if all herbs have been plucked from the region, only the herb that originally grew there can be [replanted][cmd-plant-id].  
 If in doubt, you must try out which herb has originally grown here.  
 Herbs never grow in volcanoes.  
 
 In each region, [roads][roads-id] can be built.  
 The costs vary depending on the terrain.  
-In addition, roads can be built in glaciers, swamps and deserts only if there are [[other-buildings]].  
+In addition, roads can be built in glaciers, swamps and deserts only if there are [other Buildings][other-buildings-id].  
 
 In addition, the type of terrain determines which [resources][resources] can be found in the region and with what chance.  
 For example, in mountains and glaciers where no resources have been mined so far, iron and stone can always be found at mining level 1.  
@@ -137,7 +139,7 @@ The information for the following region is explained in detail:
 
 `Vîpot (3,-4), desert, 0/1 trees, 22 stones/3, 190 peasants, 5765 silver, 36 horses.`
 
-The region is called "Vîpot" and has the coordinates (3,-4) as seen from the [`ORIGIN`][cmd-origin] of the faction.  
+The region is called "Vîpot" and has the coordinates (3,-4) as seen from the [`ORIGIN`][cmd-origin-id] of the faction.  
 Another player - with a different origin - knows the same region under the same name but with different coordinates.  
 The region type is desert.  
 There is a maximum of 500 free jobs in a desert.  
@@ -184,7 +186,7 @@ Finally, the scout has reported the amount of trees and horses they have found i
 Stones and iron have not yet been discovered there."
 </div>
 
-The peasants living in the region can be recruited to your faction with the command [`RECRUIT`][cmd-recruit], the trees can be cut down and horses tamed with the command [`MAKE`][cmd-make].
+The peasants living in the region can be recruited to your faction with the command [`RECRUIT`][cmd-recruit-id], the trees can be cut down and horses tamed with the command [`MAKE`][cmd-make-id].
 
 <div class="lore-dialogue">
 — "Very good, Rahel. And what is written in the lines below?"
@@ -262,7 +264,7 @@ Eressea's year is divided into [nine months][months-id] with three weeks in each
 Every turn of the game corresponds to one week in Eressea's world.  
 Many things can be done in one week.  
 But there are some actions lasting almost the whole week.  
-You can only do one of these so called long orders per turn (see also the chapter about [[orders]]).  
+You can only do one of these so called long orders per turn (see also the chapter about  [orders][orders-id]).  
 
 Although the influence of the seasons is generally not particularly pronounced, there are some areas or events that are definitely influenced significantly.  
 
@@ -275,18 +277,12 @@ Here is a brief overview:
 
 ## See also
 
-- [[money]]
-- [`RECRUIT`][cmd-recruit]
-- [`ENTERTAIN`][cmd-entertain]
+- [Money][money-id]
+- [`RECRUIT`][cmd-recruit-id]
+- [`ENTERTAIN`][cmd-entertain-id]
 
 Continue reading: [factions][factions-id].
 
 [^1]: despite many trees
 
 <!-- From [https://wiki.eressea.de/index.php?title=Welt/en&oldid=16559] -->
-
-[cmd-entertain]: [[cmd-entertain]]
-[cmd-make]: [[cmd-make]]
-[cmd-origin]: [[cmd-origin]]
-[cmd-plant]: [[cmd-plant]]
-[cmd-recruit]: [[cmd-recruit]]

@@ -13,10 +13,10 @@ Magic is a mystical and powerful way to change and create things and can weaken 
 
 ## The Study of Magic
 
-Each faction must choose one of the five [[schools-of-magic]]: [Illaun][illaun-spells], [Tybied][tybied-spells], [Gwyrrd][gwyrrd-spells], [Cerddor][cerddor-spells] or [Draig][draig-spells].  
+Each faction must choose one of the five [Schools of Magic][schools-of-magic-id]: [Illaun][illaun-spells], [Tybied][tybied-spells], [Gwyrrd][gwyrrd-spells], [Cerddor][cerddor-spells] or [Draig][draig-spells].  
 
 The faction's magic area is determined by the very first unit that learns magic in the faction.
-This is done using the [`LEARN MAGIC "<magic school>"`][cmd-learn].  
+This is done using the [`LEARN MAGIC "<magic school>"`][cmd-learn-id].  
 As a result, the order is now just called `LEARN MAGIC "<magic school>"` and all mages of a [faction][factions-id] then automatically learn the magic school chosen by the faction.  
 However, it is possible to order multiple units to `LEARN MAGIC "<magic school>"` if you are unsure which unit will come first.  
 
@@ -55,10 +55,10 @@ Learning in an [Academy][academy] costs twice as much.
 Only mages from the same area of ​​magic as the teacher can be taught.
 So a Draig Mage cannot teach an Illaun Mage.  
 
-If a mage unit does not have enough silver to learn, it will only learn in proportion to the amount of silver it can pay for each week.
-<!-- TODO: clarify this not understable sentences -->
-Magic can also, through [Special:MyLanguage/Talente|Application (CAST)].
-It doesn't matter whether the unit casts one or more spells per round.
+If a mage unit does not have enough silver to learn, it will only learn in proportion to the amount of silver it can pay for each week.  
+
+Magic can also [improve through use][skills-progression-by-use-id].  
+It doesn't matter whether the unit casts one or more spells per round.  
 Of course, learning through application does not cost silver.  
 
 ## Sayings
@@ -66,7 +66,7 @@ Of course, learning through application does not cost silver.
 With each level the unit gains in magic, it can gain new spells.
 There is currently one spell in each level, in exceptional cases several or none at all.
 Once you have reached a new level, the sayings are described in the evaluation.
-If you have forgotten the description, you can have it shown again using the [`SHOW`][cmd-show] command.
+If you have forgotten the description, you can have it shown again using the [`SHOW`][cmd-show-id] command.
 <!-- TODO: translate in english -->
 ```text
 Eine so angezeigte Spruchbeschreibung sieht ungefähr so aus:
@@ -117,13 +117,13 @@ Syntax:
 
 There are normal spells, pre-combat spells, combat spells and post-combat spells.
 
-Normal spells are cast using the [`CAST`][cmd-cast] order.
-Their effect occurs either immediately (see [[orders-sequence]]) or sometimes at a later point in time, for example at the beginning of the following round.  
+Normal spells are cast using the [`CAST`][cmd-cast-id] order.
+Their effect occurs either immediately (see [Orders sequence][orders-sequence-id]) or sometimes at a later point in time, for example at the beginning of the following round.  
 
 The three types of combat spells can never be cast using `CAST`.
 Instead, they are cast when the unit is actively engaged in combat.  
-All three types can be set with the [`COMBATSPELL LEVEL n "Spell"`][cmd-combatspell] order.  
-You can delete a specific combat spell with the `COMBATSPELL "Spell" NOT` order or all set combat spells with [`COMBATSPELL NOT`][cmd-combatspell]
+All three types can be set with the [`COMBATSPELL LEVEL n "Spell"`][cmd-combatspell-id] order.  
+You can delete a specific combat spell with the `COMBATSPELL "Spell" NOT` order or all set combat spells with [`COMBATSPELL NOT`][cmd-combatspell-id]
 Combat spells work somewhat like the [`COMBAT`][combat-rows] orders, i.e. once set, they remain saved.
 A unit can have a maximum of one pre-combat spell, one combat spell, and one post-combat spell.
 For example, if the unit already has a pre-combat spell and casts a new pre-combat spell, the old one is replaced by the new one.
@@ -147,7 +147,7 @@ Syntax:
 ```
 <!-- TODO check if below is what german text meant -->
 If a mage has cast combat spells, it automatically casts spells as soon as it takes part in combat, either by ordering `ATTACK` himself or by being drawn into battle by an attack on his side (see [The Sides in a Battle][the-sides-in-a-battle]).  
-This can also happen even if he is set to `COMBAT NOT` or `FLEE`, when he is explicitly attacked with the [`ATTACK`][cmd-attack] order!
+This can also happen even if he is set to `COMBAT NOT` or `FLEE`, when he is explicitly attacked with the [`ATTACK`][cmd-attack-id] order!
 
 A pre-combat or post-combat spell is cast once before or after the combat begins.
 A normal combat spell once per combat round. Of course, only under the condition that the unit still has sufficient aura (see under [Aura][aura-id]) and that it is still alive.
@@ -173,7 +173,7 @@ There are also spells (and possibly other things) that cost mages permanent aura
 This means that the unit can now store less maximum aura.  
 These are usually very powerful spells or artifact magic that cause permanent effects.  
 
-[[cmd-cast]] is a pseudo-long command comparable to [`ATTACK`][cmd-attack].  
+[`CAST`][cmd-cast-id] is a pseudo-long command comparable to [`ATTACK`][cmd-attack-id].  
 A unit can therefore cast spells several times per round, but cannot carry out any other long command.  
 But there is a catch: the aura costs of the spells increase. The first spell the unit casts in a round costs the normal aura specified in the spell.  
 The second costs twice as much, the third four times as much, the fourth as eight times, etc.  
@@ -239,7 +239,7 @@ CAST REGION <x> <y> "<Spell>>"
 ```
 
 The spell is then cast in the specified region.  
-The X and Y coordinates refer to the [`ORIGIN`][cmd-origin].  
+The X and Y coordinates refer to the [`ORIGIN`][cmd-origin-id].  
 However, this modification increases the cost of all components of the spell exponentially.  
 The cost of material components and aura are doubled per region of distance between the unit's location and the target.  
 Formula: 2<sup>a</sup>, where a is the distance of the target region to the region of the unit.  
@@ -288,8 +288,8 @@ Sayings that as **Sea magic** marked can also be cast by non-Aquarians on the oc
 ### Magic with people and objects
 
 Some spells can be used to magically influence people and objects.  
-It should be noted that the vast majority of spells to be cast on friendly units require that the target unit contact the mage with [`CONTACT`][cmd-contact].  
-Teleports and other enchantments can be well-intentioned, but can often be used for misdeeds, and with [`CONTACT`][cmd-contact] the target signals that they agree to the enchantment.  
+It should be noted that the vast majority of spells to be cast on friendly units require that the target unit contact the mage with [`CONTACT`][cmd-contact-id].  
+Teleports and other enchantments can be well-intentioned, but can often be used for misdeeds, and with [`CONTACT`][cmd-contact-id] the target signals that they agree to the enchantment.  
 
 ### Rank
 
@@ -343,7 +343,7 @@ For Draig mages it is 10% more. Possible consequences (in descending order of fr
 
 - The spell works, but subsequent spells become much more expensive
 - All aura is lost, the spell works or not
-- The spell doesn't work and you become a [[toad]] for 2 or more weeks
+- The spell doesn't work and you become a [toad][toad-id] for 2 or more weeks
 - The spell doesn't work and there is a special effect
 
 Special effects mainly affect Gwyrrd (enraged Ents are created) and Draig (pawn mobs or other consequences).  
@@ -358,7 +358,7 @@ A unit's magic resistance is:
 - the natural magic resistance of the [races][races-id]
 - plus 5% per magic skill
 - plus 10%*Unicorns per person
-- Possibly bonus or penalty due to [spell][list-of-spells] on the unit or region
+- Possibly bonus or penalty due to [spell][list-of-spells-id] on the unit or region
 - Possibly bonus from [building][stonecircle]
 - These values ​​are added together, but the result can never be higher than 90%
 
@@ -390,7 +390,7 @@ In addition, the likelihood of a spell failure is significantly reduced.
 Experienced mages will at some point on their wanderings encounter an unusual specimen of a species that will join them.  
 Which genus this creature belongs to depends primarily on the area of ​​magic and race.  
 
-More information about these creatures: [[familiars]].
+More information about these creatures: [Familiars][familiars-id].
 
 ## The Astral Space
 
@@ -401,10 +401,10 @@ Opinions on what this second plane of existence actually is vary as widely as th
 Completely different laws of nature prevail in this other world.  
 This fact may be the only reason why the Astral plane has remained a practical application of magic at all: those who manage to blur the boundary between the Astral plane and reality at the right moment using their magical powers can gain great advantages – be it through perceiving things on the other side without being seen themselves, or through rapid travel over great distances.  
 
-Anyone who enters the Astral space -this is only possible through certain [spells][list-of-spells] -disappears completely from the real world.  
+Anyone who enters the Astral space -this is only possible through certain [spells][list-of-spells-id] -disappears completely from the real world.  
 Like the real world, the Astral space is divided into regions with the known cardinal points.  
 Units located at a point in Astral space appear in the report and are played like other units.  
-So you can receive orders like [`MOVE`][cmd-move] and [`ATTACK`][cmd-attack] and interact with other entities in the astral world.  
+So you can receive orders like [`MOVE`][cmd-move-id] and [`ATTACK`][cmd-attack-id] and interact with other entities in the astral world.  
 They can only communicate with the normal world through magic.  
 
 The senses of worldly creatures are unable to concretely perceive the surroundings in the astral world.  
@@ -441,17 +441,8 @@ The others will have to rely on their allies!
 ## Lists of all spells
 
 In the early days of Eressea, the exact lists of spells were secret so that "we could have the anticipation of whether and which new spells one would receive when reaching a new level." Eressea has now been running for so long that it would put new players at too great a disadvantage compared to veterans if the spells were not known.  
-That's why there is now a [[list-of-spells]] and [[description-of-spells]].
+That's why there is now a [list of spells][list-of-spells-id] and [description of spells][description-of-spells-id].
 
-Continue reading: [[schools-of-magic]].
+Continue reading: [Schools of Magic][schools-of-magic-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magie/de&oldid=16363] -->
-
-[cmd-attack]: [[cmd-attack]]
-[cmd-cast]: [[cmd-cast]]
-[cmd-combatspell]: [[cmd-combatspell]]
-[cmd-contact]: [[cmd-contact]]
-[cmd-learn]: [[cmd-learn]]
-[cmd-move]: [[cmd-move]]
-[cmd-origin]: [[cmd-origin]]
-[cmd-show]: [[cmd-show]]

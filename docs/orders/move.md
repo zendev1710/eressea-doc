@@ -56,13 +56,9 @@ LEARN Ride
 
 ## See also
 
-- [[movement]]
-- [`ROUTE`][cmd-route]
-- [`FOLLOW`][cmd-follow]
-- [`DEFAULT`][cmd-default]
+- [Movement][movement-id]
+- [`ROUTE`][cmd-promote-id]
+- [`FOLLOW`][cmd-follow-id]
+- [`DEFAULT`][cmd-default-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=MOVE&oldid=16729] -->
-
-[cmd-default]: [[cmd-default]]
-[cmd-follow]: [[cmd-follow]]
-[cmd-route]: [[cmd-route]]

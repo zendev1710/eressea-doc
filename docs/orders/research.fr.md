@@ -19,6 +19,6 @@ L'unité doit être au moins **T7** en [herboristerie][herboristerie]{title="Her
 
 ## Voir aussi
 
-- [Plantes][plantes-id]
+- [Plantes][herbs-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=RESEARCH&oldid=16724] -->

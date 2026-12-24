@@ -10,17 +10,17 @@ alias: cmd-guard
 **`GUARD`**`[NOT]`
 
 Units can guard their region.
-To do so, the unit must be [[armed]] with at least one [weapon][weapons-summary-table] and possess the appropriate weapon skill.
+To do so, the unit must be [armed][armed-id] with at least one [weapon][weapons-summary-table] and possess the appropriate weapon skill.
 
 !!! note
     Ocean regions cannot be guarded.
 
-When a faction is guarding a region, units that are not allied with it are subject to [alliances][alliances-id] ([`HELP GUARD`][cmd-help] or [`CONTACT`][cmd-contact]), with the following restrictions:
+When a faction is guarding a region, units that are not allied with it are subject to [alliances][alliances-id] ([`HELP GUARD`][cmd-help-id] or [`CONTACT`][cmd-contact-id]), with the following restrictions:
 
 1. You can no longer collect taxes, mine raw materials, [trade][silver-trade-id] or recruit farmers in this region
 2. There is a certain probability that you will be stopped in transit
-3. If you are on a ship, you cannot [`WORK`][cmd-work], [`ENTERTAIN`][cmd-entertain], [`ATTACK`][cmd-attack] or move overland immediately.
-   In order to be able to carry out the actions the following week, you must first [`LEAVE`][cmd-leave] the ship
+3. If you are on a ship, you cannot [`WORK`][cmd-work-id], [`ENTERTAIN`][cmd-entertain-id], [`ATTACK`][cmd-attack-id] or move overland immediately.
+   In order to be able to carry out the actions the following week, you must first [`LEAVE`][cmd-leave-id] the ship
 
 If the unit is not seen, for example because it has a higher Stealth skill than the guarding faction's best Perception skill in the region, the first two restrictions do not apply.
 
@@ -37,7 +37,7 @@ The guarding unit immediately becomes visible to all other units in the region, 
 
 With `GUARD NOT` the guard status of a unit is dissolved.  
 This also happens when the unit is moving.  
-Units with the combat status [COMBAT FLEE][cmd-combat] cannot guard, and units from which all survivors flee during combat also stop guarding.  
+Units with the combat status [COMBAT FLEE][cmd-combat-id] cannot guard, and units from which all survivors flee during combat also stop guarding.  
 
 When a unit travels through a region guarded by at least one non-allied faction, the chance of being stopped depends on several factors.
 
@@ -56,7 +56,7 @@ It is reduced by :
 - the use of a [Ring of Invisibility][ring-of-invisibility-id]
 
 !!! note
-    [Monster][monsters] faction (ii) units are generally considered armed due to their claws, teeth and other extremities, even if they do not carry a visible weapon.  
+    [Monster][monsters-id] faction (ii) units are generally considered armed due to their claws, teeth and other extremities, even if they do not carry a visible weapon.  
     This also applies to monsters magically summoned by players.
 
 In the [first few weeks][puppy-protection] a faction cannot guard yet.
@@ -64,15 +64,7 @@ In the [first few weeks][puppy-protection] a faction cannot guard yet.
 ## See also
 
 - [Alliances][alliances-id]
-- [`HELP GUARD`][cmd-help]
-- [`CONTACT`][cmd-contact]
+- [`HELP GUARD`][cmd-help-id]
+- [`CONTACT`][cmd-contact-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=GUARD&oldid=16839] -->
-
-[cmd-attack]: [[cmd-attack]]
-[cmd-combat]: [[cmd-combat]]
-[cmd-contact]: [[cmd-contact]]
-[cmd-entertain]: [[cmd-entertain]]
-[cmd-help]: [[cmd-help]]
-[cmd-leave]: [[cmd-leave]]
-[cmd-work]: [[cmd-work]]

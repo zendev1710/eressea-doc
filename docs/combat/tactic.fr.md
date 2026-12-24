@@ -3,6 +3,8 @@
 alias: tactique
 ---
 
+[](){ #tactics-fr-id }
+
 # Tactique
 
 ## Tacticien

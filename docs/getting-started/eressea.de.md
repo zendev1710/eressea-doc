@@ -42,7 +42,7 @@ Kurze Zeit später war die Anmeldung für neue Parteien, die in neuen Welten aus
 ## Siehe auch
 
 - [Eressea-Website]
-- [[geschichte-von-eressea]]
+- [Geschichte von Eressea][history-of-eressea-de-id]
 - [Regionen und Orte in Tolkiens Welt]
 - [Bravo Screenfun, März 2002]
 

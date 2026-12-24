@@ -102,12 +102,12 @@ However, ships should let them go in peace
 Undead make up the largest part of the monsters.  
 
 They spawn where peasants die (from [famine][starvation] and disease, or as victims of [Dragons][known-dragons]), or where warriors fall in [battle][war-id].  
-Undead can learn various [[skills]], making them more dangerous.  
+Undead can learn various [skills][skills-id], making them more dangerous.  
 
 They can also mutate, which makes them significantly stronger.  
 Undead (like all monsters) can attack faction units.  
 In combat, they possess various special attacks and immunities.  
-They can attack with their bare hands (and are still considered [[armed]]), but they can also carry weapons.  
+They can attack with their bare hands (and are still considered [armed][armed-id]), but they can also carry weapons.  
 
 !!! note "Note"
     Some [mages][magic-id] are able to control the undead.  
@@ -170,7 +170,7 @@ Shadow Master's victims can even get the equivalent of a week's worth of learnin
 
 ## See also
 
-- [[familiars]]
+- [Familiars][familiars-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Monster/en&oldid=8052] -->
 

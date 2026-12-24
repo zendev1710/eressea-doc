@@ -48,7 +48,7 @@ Gebäude können mit dem Befehl [ZERSTÖRE][cmd-destroy-de-id] wieder abgerissen
 ## Siehe auch
 
 - [Burgen][burgen]
-- [Andere Gebäude][andere-gebaude-id]
+- [Andere Gebäude][other-buildings-de-id]
 - [Produktion][production-de-id]
 - [Ausgaben][ausgaben]
 - [Zerstöre][cmd-destroy-de-id]

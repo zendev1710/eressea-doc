@@ -6,7 +6,7 @@ alias: beginner-tips
 # Beginner tips
 
 When entering orders, make sure you have used the correct faction number and unit numbers.
-[Set a password][cmd-password] and don't forget it.
+[Set a password][cmd-password-id] and don't forget it.
 
 It's more interesting for everyone if you name your faction and all units in an original way.
 Please keep in mind that Eressea is a fantasy role-playing game – names like "Barney's Remote Control Torturers" (yes, that really existed!) simply don't fit the atmosphere of Eressea.
@@ -33,9 +33,9 @@ Note: the silver required for recruitment must be factored in!
 
 Create more units and learn some skills that you expect to need in the next three to four rounds.
 
-[Entertainment][cmd-entertain] is essential for earning money.
+[Entertainment][cmd-entertain-id] is essential for earning money.
 Without sufficient silver, your faction won't be able to grow.
-[Tax collectors][cmd-tax] are also a good source of income;
+[Tax collectors][cmd-tax-id] are also a good source of income;
 for this, you need, for example, metals ([mining][about-mining]) or wood ([logging][deep-in-the-forest]) to craft weapons like swords or spears;
 and of course, tax collectors need the appropriate weapon skill ([tax collection][collecting-taxes], [weapon skills][combat-skills]).
 
@@ -45,7 +45,7 @@ It's also advisable to build [castles][castles] early, at least at level 2, and 
 Of course, training the necessary merchants and transports (usually cavalry) and equipping them with [horses and wagons][horse-and-carriage] is also essential.
 Understanding trade isn't easy for beginners, but it's worth the effort.
 
-Units with expensive skills like [Tacticians][tactics-id], [Alchemists][list-of-skills], etc., should only be trained later, as their training consumes a great deal of silver (200 silver per turn).
+Units with expensive skills like [Tacticians][tactics-id], [Alchemists][list-of-skills-id], etc., should only be trained later, as their training consumes a great deal of silver (200 silver per turn).
 Training [Mages][magic-id] costs even more silver, but a mage with combat spells can provide significant advantages in conflict.
 And mages of all schools of magic can cast a spell to earn silver very early on, making an early investment worthwhile (especially for races with +1 in Magic).
 
@@ -74,7 +74,7 @@ UNIT sjur;          Fuhrmann Sjur [2;243$]
     ROUTE SW W PAUSE E NE PAUSE
 ```
 
-The comment following the [UNIT order][cmd-unit] is inserted into the move template by the program;
+The comment following the [UNIT order][cmd-unit-id] is inserted into the move template by the program;
 following the unit name, in \[ \], is how many people are in the unit and how much money it has (here, 4 people with 100 silver and 2 with 243 silver).
 
 Beware of upkeep costs.
@@ -95,8 +95,8 @@ Maintain contact with many factions; this makes the game exciting and will help 
 If you get into conflicts, it's good to know you're not alone.
 Contacts allow you to exchange information, such as map data; they enable you to share experiences and tips, and mutual learning is especially helpful.
 
-To contact other factions, obtain a list of them in your region using [`OPTION ADDRESSES`][cmd-option] and contact them directly.
-Use the [`MESSAGE REGION`][cmd-message] order to alert other factions to your presence.
+To contact other factions, obtain a list of them in your region using [`OPTION ADDRESSES`][cmd-option-id] and contact them directly.
+Use the [`MESSAGE REGION`][cmd-message-id] order to alert other factions to your presence.
 
 To achieve your goals, you shouldn't skimp on expenses.
 The starting capital is intended for investment.
@@ -113,10 +113,10 @@ For this, you'll need merchants and wagons.
 Buy a wagon and two horses from the lord of the castle or build one yourself.
 
 You don't need to be allied with trading partners.
-Use the [`CONTACT`][cmd-contact] command to exchange goods and silver with other factions without being allied.
+Use the [`CONTACT`][cmd-contact-id] command to exchange goods and silver with other factions without being allied.
 
-One of the most important tables in this guide is the [[orders-sequence]], which shows the order in which orders are processed by the server.
-It illustrates, for example, that you can certainly give raw materials to a weaponsmith in the same week before he starts production ([[cmd-give]] is at position 14, [`MAKE`][cmd-make] is at position 22), but you cannot give him potions and then use them immediately ([[cmd-use]] is at position 7).
+One of the most important tables in this guide is the [Orders sequence][orders-sequence-id], which shows the order in which orders are processed by the server.
+It illustrates, for example, that you can certainly give raw materials to a weaponsmith in the same week before he starts production ([`GIVE`]][cmd-give-id] is at position 14, [`MAKE`][cmd-make-id] is at position 22), but you cannot give him potions and then use them immediately ([`USE`][cmd-use-id] is at position 7).
 
 There are no winners in this game.
 The game lasts until you despair of yourselves or your enemies have wiped you out.
@@ -138,12 +138,3 @@ Continue reading: [Xontormia Express][xontormia-express-id].
 
 [Eressea's Discord channel]: https://discord.gg/JyAeYJw%7CDiscord
 [PbEm Games forum]: https://web.archive.org/web/20260722020118/http://www.pbem-spiele.de/
-
-[cmd-contact]: [[cmd-contact]]
-[cmd-entertain]: [[cmd-entertain]]
-[cmd-make]: [[cmd-make]]
-[cmd-option]: [[cmd-option]]
-[cmd-message]: [[cmd-message]]
-[cmd-password]: [[cmd-password]]
-[cmd-tax]: [[cmd-tax]]
-[cmd-unit]: [[cmd-unit]]

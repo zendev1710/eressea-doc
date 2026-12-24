@@ -189,7 +189,7 @@ Grundpreise von Luxusgütern
 Der Verkaufspreis eines Luxusgutes ist ein Vielfaches des Grundpreises und ist im Regionsreport angegeben.  
 Sobald in einer Runde jeweils 1&nbsp;% der Bauern ein Produkt gekauft hat, sinkt der Verkaufspreis um den Grundpreis und steigt in den nächsten Wochen erst langsam wieder an.  
 Jede Runde besteht für jedes Luxusgut eine 10&nbsp;%ige Chance, dass sich der Verkaufspreis um den Grundpreis erhöht.  
-In Regionen, in denen ein [Hafen][andere-gebaude-id] ist, liegt diese Chance bei 20&nbsp;%.  
+In Regionen, in denen ein [Hafen][other-buildings-de-id] ist, liegt diese Chance bei 20&nbsp;%.  
 Liegt der Kaufpreis bereits beim 25fachen Grundpreis, wird er sich nicht weiter erhöhen.
 
 Die angegebenen Preise und Maxima gelten für alle Parteien der Region zusammen und nicht pro Partei, allerdings pro Luxusgut.  

@@ -20,16 +20,12 @@ REGION can only be used with [ranged spells][ranged-spells], and LEVEL only make
     Some spells have additional parameters.
 
 The use of the spells is explained in more detail in the [Magic][magic-id] chapter, and can also be found in the spell description itself.  
-You get this when you get the spell again and can use it with [`SHOW ALL SPELLS`][cmd-show] display again.  
+You get this when you get the spell again and can use it with [`SHOW ALL SPELLS`][cmd-show-id] display again.  
 
 Combat spells cannot simply be cast.  
-If you want to use this against a unit, you have to set the [`COMBATSPELL`][cmd-combatspell] and then [attack][cmd-attack] a unit (or be attacked).  
+If you want to use this against a unit, you have to set the [`COMBATSPELL`][cmd-combatspell-id] and then [attack][cmd-attack-id] a unit (or be attacked).  
 However, this can lead to bigger battles!  
 
 [^1]: although `CAST` is not a long order, it excludes other long orders. But you can cast other spells.
 
 <!-- From [https://wiki.eressea.de/index.php?title=CAST&oldid=16737] -->
-
-[cmd-attack]: [[cmd-attack]]
-[cmd-combatspell]: [[cmd-combatspell]]
-[cmd-show]: [[cmd-show]]

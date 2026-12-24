@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: description-of-spells
 ---
+
+[](){ #description-of-spells-id }
 
 # Description of spells
 
@@ -522,7 +523,7 @@ alias: description-of-spells
 
 [](){ #create-a-flaming-sword-id }
 
-### Create a [[flaming-sword]]
+### Create a [Flaming Sword][flaming-sword-id]
 
 <div class="lore-dialogue">
 "And so rub the blood of a fierce fighter into the steel of the blade and begin the invocation of the Spheres of Chaos.
@@ -537,7 +538,7 @@ And if you have done everything to please them, they will send one of their own 
 
 [](){ #create-a-magical-herb-pouch-id }
 
-### Create a [[magical-herb-pouch]]
+### Create a [Magical Herb Pouch][magical-herb-pouch-id]
 
 :   The Druid takes some prepared leather, which he cleanses of all unclean spirits in a great ritual of purification, and then binds some small spirits of air and water into the material.  
     He now uses the leather prepared in this way to make a small bag that can better preserve the herbs stored in it.

@@ -15,7 +15,7 @@ With this order, the captain of a ship automatically lies in wait for ships that
 He will then automatically go there.  
 
 If faction numbers are provided, he will only respond to ships from the specified factions.  
-If no faction number is provided, it responds to all ships from factions to which the captain's faction does not have a [`HELP COMBAT`][cmd-help] has set.  
+If no faction number is provided, it responds to all ships from factions to which the captain's faction does not have a [`HELP COMBAT`][cmd-help-id] has set.  
 
 ## See also
 
@@ -23,4 +23,4 @@ If no faction number is provided, it responds to all ships from factions to whic
 
 <!-- From [https://wiki.eressea.de/index.php?title=PIRACY&oldid=16789] -->
 
-[cmd-help]: [[cmd-help]]
+cmd-help-id]: [cmd-help-id]]

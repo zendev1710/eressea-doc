@@ -17,7 +17,7 @@ After I have sent in my orders and the server has created the evaluation, specif
 These are the default orders.
 They will be executed next week if you don't send in orders **for this unit**.
 <!-- TODO: clarify (bad from german translation) -->
-You will receive the default orders with the report as a text file (also called an orders template) if you do not use them with [`OPTION ZUGVORLAGE NOT`][cmd-option] switched off.
+You will receive the default orders with the report as a text file (also called an orders template) if you do not use them with [`OPTION ZUGVORLAGE NOT`][cmd-option-id] switched off.
 They are also included in the computer report (CR).
 The normal report (NR) always only contains the first long default order.  
 So you can't see all the default orders there.
@@ -25,7 +25,7 @@ So you can't see all the default orders there.
 All [long orders][short-and-long-orders] are normally included in a unit's default orders.
 Exceptions are `ATTACK`, `FOLLOW` and `MOVE`.  
 
-In addition, all [`//`][cmd-comment-with-slashes] and all orders beginning with `@` are adopted.
+In addition, all [`//`][cmd-comment-with-slashes-id] and all orders beginning with `@` are adopted.
 The spelling may be standardized.  
 
 Orders sent in:
@@ -195,14 +195,11 @@ Is it possible to nest `DEFAULT` orders to make orders for several weeks in adva
 
 Well, something like `DEFAULT "DEFAULT 'LEARN Endurance'"` apparently works as you would expect, but the game management would rather not make any guarantees about it.  
 Please do not submit bug reports if something like this doesn't work as expected.
-Scripting languages ​​such as [Vorlage][vorlage-id], [[extended-commands]] or [fftools][fftools-id] are better suited for such projects.
+Scripting languages ​​such as [Vorlage][vorlage-id], [Extended Commands][extended-commands-id] or [fftools][fftools-id] are better suited for such projects.
 
 ## See also
 
-- [[orders]]
-- [[sending-orders]]
+- [Orders][orders-id]
+- [Sending orders][sending-orders-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=DEFAULT&oldid=16788] -->
-
-[cmd-comment-with-slashes]: [[cmd-comment-with-slashes]]
-[cmd-option]: [[cmd-option]]

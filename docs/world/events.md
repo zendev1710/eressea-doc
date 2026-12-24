@@ -16,7 +16,7 @@ Peasants emigrate for different reasons.
 
 ### Fleeing from monsters
 
-Peasants flee from [[monsters]].  
+Peasants flee from [monsters][monsters-id].  
 
 If monsters appear in a region, they drive away some peasants every week.  
 The number of peasants displaced depends on the type and number of monsters.  
@@ -26,7 +26,7 @@ Monsters summoned by mages can also drive away peasants.
 ### Overpopulation
 
 Peasants are emigrating because of overpopulation.  
-If there are more Peasants than [jobs][cmd-work] in a region, some of the unemployed emigrate to neighbouring regions.  
+If there are more Peasants than [jobs][cmd-work-id] in a region, some of the unemployed emigrate to neighbouring regions.  
 
 ### Poverty
 
@@ -47,5 +47,3 @@ Peasants emigrate also because of poverty.
 ## Peasant Flight
 
 <!-- TODO -->
-
-[cmd-work]: [[cmd-work]]

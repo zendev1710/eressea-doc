@@ -273,7 +273,7 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 - [Blasenmorchel][blasenmorchel]
-- [Drachenblut]
+- [Drachenblut][dragonblood-de-id]
 - [Elfenlieb][elfenlieb]
 - [Grüner Spinnerich][gruner-spinnerich]
 - [Wasserfinder][wasserfinder]
@@ -350,7 +350,7 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 </div>
 
-Weiterlesen: [Kräuter][krauter-id].
+Weiterlesen: [Kräuter][herbs-de-id].
 
 [^1]: Wirkt auf die Einheit, aber alle Dämonen der Partei in der Region bedienen sich davon, wenn etwas übrig ist.  
     Es reicht also, eine Einheit (pro Region) damit zu bestücken, solange sie genug Bauernblut für alle Dämonen trinkt.

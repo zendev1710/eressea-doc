@@ -3,6 +3,8 @@
 alias: chateaux
 ---
 
+[](){ #castles-fr-id }
+
 # Châteaux
 
 Les châteaux augmentent les revenus des paysans, permettent d'échanger des biens de luxe et offrent à leurs occupants une protection en cas d'attaque.  

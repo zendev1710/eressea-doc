@@ -15,7 +15,7 @@ Diese Seite gibt die im Wiki beschriebenen Spielregeln wieder.
 
 ## Was es hier gibt
 
-- Die [[regeln]]
+- Die [Regeln][rules-de-id]
 - [Anmeldung zum Spiel][anmeldung]
 - [E-Announce] – Mailingliste Für Regeländerungen WICHTIG!
 - [Hilfsmittel][was-man-bei-der-eingabe-beachten-muss]
@@ -27,7 +27,7 @@ Diese Seite gibt die im Wiki beschriebenen Spielregeln wieder.
 ## Sehenswerte Seiten
 
 - [Befehlsreihenfolge][befehlsreihenfolge] – die wichtigste Seite der Regeln
-- [Taktik][taktik] – Wieviele Taktiker brauche ich für welchen Bonus?
+- [Taktik][skill-tactics-de-id] – Wieviele Taktiker brauche ich für welchen Bonus?
 - [Vertraute][vertraute] – alle Informationen rund um diese magischen Wesen
 - [Entwicklung][development-de-id] von Tools oder toolbasierten Skripten
 - [Xontormia Express] mit [Archiv alter Ausgaben]
@@ -80,7 +80,7 @@ Eine 2017 von Solthar gestartete Partie auf der Basis der Regeln von E3, mit 3 Z
 - [Who is Who von Eressea (im Internet Archive)]
 - [Der Kriegsgrundgenerator]
 
-Weiterlesen: [[regeln]].
+Weiterlesen: [Regeln][rules-de-id].
 
  <!-- from [https://wiki.eressea.de/index.php?title=Hauptseite&oldid=16132] -->
 

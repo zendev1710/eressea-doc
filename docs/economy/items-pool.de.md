@@ -3,6 +3,8 @@
 alias: materialpool
 ---
 
+[](){ #items-pool-de-id }
+
 # Materialpool
 
 Besonders bei größeren Parteien verliert man als Spieler in einigen Regionen die Übersicht, zumal "Geldverteilen" eher eine langweilige Fleißarbeit ist und den Spielspaß wenig fördert.
@@ -189,6 +191,6 @@ Nun ist der Silber- und der Materialpool für alle Parteien automatisch aktiv un
 - [`RESERVIERE`][cmd-reserve-de-id]
 - [Befehlsreihenfolge][befehlsreihenfolge]
 
-Weiterlesen: [Krieg][krieg].
+Weiterlesen: [Krieg][war-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Materialpool&oldid=17006] -->

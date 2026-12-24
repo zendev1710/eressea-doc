@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: list-of-skills
 ---
+
+[](){ #list-of-skills-id }
 
 # List of skills
 <!-- TODO: check translations - seem to be bad sometimes -->
@@ -63,7 +64,7 @@ Entertain the peasants. If the peasants have enough silver, units can earn 20 si
 
 ## Espionage
 
-Necessary to use the order [`SPY`][cmd-spy] and thus obtain secret information about units of other factions (skills, true belonging to a faction, ...).  
+Necessary to use the order [`SPY`][cmd-spy-id] and thus obtain secret information about units of other factions (skills, true belonging to a faction, ...).  
 Learning espionage costs 100 silver per person per week.
 
 [](){ #skill-forestry-id }
@@ -77,7 +78,7 @@ Felling trees to make wood or mallorn (see [resources][deep-in-the-forest]).
 ## Herbalism
 
 Find [herbs][herbs-id] to make [potions][potions-id]. Learning cost is 200 Silver per week.  
-With a high level you can give the orders [`RESEARCH HERBS`][cmd-research], [`MAKE SEEDS`][cmd-make] (see [production][production-id]) and [`PLANT`][cmd-plant].  
+With a high level you can give the orders [`RESEARCH HERBS`][cmd-research-id], [`MAKE SEEDS`][cmd-make-id] (see [production][production-id]) and [`PLANT`][cmd-plant-id].  
 Despite high skill level, you may sometimes find few or no herbs.
 
 [](){ #skill-magic-id }
@@ -164,7 +165,7 @@ Construct and repair ships with wood (see [ships][ships-id]).
 
 ## [Stealth][stealth-id]
 
-The unit is always cloaked and only visible to units with the same or greater perception skill. Successfully camouflaged units can [steal][cmd-steal] or thwart [guarding][cmd-guard] units.
+The unit is always cloaked and only visible to units with the same or greater perception skill. Successfully camouflaged units can [steal][cmd-steal-id] or thwart [guarding][cmd-guard-id] units.
 
 [](){ #skill-tactics-id }
 
@@ -178,8 +179,8 @@ In combat, the side with the best tactician has extra attacks (see [mustering][t
 
 This skill is required to get [horses][horse-and-carriage]. It can be used in two ways:
 
-- With [`MAKE SEEDS`][cmd-make]`[`*`amount`*`] horse` a unit captures horses present in the region, at a rate of one horse per person and per level of taming skill.
-- With [`GROW HORSES`][cmd-grow] you can reproduce horses from existing horses, but you must be in a [stable][stable].
+- With [`MAKE SEEDS`][cmd-make-id]`[`*`amount`*`] horse` a unit captures horses present in the region, at a rate of one horse per person and per level of taming skill.
+- With [`GROW HORSES`][cmd-grow-id] you can reproduce horses from existing horses, but you must be in a [stable][stable].
 
 [](){ #skill-taxation-id }
 
@@ -193,7 +194,7 @@ This skill does not increase when used, nor does the corresponding weapon skill.
 
 ## Trade
 
-In regions with a castle: buy and sell luxury goods. Per person and skill you can trade 10 goods (see [trade][silver-trade-id] and [`BUY`][cmd-buy]).
+In regions with a castle: buy and sell luxury goods. Per person and skill you can trade 10 goods (see [trade][silver-trade-id] and [`BUY`][cmd-buy-id]).
 
 [](){ #skill-unarmed-combat-id }
 
@@ -212,12 +213,3 @@ Produce weapons from wood and metals (see [items][items-id]).
 Continue reading: [stealth][stealth-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Liste\_der\_Talente/en&oldid=15207] -->
-
-[cmd-buy]: [[cmd-buy]]
-[cmd-grow]: [[cmd-grow]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-make]: [[cmd-make]]
-[cmd-plant]: [[cmd-plant]]
-[cmd-research]: [[cmd-research]]
-[cmd-spy]: [[cmd-spy]]
-[cmd-steal]: [[cmd-steal]]

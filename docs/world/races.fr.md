@@ -9,9 +9,9 @@
 En plus des [Humains][humains]{title="Humans"}, il existe beaucoup d'autres peuples (types de faction, ou peuples) dans Eressea.  
 Vous devrez en choisir une pour votre [faction][faction].  
 
-Chaque peuple a des avantages et des inconvénients qui se traduisent par des [bonus et malus][modificateurs-de-competences-id] dans certaines compétences, et parfois des capacités spéciales.  
+Chaque peuple a des avantages et des inconvénients qui se traduisent par des [bonus et malus][skills-modifiers-fr-id] dans certaines compétences, et parfois des capacités spéciales.  
 
-Chaque peuple a des [coûts de recrutement][modificateurs-de-competences-id] différents.  
+Chaque peuple a des [coûts de recrutement][skills-modifiers-fr-id] différents.  
 
 En règle générale, une personne (un membre d'unité) **pèse 10** unités de poids (lbs) et **peut porter jusqu'à 5,4 lbs**.  
 Les [Trolls][trolls-fr-id]{title="Trolls"}, les [Gobelins][gobelins]title={"Goblins"} et divers monstres constituent des exceptions.
@@ -20,7 +20,7 @@ Au début du jeu, lors de l'inscription, vous devez choisir le peuple que vous v
 **Elle ne pourra plus être modifiée par la suite**.  
 Il convient donc de bien réfléchir avant de faire son choix.
 
-Pour un aperçu rapide, consultez le [tableau des modificateurs de compétences][modificateurs-de-competences-id].
+Pour un aperçu rapide, consultez le [tableau des modificateurs de compétences][skills-modifiers-fr-id].
 
 [](){ #demons-fr-id }
 
@@ -340,6 +340,6 @@ En revanche, ils sont tout aussi sceptiques à l'égard de la magie que des chev
 - Dans les montagnes et les glaciers, les nains obtiennent un bonus de +1 en [tactique][tactique]{title="Tactics"}.
 - Les [mages][magie] nains régénèrent leur aura beaucoup plus lentement que les autres.
 
-Poursuivre la lecture : [Modificateurs de compétences][modificateurs-de-competences-id].
+Poursuivre la lecture : [Modificateurs de compétences][skills-modifiers-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Rassen/fr&oldid=16646] -->

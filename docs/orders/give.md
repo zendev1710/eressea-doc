@@ -29,7 +29,7 @@ The unit transfers items, command of ships or buildings, persons, ships or even 
 
 With `GIVE` units can give all the goods they own to other units.
 The condition is that the indicated unit accepts things.  
-This is the case if it belongs to the same faction or an allied faction (`HELP GIVE`), or if it has given this turn the [`CONTACT`][cmd-contact] order for the giving unit.  
+This is the case if it belongs to the same faction or an allied faction (`HELP GIVE`), or if it has given this turn the [`CONTACT`][cmd-contact-id] order for the giving unit.  
 Monster units and certain player units with monster races also accept nothing.  
 Those who simply want to throw away objects can also give them to peasants or throw them into the ocean (`GIVE 0 "amount" "item"'`).  
 Persons, Silver and horses respectively increase the supply of peasants, Silver and horses in a (land) region.  
@@ -47,7 +47,7 @@ When you explicitly give the `GIVE`*`unit-id`*`ALL MEN` order, all people are ha
 
 !!! warning "Caution"
     All items and silver that come with `GIVE` have been handed over, are automatically reserved and can no longer be passed on from the material pool!  
-    Also `GIVE` uses the [[items-pool]], except in the context of `GIVE ALL`, where the unit only gives its own, unreserved items.
+    Also `GIVE` uses the [items pool][items-pool-id], except in the context of `GIVE ALL`, where the unit only gives its own, unreserved items.
 
 The variant `GIVE xyz EACH` hands over *number* items per person in the target unit.
 For example, if the unit xyz has 10 people, with `GIVE xyz EACH 20 Silver` order, it transfers her 200 Silver.
@@ -94,12 +94,12 @@ END
 ## People and units transfers
 
 If you want to bring people from different units together, this is done with `GIVE`*`unit-id`*`anzahl MEN`.  
-**The [[skills]] are then mixed up**, and you **shouldn't forget the items**, as they may go to the farmers if the unit runs out of people.
+**The [skills][skills-id] are then mixed up**, and you **shouldn't forget the items**, as they may go to the farmers if the unit runs out of people.
 
 Player experience (Solthar):
 
-If you want to hand over people to a unit of another faction, a simple [`HELP GIVE`][cmd-help] is not enough!  
-The receiving unit must [`CONTACT`][cmd-contact] the transferring unit.  
+If you want to hand over people to a unit of another faction, a simple [`HELP GIVE`][cmd-help-id] is not enough!  
+The receiving unit must [`CONTACT`][cmd-contact-id] the transferring unit.  
 In addition, if the receiving unit is a [migrant unit][humans], it must not have any people at the time of transfer.
 Ideally it should be an empty TEMP unit.
 Example:
@@ -138,13 +138,9 @@ More information: [convoys][convoy].
 
 ## See also
 
-- [`RESERVE`][cmd-reserve]
-- [[items-pool]]
+- [`RESERVE`][cmd-reserve-id]
+- [Items pool][items-pool-id]
 - [Ships][ships-id]
 - [Buildings][buildings-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=GIVE/en&oldid=15995] -->
-
-[cmd-contact]: [[cmd-contact]]
-[cmd-help]: [[cmd-help]]
-[cmd-reserve]: [[cmd-reserve]]

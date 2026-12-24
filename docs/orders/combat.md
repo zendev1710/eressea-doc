@@ -43,7 +43,7 @@ This is used with advantage for mages.
 
 ## `COMBAT NOT`
 
-The unit only takes part in the fight if it is the target of an enemy [`ATTACK`][cmd-attack] command.  
+The unit only takes part in the fight if it is the target of an enemy [`ATTACK`][cmd-attack-id] command.  
 This is used to advantage for units that stay out of combat but are not supposed to flee, e.g. to occupy a building.  
 The unit attempts to flee when it still has 90% of its hit points.  
 
@@ -57,15 +57,15 @@ This combat status is used to advantage for almost all "civilians".
 If even one person in a unit successfully escapes from a fight, they automatically leave buildings or land-based ships in which they are located.  
 It is therefore important to consider whether this status makes sense for building (or ship) occupants.  
 
-Units with this combat status also cannot [attack][cmd-attack] or [guard][cmd-guard].  
+Units with this combat status also cannot [attack][cmd-attack-id] or [guard][cmd-guard-id].  
 If a guarding unit places `COMBAT FLEE`, the guarding is immediately cancelled, with corresponding consequences.  
-Units with the combat status can still move after combat (with [`MOVE`][cmd-move], [`ROUTE`][cmd-route], [`FOLLOW`][cmd-follow]).  
+Units with the combat status can still move after combat (with [`MOVE`][cmd-move-id], [`ROUTE`][cmd-promote-id], [`FOLLOW`][cmd-follow-id]).  
 
 !!! warning "Caution"
     Units with `COMBAT FLEE` or `COMBAT NOT` will fight if they are attacked and the first two rows are overrun.  
     That means mages also do magic.  
     Pre-and post-combat spells are (currently) cast even if the front lines are not overrun.  
-    If you want to prevent this, you can deactivate the [combat spell status][cmd-combatspell].  
+    If you want to prevent this, you can deactivate the [combat spell status][cmd-combatspell-id].  
 
 Operating [catapults][weapon-catapult-id] is a task that requires a lot of preparation, so a unit with the combat status `COMBAT NOT` or `COMBAT FLEE` will not fire ammunition, but will use any other weapon if it has one with it and knows how to use it.  
 
@@ -81,14 +81,6 @@ If such a unit is attacked, no other units will be brought into battle.
 Of course, this only applies if other units without such a status are not also attacked.  
 
 Your own faction is always involved when it attacks, or when it or a faction it helps is attacked.  
-You'll find further details at [`HELP`][cmd-help] and in the chapters [War][war-id] and [Alliance][alliances-id].  
+You'll find further details at [`HELP`][cmd-help-id] and in the chapters [War][war-id] and [Alliance][alliances-id].  
 
 <!-- From [https://wiki.eressea.de/index.php?title=COMBAT&oldid=7216] -->
-
-[cmd-attack]: [[cmd-attack]]
-[cmd-combatspell]: [[cmd-combatspell]]
-[cmd-follow]: [[cmd-follow]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-help]: [[cmd-help]]
-[cmd-move]: [[cmd-move]]
-[cmd-route]: [[cmd-route]]

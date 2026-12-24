@@ -70,7 +70,7 @@ Vous pouvez utiliser la langue qui vous convient pour nommer et décrire vos uni
 
 Cette première unité de l'exemple est l'unité de la faction qui a reçu ce rapport.  
 Elle est composée d'un Humain de sa propre faction (non affiché), possède 20 Silver et peut se battre en [mêlée][skill-melee-fr-id]{title="Melee"}, compétence dans laquelle l'unité est de niveau 1.  
-Il maîtrise [taxation][cmd-tax-fr-id] au niveau 2 (pour plus de détails : les [compétences]|skills-fr-id]).  
+Il maîtrise [taxation][cmd-tax-fr-id] au niveau 2 (pour plus de détails : les [compétences][skills-fr-id]).  
 Comme vous pouvez le voir, Konrad a également une [épée][epee]{title="Sword"}.  
 "`TAX`" est ce qu'on appelle un ordre par [défaut][cmd-default-fr-id].  
 Si l'unité ne reçoit pas de nouveaux ordres pour le prochain tour, elle continuera à collecter des taxes.  

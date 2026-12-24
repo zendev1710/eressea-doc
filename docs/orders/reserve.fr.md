@@ -12,7 +12,7 @@ alias: cmd-reserve-fr
 **`RESERVE`**` EACH `*`number`*` `*`Item`*  
 
 Cela permet à une unité de prendre et de « sauvegarder » des objets ou de l’argent provenant d’autres unités de la région.  
-L'unité prend ses marchandises dans n'importe quelle unité (généralement de haut en bas selon l'ordre dans le NR), à moins que cette unité n'ait réservé cet objet (voir [réserve d'objets][reserve-d-objets-id] !).  
+L'unité prend ses marchandises dans n'importe quelle unité (généralement de haut en bas selon l'ordre dans le NR), à moins que cette unité n'ait réservé cet objet (voir [réserve d'objets][items-pool-fr-id] !).  
 
 Avec l'ordre `RESERVE ALL <Item>`, une unité réserve tout ce qu'elle possède de l'élément spécifié.  
 
@@ -30,7 +30,7 @@ Pour une unité de 10 personnes, 100 silver sont réservés pour chaque personne
 - L'ordre `RESERVE` s'exéute avanr les ordres [`GIVE`][cmd-give-fr-id] et [`RECRUIT`][cmd-recruit-fr-id] dans la [séquence des ordres][orders-sequence-fr-id].
   Donc l'instruction `EACH` s'applique sur le nombre de personnes **avant** passation et recrutement
 - Si les unités d'une faction réservent plus d'un objet donné que ce qui est disponible dans la région (dans la réserve d'objets) dans son ensemble, le résultat est difficile à prédire.
-  Pour plus de détails, voir [Réserve d'objets¶][items-pool]
+  Pour plus de détails, voir [Réserve d'objets¶][items-pool-fr-id]
 - Si le même article est réservé plusieurs fois par une même unité, seule le dernier ordre est valable et pris en compte
 
 ## Exemples
@@ -57,7 +57,7 @@ L'unité réservera une épée et 50 Silver.
 
 ## Voir aussi
 
-- [Réserve d'objets][reserve-d-objets-id]
+- [Réserve d'objets][items-pool-fr-id]
 - [`GIVE`][cmd-give-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=RESERVE&oldid=14809] -->

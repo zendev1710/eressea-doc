@@ -29,7 +29,7 @@ Hier eine Auflistung der bekanntesten.
 - [ECheck][echeck-de-id]
 - [ehmv][ehmv-de-id]
 - [Magellan][magellan-web]
-  - [[extended-commands-de]]
+  - [`Extended Commands`][extended-commands-de-id]
   - [FFTools2][fftools-de-id]
 - [Vorlage][vorlage-de-id]
 

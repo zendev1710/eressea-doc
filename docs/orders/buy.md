@@ -7,7 +7,7 @@ alias: cmd-buy
 
 # `BUY`
 
-*`BUY` is like [`SELL`][cmd-sell], a [pseudo-long order][short-and-long-orders][^1].*  
+*`BUY` is like [`SELL`][cmd-sell-id], a [pseudo-long order][short-and-long-orders][^1].*  
 
 **`BUY <number> <luxury-good>`**  
 
@@ -44,8 +44,6 @@ In the computer report and the [orders template][orders] are all `BUY` and `SELL
 ## See also
 
 - [Trade][silver-trade-id]
-- [`SELL`][cmd-sell]
+- [`SELL`][cmd-sell-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=BUY&oldid=16746] -->
-
-[cmd-sell]: [[cmd-sell]]

@@ -11,7 +11,7 @@ alias: money
     In Eressea, the basic unit of the monetary system is the **silver**.
 
 Money makes the world go round; even in Eressea.  
-Many different ways to earn money exist in Eressea: You can earn money by: [working][cmd-work-id], [entertaining][cmd-entertain] the peasants, [collecting taxes][cmd-tax], or [trading][silver-trade-id].
+Many different ways to earn money exist in Eressea: You can earn money by: [working][cmd-work-id], [entertaining][cmd-entertain-id] the peasants, [collecting taxes][cmd-tax-id], or [trading][silver-trade-id].
 
 Working is more of a type of stopgap, units working will earn barely enough to feed themselves.  
 You can make quite a lot of money with entertainment and taxation.  
@@ -27,7 +27,7 @@ A [boat][boat] (50 lbs capacity), for example, can carry one person (10 lbs for 
 
 ### Recruiting
 
-If you want to [recruit][cmd-recruit] people, all you need is enough small change, because those willing to be recruited are often particularly thirsty.  
+If you want to [recruit][cmd-recruit-id] people, all you need is enough small change, because those willing to be recruited are often particularly thirsty.  
 Depending on the race, you have to spend between 40 and 150 silver as recruitment costs for each person you recruit.  
 The amount of the recruitment costs depends on the race and can be found in the [modifiers table][races-id].
 
@@ -36,7 +36,7 @@ Recruitment is prevented by guarding.
 ### Upkeep costs
 
 Every person of a faction and each peasant require 10 silver each turn to buy themselves the supplies needed to survive.  
-Units of a faction help each other with silver when staying in the same region, i.e. it is basically enough if one unit has enough silver for all persons present (which can lead to catastrophes when done wrong and nobody else has any silver!). If your own faction does not have enough silver, other factions that have set [HELP SILVER][cmd-help] to your own faction will also help (see [Alliances][alliances-id]).  
+Units of a faction help each other with silver when staying in the same region, i.e. it is basically enough if one unit has enough silver for all persons present (which can lead to catastrophes when done wrong and nobody else has any silver!). If your own faction does not have enough silver, other factions that have set [HELP SILVER][cmd-help-id] to your own faction will also help (see [Alliances][alliances-id]).  
 Units that move must be supplied where they arrive.  
 Silver, which was previously [reserved], is also used for unit maintenance.  
 Without enough silver, people will starve (see below).
@@ -85,7 +85,7 @@ Peasants also need sustenance, which they normally earn themselves and take from
   In a plain without trees, where each peasant earns 12 silver, only 12000 peasants can survive in the long term, because only 10000 peasants work, earning 120000 silver, which is only enough for 12000 peasants.  
   In the short term, the number of peasants can be higher as long as there is still enough silver in the region's supply.
 - The region is not overpopulated, but [working][cmd-work-id] player units occupy some of the jobs.
-- The peasants earn enough silver, but player units collect [taxes][cmd-tax] before the peasants can provide for themselves.
+- The peasants earn enough silver, but player units collect [taxes][cmd-tax-id] before the peasants can provide for themselves.
 - There are also rumours of special events that can temporarily or permanently reduce the fertility of a region, which means that the peasants can no longer earn their own living.
 
 Starved peasants can later be resurrected as [undead][undead].
@@ -96,22 +96,22 @@ Starved peasants can later be resurrected as [undead][undead].
 
 ### Work
 
-Units can earn money by working in agriculture (see [`WORK`][cmd-work]).  
+Units can earn money by working in agriculture (see [`WORK`][cmd-work-id]).  
 However, the larger the forests in a region, the less arable land there is, and the fewer peasants (and player units) can work: eight peasants or players can no longer work per tree, each sapling occupies 4 jobs.  
-The maximum number of people who can work (not live) in a region, i.e. without any forest, depends on the terrain (see the table in the [`WORK`][cmd-work] order page).
+The maximum number of people who can work (not live) in a region, i.e. without any forest, depends on the terrain (see the table in the [`WORK`][cmd-work-id] order page).
 
 A peasant normally earns 11 silver per turn.  
 This wage can be increased by the bonus of a citadel to up to 16 silver per peasant and week (see also the [castles table][castles-summary-table-id]).  
 If, for example, a citadel is built in a plain and the forest is cut down, 10000 peasants can feed themselves in one turn and another 60000 silver are added to the region silver.
 
 However, working units of players earn less - after all, they are only auxiliaries.  
-How much they can earn (usually 1 silver less than peasants) is specified in the report and can also be found in the table in the [WORK order page][cmd-work].
+How much they can earn (usually 1 silver less than peasants) is specified in the report and can also be found in the table in the [WORK order page][cmd-work-id].
 
 Work is prevented by guarding only for units working on ships.
 
 ### Collecting taxes
 
-Armed and trained henchmen can use the order [`TAX`][cmd-tax] to squeeze 20 silver in taxes per person and skill taxation level out of the peasants.  
+Armed and trained henchmen can use the order [`TAX`][cmd-tax-id] to squeeze 20 silver in taxes per person and skill taxation level out of the peasants.  
 To do this, you will of course need the taxation skill, as well as one weapon per person (catapults don't count) and at least one level of the corresponding weapon skill.
 
 If the peasants live close to the maximum population, almost all the silver reserves will be used up by themselves, so they will have no more silver "left" for taxes.  
@@ -127,7 +127,7 @@ Collecting taxes is prevented by guarding.
 The silver that remains to peasants after paying taxes is added to the region's silver (the peasants' silver supply, so to speak).  
 Of this silver, 5% can be earned through entertainment.  
 This amount is also stated in the region's statistics.  
-Each person can earn up to 20 silver per round and talent level in entertainment with the [`ENTERTAIN`][cmd-entertain] order if the peasants have enough money available.
+Each person can earn up to 20 silver per round and talent level in entertainment with the [`ENTERTAIN`][cmd-entertain-id] order if the peasants have enough money available.
 
 ### Examples of potential income
 
@@ -159,7 +159,7 @@ Entertainment is prevented by guarding only for entertaining units on ships.
 ### Stealing: the dishonest way
 
 In addition to the honest ways of earning money, there is also the dishonest variant: theft.  
-Units that with stealth can attempt to steal silver from other units using the [`STEAL`][cmd-steal] order.
+Units that with stealth can attempt to steal silver from other units using the [`STEAL`][cmd-steal-id] order.
 
 If the [stealth skill][skill-stealth-id] of the stealing unit is higher than the [perception][skill-perception-id] of the best unit in the region of the faction they are stealing from, they earn 50 silver per skill level difference.
 
@@ -175,7 +175,7 @@ In all regions that do not produce this special luxury product, there is a conti
 If you are not afraid of the risks involved in long distance travels, trading is a very lucrative method of earning silver.
 
 In order to trade, a unit needs the trade skill.
-For every level of trade skill, a person can [`BUY`][cmd-buy] up to 10 luxury items or sell 10 luxury items.  
+For every level of trade skill, a person can [`BUY`][cmd-buy-id] up to 10 luxury items or sell 10 luxury items.  
 The respective numbers of traded goods can be selected completely freely.  
 For example, a unit consisting of a person with skill level 4 in trading can buy 20 gems and sell 12 silk and 8 balm in one round.
 
@@ -261,31 +261,19 @@ It is best to consult with your neighbours, provided that they are friendly.
 If the region is guarded by a foreign faction, your own unit cannot collect taxes or recruit.  
 Work, entertainment and trade are possible, however, unless your own unit is on a ship.
 
-If all guarding factions have set [`HELP GUARD`][cmd-help] or [`HELP ALL`][cmd-help] to our faction or [`CONTACT`][cmd-contact] to our unit or our faction, then guarding has no effect.  
+If all guarding factions have set [`HELP GUARD`][cmd-help-id] or [`HELP ALL`][cmd-help-id] to our faction or [`CONTACT`][cmd-contact-id] to our unit or our faction, then guarding has no effect.  
 This also applies if our unit is not seen due to a sufficiently good stealth skill.  
 For a TEMP unit (particularly relevant when recruiting), the "mother" unit counts, i.e. the unit that gives the command `MAKE TEMP`.
 
 ## See also
 
-- [`GIVE`][cmd-give]
-- [`RESERVE`][cmd-reserve]
-- [`RECRUIT`][cmd-recruit]
-- [Items pool][items-pool]
+- [`GIVE`][cmd-give-id]
+- [`RESERVE`][cmd-reserve-id]
+- [`RECRUIT`][cmd-recruit-id]
+- [Items pool][items-pool-id]
 - [Stealth][stealth-id]
-- [`GUARD`][cmd-guard]
+- [`GUARD`][cmd-guard-id]
 
-Continue reading: [Material pool][items-pool].
+Continue reading: [Material pool][items-pool-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Geld/en&oldid=16779] -->
-
-[cmd-buy]: [[cmd-buy]]
-[cmd-contact]: [[cmd-contact]]
-[cmd-entertain]: [[cmd-entertain]]
-[cmd-give]: [[cmd-give]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-help]: [[cmd-help]]
-[cmd-recruit]: [[cmd-recruit]]
-[cmd-reserve]: [[cmd-reserve]]
-[cmd-steal]: [[cmd-steal]]
-[cmd-tax]: [[cmd-tax]]
-[cmd-work]: [[cmd-work]]

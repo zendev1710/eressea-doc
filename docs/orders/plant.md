@@ -40,9 +40,7 @@ You can grow seeds and plant horses. But it is not recommended.
 
 ## See also
 
-- [`GROW HORSES`][cmd-grow]
+- [`GROW HORSES`][cmd-grow-id]
 - [Resources][resources]
 
 <!-- From [https://wiki.eressea.de/index.php?title=PLANT&oldid=16730] -->
-
-[cmd-grow]: [[cmd-grow]]

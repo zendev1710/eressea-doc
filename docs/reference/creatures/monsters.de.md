@@ -19,10 +19,10 @@ Auch Spieler können unter bestimmten Umständen Einheiten mit Monster-Rassen (z
 ## Untote
 
 Untote stellen den größten Teil der Monster-Partei.
-Sie entstehen da, wo Bauern sterben (durch [Hungersnöte][starvation-de-id] und Seuchen oder als Opfer von [Drachen][drachen]) oder wo Krieger im [Kampf][krieg] fallen.
-Untote können verschiedene [[talente]] lernen und werden dadurch gefährlicher.
+Sie entstehen da, wo Bauern sterben (durch [Hungersnöte][starvation-de-id] und Seuchen oder als Opfer von [Drachen][drachen]) oder wo Krieger im [Kampf][war-de-id] fallen.
+Untote können verschiedene [talente][skills-de-id] lernen und werden dadurch gefährlicher.
 Sie können aber auch mutieren, wodurch sie nochmals deutlich stärker werden.
-Untote können (wie alle Monster) Spieler-Einheiten angreifen. Im Kampf verfügen sie über verschiedene Spezial-Angriffe und Imunitäten. Sie können mit bloßen Händen angreifen (gelten auch dann als [[bewaffnet]]), können aber auch Waffen tragen.
+Untote können (wie alle Monster) Spieler-Einheiten angreifen. Im Kampf verfügen sie über verschiedene Spezial-Angriffe und Imunitäten. Sie können mit bloßen Händen angreifen (gelten auch dann als [bewaffnet][armed-de-id]), können aber auch Waffen tragen.
 
 Es gibt sieben Arten von Untoten:
 
@@ -47,7 +47,7 @@ Es gibt verschiedene Arten von Drachen:
 - **Drachen** entwickeln sich zu:
 - **Wyrme**
 - Eine Klasse für sich ist (bzw. war) **[Igjarjuk][igjarjuk-de-id] (igjr)**, der **Große Wyrm**, der nach seinem Tod als  
-  **Untoter Wyrm** in den Kampf zwischen [[pentagramm-und-tirawon]] eingriff (und dabei ein zweites Mal starb).  
+  **Untoter Wyrm** in den Kampf zwischen [Pentagramm und Tirawon][pentagramm-und-tirawon] eingriff (und dabei ein zweites Mal starb).  
   Gerüchten zu Folge soll Igjarjuk zuletzt in der 13. Welt gesichtet worden sein -- vielleicht hat er ja auch sieben Leben?
 - Entfernte Verwandte der Drachen sind die **Seeschlangen**, die die Ozeane unsicher machen und vorbeifahrenden Schiffen auflauern. Boote sollen sie jedoch in Frieden ziehen lassen.
 - Der Vollständigkeit halber seinen noch die **Singdrachen** erwähnt. Diese Miniatur-Drachen haben aber nur wenig mit ihren großen Artgenossen gemein und können kaum zu den Monstern gezählt werden.
@@ -82,6 +82,6 @@ Ents, mächtige Baumwesen, werden von Gwyrrd-Druiden beschworen oder entstehen m
 
 ## Siehe auch
 
-- [[vertraute]]
+- [Vertraute][familiars-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Monster&oldid=16153] -->

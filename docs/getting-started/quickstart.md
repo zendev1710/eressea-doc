@@ -43,13 +43,13 @@ A unit can only perform **one long order** per week, but any number of short one
 See [Long and short orders][short-and-long-orders] and the [orders list][list-of-orders-id].
 
 !!! warning "Danger"
-    [Combat][war-id] can be a long action, even if you haven't attacked yourself: a battle in a region you don't [guard][cmd-guard] blocks the long order of **all** attacked units. Guard your regions from the first week you can be attacked.
+    [Combat][war-id] can be a long action, even if you haven't attacked yourself: a battle in a region you don't [guard][cmd-guard-id] blocks the long order of **all** attacked units. Guard your regions from the first week you can be attacked.
 
 ## 4. Survive
 
 - **Hunger kills**: each person needs 10 silver maintenance per week. Avoid [starvation][starvation-id] at all costs.
-- **Earn silver**: [`ENTERTAIN`][cmd-entertain] and [`TAX`][cmd-tax] are the quickest income; use [`WORK`][cmd-work] only in an emergency.
-- **Recruit and learn**: create units with [`MAKE TEMP`][cmd-make] + [`RECRUIT`][cmd-recruit] + [`LEARN`][cmd-learn].
+- **Earn silver**: [`ENTERTAIN`][cmd-entertain-id] and [`TAX`][cmd-tax-id] are the quickest income; use [`WORK`][cmd-work-id] only in an emergency.
+- **Recruit and learn**: create units with [`MAKE TEMP`][cmd-make-id] + [`RECRUIT`][cmd-recruit-id] + [`LEARN`][cmd-learn-id].
 - **Explore**: send single-person units to discover mountain and forest regions (ore and wood).
 
 ## 5. Use the tools
@@ -63,11 +63,3 @@ See [Long and short orders][short-and-long-orders] and the [orders list][list-of
 - [Beginner tips][beginner-tips] — what to do (and avoid) in the first weeks.
 - [Orders sequence][orders-sequence] — the fixed order in which the server evaluates your orders.
 - [Skills][skills] — how learning and teaching work.
-
-[cmd-entertain]: [[cmd-entertain]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-learn]: [[cmd-learn]]
-[cmd-make]: [[cmd-make]]
-[cmd-tax]: [[cmd-tax]]
-[cmd-work]: [[cmd-work]]
-[cmd-recruit]: [[cmd-recruit]]

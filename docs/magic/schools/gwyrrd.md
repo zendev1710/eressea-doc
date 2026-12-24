@@ -185,7 +185,7 @@ Then you direct your strength towards the fine aura of life that is forming and 
 
 `COMBATSPELL [LEVEL n] "Astral Guardian Spirits"`  
 
-### Create a [[magical-herb-pouch]]
+### Create a [Magical Herb Pouch][magical-herb-pouch-id]
 
 :   The Druid takes some prepared leather, which he cleanses of all unclean spirits in a great ritual of purification, and then binds some small spirits of air and water into the material.  
     He now uses the leather prepared in this way to make a small bag that can better preserve the herbs stored in it.

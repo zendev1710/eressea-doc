@@ -3,7 +3,7 @@
 alias: le-monde-d-eressea
 ---
 
-[](){ #le-monde-d-eressea-id }
+[](){ #world-fr-id }
 
 # Le Monde d'Eressea
 
@@ -90,7 +90,7 @@ Les paysans ont également besoin [d'argent][argent] (10 **silver** chaque semai
 Les plus grands [châteaux][chateaux]{title="Castle"} donnent un petit bonus de salaire dans la région, de sorte que les paysans qui travaillent peuvent éventuellement subvenir aux besoins de quelques autres paysans de la région, mais le risque que des paysans meurent, par exemple à cause d'une peste, augmente énormément si le nombre d'emplois disponibles est faible.  
 De plus, si tous les emplois sont occupés, aucune unité de joueur ne peut plus travailler dans la région.  
 
-Le type de terrain détermine également quelles [plantes][plantes-id] peuvent pousser dans la région.  
+Le type de terrain détermine également quelles [plantes][herbs-fr-id] peuvent pousser dans la région.  
 Un alchimiste pourra concocter des [potions][potions-fr-id] utiles à partir de différents ingrédients.  
 Certaines herbes ne poussent que dans les déserts, d'autres ont besoin du climat humide d'un marais, il y a donc pour chaque terrain des herbes qui ne peuvent pousser que là.  
 Les herbes qui y poussent ne peuvent toutefois pas être modifiées.  
@@ -276,7 +276,7 @@ En voici un bref aperçu :
 - Les peuples d'[Insectes][insectes] recrutent difficilement en hiver
 - Les tempêtes en [mer][deplacements] sont plus [fréquentes][storm-frequency-fr-id] en automne
 - Les différentes phases de [croissance des forêts][ressources-forestieres] sont liées à des saisons particulières
-- En hiver, la croissance des [plantes][plantes-id] s'arrête
+- En hiver, la croissance des [plantes][herbs-fr-id] s'arrête
 
 Plus d'information : [le calendrier dans Eressea][calendrier].
 

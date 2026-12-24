@@ -55,7 +55,7 @@ Peu de temps après, l'enregistrement de nouvelles factions qui seraient lancée
 ## Voir aussi
 
 - [Site web d'Eressea]
-- [L'histoire d'Eressea][histoire-d-eressea-id]
+- [L'histoire d'Eressea][history-of-eressea-fr-id]
 - [Régions et lieux du monde de Tolkien]
 - [Bravo Screenfun, März 2002]
 

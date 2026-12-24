@@ -19,7 +19,7 @@ In den ersten Wochen ist deine Partei [immun][welpenschutz] gegen Angriffe.
 
 ## Siehe auch
 
-- [[krieg]]
+- [Krieg][war-de-id]
 - [`KÄMPFE`][cmd-combat-de-id]
 
 [^1]: Der `ATTACKIERE`-Befehl ist ein [pseudolanger Befehl][kurze-und-lange-befehle].

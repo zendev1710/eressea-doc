@@ -3,6 +3,8 @@
 alias: familiars
 ---
 
+[](){ #familiars-id }
+
 # Familiars
 
 Familiars are always particularly intelligent representatives of their species, but they are rarely gifted with magic on their own.  
@@ -20,7 +22,7 @@ However, such familiars also have the ability to access their mage's spells.
 In addition, many familiars can learn certain skills or have special abilities.  
 However, due to their fundamentally different perspective, they cannot pass on their knowledge through teaching.  
 The familiar gives the mage a bonus of half the skill value on each skill (excluding magic) that the familiar has mastered.  
-In any case, a mage is advised to remember these abilities of his familiar in detail using a [`SHOW`][cmd-show].  
+In any case, a mage is advised to remember these abilities of his familiar in detail using a [`SHOW`][cmd-show-id].  
 
 ## Familiar breeds
 
@@ -476,5 +478,3 @@ An Aquarian shouldn't necessarily stand next to an inland lake, otherwise the mo
 However, it is not yet well understood to what extent you can summon a floating familiar in a region without access to an ocean tile (lake or sea), or how this changes the chances of getting another familiar race.  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Vertraute&oldid=15826] -->
-
-[cmd-show]: [[cmd-show]]

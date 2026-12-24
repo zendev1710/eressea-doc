@@ -58,12 +58,12 @@ Wie man sieht, hat Konrad Rabenhelm ein Schwert. "TREIBE" ist der so genannte [D
 Im NR wird immer nur ein Defaultbefehl angezeigt, aber die Einheit kann unter Umständen mehrere haben, die nur im CR oder in der Zugvorlage sichtbar sind.  
 Das wird im Kapitel über [Befehle][befehl] weiter erklärt.
 
-Einheiten haben einen "Kampfstatus", in diesem Fall "vorne". Die Einzelheiten kannst du im Kapital [Krieg][krieg] im Abschnitt [Kampfreihen][die-schlacht] sowie in der Erklärung zum Befehl [KÄMPFE][cmd-combat-de-id] nachlesen.
+Einheiten haben einen "Kampfstatus", in diesem Fall "vorne". Die Einzelheiten kannst du im Kapital [Krieg][war-de-id] im Abschnitt [Kampfreihen][die-schlacht] sowie in der Erklärung zum Befehl [KÄMPFE][cmd-combat-de-id] nachlesen.
 
 Eine Einheit kann eine Region bewachen (zu den Auswirkungen siehe [`BEWACHE`][cmd-guard-de-id]).  
 In diesem Fall steht bei ihr zusätzlich "bewacht die Region".
 
-Schlussendlich kann eine Einheit durch einen [Kampf][krieg] oder durch [Hunger][starvation-de-id] verwundet sein.  
+Schlussendlich kann eine Einheit durch einen [Kampf][war-de-id] oder durch [Hunger][starvation-de-id] verwundet sein.  
 In diesem Fall steht bei der Einheit noch "erschöpft", "verwundet" oder gar "schwer verwundet".
 
 Die nächste Einheit hat die Nummer 2ow, besteht aus einem [Zwergen][zwerge] und hat ein Pferd und einen Silberbeutel.  

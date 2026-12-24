@@ -34,7 +34,7 @@ Features include :
 Please report bug reports and feature requests for Magellan on our [bug tracker].
 
 Magellan offers the option of sending orders directly from the program.  
-What needs to be done, depending on the provider, is explained in [[sending-orders-from-magellan]].
+What needs to be done, depending on the provider, is explained in [Sending orders from Magellan][sending-orders-from-magellan-id].
 
 An older version of Magellan ([Magellan 1]) is no longer being developed further.  
 Although it has reached a stable state, newer developments of the Eressea server are not taken into account there.  

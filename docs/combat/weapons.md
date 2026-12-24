@@ -52,7 +52,7 @@ Melee weapons deal the same damage on foot and while mounted.
 | Defence bonus/penalty |    -2 |
 | Total bonus/penalty   |    -3 |
 
-### [[flaming-sword]]
+### [Flaming sword][flaming-sword-id]
 
 *Characteristics of a flaming sword in combat.*
 

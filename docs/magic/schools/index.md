@@ -3,6 +3,8 @@
 alias: schools-of-magic
 ---
 
+[](){ #schools-of-magic-id }
+
 # Schools of Magic
 
 There are five Schools of Magic in Eressea.  
@@ -113,6 +115,6 @@ Prophecy of Igjarjuk, one of the elders of the Wyrms, on his deathbed after the 
 
 Learn more: [Draig spells][draig-spells].
 
-Continue reading: [[list-of-spells]].
+Continue reading: [list of spells][list-of-spells-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magiegebiete&oldid=16305] -->

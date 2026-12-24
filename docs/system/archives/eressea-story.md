@@ -3,6 +3,8 @@
 alias: history-of-eressea
 ---
 
+[](){ #history-of-eressea-id }
+
 # History of Eressea
 
 According to [Wikipedia], Eressea launched on August 27, 1996.

@@ -3,6 +3,8 @@
 alias: batiments-speciaux
 ---
 
+[](){ #other-buildings-fr-id }
+
 # Bâtiments spéciaux
 
 Les bâtiments construits dans une région **procurent des avantages** importants aux unités qui les occupent.

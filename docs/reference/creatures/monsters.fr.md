@@ -188,6 +188,6 @@ Les Zombies peuvent muter en [Juju Zombies][juju-zombies-fr-id].
 
 ## Voir aussi
 
-- [Familiers][familiers-id]
+- [Familiers][familiars-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Monster/fr&oldid=8008] -->

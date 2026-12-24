@@ -19,7 +19,7 @@ Avec `GROW HORSES` une unité peut élever un cheval par personne et par niveau 
 
 Pour pouvoir élever des chevaux, il faut qu'il y ait au moins 2 chevaux dans le [haras][haras]{title="Stable"}.  
 En outre, il doit y avoir un cheval par "opportunité d'élevage" (c'est-à-dire 15 chevaux dans l'exemple ci-dessus).  
-L'unité doit avoir elle-même les chevaux, la [réserve d'objets][reserve-d-objets-id] n'est pas utilisée ici.  
+L'unité doit avoir elle-même les chevaux, la [réserve d'objets][items-pool-fr-id] n'est pas utilisée ici.  
 
 Pour pouvoir utiliser l'ordre `GROW HERBS`, **il faut être T6** en [herboristerie][herboristerie]{title="Herbalism"}.
 

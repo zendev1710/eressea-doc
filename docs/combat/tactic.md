@@ -13,7 +13,7 @@ From a skill difference of 10, all allies strike once. The tactician round also 
 
 ## Tactical bonuses depending on the situation
 
-A Tactician who is [fighting] in the first row receives a +1 bonus to his Tactics skill. If he is in the 3rd or 4th row, his skill is reduced by 1.
+A Tactician who is [fighting][cmd-combat-id] in the first row receives a +1 bonus to his Tactics skill. If he is in the 3rd or 4th row, his skill is reduced by 1.
 
 There are also some racial bonuses to the Tactics skill that depend on the terrain:
 
@@ -76,5 +76,3 @@ You can therefore (also) replace a lack of class in Tacticians with mass, but it
 - [Tactician's round][tactician-round-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Taktik/en&oldid=9952] -->
-
-[fighting]: [[cmd-combat]]

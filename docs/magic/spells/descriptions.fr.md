@@ -3,6 +3,8 @@
 alias: description-des-sorts
 ---
 
+[](){ #description-of-spells-fr-id }
+
 # Description des sorts
 
 ## A

@@ -9,7 +9,7 @@ alias: puppy-protection
 
 Generally, a faction's first report contains a message such as: "Your faction is immune to attacks for the next 3 weeks."  
 
-This message means that your faction cannot be [attacked][cmd-attack] or [stolen][cmd-steal], and you cannot yet [guard][cmd-guard].  
+This message means that your faction cannot be [attacked][cmd-attack-id] or [stolen][cmd-steal-id], and you cannot yet [guard][cmd-guard-id].  
 
 This system aims to improve game balance for new factions.  
 
@@ -21,10 +21,6 @@ This system aims to improve game balance for new factions.
 !!! warning "Caution"
     If your report states: "Your faction is immune for 1 week", this means you can be targeted by stealth and attacks starting in the week for which you submit your orders!
 
-Continue reading: [[sending-orders]].
+Continue reading: [sending orders][sending-orders-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Welpenschutz&oldid=7255] -->
-
-[cmd-attack]: [[cmd-attack]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-steal]: [[cmd-steal]]

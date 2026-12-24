@@ -18,10 +18,10 @@ However, ships can set sail from anywhere, so you can build ships in any coastal
 Ships cannot pass directly from one coast to a neighbouring coastal region without first sailing on an ocean region.  
 Similarly, they can't leave in all directions, but only in the direction from which they came and in neighbouring directions.  
 A ship coming from the east (report indicates then "coast east") can thus leave towards the east, the north-east and the south-east.  
-However, if a region has a harbour, the ships of the owner of the harbour and of friendly factions (see [`HELP`][cmd-help]) can go in any directions as long as they are oceanic regions.
+However, if a region has a harbour, the ships of the owner of the harbour and of friendly factions (see [`HELP`][cmd-help-id]) can go in any directions as long as they are oceanic regions.
 
 On the high seas - i.e. ocean areas that are not bordered by a land region - ships can drift into a neighbouring area and suffer damage due to storms.  
-This does not apply to ships ordering [`FOLLOW`][cmd-follow] or [`PIRACY`][cmd-piracy].
+This does not apply to ships ordering [`FOLLOW`][cmd-follow-id] or [`PIRACY`][cmd-piracy-id].
 
 To be able to sail a ship, you need a trained crew, i.e. units that have learnt the skill of sailing.  
 In the following table, the sailing skill level of the captain (the first unit on the ship in the report) is indicated under "Captain".  
@@ -78,17 +78,17 @@ It is possible to group together several ships in a [convoy][convoy-id].
 Details are described in the chapter on [ships][ships-id].
 
 Units aboard a ship cannot execute long orders (with the exception of aquarians).  
-Only the captain can give [`MOVE`][cmd-move] or [`ROUTE`][cmd-route] orders to navigate the ship.  
-Up to 100 aquarians per ocean region can earn 10 silver each per turn with the [`WORK`][cmd-work] order.  
+Only the captain can give [`MOVE`][cmd-move-id] or [`ROUTE`][cmd-promote-id] orders to navigate the ship.  
+Up to 100 aquarians per ocean region can earn 10 silver each per turn with the [`WORK`][cmd-work-id] order.  
 Nevertheless, all persons on the ship need the weekly upkeep, so it should always have enough silver on board.
 
 When the ship is ashore, all the units on board can do something; they go ashore to work, so to speak.  
 They can do this even if the ship leaves during the same turn.  
 However, if the region is guarded by a non-allied faction, they cannot [earn silver][money] with `WORK`, `ENTERTAIN` or `SELL`.
 
-If units want to leave a ship, they must first do so with [`LEAVE`][cmd-leave].  
+If units want to leave a ship, they must first do so with [`LEAVE`][cmd-leave-id].  
 If the region is not guarded by a non-allied faction, the units can move immediately with `MOVE`, otherwise they can only move on the turn following the `LEAVE` order.  
-This also applies to [`RIDE`][cmd-ride] and [`CARRY`][cmd-carry].
+This also applies to [`RIDE`][cmd-ride-id] and [`CARRY`][cmd-carry-id].
 
 ## Swimming
 
@@ -96,9 +96,9 @@ This also applies to [`RIDE`][cmd-ride] and [`CARRY`][cmd-carry].
 Aquarians can not swim from a land region onto any ocean region.  
 This works only if the unit isn’t overloaded.  
 Swimming aquarians can carry items, but not horses.  
-[transporting][cmd-carry] units of other races is not possible in this way, but aquarians can transport each other.  
+[transporting][cmd-carry-id] units of other races is not possible in this way, but aquarians can transport each other.  
 This movement takes place before the movement of ships, so a ship can drop off units and then move on.  
-[[cmd-leave]] is not necessary when swimming from a ship, but is not even a mistake.
+[`LEAVE`][cmd-leave-id] is not necessary when swimming from a ship, but is not even a mistake.
 
 ## Damage to Ships
 
@@ -124,7 +124,7 @@ The following events will damage a ship :
 - The ship does not have any owner, 5% damage per round
 - The ship is hit by a storm and drifts off course, 2% damage
 
-You can repair a ship with [`MAKE`&nbsp;&#91;`level`&#93;&nbsp;`SHIP`&nbsp;&#91;`ship id`&#93;][cmd-make], just as if the ship wasn't finished yet.
+You can repair a ship with [`MAKE`&nbsp;&#91;`level`&#93;&nbsp;`SHIP`&nbsp;&#91;`ship id`&#93;][cmd-make-id], just as if the ship wasn't finished yet.
 
 Player experience: Ship drifted in a storm; what happened?  
 
@@ -137,20 +137,9 @@ Ships travel over coasts (ocean hexes with at least one adjacent land hex) or ov
 
 ## See also
 
-- [movement][movement]
+- [Movement][movement]
 - [Ships][ships-id]
 
-Continue reading: [Production][production-id].
+Continue reading: [production][production-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Schiffsreise/en&oldid=15812] -->
-
-[cmd-carry]: [[cmd-carry]]
-[cmd-follow]: [[cmd-follow]]
-[cmd-help]: [[cmd-help]]
-[cmd-leave]: [[cmd-leave]]
-[cmd-make]: [[cmd-make]]
-[cmd-move]: [[cmd-move]]
-[cmd-piracy]: [[cmd-piracy]]
-[cmd-ride]: [[cmd-ride]]
-[cmd-route]: [[cmd-route]]
-[cmd-work]: [[cmd-work]]

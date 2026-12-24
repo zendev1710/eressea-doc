@@ -6,7 +6,7 @@ alias: waffen
 # Waffen
 
 Auf dieser Seite sind die Eigenschaften einzelner Waffen aufgeführt.  
-Die Berechnungsregeln stehen unter [Krieg][krieg], die aggregierten Werte in der [Waffentabelle][waffeneigenschaften].
+Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in der [Waffentabelle][waffeneigenschaften].
 
 ## Nahkampf
 
@@ -70,7 +70,7 @@ Die Berechnungsregeln stehen unter [Krieg][krieg], die aggregierten Werte in der
 | Verteidigungsbonus    |     -2 |
 | Gesamtbonus           |      0 |
 
-### [[flammenschwert]]
+### [Flammenschwert][flaming-sword-de-id]
 
 Ein Flammenschwert zaubert pro Kampfrunde zusätzlich einen kleinen Feuerball.
 

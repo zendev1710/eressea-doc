@@ -3,6 +3,8 @@
 alias: magiegebiete
 ---
 
+[](){ #schools-of-magic-de-id }
+
 # Magiegebiete
 
 Es gibt fünf Magiegebiete in Eressea.  

@@ -24,13 +24,13 @@ To make a potion, you need units with the [alchemy][skill-alchemy-id] skill, and
 !!! warning "Remark"
     A faction has at most **3 alchemists**.
 
-Potions are make with the order [`MAKE "<potion name>"`][cmd-make].  
+Potions are make with the order [`MAKE "<potion name>"`][cmd-make-id].  
 
 Each potion requires several ingredients.  
 Recipes are given each time you reach the level required to concoct them.  
 
 !!! tip "Astuce"
-    Later, you can find them using the [`SHOW "<nom potion>"`][cmd-show] order.
+    Later, you can find them using the [`SHOW "<nom potion>"`][cmd-show-id] order.
 
 To be able to make a potion, the alchemist's level must be **twice** as high as the potion's level.  
 Each turn, an alchemist can make N potions, calculated as follows:
@@ -41,11 +41,11 @@ $$
 *For example, a T6 alchemist can therefore make a maximum of 1 L3 potion ($6\,/\,(3\,\times\,2)=1$), 1 L2 potion ($6\,/\,(2\,\times\,2)=1$) or 3 L1 potions ($6\,/\,(1\,\times\,2)=3$).*
 
 !!! note "Note"
-    Herbs can be [discovered][cmd-research] in a region and then [harvested][cmd-make] by a competent unit in [herbalism][herbalism].
+    Herbs can be [discovered][cmd-research-id] in a region and then [harvested][cmd-make-id] by a competent unit in [herbalism][herbalism].
 
 ### Using
 
-If you want to use a potion, you do so with [`USE [<amount>] "<potion name>" [<unit-id>]`][cmd-use] order.  
+If you want to use a potion, you do so with [`USE [<amount>] "<potion name>" [<unit-id>]`][cmd-use-id] order.  
 
 Remark: *Unit ID* is required **only** for **[duncebun]** potion.  
 
@@ -400,8 +400,3 @@ The application of the potion fails if the [stealth][skill-stealth-id] skill of 
 In this case, you get an error message and the [duncebun] is not used up (thus it remains to the unit).
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tränke/en&oldid=16929] -->
-
-[cmd-make]: [[cmd-make]]
-[cmd-research]: [[cmd-research]]
-[cmd-show]: [[cmd-show]]
-[cmd-use]: [[cmd-use]]

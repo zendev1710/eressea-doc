@@ -3,9 +3,11 @@
 alias: skills-modifiers
 ---
 
+[](){ #skills-modifiers-id }
+
 # Skills modifiers
 
-The different [races][races-id] have, in addition to their special abilities, different recruitment costs and modifiers on their [[skills]].
+The different [races][races-id] have, in addition to their special abilities, different recruitment costs and modifiers on their [skills][skills-id].
 These are summarised in this table.
 In the report, these modifiers are already taken into account, which means that the effective level is always displayed.
 
@@ -48,6 +50,6 @@ In the report, these modifiers are already taken into account, which means that 
 
 </div>
 
-Continue reading: [[skills]].
+Continue reading: [skills][skills-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Talentmodifikatoren/en&oldid=14951] -->

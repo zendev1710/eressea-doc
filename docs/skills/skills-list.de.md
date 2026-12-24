@@ -3,6 +3,8 @@
 alias: liste-der-talente
 ---
 
+[](){ #list-of-skills-de-id }
+
 # Liste der Talente
 
 Hier die Liste aller Talente, die Einheiten in Eressea erlernen können. Dies ist nur eine kurze Übersicht, weitere Details enthalten die jeweiligen Kapitel.
@@ -11,7 +13,7 @@ Hier die Liste aller Talente, die Einheiten in Eressea erlernen können. Dies is
 
 ## [Alchemie][alchemy-de-id]
 
-Herstellen von [Tränken][tranke-id] aus [Kräutern][krauter-id]. Lernen kostet 200 Silber Person. Pro Partei darf es maximal drei Alchemisten geben.
+Herstellen von [Tränken][tranke-id] aus [Kräutern][herbs-de-id]. Lernen kostet 200 Silber Person. Pro Partei darf es maximal drei Alchemisten geben.
 
 ## Armbrustschießen
 
@@ -57,7 +59,7 @@ Zusammen mit einem Katapult und Katapultmunition: kämpfen. Mit Katapulten kann 
 
 ## Kräuterkunde
 
-Finden von [Kräutern][krauter-id] zur Herstellung von [alchemistischen Tränken][tranke-id].  
+Finden von [Kräutern][herbs-de-id] zur Herstellung von [alchemistischen Tränken][tranke-id].  
 Lernen kostet 200 Silber pro Runde und Person. Ab höheren Talentwerten ist auch [`FORSCHE KRÄUTER`][cmd-research-de-id], [`MACHE SAMEN`][cmd-make-de-id] (siehe [Produktion][production-de-id]) und [`PFLANZE`][cmd-plant-de-id] möglich.  
 Trotz hoher Talentwerte kann man durchaus wenige oder gar keine Kräuter finden.
 
@@ -122,7 +124,9 @@ Dieses Talent steigt nicht durch Anwendung, ebenso wenig das entsprechende Waffe
 
 Bau von Straßen aus Steinen. Pro Person und Talentstufe kann ein Stein verbaut werden (siehe [Straßen][strassen-id]).
 
-## [Taktik][taktik]
+[](){ #skill-tactics-de-id }
+
+## [Taktik][tactics-de-id]
 
 Bei einem Kampf hat die Seite mit dem besten Taktiker einige Attacken frei (siehe [Musterung][die-musterung-der-einheiten]). Lernen kostet 200 Silber pro Person.
 

@@ -3,12 +3,14 @@
 alias: castles
 ---
 
+[](){ #castles-id }
+
 # Castles
 
 Castles increase the peasants' income, enable trade luxury goods and, finally, offer their occupants protection in the event of an attack.  
 They also reduce the likelihood of [plague][plague].
 
-Castles are built from stone using the [`MAKE CASTLE`][cmd-make] order and the [masonry][masonry] skill.  
+Castles are built from stone using the [`MAKE CASTLE`][cmd-make-id] order and the [masonry][masonry] skill.  
 The size at which a castle enters a new category is shown in the table below:
 
 | Size |     1      |     2     |      10       |  50   |    250     |   1250   |  6250+  |
@@ -107,13 +109,11 @@ Building castles: building material, required Masonry skill level, wage bonus (i
 
 ## See also
 
-- [[other-buildings]]
+- [Other Buildings][other-buildings-id]
 - [Buildings][buildings-id]
 - [Bonuses and penalties][bonuses-and-mali]
 - [Income][income]
 
-Continue reading: [[other-buildings]].
+Continue reading: [other Buildings][other-buildings-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Burg/en&oldid=14408] -->
-
-[cmd-make]: [[cmd-make]]

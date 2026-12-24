@@ -65,7 +65,7 @@ Les forgerons bénéficient également d'un **bonus de compétence de +1** en [f
     Cependant, l'unité doit toujours avoir la valeur de compétence minimale
 
 En particulier pour les grandes factions, « collecter » tous les objets nécessaires à la production (par exemple de bâtiments) peut s'avérer fastidieux.  
-Pour faciliter la collecte, il existe une [réserve d'objets][reserve-d-objets-id].
+Pour faciliter la collecte, il existe une [réserve d'objets][items-pool-fr-id].
 
 ## Voir aussi
 

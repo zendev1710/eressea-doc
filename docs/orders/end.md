@@ -9,7 +9,7 @@ alias: cmd-end
 
 **`END`**
 
-This orders stops entering orders for a temporary unit that starts with [`MAKE TEMP`][cmd-make] was created.
+This orders stops entering orders for a temporary unit that starts with [`MAKE TEMP`][cmd-make-id] was created.
 
 ```text
 MAKE TEMP 1
@@ -20,5 +20,3 @@ END
  ```
 
 <!-- From [https://wiki.eressea.de/index.php?title=END&oldid=3999] -->
-
-[cmd-make]: [[cmd-make]]

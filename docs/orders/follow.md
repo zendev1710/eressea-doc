@@ -53,17 +53,11 @@ Only the first one is always executed.
 
 ## See also
 
-- [[movement]]
-- [`MOVE`][cmd-move]
-- [`ROUTE`][cmd-route]
-- [`RIDE`][cmd-ride]
-- [`CARRY`][cmd-carry]
-- [`PIRACY`][cmd-piracy]
+- [Movement][movement-id]
+- [`MOVE`][cmd-move-id]
+- [`ROUTE`][cmd-promote-id]
+- [`RIDE`][cmd-ride-id]
+- [`CARRY`][cmd-carry-id]
+- [`PIRACY`][cmd-piracy-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=FOLLOW/en&oldid=8282] -->
-
-[cmd-carry]: [[cmd-carry]]
-[cmd-move]: [[cmd-move]]
-[cmd-piracy]: [[cmd-piracy]]
-[cmd-ride]: [[cmd-ride]]
-[cmd-route]: [[cmd-route]]

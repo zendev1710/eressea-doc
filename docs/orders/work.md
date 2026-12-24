@@ -42,10 +42,6 @@ If the number of available jobs is exceeded, player units can no longer work in 
 
 </div>
 
-Units on board ships in foreign-guarded regions cannot work or maintain themselves (see [`GUARD`][cmd-guard], [`HELP`][cmd-help] and [`ENTERTAIN`][cmd-entertain]).
+Units on board ships in foreign-guarded regions cannot work or maintain themselves (see [`GUARD`][cmd-guard-id], [`HELP`][cmd-help-id] and [`ENTERTAIN`][cmd-entertain-id]).
 
 <!-- From [https://wiki.eressea.de/index.php?title=WORK/en&oldid=11713] -->
-
-[cmd-entertain]: [[cmd-entertain]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-help]: [[cmd-help]]

@@ -15,7 +15,7 @@ In Eressea, each player takes charge of a [faction][factions-id] of people of a 
 <!-- TODO: icons 160X160 - should be to the left or right part of the page -->
 ![Eressea icons](../assets/images/fantasy-symbols.png "Fantasy symbols")
 
-Eressea is a fantastic world. Creatures such as [elves] and [dwarves][dwarves] populate the world, and [magic][magic-id] is a daily occurrence. Even [dragons][dragons-id] have been sighted, large, powerful and above all dangerous [monsters][monsters] that require hundreds of soldiers to fight, as well as sea serpents, [ents][ents-id] and other strange creatures.
+Eressea is a fantastic world. Creatures such as [elves] and [dwarves][dwarves] populate the world, and [magic][magic-id] is a daily occurrence. Even [dragons][dragons-id] have been sighted, large, powerful and above all dangerous [monsters][monsters-id] that require hundreds of soldiers to fight, as well as sea serpents, [ents][ents-id] and other strange creatures.
 
 Eressea is a large world. Hundreds of peoples live on the islands of Eressea, and many of them will probably never meet, as it can take years to bridge the distances.
 

@@ -3,6 +3,8 @@
 alias: vertraute
 ---
 
+[](){ #familiars-de-id }
+
 # Vertraute
 
 Vertraute sind stets besonders intelligente Vertreter ihrer Gattung, jedoch sind sie selten aus sich heraus magiebegabt.

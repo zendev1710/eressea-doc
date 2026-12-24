@@ -30,6 +30,6 @@ Da solche Änderungen in der Vergangenheit leider zu ausgedehnten Streitereien z
 
 <!-- Das Editieren dieser Regeln ist erlaubt und erwünscht, beachtet aber bitte unbedingt die [Hinweise zum Editieren der Regeln]! -->
 
-Weiterlesen: [[einleitung]].
+Weiterlesen: [Einleitung][introduction-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Regeln&oldid=14085] -->

@@ -14,6 +14,6 @@ Mit diesem Befehl versucht die Einheit herauszufinden, welches Kraut in einer Re
 
 ## Siehe auch
 
-- [Kräuter][krauter-id]
+- [Kräuter][herbs-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=FORSCHE&oldid=16724] -->

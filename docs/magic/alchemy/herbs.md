@@ -9,18 +9,18 @@ alias:
 
 # Herbs
 
-**Herbs** are gathered with the order [`MAKE HERBS`][cmd-make].  
+**Herbs** are gathered with the order [`MAKE HERBS`][cmd-make-id].  
 
 Depending on the skill level in [herbalism][herbalism], you will gather more or less herbs in the region.  
 Each region have only one typ of herb.  
 Herbs grow back like trees;  
-if you are not careful, you can pick all the herbs in a region and then have to plant some again using [`GROW HERBS`][cmd-grow].  
+if you are not careful, you can pick all the herbs in a region and then have to plant some again using [`GROW HERBS`][cmd-grow-id].  
 If in doubt, you have to try out which herb has ever grown here.  
 
 Herbs are mainly used for [alchemy][alchemy-id].  
 Some [spells][magic-id] also need herbs as components.  
 
-With [`RESEARCH HERBS`][cmd-research] you can find out approximately how many herbs grow in the region;  
+With [`RESEARCH HERBS`][cmd-research-id] you can find out approximately how many herbs grow in the region;  
 this requires herbalism level 7 or higher.  
 
 Result will be something like :
@@ -36,27 +36,51 @@ Herbs will rot with time.
 
 ## List of herbs
 
+[](){ #herbs-bubblemorel-id }
+
 ### Bubblemorel
+
+[](){ #herbs-bugleweed-id }
 
 ### Bugleweed
 
+[](){ #herbs-cave-lichen-id }
+
 ### Cave lichen
+
+[](){ #herbs-cobalt-fungus-id }
 
 ### Cobalt fungus
 
+[](){ #herbs-elvendear-id }
+
 ### Elvendear
+
+[](){ #herbs-fjord-fungus-id }
 
 ### Fjord fungus
 
+[](){ #herbs-flatroot-id }
+
 ### Flatroot
+
+[](){ #herbs-gapgrowth-id }
 
 ### Gapgrowth
 
+[](){ #herbs-ice-begonia-id }
+
 ### Ice begonia
+
+[](){ #herbs-knotroot-id }
 
 ### Knotroot
 
+[](){ #herbs-mandrake-id }
+
 ### Mandrake
+
+[](){ #herbs-owlsgaze-id }
 
 ### Owlsgaze
 
@@ -64,19 +88,35 @@ Herbs will rot with time.
 
 ### Peyote
 
+[](){ #herbs-rock-weed-id }
+
 ### Rock weed
+
+[](){ #herbs-sand-reeker-id }
 
 ### Sand reeker
 
+[](){ #herbs-snowcrystal-petal-id }
+
 ### Snowcrystal petal
+
+[](){ #herbs-spider-ivy-id }
 
 ### Spider ivy
 
+[](){ #herbs-tangy-temerity-id }
+
 ### Tangy temerity
+
+[](){ #herbs-waterfinder-id }
 
 ### Waterfinder
 
+[](){ #herbs-white-hemlocks-id }
+
 ### White hemlocks
+
+[](){ #herbs-windbag-id }
 
 ### Windbag
 
@@ -100,10 +140,6 @@ Herbs will rot with time.
 
 </div>
 
-Continue reading: [[orders]].
+Continue reading:  [orders][orders-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Kräuter/en&oldid=13449] -->
-
-[cmd-grow]: [[cmd-grow]]
-[cmd-make]: [[cmd-make]]
-[cmd-research]: [[cmd-research]]

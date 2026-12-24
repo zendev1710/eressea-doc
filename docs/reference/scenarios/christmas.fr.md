@@ -3,7 +3,7 @@
 alias: noel
 ---
 
-[](){ #noel-id }
+[](){ #christmas-fr-id }
 
 # Noël
 

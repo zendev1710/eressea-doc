@@ -1,11 +1,9 @@
 ---
 # cSpell:locale fr
 alias: ecoles-de-magie
-title: Écoles de Magie
 ---
 
-<!-- markdownlint-disable MD025 -->
-[](){ #ecoles-de-magie-id }
+[](){ #schools-of-magic-fr-id }
 
 # Écoles de Magie
 

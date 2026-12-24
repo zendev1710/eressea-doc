@@ -3,16 +3,18 @@
 alias: faction-pool
 ---
 
+[](){ #faction-pool-id }
+
 # Faction pool
 
 The faction pool contains some special items that are usually placed there by the game management on special occasions (e.g. Christmas, Eressea anniversaries).
-Using the [`CLAIM`][cmd-claim] command, any unit can claim items from the faction pool.
+Using the [`CLAIM`][cmd-claim-id] command, any unit can claim items from the faction pool.
 It is not possible to put it back.
 
 The point of the faction pool is that you can decide for yourself which unit should use a certain item.
 In most cases, items in the faction pool have special magical powers.
 
-You can get information about it using [`SHOW`][cmd-show].
+You can get information about it using [`SHOW`][cmd-show-id].
 This also works if the item is still in the faction pool.
 However, this information is often vague and you usually have to explore the effects yourself.
 
@@ -27,11 +29,8 @@ Some items that have been placed in the faction pool so far:
 - [Shell][shell] (receive colonies that reach the mussel plateau for the first time, 11. December 2005)
 
 !!! note
-    The faction pool should not be confused with the [[items-pool]] and the [silver pool][the-silver-pool], which virtually contain all of the unit items or silver of a faction in a region.
+    The faction pool should not be confused with the [items pool][items-pool-id] and the [silver pool][the-silver-pool], which virtually contain all of the unit items or silver of a faction in a region.
 
 Continue reading: [money][money].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteipool&oldid=14411] -->
-
-[cmd-claim]: [[cmd-claim]]
-[cmd-show]: [[cmd-show]]

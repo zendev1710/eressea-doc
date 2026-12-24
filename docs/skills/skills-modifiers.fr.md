@@ -1,9 +1,8 @@
 ---
 # cSpell:locale fr
-alias: modificateurs-de-competences
 ---
 
-[](){ #modificateurs-de-competences-id }
+[](){ #skills-modifiers-fr-id }
 
 # Modificateurs de compétences
 

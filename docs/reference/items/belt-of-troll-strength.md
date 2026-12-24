@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: belt-of-troll-strength
 ---
 
 [](){ #belt-of-troll-strength-id }

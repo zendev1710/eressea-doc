@@ -9,7 +9,7 @@ alias: cmd-learn-auto
 
 **`LEARN AUTO`**` `*`skill`*  
 
-Through the order, the server attempts to automate [learning][cmd-learn] and [teaching][cmd-teach] in a region for all units in a faction using this order for this skill.  
+Through the order, the server attempts to automate [learning][cmd-learn-id] and [teaching][cmd-teach-id] in a region for all units in a faction using this order for this skill.  
 However, a mixture of TEACH and LEARN AUTO is not possible.  
 
 If several units in a region give the `LEARN AUTO <skill>` order, e.g. `LEARN AUTO sailing`, then the server selects those units from these units that have to teach so that the rest get the maximum learning output.  
@@ -46,6 +46,3 @@ Block for `LEARN AUTO` consists of a maximum of 128 units per region and skill.
 If more units of a faction in a region give the order, a second block is formed that sets up a teaching/learning chain independently of the first.
 
 <!-- From [https://wiki.eressea.de/index.php?title=LEARN\_AUTO&oldid=15393] -->
-
-[cmd-learn]: [[cmd-learn]]
-[cmd-teach]: [[cmd-teach]]

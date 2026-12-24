@@ -3,6 +3,8 @@
 alias: reserve-de-faction
 ---
 
+[](){ #faction-pool-fr-id }
+
 # Réserve de faction
 
 La réserve de faction contient des objets spéciaux, généralement placés là par le maître du jeu pour des occasions particulières (par exemple, Noël, les anniversaires d'Eressea).  
@@ -27,7 +29,7 @@ Voici quelques objets qui ont été placés dans la réserve de faction jusqu'à
 - [Coquillage][coquillage] (accueil des personnes qui atteignent le Plateau des Coquillages pour la première fois, le 11 Décembre 2005)
 
 !!! note
-    Ne pas confondre la réserve de faction avec la [réserve d'objets][reserve-d-objets-id] et la [réserve d'argent][reserve-d-argent-id], qui contiennent pratiquement tous les objets d'unité ou l'argent d'une faction dans une région.
+    Ne pas confondre la réserve de faction avec la [réserve d'objets][items-pool-fr-id] et la [réserve d'argent][reserve-d-argent-id], qui contiennent pratiquement tous les objets d'unité ou l'argent d'une faction dans une région.
 
 Poursuivre la lecture : [l'argent][argent].
 

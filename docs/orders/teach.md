@@ -23,7 +23,7 @@ Several teachers can also teach a large group of students.
 The skill to be taught must **not** be specified - the skill that the learning unit learns is automatically taught.  
 These can also be different skills, provided the teacher has mastered these skills sufficiently better than the students.  
 
-If you want to teach units from other factions, you must have received the [`HELP GUARD`][cmd-help] order from that faction or the unit to be taught must [contact][cmd-contact] the teacher.  
+If you want to teach units from other factions, you must have received the [`HELP GUARD`][cmd-help-id] order from that faction or the unit to be taught must [contact][cmd-contact-id] the teacher.  
 
 **Example**:
 
@@ -31,13 +31,9 @@ If you want to teach units from other factions, you must have received the [`HEL
 TEACH xxxx yyyy TEMP 2 zzzz
 ```
 
-Through the [`LEARN-AUTO`][cmd-learn-auto] order, the server attempts to automate learning and teaching in a region within a faction.  
+Through the [`LEARN-AUTO`][cmd-learn-auto-id] order, the server attempts to automate learning and teaching in a region within a faction.  
 
 !!! warning "Caution"
     A mixture of `TEACH` and `LEARN AUTO` by unis of the same faction is not possible.
 
 <!-- From [https://wiki.eressea.de/index.php?title=TEACH&oldid=16726] -->
-
-[cmd-contact]: [[cmd-contact]]
-[cmd-help]: [[cmd-help]]
-[cmd-learn-auto]: [[cmd-learn-auto]]

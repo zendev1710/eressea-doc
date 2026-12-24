@@ -1,9 +1,8 @@
 ---
 # cSpell:locale fr
-alias: reserve-d-objets
 ---
 
-[](){ #reserve-d-objets-id }
+[](){ #items-pool-fr-id }
 
 # Réserve d'objets
 
@@ -204,6 +203,6 @@ Il y avait des réglages séparés pour l'argent et les autres objets.
 - [`RESERVE`][cmd-reserve-fr-id]
 - [Séquence des ordres][orders-sequence-fr-id]
 
-Poursuivre la lecture : la [guerre][guerre].
+Poursuivre la lecture : la [guerre][war-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Materialpool&oldid=17006] -->

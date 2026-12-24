@@ -199,7 +199,7 @@ La date de l'email (Date : en-tête) fait office d'ordre.
 
 ## Voir aussi
 
-- [Le Monde d'Eressea][le-monde-d-eressea-id]
+- [Le Monde d'Eressea][world-fr-id]
 - [Premier tour][premier-tour]
 - [Ordres][ordres]
 

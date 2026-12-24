@@ -3,12 +3,14 @@
 alias: movement
 ---
 
+[](){ #movement-id }
+
 # Movement
 
 There are several modes of movement in Eressea: Walking, riding on horses, or sailing over oceans on ships.  
 Sometimes you may even fly or swim.  
 
-For alle modes the orders [`MOVE`][cmd-move] or [`ROUTE`][cmd-route] are used.  
+For alle modes the orders [`MOVE`][cmd-move-id] or [`ROUTE`][cmd-promote-id] are used.  
 
 !!! info "Information"
     The unit of weight is the **lbs**.  
@@ -96,16 +98,16 @@ If the regions are connected by [road][roads-id], it is possible to move up **to
 Movement is only possible in six directions: north-east (NE), north-west (NW), east (E), west (W), south-east (SE) and south-west (SW).  
 It is not possible to move straight north or south.  
 
-The order [`CARRY <passenger-unit>`][cmd-carry] allows units to transport other units while moving.  
-The unit that is to be carried must have the order [`RIDE <transporting-unit>`][cmd-ride].  
+The order [`CARRY <passenger-unit>`][cmd-carry-id] allows units to transport other units while moving.  
+The unit that is to be carried must have the order [`RIDE <transporting-unit>`][cmd-ride-id].  
 
 Units that do not have the riding skill can still be transported along on horses or carts with this combination of orders.  
 Of course, the carrying units must have enough capacity for the passengers and their equipment.  
 
-Using [`FOLLOW UNIT <followee>`][cmd-follow] or `FOLLOW SHIP <followed-ship>` is mostly equivalent to the unit using the [`MOVE`][cmd-move] order itself, if the the followed unit also has a movement order.  
+Using [`FOLLOW UNIT <followee>`][cmd-follow-id] or `FOLLOW SHIP <followed-ship>` is mostly equivalent to the unit using the [`MOVE`][cmd-move-id] order itself, if the the followed unit also has a movement order.  
 The followers must carry their own weight.  
 
-Travelling units may be stopped from passing through a region by guarding units (siehe [`GUARD`][cmd-guard]).  
+Travelling units may be stopped from passing through a region by guarding units (siehe [`GUARD`][cmd-guard-id]).  
 
 If the cargo (including any passengers) is too heavy for a unit or ship, it cannot move.  
 The total weight of the transported units and their goods and equipment, including silver, is checked against the carrying capacity (check [this table][items-id] to find out the weight of items).
@@ -164,13 +166,6 @@ If a unit has several horses and carts, their transport capacity is simply added
 - [Ships][ships-id]
 - [Roads][roads-id]
 
-Continue reading: [Sailing][sailing-id].
+Continue reading: [sailing][sailing-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Reisen/en&oldid=16637] -->
-
-[cmd-carry]: [[cmd-carry]]
-[cmd-follow]: [[cmd-follow]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-move]: [[cmd-move]]
-[cmd-ride]: [[cmd-ride]]
-[cmd-route]: [[cmd-route]]

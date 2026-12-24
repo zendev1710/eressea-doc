@@ -9,7 +9,7 @@ alias: cmd-claim
 
 **`CLAIM`**` `*`Number Item`*
 
-Claims items from the [[faction-pool]].
+Claims items from the [faction pool][faction-pool-id].
 
 The items in the faction pool can be claimed by any faction unit, regardless of where it is located.  
 
@@ -20,13 +20,10 @@ The faction pool is only used by the game master to give the player special item
 The faction pool or the `CLAIM` order will not be needed often.  
 
 The items go to the unit that gave the `CLAIM` order.  
-The item can be passed on directly in the same round, but it cannot be [used][cmd-use] until the following week.  
+The item can be passed on directly in the same round, but it cannot be [used][cmd-use-id] until the following week.  
 
 !
 !!! warning "Caution"
-    Do not confuse this with the [[items-pool]], which you have to access with [`RESERVE`][cmd-reserve]!
+    Do not confuse this with the [items pool][items-pool-id], which you have to access with [`RESERVE`][cmd-reserve-id]!
 
 <!-- From [https://wiki.eressea.de/index.php?title=CLAIM&oldid=3992] -->
-
-[cmd-reserve]: [[cmd-reserve]]
-[cmd-use]: [[cmd-use]]

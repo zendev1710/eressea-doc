@@ -11,7 +11,7 @@ alias: cmd-recruit-fr
 
 Cela implique l'embauche de nouvelles personnes parmi les paysans de la région.  
 
-Selon le [peuple][races-fr-id] auquel appartient votre faction, vous devez dépenser entre 40 et 150 Silver en [coût de recrutement][modificateurs-de-competences-id] par personne embauchée.  
+Selon le [peuple][races-fr-id] auquel appartient votre faction, vous devez dépenser entre 40 et 150 Silver en [coût de recrutement][skills-modifiers-fr-id] par personne embauchée.  
 L'unité qui recrute de nouveaux membres doit posséder cet argent.  
 Lorsqu'une nouvelle unité est créée, vous devez lui donner l'argent nécessaire pour qu'elle puisse recruter.  
 Si l'unité qui recrute n'a pas assez d'argent, elle l'obtient de la [réserve d'argent][reserve-d-argent-id].  

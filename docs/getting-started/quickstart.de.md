@@ -43,7 +43,7 @@ Eine Einheit kann pro Woche nur **einen langen Befehl** ausführen, aber beliebi
 Siehe [lange und kurze Befehle][armed-de-id] und die [Befehlsliste][kurzbeschreibung].
 
 !!! warning "Achtung"
-    Ein [Kampf][krieg] kann eine lange Aktion verhindern, auch wenn du selbst niemanden angegriffen hast: Eine Schlacht in einer Region, die du nicht [bewachst][cmd-guard-de-id], blockiert den langen Befehl **aller** angegriffenen Einheiten. Bewache deine Regionen ab der ersten Woche, in der deine Partei angegriffen werden kann.
+    Ein [Kampf][war-de-id] kann eine lange Aktion verhindern, auch wenn du selbst niemanden angegriffen hast: Eine Schlacht in einer Region, die du nicht [bewachst][cmd-guard-de-id], blockiert den langen Befehl **aller** angegriffenen Einheiten. Bewache deine Regionen ab der ersten Woche, in der deine Partei angegriffen werden kann.
 
 ## 4. Überleben
 

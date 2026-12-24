@@ -330,10 +330,10 @@ Pour une unité `TEMP` (particulièrement pertinente lors du recrutement), l'uni
 - [`GIVE`][cmd-give-fr-id]
 - [`RESERVE`][cmd-reserve-fr-id]
 - [`RECRUIT`][cmd-recruit-fr-id]
-- [La réserve d'objets][reserve-d-objets-id]
+- [La réserve d'objets][items-pool-fr-id]
 - [Discrétion][discretion-id]
 - [`GUARD`][cmd-guard-fr-id]
 
-Poursuivre la lecture : [la réserve d'objets][reserve-d-objets-id].
+Poursuivre la lecture : [la réserve d'objets][items-pool-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Geld/fr&oldid=16925] -->

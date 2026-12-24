@@ -65,7 +65,7 @@ Doch selbst der dichteste Wald wirft für einige wenige genügend Früchte, Wurz
 10&nbsp;% der Arbeitsplätze in einer Region, jedoch nicht mehr als 200, werden daher nie von Bäumen oder Schösslingen blockiert.  
 Wird die Zahl vorhandener Arbeitsplätze überschritten, können auch keine Spieler-Einheiten in dieser Region mehr arbeiten.  
 
-In Gletschern, Sümpfen und Wüsten ist Straßenbau nur möglich, wenn dort spezielle [Gebäude][andere-gebaude-id] stehen.  
+In Gletschern, Sümpfen und Wüsten ist Straßenbau nur möglich, wenn dort spezielle [Gebäude][other-buildings-de-id] stehen.  
 
 [^1]: Ab einer Gesamtzahl von 600 Bäumen und/oder Schösslingen gilt eine Ebene als Wald
 

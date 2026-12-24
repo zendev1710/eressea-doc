@@ -10,7 +10,7 @@
 
 Befördert eine Einheit der eigenen Parteirasse zum Helden.  
 
-Helden sind besonders stark im [Kampf][krieg].  
+Helden sind besonders stark im [Kampf][war-de-id].  
 Sie attackieren in jeder Kampfrunde 5 mal.  
 Darum lohnt sich die Beförderung von Einheiten mit Kampftalenten zum Helden.  
 

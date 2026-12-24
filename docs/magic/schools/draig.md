@@ -209,7 +209,7 @@ With the help of this spell, the mage can transfer his own aura at a ratio of 2:
 
 `COMBATSPELL [LEVEL n] "Astral Chaos"`  
 
-### Create a [[belt-of-troll-strength]]
+### Create a [Belt of Troll Strength][belt-of-troll-strength-id]
 
 :   This magical artifact grants the wearer the strength of a full-grown cave troll.  
     Its carrying capacity increases 50 times and the increased strength and troll-tough skin will also have a positive effect in combat.
@@ -293,7 +293,7 @@ With the help of this spell, the mage can transfer his own aura at a ratio of 2:
 
 `CAST [LEVEL n] "Summon Shadowmasters"`  
 
-### Create a [[flaming-sword]]
+### Create a [Flaming Sword][flaming-sword-id]
 
 :   "And so rub the blood of a fierce fighter into the steel of the blade and begin the invocation of the Spheres of Chaos.  
     And if you have done everything to please them, they will send one of their own to imbue the sword with his power..."

@@ -29,6 +29,10 @@ Die minimale Lernzeit beträgt eine Woche.
 Die maximale Lernzeit übersteigt (2 x neue Stufe − 1) nicht.  
 Diese Extremwerte kommen weniger häufig vor als die durchschnittliche Dauer.
 
+[](){ #skills-progression-by-use-de-id }
+
+## Fortschritt durch Anwendung
+
 **Beispiele:** Das Aufsteigen von Stufe 3 nach Stufe 4 dauert im Schnitt 4 Wochen, jedoch manchmal nur eine Woche und manchmal bis zu 7 Wochen.  
 Eine [Zwergeneinheit][zwerge] mit Bergbau 3 im Report hat "roh" eigentlich Stufe 1, da Zwerge auf Bergbau einen Modifikator von +2 haben.  
 Sie benötigt für den Aufstieg im Talent Bergbau von Stufe 3 nach Stufe 4 im Schnitt zwei Wochen.
@@ -67,7 +71,7 @@ Hier solltest du also ggf. durch Umstrukturieren der Lehrer-Einheiten "klare Ver
 Beim Befehl [LERNE AUTO][cmd-learn-auto-de-id] versucht der Server, das Lernen und Lehren in einer Region zu automatisieren.  
 Da dies allerdings durch eine einfache Heuristik bewirkt wird, ist nicht garantiert, dass hier eine (dauerhaft) optimale Lernkette entsteht.  
 
-[Magie][magie-de-id], [Alchemie][skill-alchemy-de-id], [Kräuterkunde][skill-krauterkunde-id], [Spionage][skill-spionage-id] und [Taktik][taktik] zu erlernen ist besonders schwer und aufwendig.  
+[Magie][magie-de-id], [Alchemie][skill-alchemy-de-id], [Kräuterkunde][skill-krauterkunde-id], [Spionage][skill-spionage-id] und [Taktik][skill-tactics-de-id] zu erlernen ist besonders schwer und aufwendig.  
 Spionage zu erlernen kostet 100 Silber pro Person und Runde, Alchemie, Kräuterkunde und Taktik sogar 200 Silber pro Person und Woche.  
 Das Erlernen von Magie kostet auf hohen Stufen leicht mehrere Tausend Silber (siehe [Tabelle][magie-de-id]).  
 Die Einheit, welche eines dieser Talente lernt, muss dieses Silber bei sich tragen.  
@@ -150,7 +154,7 @@ Reiten ist zudem auch im [Kampf][kriegstabellen] nützlich.
 
 ### Kampftalente
 
-Die Waffentalente Armbrustschießen, Bogenschießen, Hiebwaffen, Katapultbedienung, Stangenwaffen und Waffenloser Kampf, sowie die besonderen Talente Ausdauer, Reiten und Taktik sind im [Krieg][krieg] besonders relevant, sei es gegen andere Parteien oder Monster.
+Die Waffentalente Armbrustschießen, Bogenschießen, Hiebwaffen, Katapultbedienung, Stangenwaffen und Waffenloser Kampf, sowie die besonderen Talente Ausdauer, Reiten und Taktik sind im [Krieg][war-de-id] besonders relevant, sei es gegen andere Parteien oder Monster.
 
 Weiterlesen: [Liste der Talente][liste-der-talente].
 

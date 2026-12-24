@@ -30,7 +30,7 @@ Note: (*) In order not to make things unnecessarily complicated, we speak of peo
 ## Involved factions
 
 According to the battle report, the following factions were involved.  
-It cannot be ruled out that some participants took part in this battle under [false banner][cmd-hide].  
+It cannot be ruled out that some participants took part in this battle under [false banner][cmd-hide-id].  
 The most likely candidate is the Mist Sea Man Gornt (mwq4), who posed as a dancer in the storm, but was most likely an Aquazone.  
 
 On pages **Tirawons** 15 peoples fought:  
@@ -94,5 +94,3 @@ The ones with (*) marked factions appear twice each.
 <!-- From [https://wiki.eressea.de/index.php?title=Pentagramm\_und\_Tirawon&oldid=3551] -->
 
 [Detailed report from Tirawon's perspective]: https://web.archive.org/web/20041103110058/http://members.chello.at/r.lang/eressea/pentagramm/index.html
-
-[cmd-hide]: [[cmd-hide]]

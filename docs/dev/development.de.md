@@ -27,7 +27,7 @@ Ein guter Anlaufpunkt für Diskussionen ist die [E-Client Liste] und die Magella
 
 ## Formate
 
-- [[cr-format-de]]
+- [CR Format][cr-format-de-id]
 
 ## Skripte
 
@@ -44,12 +44,12 @@ Natürlich sind aber auch Links auf (toolspezifische) Skriptsammlungen hilfreich
 
 ### Wiederkehrende Fragestellungen
 
-- [[automatisierung-handel]]
-- [[automatisierung-transport]]
-- [[automatisierung-lernketten]]
+- [Automatisierung Handel][trading-automation-de-id]
+- [Automatisierung Transport][transport-automation-de-id]
+- [Automatisierung Lernketten][automation-of-learning-chains-de-id]
 - [Produktion][production-de-id]
-- [[automatisierung-wegfindung]]
-- [[automatisierung-ereignissreaktion]]
+- [Automatisierung Wegfindung][pathfinding-automation-de-id]
+- [Automatisierung Ereignissreaktion][event-response-automation-de-id]
 
 ### Optimierungsprobleme
 
@@ -58,10 +58,10 @@ Dabei trifft man viele grundlegende Optimierungprobleme an.
 
 Für (angehende) Informatiker genau das richtige sich in der Praxis mit Alorithmen zu beschäftigen, die solche Optimierungsprobleme in angemessener Zeit lösen.  
 
-- [Wegfindung / Routenberechnung][automatisierung-wegfindung] ([A*-Algorithmus])
-- [Optimierung von Lernketten][optimierung-lernketten] (A*-Algorithmus, [Rucksackproblem])
-- [Transport- und Handelssysteme][optimierung-transport] (Handelsreisender, Rucksackproblem)
-- [[optimierung-transport]] (Rucksackproblem)
+- [Wegfindung / Routenberechnung][pathfinding-optimisation-de-id] ([A*-Algorithmus])
+- [Optimierung von Lernketten][learning-chain-optimisation-de-id] (A*-Algorithmus, [Rucksackproblem])
+- [Transport- und Handelssysteme][transport-optimisation-de-id] (Handelsreisender, Rucksackproblem)
+- [Optimierung Produktion][production-optimisation-de-id] (Rucksackproblem)
 
 <!-- From [https://wiki.eressea.de/index.php?title=Entwicklung&oldid=8216] -->
 

@@ -68,7 +68,7 @@ But even the densest forest yields enough fruit, roots or mushrooms for a few pe
 10% of the jobs in a region, but no more than 200, are therefore never blocked by trees or saplings.  
 If the number of available jobs is exceeded, no more player units can work in this region.  
 
-In glaciers, swamps and deserts, road construction is only possible if there are [special buildings][other-buildings].  
+In glaciers, swamps and deserts, road construction is only possible if there are [special buildings][other-buildings-id].  
 
 [^1]: despite many trees.
 [^2]: from a total number of 600 trees and/or saplings, a level is considered a forest

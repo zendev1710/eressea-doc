@@ -3,6 +3,8 @@
 alias: deplacements
 ---
 
+[](){ #movement-fr-id }
+
 # Déplacements
 
 Il existe plusieurs façons de se déplacer : à pied, à cheval, ou en bateau sur les océans.  
@@ -101,7 +103,7 @@ Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chari
 Le poids des objets les plus courants est répertorié dans le [tableau récapitulatif des objets][production-des-objets-synthese-id].  
 
 !!! note "Note"
-    Les [potions][potions-fr-id], [plantes][plantes-id]{title="Herbs"} et la plupart des objets magiques (anneaux, amulettes...) ne pèsent rien.
+    Les [potions][potions-fr-id], [plantes][herbs-fr-id]{title="Herbs"} et la plupart des objets magiques (anneaux, amulettes...) ne pèsent rien.
 
 ## Déplacement par voie terrestre
 

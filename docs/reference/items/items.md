@@ -79,7 +79,7 @@ Weight, skill and raw material requirements.
 - [Resources][resources]
 - [Roads][roads-id]
 - [Buildings][buildings-id]
-- [War tables][war-tables]
+- [War tables][tables-war-id]
 
 Continue reading: [roads][roads-id].
 

@@ -11,7 +11,7 @@ alias: sending-orders
 
 In addition to your own email access, you don't need much to play Eressea.  
 
-To edit the [[orders]], a simple text editor is sufficient.  
+To edit the [orders][orders-id], a simple text editor is sufficient.  
 Under UNIX/Linux e.g. VI or EMACS, under Windows Notepad also works.  
 The important thing is: the editor should only make a line break where you actually enter one.  
 Under no circumstances should lines that are too long be wrapped independently, otherwise orders may not be executed correctly.  
@@ -28,7 +28,7 @@ Here is a list of the most famous ones:
 - [ECheck][echeck-id]
 - [ehmv][ehmv-id]
 - [Magellan][magellan-id]
-  - [[extended-commands]]
+  - [Extended Commands][extended-commands-id]
   - [fftools][fftools-id]
 - [Vorlage][vorlage-id]
 
@@ -111,8 +111,8 @@ Mails an Eressea
 
 ## What you need to consider when entering data
 
-Each move must begin with the line [`ERESSEA xxx "password"`][cmd-eressea]. xxx is your own faction number, and "password" is the faction's password.  
-Each turn must be ended with the [[cmd-next]] keyword.  
+Each move must begin with the line [`ERESSEA xxx "password"`][cmd-eressea-id]. xxx is your own faction number, and "password" is the faction's password.  
+Each turn must be ended with the [`NEXT`][cmd-next-id] keyword.  
 
 All orders are issued per unit, even if they are orders that affect the faction as a whole; someone has to do it.  
 
@@ -141,9 +141,9 @@ NEXT
 
 The first line with the ECHECK is for the syntax checker.  
 It recognizes this line and uses the parameters of the line.  
-With the -z, the people and their assets from the comment behind the command [[cmd-unit]] are evaluated.
-Income with [[cmd-work]] (usually 11 silver each per person), [tax][cmd-tax] and [[cmd-entertain]] (20 silver per person) are also taken into account.  
-Expensive skills such as [`LEARN MAGIC`][cmd-learn] and units that move silver with [[cmd-move]] are then evaluated and warnings are issued if there is too little silver.  
+With the -z, the people and their assets from the comment behind the command [`UNIT`][cmd-unit-id] are evaluated.
+Income with [`WORK`][cmd-work-id] (usually 11 silver each per person), [tax][cmd-tax-id] and [`ENTERTAIN`][cmd-entertain-id] (20 silver per person) are also taken into account.  
+Expensive skills such as [`LEARN MAGIC`][cmd-learn-id] and units that move silver with [`MOVE`][cmd-move-id] are then evaluated and warnings are issued if there is too little silver.  
 The `-w4` is the “warning level”, 4 means being particularly picky.  
 And finally, the `-r100` says that the recruitment cost of this faction is 100 silver per person.  
 
@@ -151,9 +151,9 @@ The line `; ECHECK WAGE 12` is also for ECheck and sets the wage for work in th
 
 It can be seen that people from Unit 32 will starve: 30 silver is not enough for five people.  
 However, with the ECheck parameter `-z -w4` used above, ECheck will notice this and issue a warning.  
-The unit should either earn money (e.g. with [[cmd-entertain]] if it already has the entertainment skill, otherwise with [[cmd-work]]) or another unit with enough silver should move to region 5.3.
+The unit should either earn money (e.g. with [`ENTERTAIN`][cmd-entertain-id] if it already has the entertainment skill, otherwise with [`WORK`][cmd-work-id]) or another unit with enough silver should move to region 5.3.
 
-All [[orders]] can be abbreviated.  
+All  [orders][orders-id] can be abbreviated.  
 The computer simply takes the first word that corresponds to the order entered:
 
 - `MO S` can mean either `MOVE SOUTHEAST` or `MOVE SOUTHWEST` to the computer, in which case the computer ignores all further orders!
@@ -182,9 +182,9 @@ If character strings are required for the orders (e.g. for the name), they must 
 If necessary, these character strings can span multiple lines as long as they are extended as described above.  
 Between the quotation marks, multiple spaces, line breaks and tabs are always compressed to one space each.  
 
-Any text that follows a semicolon (`;`) is considered a [comment][cmd-comment].  
+Any text that follows a semicolon (`;`) is considered a [comment][cmd-comment-id].  
 Comments can make it much easier to understand the moves you made next time.  
-If you write comments using the [comment order `//`][cmd-comment-with-slashes], the comment is automatically included in the [move template][orders] of the next round.  
+If you write comments using the [comment order `//`][cmd-comment-with-slashes-id], the comment is automatically included in the [move template][orders] of the next round.  
 
 Multiple trains can be sent in.  
 You can certainly send in orders for only a few units and thus save yourself and the server transfer volume.  
@@ -193,21 +193,13 @@ The date of the email (Date: header) is used as the order.
 
 ## See also
 
-- [The World of Eressea][world]
+- [The World of Eressea][world-id]
 - [The first round][first-round-id]
-- [[orders]]
+- [Orders][orders-id]
 
 Continue reading: [Code of Conduct][code-of-conduct].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehle\_einschicken&oldid=16786] -->
 
 [eressea-server@kn-bremen.de]: mailto:eressea-server@kn-bremen.de
-
 [Notepad++]: http://notepad-plus.sourceforge.net/
-
-[cmd-comment]: [[cmd-comment]]
-[cmd-comment-with-slashes]: [[cmd-comment-with-slashes]]
-[cmd-eressea]: [[cmd-eressea]]
-[cmd-learn]: [[cmd-learn]]
-[cmd-tax]: [[cmd-tax]]
-[cmd-work]: [[cmd-work]]

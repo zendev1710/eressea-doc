@@ -458,7 +458,7 @@ Plantes nécessaires pour concocter cette potion :
 
 </div>
 
-Poursuivre la lecture : [plantes][plantes-id].
+Poursuivre la lecture : [plantes][herbs-fr-id].
 
 [^1]: Le [sang de paysan][sang-de-paysan]{title="Peasant blood"} agit sur l'unité, mais tous les démons de la faction dans la région s'en servent s'il en reste.  
     Il suffit donc d'en équiper une unité (par région), tant qu'elle boit assez de sang de paysan pour tous les démons.

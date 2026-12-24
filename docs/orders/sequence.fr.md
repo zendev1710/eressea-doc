@@ -76,7 +76,7 @@ La nouvelle unité est d'abord créée, ne se bat pas, reçoit 300 Silver, recru
 
 Les ordres de rang égal émanant de différentes unités sont normalement traités dans l'ordre dans lequel ils apparaissent dans le rapport.  
 Ainsi, par exemple, d'abord tous les ordres `GIVE` de la première unité, puis tous les ordres `GIVE` de la deuxième unité, ensuite tous les ordres `RECRUIT` de la première unité, puis de la seconde et ainsi de suite.  
-La [réserve d'objets][reserve-d-objets-id] fonctionne également généralement dans cet ordre : les unités placées en premier dans l'ordre au NR sont d'abord « interrogées » pour savoir si elles peuvent donner un objet.  
+La [réserve d'objets][items-pool-fr-id] fonctionne également généralement dans cet ordre : les unités placées en premier dans l'ordre au NR sont d'abord « interrogées » pour savoir si elles peuvent donner un objet.  
 Cependant, la prévalence peut être modifiée par certains ordres.  
 Ceux-ci incluent `ENTER, LEAVE, MAKE TEMP, GIVE CONTROL` et `GIVE SHIP`.  
 Le comportement exact n'est pas garanti ! Par conséquent, en cas de doute, vous devez donner des ordres de telle manière que l'ordre des unités ne joue aucun rôle.

@@ -25,7 +25,7 @@ Dies ist quasi ein ständiges [`KONTAKTIERE`][cmd-contact-de-id] für [`GIB`][cm
 
 ## `HELFE KÄMPFE`
 
-Eigene kampfbereite Einheiten (solche mit Kampfstatus vorne und hinten) werden mit in einen [kampf][krieg] eingreifen, wenn die alliierte Partei angegriffen wird.
+Eigene kampfbereite Einheiten (solche mit Kampfstatus vorne und hinten) werden mit in einen [kampf][war-de-id] eingreifen, wenn die alliierte Partei angegriffen wird.
 
 ## `HELFE SILBER`
 
@@ -44,7 +44,7 @@ Schließlich wird hiermit alliierten Parteien erlaubt, eigene Burgen und Schiffe
 
 ## `HELFE PARTEITARNUNG`
 
-Wenn man eigene Einheiten mit [cmd-tarne|TARNE PARTEI NUMMER xx-de-id] mit einer anderen Parteikennung versieht, können Parteien, denen man diesen Helfe-Status gibt, die echte Partei trotzdem erkennen.
+Wenn man eigene Einheiten mit [`TARNE PARTEI NUMMER xyz`][cmd-hide-de-id] mit einer anderen Parteikennung versieht, können Parteien, denen man diesen Helfe-Status gibt, die echte Partei trotzdem erkennen.
 
 ## `HELFE ALLES`
 

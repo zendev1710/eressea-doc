@@ -3,7 +3,7 @@
 alias: andere-gebaeude
 ---
 
-[](){ #andere-gebaude-id }
+[](){ #other-buildings-de-id }
 
 # Andere Gebäude
 

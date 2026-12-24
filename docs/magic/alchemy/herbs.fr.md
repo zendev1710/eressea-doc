@@ -3,7 +3,7 @@
 alias: plantes
 ---
 
-[](){ #plantes-id }
+[](){ #herbs-fr-id }
 
 # Plantes
 

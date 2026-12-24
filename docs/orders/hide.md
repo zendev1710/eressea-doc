@@ -27,7 +27,7 @@ With `HIDE FACTION NOT` this anonymization will be cancelled again and other pla
 There is no easy way to see through this form of camouflage.  
 In order to appear to belong to your own faction again, you have to `number` your own faction number can be used.  
 The specified faction must be known to the faction issuing the order, i.e. appear in their report, otherwise the order will fail.
-Factions that receive [`HELP xyz FACTION DISGUISE`][cmd-help] from the unit's faction or group can see the unit's true faction affiliation.
+Factions that receive [`HELP xyz FACTION DISGUISE`][cmd-help-id] from the unit's faction or group can see the unit's true faction affiliation.
 
 So far, so simple.  
 
@@ -45,7 +45,7 @@ However, this camouflage comes with a few special features, which are listed her
   Now the iron dwarf attacks the river elf.
   This means that three armies appear in the battle report: the iron dwarves and two river elf armies.
 
-However, [`GROUP`][cmd-group] also has the side effect of having multiple armies.  
+However, [`GROUP`][cmd-group-id] also has the side effect of having multiple armies.  
 This way you can't see whether units are posing as a foreign faction or whether the person in question just has several groups.
 
 With `HIDE race` [demons][demons-id] can disguise themselves as another race.
@@ -56,6 +56,3 @@ With `HIDE race` [demons][demons-id] can disguise themselves as another race.
 - [Stealth][stealth-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=HIDE&oldid=15791] -->
-
-[cmd-group]: [[cmd-group]]
-[cmd-help]: [[cmd-help]]

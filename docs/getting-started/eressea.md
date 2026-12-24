@@ -46,7 +46,7 @@ A short time later, registration for new factions that would be launched in new 
 ## See also
 
 - [Eressea web site]
-- [[history-of-eressea]]
+- [History of Eressea][history-of-eressea-id]
 - [Regions and places in Tolkien's world]
 - [Bravo Screenfun, March 2002]
 

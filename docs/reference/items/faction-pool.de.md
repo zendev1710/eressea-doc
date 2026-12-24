@@ -3,6 +3,8 @@
 alias: parteipool
 ---
 
+[](){ #faction-pool-de-id }
+
 # Parteipool
 
 Der Parteipool enthält einige besondere Gegenständse, die in der Regel von der Spielleitung zu besonderen Anlässen (z.B. Weihnachten, Eressea-Jubiläen) dort abgelegt werden.  

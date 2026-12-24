@@ -9,8 +9,8 @@
 Players lead so-called **factions** on Eressea.  
 A faction initially consists of one, later sometimes many units.  
 These units consist of one, a few or even thousands of people from the [race][races-id] of the faction.  
-Each unit can have any number of items and silver, and can also learn all [[skills]] of Eressea.  
-You can give units [[orders]] every turn, which they will carry out as well as they can.
+Each unit can have any number of items and silver, and can also learn all [skills][skills-id] in Eressea.  
+You can give units  [orders][orders-id] every turn, which they will carry out as well as they can.
 
 You drop out of the game if your faction has no more members, that is, if all units are destroyed or disbanded, or if no orders have been received for five consecutive turns (5 NMR).
 
@@ -19,13 +19,13 @@ You drop out of the game if your faction has no more members, that is, if all un
 A faction starts a game with one **unit** consisting of one person with 2500 silver, 10 wood, 4 stones and a [race-specific starting gift][start-of-the-6th-world].
 
 !!! Tip
-    if you do not know what you have there, try the order [`SHOW "`*`Item`*`"`][cmd-show].
+    if you do not know what you have there, try the order [`SHOW "`*`Item`*`"`][cmd-show-id].
 
 This first person is not special in any way; they are just the first person belonging to your new faction.  
-You can [recruit][recruiting] new persons, and eventually produce [items][items-id], and build [buildings][buildings-id] and [ships][ships-id], tame [horses][horse-and-carriage], forge [weapons][war-tables] and so on.
+You can [recruit][recruiting] new persons, and eventually produce [items][items-id], and build [buildings][buildings-id] and [ships][ships-id], tame [horses][horse-and-carriage], forge [weapons][tables-war-id] and so on.
 
-New units are created by generating them with an existing unit using the [`MAKE TEMP`][cmd-make] order.  
-A new unit has no people, yet: you first have to [transfer][cmd-give] them from another unit or recruit them, which requires [money][expenses].  
+New units are created by generating them with an existing unit using the [`MAKE TEMP`][cmd-make-id] order.  
+A new unit has no people, yet: you first have to [transfer][cmd-give-id] them from another unit or recruit them, which requires [money][expenses].  
 Units created by units on ships or buildings will start inside the same ship or building.
 
 A faction can only have a certain number of units, known as the **unit limit**.  
@@ -66,18 +66,18 @@ You may use any language you feel comfortable with for naming and describing you
 The first unit in the example is a unit of the faction that received that report.  
 It consists of one human of that faction, which is not explicitly mentioned.  
 It has 20 silver and knows how to wield melee weapons: it has level 1 in this skill.  
-It masters [taxation][cmd-tax] at level 2 (for more on [[skills]] see the corresponding chapter).  
+It masters [taxation][cmd-tax-id] at level 2 (for more on [skills][skills-id] see the corresponding chapter).  
 As you can see, Konrad also has a sword.  
-"`TAX`" is his so-called [`DEFAULT`][cmd-default] order.  
+"`TAX`" is his so-called [`DEFAULT`][cmd-default-id] order.  
 If the unit is not given new orders for the next round, it will continue gathering taxes.  
 Only one default order is ever given in the NR, but units may sometimes have more than one.  
 They will be only listed in the CR or in the template orders.  
-More on this in the chapter on [[orders]].
+More on this in the chapter on  [orders][orders-id].
 
 Units have a "combat status", which is "front" in this case.  
-The details are explained in the chapter about [war][war-id] in the section on [combat rows][combat-rows] and the explanation of the order [`COMBAT`][cmd-combat].
+The details are explained in the chapter about [war][war-id] in the section on [combat rows][combat-rows] and the explanation of the order [`COMBAT`][cmd-combat-id].
 
-A unit may guard a region (for more on the consequences, see [`GUARD`][cmd-guard]).  
+A unit may guard a region (for more on the consequences, see [`GUARD`][cmd-guard-id]).  
 This will be noted with "guards the region" in the report.
 
 At last, a unit may be wounded by a [combat][war-id] or [Hunger][starvation].  
@@ -87,9 +87,9 @@ The next unit has the number 2ow, consists of a dwarf and has a horse and a silv
 This means that it has at least 500 silver.  
 If it had more than 5000 silver, you would see a "silverchest".  
 With less than 500 you wouldn't see anything for a foreign unit.  
-You cannot see which faction the unit belongs to because it is [cloaked][cmd-hide], that is, it does not reveal the faction it belongs to.  
+You cannot see which faction the unit belongs to because it is [cloaked][cmd-hide-id], that is, it does not reveal the faction it belongs to.  
 This is probably not a very smart choice for a "Botschafter" (ambassador), because you do not even get the E-Mail address of the faction now.  
-The only thing you can do is sending it a [`MESSAGE`][cmd-message].
+The only thing you can do is sending it a [`MESSAGE`][cmd-message-id].
 
 Finally you have some allied [trolls][trolls-id] carrying gems.  
 In addition to [humans][humans], [dwarves][dwarves], and [trolls][trolls-id], there are a lot of other races in Eressea.  
@@ -103,7 +103,7 @@ Most items are visible, but silver, herbs and magic items are not visible in det
 
 If a unit happens to have no persons at the [end of the round][orders-sequence] (be it from hunger, giving away persons or never getting them) it will be disbanded.  
 Her items go to a unit of your faction, if one is there, or to an allied faction otherwise.  
-(It must have [`HELP silver`][cmd-help] towards that faction and that faction must have `HELP GIVE` towards us.) Usually the first such unit in the order of the report will be selected for this.  
+(It must have [`HELP silver`][cmd-help-id] towards that faction and that faction must have `HELP GIVE` towards us.) Usually the first such unit in the order of the report will be selected for this.  
 If both options are not possible, silver and horses go to the region and all other items are lost.
 
 Player experience (Solthar):
@@ -113,20 +113,9 @@ But they were no longer under the control of their former faction.
 
 ## See also
 
-- [The faction pool][faction-pool]
-- [[orders]]
+- [The faction pool][faction-pool-id]
+- [Orders][orders-id]
 
 Continue reading: [races][races-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteien/en&oldid=16635] -->
-
-[cmd-combat]: [[cmd-combat]]
-[cmd-default]: [[cmd-default]]
-[cmd-give]: [[cmd-give]]
-[cmd-guard]: [[cmd-guard]]
-[cmd-help]: [[cmd-help]]
-[cmd-hide]: [[cmd-hide]]
-[cmd-make]: [[cmd-make]]
-[cmd-message]: [[cmd-message]]
-[cmd-show]: [[cmd-show]]
-[cmd-tax]: [[cmd-tax]]

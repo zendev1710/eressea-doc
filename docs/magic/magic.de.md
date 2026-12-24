@@ -7,11 +7,11 @@ alias: magie-de
 
 # Magie
 
-Magie ist ein mystischer und machtvoller Weg, Dinge zu verändern, zu erschaffen und kann im [Kampf][krieg] den Feind schwächen oder Verbündete stärken.
+Magie ist ein mystischer und machtvoller Weg, Dinge zu verändern, zu erschaffen und kann im [Kampf][war-de-id] den Feind schwächen oder Verbündete stärken.
 
 ## Das Studium der Magie
 
-Jede Partei muss sich für eines der fünf [[magiegebiete]] entscheiden: [Illaun][illaunzauber], [Tybied][tybiedzauber], [Gwyrrd][gwyrrdzauber], [Cerddor][cerddorzauber] oder [Draig][draigzauber].
+Jede Partei muss sich für eines der fünf [magiegebiete][schools-of-magic-de-id] entscheiden: [Illaun][illaunzauber], [Tybied][tybiedzauber], [Gwyrrd][gwyrrdzauber], [Cerddor][cerddorzauber] oder [Draig][draigzauber].
 Das Magiegebiet der Partei wird durch die allererste Einheit bestimmt, die in der Partei Magie lernt.
 Dies geschieht mit Hilfe des Befehls [LERNE MAGIE "Magiegebiet"][cmd-learn-de-id].
 In Folge heißt der Befehl nur noch [LERNE MAGIE][cmd-learn-de-id] und alle Magier einer [Partei][factions-de-id] erlernen dann automatisch das von der Partei gewählte Magiegebiet.
@@ -420,6 +420,6 @@ Zu den Anfangszeiten von Eressea waren die genauen Spruchlisten geheim, um "das 
 Inzwischen läuft Eressea aber so lange, dass es einen zu großen Nachteil für neue Spieler gegenüber Veteranen bedeuten würde, wenn die Sprüche nicht bekannt wären.  
 Deshalb gibt es nun eine [Liste aller Zauber][zauberliste] und [Zauberbeschreibungen][zauberbeschreibungen].
 
-Weiterlesen: [[magiegebiete]].
+Weiterlesen: [magiegebiete][schools-of-magic-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magie/de&oldid=16363] -->

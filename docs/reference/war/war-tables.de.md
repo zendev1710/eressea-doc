@@ -7,7 +7,7 @@ alias: kriegstabellen
 
 # Kriegstabellen
 
-Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][krieg].
+Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][war-de-id].
 
 [](){ #tabelle-waffen-id }
 
@@ -52,7 +52,7 @@ Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][krieg].
 - [Trolle][trolle] machen unbewaffnet mehr Schaden, können aber nicht zu Pferd kämpfen
 - [Orks][orks] kämpfen mit bestem Nahkampftalent -3
 - [Katzen][katzen] bekommen ihren üblichen Bonus, haben also unbewaffnet -1 auf Defensive
-- Manche Rassen (i.A. nur Monster und [[vertraute]]) können das Talent *Unbewaffneter Kampf* lernen und haben dann keinen Abzug, wenn sie ohne Waffe kämpfen
+- Manche Rassen (i.A. nur Monster und [Vertraute][vertraute]) können das Talent *Unbewaffneter Kampf* lernen und haben dann keinen Abzug, wenn sie ohne Waffe kämpfen
 
 *Legende:* `d` = Würfel (`1d11+1` = 2 bis 12 Schadenspunkte). `⌀` ist der Durchschnittsschaden.  
 `OB`/`DB` sind Offensiv-/Defensivbonus. Der Schaden zu Pferd gilt nur mit dem [Pferdebonus][boni-und-mali].  
@@ -62,7 +62,7 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 ## Ausdauer
 
-*HP-Bonus je [Ausdauer][skill-ausdauer-id]-Stufe. Formel und Rechner stehen unter [Krieg][krieg].*
+*HP-Bonus je [Ausdauer][skill-ausdauer-id]-Stufe. Formel und Rechner stehen unter [Krieg][war-de-id].*
 
 <div class="sortable" markdown="1">
 
@@ -103,7 +103,7 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 ## Rüstungen und Schilde
 
-*Relative, multiplikative Änderungen. Formel und Beispiel stehen unter [Krieg][krieg].*
+*Relative, multiplikative Änderungen. Formel und Beispiel stehen unter [Krieg][war-de-id].*
 
 <div class="sortable" markdown="1">
 
@@ -123,7 +123,7 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 ## Rasseneigenschaften
 
-*Natürliche Rüstung: Regeln stehen unter [Krieg][krieg].*
+*Natürliche Rüstung: Regeln stehen unter [Krieg][war-de-id].*
 
 <div class="sortable" markdown="1">
 

@@ -3,6 +3,8 @@
 alias: zauberbeschreibungen
 ---
 
+[](){ #description-of-spells-de-id }
+
 # Zauberbeschreibungen
 
 ## A
@@ -42,9 +44,9 @@ alias: zauberbeschreibungen
 :   Der Schwarzmagier kann mit diesem dunklen Ritual einen Riss in das Gefüge der Magie bewirken, der alle magische Kraft aus der Region reißen wird.  
     Alle magisch begabten in der Region werden einen Großteil ihrer Aura verlieren.  
 
-| Mag. |        Komponenten         | Stufe |  Art   | Rang | Schiff | Fern. |
-|:----:|:--------------------------:|:-----:|:------:|:----:|:------:|:-----:|
-|  D   | 35 aura, 1 [[drachenblut]] |   9   | Normal |  3   |        |       |
+| Mag. |                 Komponenten                 | Stufe |  Art   | Rang | Schiff | Fern. |
+|:----:|:-------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
+|  D   | 35 aura, 1 [drachenblut][dragonblood-de-id] |   9   | Normal |  3   |        |       |
 
 `ZAUBERE "Astraler Riss"`  
 
@@ -329,9 +331,9 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
     Es soll beides bereits vorgekommen sein.  
     Der Köder hält etwa 6 Wochen, muss aber in einem drachengenehmen Terrain platziert werden.  
 
-| Mag. |        Komponenten         | Stufe |  Art   | Rang | Schiff |            Fern.             |
-|:----:|:--------------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
-|  D   | 80 aura, 1 [[drachenkopf]] |  11   | Normal |  5   |        | :material-check:{ .success } |
+| Mag. |                Komponenten                 | Stufe |  Art   | Rang | Schiff |            Fern.             |
+|:----:|:------------------------------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
+|  D   | 80 aura, 1 [drachenkopf][dragonhead-de-id] |  11   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] Drachenruf`  
 
@@ -434,9 +436,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
     Dies kann dem Anwender einen großen Vorteil im kommenden Kampf geben.  
     Aber Vorsicht: Die Interpretation von Träumen ist eine schwierige Angelegenheit.  
 
-| Mag. |             Komponenten              | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-|  I   | 1 [[drachenkopf]], 5 permanente aura |  14   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                     Komponenten                      | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:----------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+|  I   | 1 [drachenkopf][dragonhead-de-id], 5 permanente aura |  14   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Traumauge'`  
 
@@ -2035,9 +2037,9 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 :   Mit Hilfe dieses aufwändigen Rituals läßt der Druide einen Teil seiner Kraft dauerhaft in den Boden und die Wälder der Region fliessen.  
     Dadurch wird das Gleichgewicht der Natur in der Region für immer verändert, und in Zukunft werden nur noch die anspruchsvollen, aber kräftigen Mallorngewächse in der Region gedeihen.  
 
-| Mag. |                       Komponenten                        | Stufe |  Art   | Rang | Schiff | Fern.                        |
-|:----:|:--------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
-|  G   | 250 aura, 10 permanente aura, 1  [[pot-of-toadslime-de]] |  16   | Normal |  5   |        | :material-check:{ .success } |
+| Mag. |                                     Komponenten                                     | Stufe |  Art   | Rang | Schiff | Fern.                        |
+|:----:|:-----------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
+|  G   | 250 aura, 10 permanente aura, 1  [Tiegel mit Krötenschleim][pot-of-toadslime-de-id] |  16   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] 'Wurzeln der Magie'`  
 

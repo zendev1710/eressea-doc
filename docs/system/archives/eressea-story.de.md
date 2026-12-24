@@ -3,6 +3,8 @@
 alias: geschichte-von-eressea
 ---
 
+[](){ #history-of-eressea-de-id }
+
 # Geschichte von Eressea
 
 Laut [Wikipedia] startete Eressea am 27. August 1996.

@@ -109,7 +109,7 @@ Aucune ressource n'est nécessaire pour cela.
 | [Laen][laen-fr-id]{title="Laen"}[^1]                          | [extraction minière][extraction-miniere]{title="Mining"}          |   T7 |          - |     2 |
 | [Adamantium][adamantium-fr-id]{title="Adamantium"}[^1]        | [extraction minière][extraction-miniere]{title="Mining"}          |   T8 |          - |     2 |
 | [Pierre][pierre]{title="Stone"}                               | [extraction de pierres][extraction-de-pierres]{title="Quarrying"} |   T1 |          - |    60 |
-| [Plantes][plantes-id]{title="Herbs"}                          | [herboristerie][herboristerie]{title="Herbalism"}                 |   T1 |          - |     0 |
+| [Plantes][herbs-fr-id]{title="Herbs"}                         | [herboristerie][herboristerie]{title="Herbalism"}                 |   T1 |          - |     0 |
 | [Graine][graines]{title="Seeds"}                              | [herboristerie][herboristerie]{title="Herbalism"}                 |   T3 |          - |   0,1 |
 | [Graine de mallorn][graines-de-mallorn]{title="Mallornseeds"} | [herboristerie][herboristerie]{title="Herbalism"}                 |   T4 |          - |   0,1 |
 
@@ -143,7 +143,7 @@ Aucune ressource n'est nécessaire pour cela.
 | [Myrrhe][myrrhe]{title="Myrrh"}                                              | [Commerce][commerce]{title="Trade"}                                    |   T1 |                    - |     2 |
 | [Soie][soie]{title="Silk"}                                                   | [Commerce][commerce]{title="Trade"}                                    |   T1 |                    - |     3 |
 | [Épice][epice]{title="Spice"}                                                | [Commerce][commerce]{title="Trade"}                                    |   T1 |                    - |     2 |
-| [Plantes][plantes-id]{title="Herbs"}                                         | [Herboristerie][herboristerie]{title="Herbalism"}                      |   T1 |                    - |     0 |
+| [Plantes][herbs-fr-id]{title="Herbs"}                                        | [Herboristerie][herboristerie]{title="Herbalism"}                      |   T1 |                    - |     0 |
 | [Graine][graines]{title="Seeds"}                                             | [Herboristerie][herboristerie]{title="Herbalism"}                      |   T3 |                    - |   0,1 |
 | [Graine de mallorn][graines-de-mallorn]{title="Mallornseeds"}                | [Herboristerie][herboristerie]{title="Herbalism"}                      |   T4 |                    - |   0,1 |
 | [Bois][bois]{title="Wood"}                                                   | [Sylviculture][sylviculture]{title="Forestry"}                         |   T1 |                    - |     5 |

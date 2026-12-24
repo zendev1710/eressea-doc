@@ -3,6 +3,8 @@
 alias: guerre
 ---
 
+[](){ #war-fr-id }
+
 # Guerre
 
 Les conflits sont inévitables dans Eressea.  
@@ -518,7 +520,7 @@ Après la bataille, on compte les morts, et tout le matériel utilisable des uni
 Les unités blessées au combat restent blessées.  
 Ceci est indiqué dans le rapport.  
 Avec le temps, elles guérissent.  
-Elles régénèrent généralement 5 % (certains peuples [davantage][modificateurs-de-competences-id]) de leurs points de vie maximum par tour, mais au moins un point par individu.  
+Elles régénèrent généralement 5 % (certains peuples [davantage][skills-modifiers-fr-id]) de leurs points de vie maximum par tour, mais au moins un point par individu.  
 Les unités mortes-vivantes ne se régénèrent pas.
 
 Si la région où les combats ont eu lieu était [gardée][alliances-fr-id] **au début du combat** par une unité amie ou une unité ayant activé l'ordre [`HELP GUARD`][cmd-help-fr-id] pour les forces amies, toutes les unités participant au combat (celles figurant dans le rapport de bataille) peuvent exécuter des ordres longs.  

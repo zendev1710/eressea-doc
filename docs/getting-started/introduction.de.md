@@ -3,6 +3,8 @@
 alias: einleitung
 ---
 
+[](){ #introduction-de-id }
+
 # Einleitung
 
 <!-- TODO: logo 180X180 - should be to the left or right part of the page -->
@@ -17,7 +19,7 @@ Eressea ist eine fantastische Welt. Wesen wie [Elfen][elfen] und [Zwerge][zwerge
 
 Eressea ist eine große Welt. Hunderte von Völkern leben auf den Inseln Eresseas und viele von ihnen werden sich wohl niemals begegnen, denn es kann Jahre dauern, die Entfernungen zu überbrücken.
 
-Eressea ist eine komplexe Welt. Ein Volk zu führen ist keine leichte Aufgabe. Vieles gilt es zu berücksichtigen, damit alles klappt und die Nachbarn mischen auch noch mit. Absprachen müssen getroffen werden, vielleicht kommt es zu Streitereien, gar zum [Krieg][krieg]. Und auch, wenn alles gut geht, beansprucht Eressea viel Zeit. Während man anfänglich kaum eine Stunde pro Woche braucht, kann das später auf zehn und mehr Stunden pro Woche anwachsen.
+Eressea ist eine komplexe Welt. Ein Volk zu führen ist keine leichte Aufgabe. Vieles gilt es zu berücksichtigen, damit alles klappt und die Nachbarn mischen auch noch mit. Absprachen müssen getroffen werden, vielleicht kommt es zu Streitereien, gar zum [Krieg][war-de-id]. Und auch, wenn alles gut geht, beansprucht Eressea viel Zeit. Während man anfänglich kaum eine Stunde pro Woche braucht, kann das später auf zehn und mehr Stunden pro Woche anwachsen.
 
 <!-- TODO: NR report 160X160 - should be to the left or right part of the page -->
 ![Eressea report](../assets/images/nr-report.jpg "An NR report")

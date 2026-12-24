@@ -68,7 +68,7 @@ Gibli the Scribe Goblin
 
 The archive of past issues can be found [at this location][Archive].
 
-Continue reading: [[thanks]].
+Continue reading: [Thanks][thanks-id].
 
 ## References
 

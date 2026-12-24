@@ -13,7 +13,7 @@ La magie est un moyen mystique et puissant de changer et de créer des choses et
 
 ## L'étude de la magie
 
-Chaque faction doit choisir l'une des cinq [écoles de magie][ecoles-de-magie-id] parmi [Illaun][sorts-illaun], [Tybied][sorts-tybied], [Gwyrrd][sorts-gwyrrd], [Cerddor][sorts-cerddor] ou [Draig][sorts-draig].  
+Chaque faction doit choisir l'une des cinq [écoles de magie][schools-of-magic-fr-id] parmi [Illaun][sorts-illaun], [Tybied][sorts-tybied], [Gwyrrd][sorts-gwyrrd], [Cerddor][sorts-cerddor] ou [Draig][sorts-draig].  
 
 L'École de Magie de la faction est déterminée par la toute première unité qui apprend la magie dans la faction.
 Cela se fait à l'aide de l'ordre [`LEARN MAGIC "<école de magie>"`][cmd-learn-fr-id].  
@@ -395,7 +395,7 @@ Il peut également être renforcé par certains sorts.
 
 **Exemples :**
 
-La chance de base est de 0 % pour les humains, de 10 % pour les [elfes][modificateurs-de-competences-id], et de -5 % pour les [gobelins][modificateurs-de-competences-id].  
+La chance de base est de 0 % pour les humains, de 10 % pour les [elfes][skills-modifiers-fr-id], et de -5 % pour les [gobelins][skills-modifiers-fr-id].  
 
 Une unité Mining 10 a 50 % de chances de résister à un sort comme [Malédiction du Chaos][malediction-du-chaos] lancé par une unité de T10 en magie.  
 Si le niveau en magie est T12, les chances tombent à 40 %.  
@@ -417,7 +417,7 @@ De plus, la probabilité d’un échec du sort est considérablement réduite.
 Les mages expérimentés rencontreront à un moment donné au cours de leurs pérégrinations un spécimen inhabituel d’une espèce qui les rejoindra.  
 Le genre auquel appartient cette créature dépend principalement de l' École de Magie et du peuple.  
 
-Plus d'information sur ces créatures : les [familiers][familiers-id].  
+Plus d'information sur ces créatures : les [familiers][familiars-fr-id].  
 
 ## L'Astral
 
@@ -471,6 +471,6 @@ Dans les premiers jours d'Eressea, les listes exactes de sorts étaient secrète
 Eressea existe maintenant depuis si longtemps que les nouveaux joueurs seraient trop désavantagés par rapport aux joueurs confirmés si les sorts n'étaient pas connus.  
 C'est pourquoi il existe désormais une [liste des sorts][liste-des-sorts] et une [description des sorts][description-des-sorts].
 
-Poursuivre la lecture : [écoles de magie][ecoles-de-magie-id].
+Poursuivre la lecture : [écoles de magie][schools-of-magic-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magie/de&oldid=16363] -->

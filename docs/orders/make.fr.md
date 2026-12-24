@@ -32,12 +32,12 @@ Sans préciser la *quantité*, l'unité produira autant d'items que de personnes
 Concocter une potion est très complexe et ne peut être réalisé que par des alchimistes particulièrement talentueux.  
 Les détails peuvent être trouvés dans le chapitre sur [l'alchimie][alchemy-fr-id].
 
-[](){ #make-plantes-id }
+[](){ #make-herbs-fr-id }
 
 ### Plantes
 
 Les plantes sont produites avec l'ordre `MAKE HERBS` par des unités maîtrisant l'[herboristerie][herboristerie]{title="Herbalism"}.  
-Pour plus de détails, voir le chapitre sur les [plantes][plantes-id].
+Pour plus de détails, voir le chapitre sur les [plantes][herbs-fr-id].
 
 ## Unités
 

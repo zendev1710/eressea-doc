@@ -12,7 +12,7 @@ alias: introduction-fr
 
 Dans Eressea, chaque joueur prend en charge une [faction][faction] de personnes d'un [peuple][races-fr-id] donné, qu'il devra choisir lors de l'[inscription][inscription].  
 
-Les joueurs sont ensuite plongés avec quelques autres dans [le monde d'Eressea][le-monde-d-eressea-id] et peuvent alors commencer à explorer les alentours.
+Les joueurs sont ensuite plongés avec quelques autres dans [le monde d'Eressea][world-fr-id] et peuvent alors commencer à explorer les alentours.
 
 <!-- TODO: icons 160X160 - should be to the left or right part of the page -->
 ![Eressea icons](../assets/images/fantasy-symbols.png "Fantasy symbols")
@@ -71,7 +71,7 @@ Si, après la date limite, aucun lot d'ordres n'est parvenu au maître de jeu po
 !!! warning "Bon à savoir"
     En cas de 4 **NMR** consécutifs, la faction est automatiquement retirée du jeu, et supprimée au 5ème NMR.
 
-Poursuivre la lecture : [le monde d'Eressea][le-monde-d-eressea-id].
+Poursuivre la lecture : [le monde d'Eressea][world-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Einleitung/fr&oldid=16807] -->
 

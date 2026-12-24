@@ -3,7 +3,7 @@
 alias: weihnachtsbaum
 ---
 
-[](){ #christmas-tree-fr-id }
+[](){ #christmas-tree-de-id }
 
 # Weihnachtsbaum
 

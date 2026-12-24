@@ -197,9 +197,9 @@ alias: draigzauber
 :   Der Schwarzmagier kann mit diesem dunklen Ritual einen Riss in das Gefüge der Magie bewirken, der alle magische Kraft aus der Region reißen wird.  
     Alle magisch begabten in der Region werden einen Großteil ihrer Aura verlieren.  
 
-|        Komponenten         | Stufe |  Art   | Rang | Schiff | Fern. |
-|:--------------------------:|:-----:|:------:|:----:|:------:|:-----:|
-| 35 aura, 1 [[drachenblut]] |   9   | Normal |  3   |        |       |
+|                 Komponenten                 | Stufe |  Art   | Rang | Schiff | Fern. |
+|:-------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
+| 35 aura, 1 [drachenblut][dragonblood-de-id] |   9   | Normal |  3   |        |       |
 
 `ZAUBERE 'Astraler Riss'`  
 
@@ -269,9 +269,9 @@ alias: draigzauber
     Es soll beides bereits vorgekommen sein.  
     Der Köder hält etwa 6 Wochen, muss aber in einem drachengenehmen Terrain platziert werden.  
 
-|        Komponenten         | Stufe |  Art   | Rang | Schiff |            Fern.             |
-|:--------------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
-| 80 aura, 1 [[drachenkopf]] |  11   | Normal |  5   |        | :material-check:{ .success } |
+|                Komponenten                 | Stufe |  Art   | Rang | Schiff |            Fern.             |
+|:------------------------------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
+| 80 aura, 1 [drachenkopf][dragonhead-de-id] |  11   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] Drachenruf`  
 

@@ -3,6 +3,8 @@
 alias: talentmodifikatoren
 ---
 
+[](){ #skills-modifiers-de-id }
+
 # Talentmodifikatoren
 
 Die verschiedenen [Rassen][races-de-id] haben neben ihren Spezialfähigkeiten unterschiedliche Rekrutierungskosten und Modifikatoren auf [Talente][talente].  

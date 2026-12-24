@@ -28,7 +28,7 @@ If the perception of the victims is even higher than the concealment of the perp
 
 ## See also
 
-- [[money]]
+- [Money][money-id]
 - [Stealth][stealth-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=STEAL&oldid=16749] -->

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: list-of-spells
 ---
 
 [](){ #list-of-spells-id }

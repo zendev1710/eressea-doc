@@ -130,7 +130,7 @@ To make it easier to travel through a region with roads and bridges, use `MAKE R
 To build [roads][roads-id], the unit needs the skill [roadwork][roadwork] and [stones][stone].  
 In glaciers, it needs a [tunnel][buildings-tunnel-id] beforehand, in deserts a [caravanserai][buildings-caravanserai-id] and in swamps a [dam][buildings-dam-id].  
 One stone is used per skill point of road construction.  
-Between 50 and 250 stones are required for each desired direction, depending on the [[terrain-types]].  
+Between 50 and 250 stones are required for each desired direction, depending on the [terrain types][terrain-types-id].  
 Roads only work if they are complete.
 
 Player experience (Solthar):

@@ -12,7 +12,7 @@ Various things can be produced in Eressea.
 There are [resources][resources] (e.g. iron, stones, wood, horses) and [finished products][items-id]: various weapons and armour, [ships][ships-id] and chariots, [Buildings][buildings-id] and [roads][roads-id] and alchemical [potions][potions-id].  
 In order to be able to produce things, you need the appropriate skill.  
 
-Most things are done with the order [`MAKE`*`<number>`*` `*`item`*][cmd-make], for example `MAKE Iron`, `MAKE Sword` or `MAKE 15 Elvenbow`.  
+Most things are done with the order [`MAKE`*`<number>`*` `*`item`*][cmd-make-id], for example `MAKE Iron`, `MAKE Sword` or `MAKE 15 Elvenbow`.  
 
 Depending on the item, a different level of skill is required in order to be able to produce it.  
 Most [resources][resources] only require basic knowledge of the corresponding skills (Level 1), while most [items][items-id] require higher skill levels.  
@@ -66,7 +66,7 @@ They also have a **+1 skill bonus** on the weaponsmithing and armoursmithing ski
     However, the unit must always have the minimum skill value
 
 Especially for larger factions, “collecting” all the items, e.g. for buildings, can be annoying.
-To simplify this, there is an [[items-pool]].
+To simplify this, there is an [items pool][items-pool-id].
 
 ## See also
 
@@ -75,10 +75,8 @@ To simplify this, there is an [[items-pool]].
 - [Roads][roads-id]
 - [Ships][ships-id]
 - [Buildings][buildings-id]
-- [[faction-pool]]
+- [Faction pool][faction-pool-id]
 
 Continue reading: [resources][resources].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Produktion&oldid=16875] -->
-
-[cmd-make]: [[cmd-make]]

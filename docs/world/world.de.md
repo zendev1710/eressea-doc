@@ -3,6 +3,8 @@
 alias: welt
 ---
 
+[](){ #world-de-id }
+
 # Welt
 
 ## Die Landschaft von Eressea
@@ -84,10 +86,10 @@ So kann man durch Holzfällen einen Wald zu einer Ebene machen oder umgekehrt du
 </div>
 
 Wird die Zahl vorhandener Arbeitsplätze überschritten, wird es für die Bauern sehr schwierig den benötigen Wochenlohn zu erwirtschaften - auch Bauern brauchen jede Runde 10 Silber um zu überleben, die sie durch [Arbeit] verdienen.  
-Größere [[burgen]] geben zwar einen kleinen Bonus auf den Silberverdienst durch Arbeit in der Region, so dass eventuell die arbeitenden Bauern einige andere Bauern der Region mitversorgen können, aber das Risiko, dass Bauern sterben, zum Beispiel durch eine Pest, steigt enorm, wenn die Anzahl der verfügbaren Arbeitsplätze klein ist.  
+Größere [Burgen][castles-de-id] geben zwar einen kleinen Bonus auf den Silberverdienst durch Arbeit in der Region, so dass eventuell die arbeitenden Bauern einige andere Bauern der Region mitversorgen können, aber das Risiko, dass Bauern sterben, zum Beispiel durch eine Pest, steigt enorm, wenn die Anzahl der verfügbaren Arbeitsplätze klein ist.  
 Des Weiteren können auch keine Spieler-Einheiten in dieser Region mehr arbeiten, sollten alle Arbeitsplätze belegt sein.  
 
-Die Geländeart legt außerdem fest, welche [Kräuter][krauter-id] in der Region wachsen können.  
+Die Geländeart legt außerdem fest, welche [Kräuter][herbs-de-id] in der Region wachsen können.  
 Ein Alchemist wird aus unterschiedlichen Zutaten hilfreiche [Tränke][tranke-id] brauen können.  
 Manche Kräuter gedeihen nur in Wüsten, andere brauchen das sumpfige Klima eines Moors, so gibt es für jedes Terrain Kräuter, die nur dort wachsen können.  
 Das dort wachsende Kraut kann allerdings nicht verändert werden.  
@@ -273,7 +275,7 @@ Hier eine kurze Übersicht:
 - Völker der Rasse [Insekt][insekten] können im Winter kaum rekrutieren
 - Stürme auf [See][reisen] sind im Herbst weitaus häufiger
 - Die einzelnen Phasen des [Waldwachstums][tief-im-wald] sind an bestimmte Jahreszeiten gekoppelt
-- Im Winter kommt das Wachstum der [Kräuter][krauter-id] zum Erliegen
+- Im Winter kommt das Wachstum der [Kräuter][herbs-de-id] zum Erliegen
 
 ## Siehe auch
 

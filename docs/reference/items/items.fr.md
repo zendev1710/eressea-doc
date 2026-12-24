@@ -3,6 +3,8 @@
 alias: objets
 ---
 
+[](){ #items-fr-id }
+
 # Objets
 
 ## Production d'objets
@@ -187,8 +189,8 @@ Aucune ressource n'est nécessaire pour cela.
 ## Voir aussi
 
 - [Production][production-fr-id]
-- [Ressources][ressources]
-- [Routes][routes-id]
+- [Ressources][resources-fr-id]
+- [Routes][roads-fr-id]
 - [Bâtiments][buildings-fr-id]
 - [Tableaux de combat][tables-war-fr-id]
 

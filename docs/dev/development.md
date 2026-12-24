@@ -11,18 +11,18 @@ This page is intended to bring developers of different tools or script developer
 
 ## Newsgroups & mailing lists
 
-A good starting point for discussions is the [E-Client List] and the Magellan Development List.
+A good starting point for discussions is the [E-Client List][web-eclient-list] and the Magellan Development List.
 
 ## Tools
 
-- [Magellan]
-- [CSMapFx]
-- [Vorlage][vorlage-ext]
-- [crtools]
+- [Magellan][web-magellan]
+- [CSMapFx][web-csmapfx]
+- [Vorlage][web-vorlage]
+- [crtools][web-crtools]
 
 ### Interesting development plugins
 
-- [ExtendedCommands Plugin] for Magellan
+- [ExtendedCommands Plugin][web-extendedcommands-plugin] for Magellan
 - [FFTools 2] for Magellan
 
 ## Format
@@ -65,12 +65,12 @@ This is exactly the right thing for (prospective) computer scientists to deal wi
 
 <!-- From [https://wiki.eressea.de/index.php?title=Entwicklung&oldid=8216] -->
 
-[E-Client List]: http://groups.google.com/group/eressea-client
-[Magellan]: http://magellan-client.sf.net
-[CSMapFx]: https://github.com/ennorehling/csmapfx
-[vorlage-ext]: https://gulrak.de/pbemtools/
-[crtools]: http://sourceforge.net/project/showfiles.php?group_id=91825&package_id=128120
-[ExtendedCommands Plugin]: https://web.archive.org/web/20080407210540/http://magellan.log-out.net/extcmds/
+[web-eclient-list]: http://groups.google.com/group/eressea-client
+[web-magellan]: http://magellan-client.sf.net
+[web-csmapfx]: https://github.com/ennorehling/csmapfx
+[web-vorlage]: https://gulrak.de/pbemtools/
+[web-crtools]: http://sourceforge.net/project/showfiles.php?group_id=91825&package_id=128120
+[web-extendedcommands-plugin]: https://web.archive.org/web/20080407210540/http://magellan.log-out.net/extcmds/
 [FFTools 2]: https://github.com/FieteFietz/FFTools
 [Script collection]: https://web.archive.org/web/20081019033601/http://www.gulrak.net/wiki/view/Gulrak/VorlageSkripte
 [backpack problem]: https://en.wikipedia.org/wiki/Knapsack_problem

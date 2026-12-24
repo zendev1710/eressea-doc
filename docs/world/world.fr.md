@@ -98,11 +98,11 @@ Même si toutes les herbes de la région ont été arrachées, seule l'herbe qui
 En cas de doute, il faut essayer de voir quelle herbe a déjà poussé ici.  
 En général, les herbes ne poussent pas dans les volcans.  
 
-Dans chaque région, il est possible de construire des [routes][routes-id].  
+Dans chaque région, il est possible de construire des [routes][roads-fr-id].  
 Les coûts varient en fonction du terrain.  
 De plus, la construction de routes dans les glaciers, les marais et les déserts n'est possible que si des [bâtiments spéciaux][batiments-speciaux] s'y trouvent.  
 
-De plus, le type de terrain détermine quelles [ressources][ressources] peuvent être trouvées dans la région et avec quelle chance.  
+De plus, le type de terrain détermine quelles [ressources][resources-fr-id] peuvent être trouvées dans la région et avec quelle chance.  
 Ainsi, dans les montagnes et les glaciers où aucune ressource n'a encore été extraite, on trouve toujours du fer et des pierres dès le niveau d'extraction 1.  
 Les montagnes ont cependant toujours nettement plus de ressources qu'un glacier.  
 Dans un volcan, un tailleur de pierres a 50 % de chances de trouver des pierres au niveau d'extraction 1, de même qu'un mineur n'aura que 50 % de chances d'y trouver du fer au niveau 1.  
@@ -159,7 +159,7 @@ Actuellement, il y a 22 pierres au niveau d'extraction 3 (couche 3).
 Pour découvrir ce gisement de pierres, il faut un tailleur de pierre au moins T2 en [extraction de pierres][extraction-de-pierres]{title="Quarrying"} (avec ce niveau, on peut voir des gisements de pierres jusqu'à la couche 4 maximum).  
 Cependant, pour pouvoir effectivement extraire des pierres, l'unité doit être T3 T2 en [extraction de pierres][extraction-de-pierres]{title="Quarrying"}.  
 
-On peut en principe construire des [routes][routes-id] dans chaque région non maritime pour augmenter la vitesse de déplacement par voie terrestre.  
+On peut en principe construire des [routes][roads-fr-id] dans chaque région non maritime pour augmenter la vitesse de déplacement par voie terrestre.  
 Pour le désert de Vîpot, il faut 100 pierres pour construire une route sur l'un des 6 points cardinaux (W, NW, NE, E, SW, SW).  
 De plus, la région voisine doit également avoir une route aménagée en direction de Vîpot, afin qu'il y ait une liaison routière.  
 Mais comme Vîpot est un désert, il faut en plus un [caravanserail][caravanserail] entièrement construit.  

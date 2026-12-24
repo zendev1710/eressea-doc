@@ -45,13 +45,13 @@ A short time later, registration for new factions that would be launched in new 
 
 ## See also
 
-- [Eressea web site]
+- [Eressea web site][web-eressea]
 - [History of Eressea][history-of-eressea-id]
 - [Regions and places in Tolkien's world]
 - [Bravo Screenfun, March 2002]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Eressea&oldid=7463] -->
 
-[Eressea web site]: https://www.eressea.de/?lang=en
+[web-eressea]: https://www.eressea.de/?lang=en
 [Regions and places in Tolkien's world]: https://en.wikipedia.org/wiki/Middle-earth
 [Bravo Screenfun, March 2002]: http://www.bravo.de/online/render.php?render=572

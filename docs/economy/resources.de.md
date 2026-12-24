@@ -3,6 +3,8 @@
 alias: rohstoffe
 ---
 
+[](){ #resources-de-id }
+
 # Natürliche Ressourcen
 
 Rohstoffe können ohne weitere Zutaten gewonnen direkt aus den Vorräten der [Region][welt] gewonnen werden.
@@ -27,7 +29,11 @@ Pro Schicht gib es gerade mal ein Adamantium, so es überhaupt Adamantium in der
 
 <!-- From [https://wiki.eressea.de/index.php?title=Adamantium&oldid=6241] -->
 
+[](){ #iron-de-id }
+
 ### Eisen
+
+[](){ #wood-de-id }
 
 ### Holz
 
@@ -39,11 +45,19 @@ Pro Schicht gib es gerade mal ein Adamantium, so es überhaupt Adamantium in der
 
 ### Mallorn
 
+[](){ #ammunition-de-id }
+
 ### Katapultmunition
+
+[](){ #horse-de-id }
 
 ### Pferd
 
+[](){ #stone-de-id }
+
 ### Stein
+
+[](){ #cart-de-id }
 
 ### Wagen
 
@@ -100,7 +114,7 @@ Zur Zuordnung siehe die [Kräuterliste][krauterliste].
 
 - [Produktion][production-de-id]
 - [Waren][waren]
-- [Straßen][strassen-id]
+- [Straßen][roads-de-id]
 - [Gebäude][buildings-de-id]
 
 Weiterlesen: [Waren][waren].

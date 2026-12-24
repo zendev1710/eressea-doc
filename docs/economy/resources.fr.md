@@ -3,6 +3,8 @@
 alias: ressources
 ---
 
+[](){ #resources-fr-id }
+
 # Ressources
 
 Les matières premières peuvent être obtenues directement à partir des réserves des [régions][regions-fr-id] sans aucun autre ingrédient.  
@@ -37,11 +39,15 @@ Ce métal précieux permet de fabriquer :
 
 <!-- From [https://wiki.eressea.de/index.php?title=Adamantium&oldid=6241] -->
 
+[](){ #wood-fr-id }
+
 ### Bois
 
 <!-- cspell:disable -->
 *Wood (EN), Holz (DE)*.
 <!-- cspell:enable -->
+
+[](){ #cart-fr-id }
 
 ### Chariot
 
@@ -55,6 +61,8 @@ Ce métal précieux permet de fabriquer :
 
 Un chariot facilite le transport des unités en augmentant la [capacité de transport][capacite-de-transport].
 
+[](){ #horse-fr-id }
+
 ### Cheval
 
 <!-- cspell:disable -->
@@ -67,6 +75,8 @@ Un chariot facilite le transport des unités en augmentant la [capacité de tran
 
 Un cheval facilite le transport des unités en augmentant la [capacité de transport][capacite-de-transport].  
 Un cheval augmente également la vitesse de déplacement (d'une région supplémentaire) s'il est monté par une unité suffisamment compétente en équitation.
+
+[](){ #iron-fr-id }
 
 ### Fer
 
@@ -90,11 +100,15 @@ Un cheval augmente également la vitesse de déplacement (d'une région supplém
 *Mallorn (EN), Mallorn (DE)*.
 <!-- cspell:enable -->
 
+[](){ #ammunition-fr-id }
+
 ### Munition
 
 <!-- cspell:disable -->
 *Ammunition (EN), Katapultmunition (DE)*.
 <!-- cspell:enable -->
+
+[](){ #stone-fr-id }
 
 ### Pierre
 
@@ -215,7 +229,7 @@ Plus d'information : [liste des plantes][liste-des-plantes].
 
 - [Production][production-fr-id]
 - [Objets][objets]
-- [Routes][routes-id]
+- [Routes][roads-fr-id]
 - [Bâtiments][buildings-fr-id]
 
 Poursuivre la lecture : [objets][objets].

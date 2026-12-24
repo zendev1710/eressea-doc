@@ -94,6 +94,8 @@ Quelques astuces permettent d'éviter les plus grosses bourdes :
   Une autre stratégie pourrait consister à n'attaquer qu'une seule unité ennemie à la fois, en espérant que les statuts `HELP` de l'adversaire créent une certaine confusion.
   Nous ne jugerons pas ici si cette approche est honorable.
 
+[](){ #battle-fr-id }
+
 ## Le combat
 
 Une bataille dure cinq tours de combat, plus un éventuel tour de tactique.  
@@ -102,6 +104,8 @@ Une bataille dure cinq tours de combat, plus un éventuel tour de tactique.
 Notez que les personnes participant à un combat ( les personnes listées dans le rapport de combat c'est-à-dire attaquées ou attaquantes) ne peuvent en principe pas exécuter d'autres ordres longs.  
 Les exceptions sont [combat en mer][combats-a-bord-et-depuis-les-bateaux] et les combats dans des régions qui, *au début du combat*, sont gardées par au moins une unité de sa propre faction ou par une unité qui a mis [`HELP GUARD`][cmd-help-fr-id] vers la faction du combattant.  
 Dans ce cas, d'autres ordres longs sont possibles.
+
+[](){ #combat-rows-fr-id }
 
 ### Lignes de combat
 
@@ -124,6 +128,8 @@ Contre les attaques à distance adverses, elles se défendent avec leur meilleur
 
 Les sorts de combat des mages peuvent être lancés de l'arrière et de la ligne de front ; cela mis à part, ils s'armeront et se battront comme tout le monde.
 
+[](){ #overrun-fr-id }
+
 ### Débordement
 
 Si une faction et ses alliés ont plus de trois fois plus de personnes en première ligne que leurs adversaires, la 1ère rangée est débordée.  
@@ -131,6 +137,8 @@ Toutes les unités adverses de 2e ligne sont obligées de monter en première li
 La 3e ligne remonte alors en 2e ligne et participe au combat.  
 S'il n'y a toujours pas assez de personnes en 1ère ligne, les lignes suivantes remontent jusqu'à ce qu'il y ait suffisamment de personnes en 1ère ligne.  
 Cette répartition est vérifiée avant chaque tour de combat.
+
+[](){ #to-arms-fr-id }
 
 ## Aux armes (Éresséens)
 
@@ -176,6 +184,8 @@ Supposons que le meilleur résultat obtenu au jet par le camp B soit un 5 (c'est
 La différence pour le camp B est donc de (3 +5) - (5 +0) = 3.  
 Chaque personne du camp B a alors 30 % de chances de frapper au tour 0.  
 Pour un groupe de 10, cela peut aller de 0 à 10 personnes, mais la moyenne est d'environ 3 attaques.  
+
+[](){ #heroes-fr-id }
 
 ## Héros
 
@@ -302,6 +312,8 @@ Une unité de munitions correspond à une salve (6 cibles).
 Le « Rechargement » indique le temps nécessaire pour que l'arme soit à nouveau prête à tirer.  
 Une catapulte ne peut donc être utilisée qu'une fois par combat.  
 Une arbalète peut tirer tous les trois rounds, et un arc peut tirer à chaque round.  
+
+[](){ #bonuses-and-mali-fr-id }
 
 ### Bonus et malus
 
@@ -434,6 +446,8 @@ L'attaquant a donc une chance de toucher 35 %.
 Il s'ensuit que vous pouvez relativement bien tenir un château, mais que vous ne devez pas lancer d'attaques depuis un château si possible, car vous perdrez votre bonus de défense.  
 Il s'ensuit également que les combattants à la lance sont légèrement plus efficaces contre les troupes montées que les combattants à l'épée.
 
+[](){ #fleeing-fr-id }
+
 ## La fuite
 
 Les unités qui sont au statut [`COMBAT FLEE`][cmd-combat-fr-id] et sont [attaqués][cmd-attack-fr-id] essaient de fuir.  
@@ -487,7 +501,7 @@ Cela donne à vos ennemis le temps de se préparer.
 Depuis la terre, vous pouvez attaquer un bateau immédiatement.  
 Lorsque les unités à bord d'un bateau (ou ses alliés) sont attaqués, elles rejoignent les lignes de bataille normalement en fonction de leur [statut de combat][cmd-combat-fr-id] et de leur statut d'aide au combat ([`HELP COMBAT`][cmd-help-fr-id]).  
 
-[](){ #piraterie-fr-id }
+[](){ #piracy-fr-id }
 
 ## Piraterie
 
@@ -512,6 +526,8 @@ Il y a quelques points à garder à l’esprit dans toute l’histoire :
 - S'il y a plusieurs cibles potentielles parmi lesquelles choisir, le capitaine en sélectionnera une au hasard
 - Les flottes pirates restent ensemble.
   Si un bateau allié (sur lequel le capitaine a défini [`HELP COMBAT`][cmd-help-fr-id]) de votre propre région a déjà reconnu une victime, notre bateau naviguera également vers la région en question, à condition que la victime reconnue par le premier bateau soit également une victime potentielle pour nous.
+
+[](){ #end-of-battle-fr-id }
 
 ## Fin du combat
 

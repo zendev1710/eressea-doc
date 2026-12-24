@@ -11,7 +11,7 @@ alias:
 
 **Herbs** are gathered with the order [`MAKE HERBS`][cmd-make-id].  
 
-Depending on the skill level in [herbalism][herbalism], you will gather more or less herbs in the region.  
+Depending on the skill level in [herbalism][skill-herbalism-id], you will gather more or less herbs in the region.  
 Each region have only one typ of herb.  
 Herbs grow back like trees;  
 if you are not careful, you can pick all the herbs in a region and then have to plant some again using [`GROW HERBS`][cmd-grow-id].  

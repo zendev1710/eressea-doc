@@ -141,7 +141,7 @@ These walking boulders are among the strongest creatures of Eressea. They love t
 
 - Heavy Weights: Trolls are strong and they can lift up to 10.8 lbs, but they also weigh 20 lbs, twice as much as other races.
 - Foot Soldiers: While technically trolls can ride, there is no troll cavalry, and thus no bonus for riding in combat (This has no effect on the transport of goods and the movement speed of mounted trolls).
-- Quarrying: Only 75% of the stones [quarried][about-mining] by trolls are subtracted from the amount of stones available in a region. This effect is cumulative with a [quarry][quarry].
+- Quarrying: Only 75% of the stones [quarried][about-mining] by trolls are subtracted from the amount of stones available in a region. This effect is cumulative with a [quarry][buildings-quarry-id].
 - The enemy's cavalry only gets a +1 bonus against trolls instead of the normal +2.
 - Horsepower: Trolls are the only race able to use carts without horses. Four trolls can pull a cart, making them less dependent on horses, but they can only move one region (without a road). This is explained with the [`RIDE`][cmd-ride-id] order.
 - Unarmed Combat: Unarmed trolls cause 2−6 points of damage.

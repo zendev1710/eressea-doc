@@ -106,7 +106,7 @@ With a melee weapon (sword, claymore, axe, laen sword): fight. With the taxation
 Extract iron, laen, or adamantium.  
 You can extract **one iron per person and per skill level**.  
 
-Note that deposits are limited by level (see [resources][resources]).
+Note that deposits are limited by level (see [resources][resources-id]).
 You can only see the amount of iron in the top layer.
 For prospecting you can only see layers up to (mining level X 2).
 If the layer is deeper, you won't see anything.

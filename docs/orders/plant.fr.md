@@ -47,6 +47,6 @@ Mais ce n’est pas recommandé.
 ## Voir aussi
 
 - [`GROW HORSES`][cmd-grow-fr-id]
-- [Ressources][ressources]
+- [Ressources][resources-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=PLANT&oldid=16730] -->

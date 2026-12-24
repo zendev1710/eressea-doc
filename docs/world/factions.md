@@ -101,7 +101,7 @@ Most items are visible, but silver, herbs and magic items are not visible in det
 
 ### Dissolving units
 
-If a unit happens to have no persons at the [end of the round][orders-sequence] (be it from hunger, giving away persons or never getting them) it will be disbanded.  
+If a unit happens to have no persons at the [end of the round][orders-sequence-id] (be it from hunger, giving away persons or never getting them) it will be disbanded.  
 Her items go to a unit of your faction, if one is there, or to an allied faction otherwise.  
 (It must have [`HELP silver`][cmd-help-id] towards that faction and that faction must have `HELP GIVE` towards us.) Usually the first such unit in the order of the report will be selected for this.  
 If both options are not possible, silver and horses go to the region and all other items are lost.

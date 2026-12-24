@@ -59,6 +59,8 @@ Ein paar Tips helfen, die gröbsten Schnitzer zu verhindern:
 - Von deiner Partei sollten entweder alle Kampfeinheiten ATTACKIERE-Befehle haben oder keine. Wenn nur ein Teil deiner Einheiten attackiert, kann es sein, dass der Rest nicht am Kampf teilnimmt, wenn ein Verbündeter angegriffen wird.
 - Es ist ratsam, alle feindlichen Einheiten anzugreifen. Mindestens solltest du von jeder feindlichen Partei eine Einheit angreifen. Beachte auch, dass durch Parteitarnung nicht immer klar sein könnte, wer wirklich zu welcher Partei gehört. Eine andere Strategie könnte sein, überhaupt nur eine feindliche Einheit anzugreifen und vielleicht zu hoffen, dass auf der Gegenseite falsch HELFE-Stati zu Verwirrung fühlen. Ob dies ein ehrenwertes Vorgehen wäre, wollen wir hier nicht beurteilen.
 
+[](){ #battle-de-id }
+
 ## Die Schlacht
 
 Eine Schlacht dauert fünf Kampfrunden zuzüglich einer eventuellen Taktikerrunde.
@@ -67,6 +69,8 @@ In jeder Kampfrunde schlagen die Kämpfenden in einer zufälligen Reihenfolge zu
 Man beachte, dass an einem Kampf teilnehmende Personen (das sind Personen, die im Kampfbericht aufgelistet werden) grundsätzlich keine weiteren langen Befehle ausführen können.
 Ausnahmen sind [Kämpfe auf See][kampf-auf-und-von-schiffen] und Kämpfe in Regionen, die *zu Kampfbeginn* von mindestens einer Einheit, die dem Kämpfer [`HELFE BEWACHE`][cmd-help-de-id] gesetzt hat, oder aus der eigenen Partei ist, bewacht wird.
 In diesem Fall sind weitere lange Befehle möglich.
+
+[](){ #combat-rows-de-id }
 
 ### Kampfreihen
 
@@ -89,12 +93,16 @@ Gegen Angriffe gegnerischer Fernkämpfer verteidigen sie sich mit dem besten Kam
 
 Kampfzauber von Magiern können hinter und an der Front gezaubert werden; davon abgesehen, werden sie sich - wie alle anderen auch - bewaffnen und kämpfen.
 
+[](){ #overrun-de-id }
+
 ### Überrennen
 
 Hat eine Partei und ihre Verbündeten mehr als dreimal so viele Personen in der Frontreihe, wie ihre Gegner gegenüber, dann müssen alle gegnerischen Einheiten aus der 2. Reihe aufrücken. Die 1. Reihe wurde überrannt  
 Die 3. Reihe rückt dann in die 2. Reihe vor und nimmt am Kampf teil.  
 Befinden sich dann immer noch zu wenig Personen in der 1.Reihe, rücken die folgenden Reihen auf, bis wieder genug Personen in der 1. Reihe sind.  
 Dieses Verhältnis wird vor jeder Kampfrunde überprüft.  
+
+[](){ #to-arms-de-id }
 
 ## Die Musterung der Einheiten
 
@@ -132,6 +140,8 @@ Andernfalls hat Seite A die Taktikerrunde.
 Nehmen wir an, das beste Würfelergebnis von Seite B ist eine 5 (das ist unwahrscheinlich, aber durchaus möglich).
 Die Differenz für Seite B ist also 3 + 5 - (5 + 0) = 3. Dann schlägt jede Person auf Seite B in Runde 0 mit 30&nbsp;% Wahrscheinlichkeit zu.
 Das können 0 bis 10 Personen sein, im langfristigen Mittel sind es aber etwa 3 Schläge.
+
+[](){ #heroes-de-id }
 
 ## Helden
 
@@ -256,6 +266,8 @@ Dabei ist unter Nachladen angegeben, wie lange es dauert, die Waffe wieder schus
 Ein Katapult kann also in jedem Kampf nur einmal eingesetzt werden.
 Eine Armbrust kann demnach jede dritte Runde schießen, Bögen sogar jede Runde.
 
+[](){ #bonuses-and-mali-de-id }
+
 ### Boni und Mali
 
 Verschiedene Faktoren können die Chance, jemanden zu treffen (Attacke) oder einen Treffer abzuwehren (Parade), modifizieren.
@@ -359,6 +371,8 @@ Der Angreifer hat damit eine Trefferchance von 35&nbsp;%.
 Hieraus folgt, dass man eine Burg relativ gut halten kann, dass man aber aus einer Burg heraus möglichst keine Angriffe starten sollte, denn damit verliert man seinen Bonus bei der Verteidigung.
 Hieraus folgt auch, dass Speerträger ein wenig wirksamer gegen berittene Truppen sind als Schwertträger.
 
+[](){ #fleeing-de-id }
+
 ## Die Flucht
 
 Personen, die [KÄMPFE FLIEHE][cmd-combat-de-id] gesetzt haben und [attackiert][cmd-attack-de-id] werden, versuchen zu fliehen.
@@ -402,7 +416,7 @@ Dadurch hat der Gegner die Möglichkeit, entsprechend zu reagieren.
 Von Land aus kann man Schiffe an der Küste sofort angreifen.
 Auch reihen sich Truppen auf Schiffen normal gemäß Kampf- und [`HELFE KÄMPFE`][cmd-help-de-id]-Status in die Kampfreihen ein, falls sie oder Verbündete angegriffen werden.
 
-[](){ #piraterie-de-id }
+[](){ #piracy-de-id }
 
 ## Piraterie
 
@@ -420,6 +434,8 @@ Bei der ganzen Geschichte sind einige Sachen zu beachten:
 - Piratenkapitäne sind dumm wie Brot. Sie können nicht einschätzen, ob ein Ziel ihnen möglicherweise überlegen ist, und werden fröhlich auch mit einem einzigen Schiff in einer feindliche Flotte von 100 Schiffen hineinfahren. Das Piratendasein hat eben seine Risiken.
 - Stehen mehrere potentielle Ziele zur Auswahl, wird der Kapitän eines nach dem Zufallsprinzip aussuchen.
 - Piratenflotten bleiben zusammen. Genauer gesagt: Hat bereits ein alliiertes Schiff (zu dem der Kapitän [`HELFE KÄMPFE`][cmd-help-de-id] gesetzt hat) aus der eigenen Region ein Opfer erkannt, so segelt unser Schiff auch in die betreffende Region, vorausgesetzt, das vom ersten Schiff erkannte Opfer ist ebenfalls ein potentielles Opfer für uns.
+
+[](){ #end-of-battle-de-id }
 
 ## Das Ende
 

@@ -374,7 +374,7 @@ Even "inanimate matter", i.e. regions, ships, buildings, etc., sometimes have ma
 
  **Examples:**
 
-The base chance is 0% for humans, 10% for [elves][skills-modifiers], for [goblins][skills-modifiers] it is only -5%.  
+The base chance is 0% for humans, 10% for [elves][skills-modifiers-id], for [goblins][skills-modifiers-id] it is only -5%.  
 A Mining 10 unit has a 50% chance to resist a spell like [Chaos Curse][d-chaos-curse-id] cast by a Magic 10 unit.  
 If the magic skill is 12, the chance drops to 40%. If the target unit consists of goblins, the chance drops further to 35%.  
 <!-- TODO : check original -->

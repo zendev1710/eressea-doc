@@ -3,13 +3,15 @@
 alias: armes
 ---
 
-[](){ #armes-id }
+[](){ #weapons-fr-id }
 
 # Armes
 
 Cette page répertorie les armes et leurs propriétés.  
 
 [Ce tableau][tableau-armes-fr-id] agrège les mêmes données, ce qui permet de comparer les armes les unes relativement aux autres.
+
+[](){ #weapons-melee-fr-id }
 
 ## Armes de mêlée
 
@@ -46,6 +48,8 @@ Les armes de mêlée infligent autant de dégâts à pied qu'à cheval.
 |:----:|:---:|
 |  T4  |  2  |
 
+[](){ #sword-fr-id }
+
 ### Épée
 
 <!-- cspell:disable -->
@@ -72,6 +76,8 @@ Les armes de mêlée infligent autant de dégâts à pied qu'à cheval.
 |:----:|:---:|
 |  T3  |  1  |
 
+[](){ #rusty-claymore-fr-id }
+
 ### Claymore rouillée
 
 <!-- cspell:disable -->
@@ -91,6 +97,8 @@ Les armes de mêlée infligent autant de dégâts à pied qu'à cheval.
 | Bonus/malus en attaque |     -2 |
 | Bonus/malus en défense |     -3 |
 | Bonus/malus total      |     -5 |
+
+[](){ #laen-sword-fr-id }
 
 ### Épée en laen
 
@@ -120,10 +128,12 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 |:----:|:----:|
 |  T8  |  1   |
 
+[](){ #rusty-sword-fr-id }
+
 ### Épée rouillée
 
 <!-- cspell:disable -->
-*Rusty sword (EN),  (DE)*.
+*Rusty sword (EN), Schartiges Schwert (DE)*.
 <!-- cspell:enable -->
 
 | Compétence                                | Poids |
@@ -145,7 +155,7 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 ### [Épée de Flammes][flaming-sword-fr-id]
 
 <!-- cspell:disable -->
-*Flaming sword (EN),  (DE)*.
+*Flaming sword (EN), Flammenschwert (DE)*.
 <!-- cspell:enable -->
 
 | Compétence                                | Poids |
@@ -163,6 +173,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | Bonus/malus total      |     +2 |
 
 *Fabrication d'une **épée de flammes**.*  
+
+[](){ #rusty-axe-fr-id }
 
 ### Hache de guerre rouillée
 
@@ -183,6 +195,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | Bonus/malus en attaque |      0 |
 | Bonus/malus en défense |     -3 |
 | Bonus/malus total      |     -3 |
+
+[](){ #axe-fr-id }
 
 ### Hache de guerre
 
@@ -210,6 +224,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 |:----:|:----:|:---:|
 |  T3  |  1   |  1  |
 
+[](){ #adamantium-axe-fr-id }
+
 ### Hache en adamantium
 
 <!-- cspell:disable -->
@@ -236,7 +252,11 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 |:----:|:----:|:----------:|
 |  T8  |  1   |     1      |
 
+[](){ #weapons-polearms-fr-id }
+
 ## Armes d'hast
+
+[](){ #halberd-fr-id }
 
 ### Hallebarde
 
@@ -264,6 +284,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 |:----:|:----:|:---:|
 |  T3  |  2   |  1  |
 
+[](){ #rusty-halberd-fr-id }
+
 ### Hallebarde rouillée
 
 <!-- cspell:disable -->
@@ -283,6 +305,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | Bonus/malus en attaque |     -2 |
 | Bonus/malus en défense |     +1 |
 | Bonus/malus total      |     -1 |
+
+[](){ #spear-fr-id }
 
 ### Javelot
 
@@ -311,6 +335,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | Niv. | bois |
 |:----:|:----:|
 |  T2  |  1   |
+
+[](){ #mallorn-spear-fr-id }
 
 ### Javelot en mallorn
 
@@ -372,6 +398,8 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 |:----:|:----:|
 |  T2  |  2   |
 
+[](){ #mallorn-lance-fr-id }
+
 ### Lance en mallorn
 
 <!-- cspell:disable -->
@@ -402,7 +430,11 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 |:----:|:-------:|
 |  T5  |    2    |
 
+[](){ #weapons-ranged-fr-id }
+
 ## Armes à distance
+
+[](){ #weapon-crossbow-fr-id }
 
 ### Arbalète
 
@@ -436,6 +468,8 @@ Un tir d'arbalète **réduit de moitié la protection de l'armure** de l'adversa
 |:----:|:----:|
 |  T3  |  1   |
 
+[](){ #mallorn-crossbow-fr-id }
+
 ### Arbalète en mallorn
 
 <!-- cspell:disable -->
@@ -466,6 +500,8 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 |:----:|:-------:|
 |  T5  |    1    |
 
+[](){ #weapon-bow-fr-id }
+
 ### Arc
 
 <!-- cspell:disable -->
@@ -493,6 +529,8 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 | Niv. | bois |
 |:----:|:----:|
 |  T2  |  1   |
+
+[](){ #elven-bow-fr-id }
 
 ### Arc elfique
 
@@ -524,6 +562,8 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 
 Ce type d'arc ne peut être fabriqué que par les [elfes][elfes]{title="Elves"}.  
 
+[](){ #mallorn-bow-fr-id }
+
 ### Arc en mallorn
 
 <!-- cspell:disable -->
@@ -553,6 +593,8 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 | Niv. | mallorn |
 |:----:|:-------:|
 |  T5  |    1    |
+
+[](){ #weapon-catapult-fr-id }
 
 ### Catapulte
 

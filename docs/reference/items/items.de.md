@@ -3,6 +3,8 @@
 alias: waren
 ---
 
+[](){ #items-de-id }
+
 # Waren
 
 ## Produktion von Waren
@@ -71,10 +73,10 @@ Gewicht, Talente und Materialbedarf
 
 - [Produktion][production-de-id]
 - [Rohstoffe][rohstoffe]
-- [Straßen][strassen-id]
+- [Straßen][roads-de-id]
 - [Gebäude][buildings-de-id]
 - [Kriegstabellen][kriegstabellen]
 
-Weiterlesen: [Straße][strassen-id].
+Weiterlesen: [Straße][roads-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Waren&oldid=16664] -->

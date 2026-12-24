@@ -114,7 +114,7 @@ Sowohl bei Gebäuden als auch bei Schiffen kannst du mit *stufen* angeben, wie v
 ## Straßen
 
 Um in einer Region das Durchreisen durch Straßen und Brücken zu erleichtern, verwendest du `MACHE STRASSE`*`richtung`*.
-Um [Straßen][strassen-id] zu bauen, braucht die Einheit das Talent [Straßenbau][straenbau] und [Steine][stein].
+Um [Straßen][roads-de-id] zu bauen, braucht die Einheit das Talent [Straßenbau][straenbau] und [Steine][stein].
 In Gletschern benötigt sie dazu vorher einen [Tunnel][buildings-tunnel-de-id], in Wüsten eine [Karawanserei][karawanserei] und in Sümpfen einen [Damm][damm].
 Pro Talentpunkt Straßenbau wird ein Stein verbaut.
 Für jede gewünschte Richtung werden zwischen 50 und 250 Steine benötigt, abhängig von den [Geländearten][terrain-types-de-id].

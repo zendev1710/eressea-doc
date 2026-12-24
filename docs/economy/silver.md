@@ -73,7 +73,7 @@ Secondly, due to the reduction in skill, you may not be able to gather enough sa
 
 Hunger is almost fatal if you come into contact with the enemy, e.g. due to theft or poor planning.  
 Units lose hit points and will be much weaker in any subsequent battle.  
-If units survive such a battle anyway, there is still a risk that they will continue to starve because they were unable to work due to the battle (see [combat end][the-end]).
+If units survive such a battle anyway, there is still a risk that they will continue to starve because they were unable to work due to the battle (see [combat end][end-of-battle-id]).
 
 If units master the [endurance][skill-endurance-id] skill at a high level, they may experience the strange effect that a unit is "very strong" according to the report (i.e. it has more hit points than it should normally have) after starving.
 

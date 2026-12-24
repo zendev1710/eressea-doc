@@ -79,7 +79,7 @@ Unit s2 is only half taught in endurance and therefore only learns 50% faster.
     With the [`LEARN-AUTO`][cmd-learn-auto-id] command, the server attempts to automate learning and teaching in a region.  
     However, as this is due to a simple heuristic, it is not guaranteed that an optimal (long-term) learning chain is created.  
 
-[magic][skill-magic-id], [alchemy][skill-alchemy-id], [herbalism][herbalism], [espionage][skill-espionage-id] and [tactics][skill-tactics-id] are particularly difficult and expensive.  
+[magic][skill-magic-id], [alchemy][skill-alchemy-id], [herbalism][skill-herbalism-id], [espionage][skill-espionage-id] and [tactics][skill-tactics-id] are particularly difficult and expensive.  
 Learning espionage costs 100 Silver per person per turn; 200 Silver per person per week for Alchemy, Herbalism and Tactics.  
 Learning magic easily costs several thousand Silver at high levels (see [this table][magic]).  
 The unit that learns one of these skills must have this amount in its possession.  
@@ -142,17 +142,17 @@ These skills allow you to craft objects, buildings, boats or roads.
 The production skills are as follows :
 
 - [Alchemy][skill-alchemy-id] (potion making)
-- [Taming][taming] (obtaining horses)
+- [Taming][skill-taming-id] (obtaining horses)
 - [Shipcraft][shipcraft]
 - [Roadwork][roadwork]
-- [Quarrying][quarrying]
-- [Mining][mining] (production of iron, laen or adamantium)
-- [Weaponsmithing][weaponsmithing]
-- [Armoursmithing][armoursmithing]
-- [Cartmaking][cartmaking]
-- [Herbalism][herbalism] (harvesting plants)
+- [Quarrying][skill-quarrying-id]
+- [Mining][skill-mining-id] (production of iron, laen or adamantium)
+- [Weaponsmithing][skill-weaponsmithing-id]
+- [Armoursmithing][skill-armoursmithing-id]
+- [Cartmaking][skill-cartmaking-id]
+- [Herbalism][skill-herbalism-id] (harvesting plants)
 - [Masonry][masonry]
-- [Forestry][forestry] (wood and mallorn production)
+- [Forestry][skill-forestry-id] (wood and mallorn production)
 
 More information:
 
@@ -163,7 +163,7 @@ More information:
 
 [Trade][skill-trade-id], [taxation][skill-taxation-id] and [entertainment][skill-entertainment-id] allow you to earn money (silvers).
 
-More information: [money][money].
+More information: [money][money-id].
 
 ### Concealment & Co
 

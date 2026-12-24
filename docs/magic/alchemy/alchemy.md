@@ -19,7 +19,7 @@ A potion weighs nothing.
 
 ### Making
 
-To make a potion, you need units with the [alchemy][skill-alchemy-id] skill, and to find the required herbs, you need units with the [herbalism][herbalism] skill.
+To make a potion, you need units with the [alchemy][skill-alchemy-id] skill, and to find the required herbs, you need units with the [herbalism][skill-herbalism-id] skill.
 
 !!! warning "Remark"
     A faction has at most **3 alchemists**.
@@ -41,7 +41,7 @@ $$
 *For example, a T6 alchemist can therefore make a maximum of 1 L3 potion ($6\,/\,(3\,\times\,2)=1$), 1 L2 potion ($6\,/\,(2\,\times\,2)=1$) or 3 L1 potions ($6\,/\,(1\,\times\,2)=3$).*
 
 !!! note "Note"
-    Herbs can be [discovered][cmd-research-id] in a region and then [harvested][cmd-make-id] by a competent unit in [herbalism][herbalism].
+    Herbs can be [discovered][cmd-research-id] in a region and then [harvested][cmd-make-id] by a competent unit in [herbalism][skill-herbalism-id].
 
 ### Using
 

@@ -3,12 +3,18 @@
 alias: waffen
 ---
 
+[](){ #weapons-de-id }
+
 # Waffen
 
 Auf dieser Seite sind die Eigenschaften einzelner Waffen aufgeführt.  
 Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in der [Waffentabelle][waffeneigenschaften].
 
+[](){ #weapons-melee-de-id }
+
 ## Nahkampf
+
+[](){ #sword-de-id }
 
 ### Schwert
 
@@ -26,6 +32,8 @@ Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in
 
 ---
 
+[](){ #claymore-de-id }
+
 ### Bihänder
 
 *Kampfeigenschaften: Bihänder.*
@@ -39,6 +47,8 @@ Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in
 | Angriffsbonus         |    -1 |
 | Verteidigungsbonus    |    -2 |
 | Gesamtbonus           |    -3 |
+
+[](){ #axe-de-id }
 
 ### Kriegsaxt
 
@@ -56,6 +66,8 @@ Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in
 
 ---
 
+[](){ #adamantium-axe-de-id }
+
 ### Adamantiumaxt
 
 *Kampfeigenschaften: Adamantiumaxt.*
@@ -69,6 +81,8 @@ Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in
 | Angriffsbonus         |     +2 |
 | Verteidigungsbonus    |     -2 |
 | Gesamtbonus           |      0 |
+
+[](){ #weapons-flaming-sword-de-id }
 
 ### [Flammenschwert][flaming-sword-de-id]
 
@@ -86,6 +100,8 @@ Ein Flammenschwert zaubert pro Kampfrunde zusätzlich einen kleinen Feuerball.
 | Verteidigungsbonus    |     +1 |
 | Gesamtbonus           |     +2 |
 
+[](){ #laen-sword-de-id }
+
 ### Laenschwert
 
 Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-table-magieresistenz-id] um **30&nbsp;%**.
@@ -102,6 +118,8 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 | Verteidigungsbonus    |     +1 |
 | Gesamtbonus           |     +2 |
 
+[](){ #rusty-sword-de-id }
+
 ### Schartiges Schwert
 
 *Kampfeigenschaften: Schartiges Schwert.*
@@ -115,6 +133,8 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 | Angriffsbonus         |   -1 |
 | Verteidigungsbonus    |   -1 |
 | Gesamtbonus           |   -2 |
+
+[](){ #rusty-axe-de-id }
 
 ### Rostige Kriegsaxt
 
@@ -130,6 +150,8 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 | Verteidigungsbonus    |   -3 |
 | Gesamtbonus           |   -3 |
 
+[](){ #rusty-claymore-de-id }
+
 ### Rostiger Zweihänder
 
 *Kampfeigenschaften: Rostiger Zweihänder.*
@@ -144,7 +166,11 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 | Verteidigungsbonus    |   -3 |
 | Gesamtbonus           |   -5 |
 
+[](){ #weapons-polearms-de-id }
+
 ## Stangenwaffen
+
+[](){ #halberd-de-id }
 
 ### Hellebarde
 
@@ -160,6 +186,8 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 | Verteidigungsbonus    |    +2 |
 | Gesamtbonus           |    +1 |
 
+[](){ #lance-de-id }
+
 ### Lanze
 
 *Kampfeigenschaften: Lanze.*
@@ -173,6 +201,8 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 | Angriffsbonus         |     0 |
 | Verteidigungsbonus    |    -2 |
 | Gesamtbonus           |    -2 |
+
+[](){ #spear-de-id }
 
 ### Speer
 
@@ -190,6 +220,8 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 
 ---
 
+[](){ #mallorn-lance-de-id }
+
 ### Mallornlanze
 
 Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
@@ -205,6 +237,8 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 | Angriffsbonus         |     0 |
 | Verteidigungsbonus    |    -2 |
 | Gesamtbonus           |    -2 |
+
+[](){ #mallorn-spear-de-id }
 
 ### Mallornspeer
 
@@ -222,6 +256,8 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 | Verteidigungsbonus    |      0 |
 | Gesamtbonus           |      0 |
 
+[](){ #rusty-halberd-de-id }
+
 ### Rostige Hellebarde
 
 *Kampfeigenschaften: Rostige Hellebarde.*
@@ -236,7 +272,11 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 | Verteidigungsbonus    |   +1 |
 | Gesamtbonus           |   -1 |
 
+[](){ #weapons-ranged-de-id }
+
 ## Fernkampf
+
+[](){ #weapon-crossbow-de-id }
 
 ### Armbrust
 
@@ -252,6 +292,8 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 | Verteidigungsbonus    |     0 |
 | Gesamtbonus           |     0 |
 
+[](){ #weapon-bow-de-id }
+
 ### Bogen
 
 *Kampfeigenschaften: Bogen.*
@@ -265,6 +307,8 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 | Angriffsbonus         |     -2 |
 | Verteidigungsbonus    |      0 |
 | Gesamtbonus           |     -2 |
+
+[](){ #weapon-catapult-de-id }
 
 ### Katapult
 
@@ -286,6 +330,8 @@ Sie treffen dabei **6** Ziele.
 
 ---
 
+[](){ #elven-bow-de-id }
+
 ### Elfenbogen
 
 Dieser Bogen kann nur von Elfen hergestellt werden.  
@@ -302,6 +348,8 @@ Dieser Bogen kann nur von Elfen hergestellt werden.
 | Verteidigungsbonus    |     0 |
 | Gesamtbonus           |    -2 |
 
+[](){ #mallorn-crossbow-de-id }
+
 ### Mallornarmbrust
 
 Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
@@ -317,6 +365,8 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 | Angriffsbonus         |     0 |
 | Verteidigungsbonus    |     0 |
 | Gesamtbonus           |     0 |
+
+[](){ #mallorn-bow-de-id }
 
 ### Mallornbogen
 

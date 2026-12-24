@@ -7,7 +7,7 @@
 # Produktion
 
 Verschiedene Dinge können in Eressea produziert werden.  
-Es gibt [Rohstoffe][rohstoffe] (z.B. Eisen, Steine, Holz, Pferde) und [Endprodukte][waren] (diverse Waffen und Rüstungen, [Schiffe][schiff] und Wagen, [Gebäude][buildings-de-id] und [Straßen][strassen-id] und alchemistische [Tränke][tranke-id]).  
+Es gibt [Rohstoffe][rohstoffe] (z.B. Eisen, Steine, Holz, Pferde) und [Endprodukte][waren] (diverse Waffen und Rüstungen, [Schiffe][schiff] und Wagen, [Gebäude][buildings-de-id] und [Straßen][roads-de-id] und alchemistische [Tränke][tranke-id]).  
 Um Dinge produzieren zu können, braucht man ein entsprechendes Talent.  
 Die meisten Dinge werden mit dem Befehl [`MACHE`*`Anzahl`*` `*`Gegenstand`*] produziert, zum Beispiel `MACHE Eisen, MACHE Schwert` oder `MACHE 15 Elfenbogen`.
 
@@ -42,7 +42,7 @@ Um dies zu vereinfachen, gibt es einen [Materialpool][materialpool], dessen Funk
 
 - [Rohstoffe][rohstoffe]
 - [Waren][waren]
-- [Straßen][strassen-id]
+- [Straßen][roads-de-id]
 - [Schiffe][schiff]
 - [Gebäude][buildings-de-id]
 - [Parteipool][parteipool]

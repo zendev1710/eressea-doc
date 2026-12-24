@@ -99,6 +99,8 @@ There are a few tips to help you **avoid the biggest blunders**:
   Another strategy might be to attack just one enemy unit at a time, hoping that the opponents' help statuses create some confusion.
   We won't judge here whether this approach is honorable.
 
+[](){ #battle-id }
+
 ## The battle
 
 A battle lasts five combat rounds plus a possible tactics round.  
@@ -107,6 +109,8 @@ In each combat round, the combatants strike in a random order.
 Note that persons taking part in a battle (the persons listed in the battle report, i.e. attacked or attacking) cannot execute other long orders.  
 The exceptions are [combat at sea][combat-on-and-with-ships] and combat in regions which, *at the start of combat*, are guarded by at least one unit of its own faction or a unit which has [`HELP GUARD`][cmd-help-id] towards the combatant's faction.  
 In this case, other long orders are possible.
+
+[](){ #combat-rows-id }
 
 ### Combat rows
 
@@ -129,6 +133,8 @@ Against opposing ranged attacks, they defend with their best combat skill.
 
 Mages' combat spells can be cast from behind and from the front line; apart from that, they will arm themselves and fight like everyone else.
 
+[](){ #overrun-id }
+
 ### Overrun
 
 If a faction and its allies have more than three times as many persons in the front row as their opponents, the 1st row is overrun.  
@@ -136,6 +142,8 @@ All opposing 2nd row units must move up to the first row.
 The 3rd row then moves up to the 2nd row and takes part in the fight.  
 If there are still not enough people in the 1st row, the following rows move up until there are enough people in the 1st row.  
 This distribution is checked before each combat round.
+
+[](){ #to-arms-id }
 
 ## To arms
 
@@ -182,6 +190,8 @@ Let's suppose that the best result obtained on the roll by camp B is a 5 (this i
 The difference for side B is therefore (3 + 5) - (5 + 0) = 3.  
 Each person on side B then has a 30% chance of attacking on turn 0.  
 For a group of 10, this can range from 0 to 10 people, but the average is around 3 attacks.
+
+[](){ #heroes-id }
 
 ## Heroes
 
@@ -309,6 +319,8 @@ The time it takes to get the weapon ready to fire again is indicated under reloa
 A catapult can therefore only be used once in each battle.  
 A crossbow can fire every third round, bows even every round.
 
+[](){ #bonuses-and-mali-id }
+
 ### Bonuses and mali
 
 Various factors can modify the chance of hitting someone (attack) or deflecting a hit (parry).  
@@ -417,6 +429,8 @@ So the attacker has a hit chance of 35%.
 It follows from this that you can hold a castle relatively well, but that you should not launch attacks from a castle if possible, as you will lose your defence bonus.  
 It also follows that spear fighters are slightly more effective against mounted troops than sword fighters.
 
+[](){ #fleeing-id }
+
 ## Fleeing
 
 People who have set [`COMBAT FLEE`][cmd-combat-id] and are [attacked][cmd-attack-id] try to flee.  
@@ -486,6 +500,8 @@ There are a few things to bear in mind with the whole story:
 - Pirate fleets stay together.
   If an allied ship (to which the captain has set [`HELP COMBAT`][cmd-help-id]) from your own region has already recognized a victim, our ship will also sail to the region in question, provided that the victim recognized by the first ship is also a potential victim for us.
 
+[](){ #end-of-battle-id }
+
 ## The End
 
 After the battle, the dead are tallied and all usable material from wiped-out units is collected and distributed among the survivors.
@@ -493,7 +509,7 @@ After the battle, the dead are tallied and all usable material from wiped-out un
 Units that were injured in battle remain injured.  
 This is also displayed in the report.  
 Injured units will recover over time.  
-Units normally regenerate 5% (some [races][skills-modifiers] more) of their maximum hit points per round, but at least one point per person in the unit.  
+Units normally regenerate 5% (some [races][skills-modifiers-id] more) of their maximum hit points per round, but at least one point per person in the unit.  
 Undead units do not regenerate.
 
 If the region being fought in was [guarded][alliances-id] **at the beginning of the battle** by a friendly unit or by a unit that has set a [`HELP GUARD`][cmd-help-id] to its own faction, all units participating in the battle (i.e. appearing in the battle report) can still execute a long order.  
@@ -502,7 +518,7 @@ It also works if you have attacked yourself (i.e. you have set the `ATTACK` orde
 
 If you have no own or allied units guarding the region at the beginning of the battle, the units participating in the battle can no longer execute long orders after the battle.
 
-The [`GUARD`][cmd-guard-id] order is [treated after][orders-sequence]{title="order sequence"} [`ATTACK`][cmd-attack-id], so a region that is guarded for the first time during the same turn does not count: the guard must already be active when the battle begins.
+The [`GUARD`][cmd-guard-id] order is [treated after][orders-sequence-id]{title="order sequence"} [`ATTACK`][cmd-attack-id], so a region that is guarded for the first time during the same turn does not count: the guard must already be active when the battle begins.
 Guarding also ends as soon as the guarding unit moves.
 
 The only exceptions are units with the combat status [`COMBAT FLEE`][cmd-combat-id], units from which at least one person has fled during the battle, and units at sea.  

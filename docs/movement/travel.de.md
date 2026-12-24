@@ -55,7 +55,7 @@ Gewichte und Kapazitäten
 
 ## Straßen
 
-Durch den Bau von [Straßen][strassen-id] kann die Reisegeschwindigkeit um eine Region erhöht werden.  
+Durch den Bau von [Straßen][roads-de-id] kann die Reisegeschwindigkeit um eine Region erhöht werden.  
 Dabei müssen alle Regionen, durch die man reist, ein komplettes Straßennetz aufweisen.  
 Will man also zu Fuß in einer Woche zwei Regionen weit nach Osten reisen, benötigt die Startregion eine vollständige Straße nach Osten, die mittlere Region je eine vollständige Straßen nach Osten und Westen und die Zielregion eine vollständige Straße nach Westen.
 
@@ -63,7 +63,7 @@ Will man also zu Fuß in einer Woche zwei Regionen weit nach Osten reisen, benö
 
 ## Pferd und Wagen
 
-Die **Bewegungsgeschwindigkeit** zu Fuß beträgt ohne [Straße][strassen-id] eine Region pro Runde; mit Straße sind es zwei.  
+Die **Bewegungsgeschwindigkeit** zu Fuß beträgt ohne [Straße][roads-de-id] eine Region pro Runde; mit Straße sind es zwei.  
 Zu Pferd kann man sich ohne Straße zwei Regionen weit bewegen, mit Straßen drei. Pro 2 Pferde wird ein Talentpunkt benötigt um zu reiten.  
 Die Einheit reitet automatisch, wenn für alle Pferde genug Reittalent vorhanden ist und die Einheit nicht überladen ist.  
 Ist die Einheit zu schwer beladen um zu reiten, aber nicht zu schwer beladen um sich zu Fuß zu bewegen, bleibt die Einheit nicht ganz stehen, sondern bewegt sich eine Region weit (ohne Straße).
@@ -107,7 +107,7 @@ So passen z.B. auf drei Wagen sieben Steine, obwohl auf einen Wagen nur ein Stei
 ## Siehe auch
 
 - [Schiffe][schiff]
-- [Straße][strassen-id]
+- [Straße][roads-de-id]
 
 Weiterlesen: [Schiffsreise][schiffsreise].
 

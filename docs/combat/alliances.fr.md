@@ -40,7 +40,7 @@ La faction bénéficiaire n'a pas besoin de faire de don pour ce type de transfe
 ## `HELP GUARD`
 
 Lève toutes les restrictions de [`GUARD`][cmd-guard-fr-id] et étend certaines fonctions utiles à la faction ciblée.  
-Normalement, les factions de garde empêchent les autres factions de [lever des impôts][argent], de [recruter][recruter] ou de [produire][ressources] des ressources limitées;  
+Normalement, les factions de garde empêchent les autres factions de [lever des impôts][argent], de [recruter][recruter] ou de [produire][resources-fr-id] des ressources limitées;  
 Il arrive aussi que certaines unités soient empêchées de [traverser][cmd-guard-fr-id] votre région.  
 Si ce statut d'aide est activé, les unités des autres factions sont autorisées à faire tout cela ; elles peuvent donc voyager, exploiter des ressources ou recruter librement.  
 

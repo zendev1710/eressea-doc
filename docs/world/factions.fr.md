@@ -26,7 +26,7 @@ La faction commence la partie avec une **unité**, composée d'une personne avec
 
 Cette première personne n'est en aucun cas spéciale;  
 il s'agit simplement de la première personne appartenant à votre nouvelle faction.  
-Vous pouvez [recruter][recruter] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][buildings-fr-id] ou des [bateaux][bateaux-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][armes-id] et ainsi de suite.  
+Vous pouvez [recruter][recruter] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][buildings-fr-id] ou des [bateaux][bateaux-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][weapons-fr-id] et ainsi de suite.  
 
 Les nouvelles unités sont créées en les générant avec une unité existante à l'aide de l'ordre [`MAKE TEMP`][cmd-make-fr-id].  
 Une nouvelle unité n'a pas encore de personnes : vous devez d'abord y [transférer][cmd-give-fr-id] les personnes d'une autre unité ou en recruter, ce qui nécessite de [l'argent][depenses].  

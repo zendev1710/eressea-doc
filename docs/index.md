@@ -26,7 +26,7 @@ This site reproduces the rules of the game described in the wiki, **fully transl
 
 ## Noteworthy pages
 
-- [Orders sequence][orders-sequence] - the most important rules page
+- [Orders sequence][orders-sequence-id] - the most important rules page
 - [Tactics][tactics-id] - How many tacticians for which bonus
 - [Familiars][familiars] - All about those magical creatures
 - [Development][development-id] of tools or tool-based scripts

@@ -1,10 +1,7 @@
 ---
 # cSpell:locale en-GB
-alias: roads
-title: Roads
 ---
 
-<!-- markdownlint-disable MD025 -->
 [](){ #roads-id }
 
 # Roads

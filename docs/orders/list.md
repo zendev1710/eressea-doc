@@ -161,7 +161,7 @@ More information: [orders][orders].
 
 </div>
 
-[^1]: the order is not always long, see [The end of the battle][the-end]
+[^1]: the order is not always long, see [The end of the battle][end-of-battle-id]
 [^2]: if the tracked unit does not move, another long order can be executed instead
 [^3]: a `BUY` and several `SELL` orders can be combined
 [^4]: a unit can cast multiple spells
@@ -169,7 +169,7 @@ More information: [orders][orders].
 ## See also
 
 - [Orders][orders]
-- [Orders sequence][orders-sequence]
+- [Orders sequence][orders-sequence-id]
 
 Continue reading: [the first round][first-round-id].
 

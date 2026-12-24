@@ -22,7 +22,7 @@ To find out more, see the [Production][production-id] chapter.
 
 ## Items
 
-[Items][items-id] and [raw materials][resources] are created with `MAKE [`*`number`*`]`*`item`*` `.  
+[Items][items-id] and [raw materials][resources-id] are created with `MAKE [`*`number`*`]`*`item`*` `.  
 Depending on the item, a certain skill and perhaps also certain raw materials are required.  
 Without specifying *number*, the unit will produce as many items as people, skill and possibly raw materials allow it to.  
 
@@ -37,7 +37,7 @@ Details can be found in the [Alchemy chapter][alchemy-id].
 
 ### Herbs
 
-Herbs are produced with the `MAKE HERBS` order by units with the [herbalism][herbalism] skill. For details, see the chapter on [herbs][herbs-id].
+Herbs are produced with the `MAKE HERBS` order by units with the [herbalism][skill-herbalism-id] skill. For details, see the chapter on [herbs][herbs-id].
 
 [](){ #make-units-id }
 

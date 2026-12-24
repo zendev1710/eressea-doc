@@ -61,5 +61,5 @@ See [Long and short orders][short-and-long-orders] and the [orders list][list-of
 
 - [The first round][first-round-id] — a complete example with a real report and orders file.
 - [Beginner tips][beginner-tips] — what to do (and avoid) in the first weeks.
-- [Orders sequence][orders-sequence] — the fixed order in which the server evaluates your orders.
+- [Orders sequence][orders-sequence-id] — the fixed order in which the server evaluates your orders.
 - [Skills][skills] — how learning and teaching work.

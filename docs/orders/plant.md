@@ -16,7 +16,7 @@ alias: cmd-plant
 
 This order can be used to restore fresh greenery to a emptied or devastated region or to control natural tree reproduction.  
 
-For `PLANT HERBS` requires at least [Herbalism][herbalism] 6.  
+For `PLANT HERBS` requires at least [Herbalism][skill-herbalism-id] 6.  
 The unit attempts to plant the specified number of herbs, up to a maximum of one herb per skill level;  
 To do this, she needs the appropriate number of herbs of the corresponding type and a vial of [Water of Life][tables-potions-and-herbs] (for no matter how many herbs).  
 This means that no herb type can be changed; we always try to plant the herb that is native to the region.  
@@ -41,6 +41,6 @@ You can grow seeds and plant horses. But it is not recommended.
 ## See also
 
 - [`GROW HORSES`][cmd-grow-id]
-- [Resources][resources]
+- [Resources][resources-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=PLANT&oldid=16730] -->

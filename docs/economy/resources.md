@@ -3,6 +3,8 @@
 alias: resources
 ---
 
+[](){ #resources-id }
+
 # Resources
 
 Raw materials can be obtained without other ingredients from the region without further ingredients.  
@@ -27,11 +29,19 @@ There's barely one Adamantium per round, assuming there is any Adamantium in the
 
 <!-- From [https://wiki.eressea.de/index.php?title=Adamantium&oldid=6241] -->
 
+[](){ #ammunition-id }
+
 ### Ammunition
+
+[](){ #cart-id }
 
 ### Cart
 
+[](){ #horse-id }
+
 ### Horse
+
+[](){ #iron-id }
 
 ### Iron
 
@@ -43,7 +53,11 @@ There's barely one Adamantium per round, assuming there is any Adamantium in the
 
 ### Mallorn
 
+[](){ #stone-id }
+
 ### Stone
+
+[](){ #wood-id }
 
 ### Wood
 
@@ -67,7 +81,7 @@ In general, the quantities that can be extracted increase with each new layer.
 The development of Eressea's vegetation is determined by the seasons.
 As soon as the first rays of sunlight hit the ground in spring, the seeds hidden in the soil germinate and last year's saplings grow into mature trees.
 If there isn't enough sun (no free working space), the seeds remain dormant in the soil.
-During the summer and autumn months, mature trees shed their seeds, which can be collected with the [`MAKE`][cmd-make-id]`seed / "mallorn seed"` order and the [herbalism][herbalism] skill (minimum level 3 / 4) and then replanted elsewhere with the [`PLANT seed / "mallorn seed"`][cmd-plant-id] order (minimum level 6 / 7).
+During the summer and autumn months, mature trees shed their seeds, which can be collected with the [`MAKE`][cmd-make-id]`seed / "mallorn seed"` order and the [herbalism][skill-herbalism-id] skill (minimum level 3 / 4) and then replanted elsewhere with the [`PLANT seed / "mallorn seed"`][cmd-plant-id] order (minimum level 6 / 7).
 
 If wood or mallorn is felled, the forest shrinks and only recovers very slowly.
 As long as there is enough wood, it can be felled in any quantity.
@@ -92,7 +106,7 @@ Skills: forestry, herbalism
 
 ### And Elsewhere
 
-You may capture wild horses as you like with [`MAKE horse`][cmd-make-id] by a unit with the [taming][taming] skill.
+You may capture wild horses as you like with [`MAKE horse`][cmd-make-id] by a unit with the [taming][skill-taming-id] skill.
 Without help, only wild horses reproduce.
 They love space and freedom, which is why some of them migrate to neighbouring regions when there are fewer horses there.
 However, it is possible to breed captured horses in a [stable][stable] with the taming skill and the order [`BREED HORSES`][cmd-grow-id].

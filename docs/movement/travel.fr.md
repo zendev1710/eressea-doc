@@ -110,13 +110,13 @@ Le poids des objets les plus courants est répertorié dans le [tableau récapit
 À chaque tour, il est possible de parcourir par défaut une région par voie terrestre.  
 
 Si une unité a suffisamment de **chevaux** et qu'elle maîtrise l'[Équitation][equitation]{title="Riding"}, elle peut se déplacer **d'une région supplémentaire**.  
-Si les régions contiguës sont reliées par des [routes][routes-id], les unités peuvent se déplacer jusqu'à **2 régions à pied** et **3 régions à cheval**.  
+Si les régions contiguës sont reliées par des [routes][roads-fr-id], les unités peuvent se déplacer jusqu'à **2 régions à pied** et **3 régions à cheval**.  
 
 [](){ #travel-routes-id }
 
 ### Routes
 
-La construction de [routes][routes-id] permet d'augmenter d'une région la vitesse de déplacement.  
+La construction de [routes][roads-fr-id] permet d'augmenter d'une région la vitesse de déplacement.  
 Pour cela, toutes les régions traversées doivent avoir un réseau routier complet et praticable.  
 
 Ainsi, si l'on veut se rendre à pied à l'est deux régions plus loin (`MOVE E E`) en une seule fois :
@@ -127,13 +127,13 @@ Ainsi, si l'on veut se rendre à pied à l'est deux régions plus loin (`MOVE E 
 
 Si l'une des routes à emprunter n'est pas praticable, l'unité s'arrêtera en chemin, sur la région intermédiaire.
 
-Plus d'information : [les routes][routes-id].
+Plus d'information : [les routes][roads-fr-id].
 
 [](){ #horse-and-carriage-fr-id }
 
 ### Cheval et chariot
 
-La **vitesse de déplacement** à pied sans [route][routes-id] est de 1 région par tour; avec une route, c'est 2.  
+La **vitesse de déplacement** à pied sans [route][roads-fr-id] est de 1 région par tour; avec une route, c'est 2.  
 
 À cheval, on peut se déplacer de 2 régions sans route, de 3 régions avec des routes.  
 
@@ -210,7 +210,7 @@ Voir aussi : [poids des marchandises][objets].
 ## Voir aussi
 
 - [Bateaux][bateaux-id]
-- [Routes][routes-id]
+- [Routes][roads-fr-id]
 
 Poursuivre la lecture : [naviguer][naviguer].
 

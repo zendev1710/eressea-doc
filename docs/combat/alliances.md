@@ -37,10 +37,10 @@ No `HELP GIVE` is required by the receiving faction for this kind of transfer.
 
 ## `HELP GUARD`
 
-Lifts all the restrictions of [`GUARD`][cmd-guard-id] and extends some useful functions to the target faction: Normally guarding factions do not let other factions [raise taxes][money], [recruit][recruiting], or [produce][resources] finite resources and sometimes other units are prevented from [traveling through][cmd-guard-id] your region.
+Lifts all the restrictions of [`GUARD`][cmd-guard-id] and extends some useful functions to the target faction: Normally guarding factions do not let other factions [raise taxes][money-id], [recruit][recruiting], or [produce][resources-id] finite resources and sometimes other units are prevented from [traveling through][cmd-guard-id] your region.
 If this help status is set, units of the other factions are allowed to do all that, so they can travel, mine, or recruit freely.
 
-Additionally, allied factions are allowed long orders [after battles][the-end] if you guard the region.
+Additionally, allied factions are allowed long orders [after battles][end-of-battle-id] if you guard the region.
 
 Finally, the other faction's units are allowed to [enter][cmd-enter-id] your buildings and ships.
 

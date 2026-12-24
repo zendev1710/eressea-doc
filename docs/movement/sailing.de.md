@@ -19,7 +19,7 @@ Ein Schiff, welches aus Osten kam (im Report steht dann auch "Ostküste"), kann 
 Verfügt eine Region jedoch über einen Hafen, dann können Schiffe des Hafeneigners und von Parteien, die vom Hafeneigner [HELFE][cmd-help-de-id] BEWACHE haben, auch in andere Richtungen ablegen, sofern es sich um Ozeanregionen handelt.
 
 Auf hoher See - das sind Ozeanregionen, an die keine Landregion grenzt - können Schiffe durch Stürme in eine Nachbarregion abtreiben und Schaden nehmen.  
-Die gilt nicht für Schiffe die [`FOLGE`][cmd-follow-de-id] oder [Piraterie][piraterie-de-id] ausführen.
+Die gilt nicht für Schiffe die [`FOLGE`][cmd-follow-de-id] oder [Piraterie][piracy-de-id] ausführen.
 
 Um ein Schiff segeln zu können, braucht eine ausgebildete Crew, sprich Einheiten, die das Talent Segeln erlernt haben.  
 In der folgenden Tabelle steht unter "Kapitän" die Talentstufe, den der Kapitän oder die Kapitänin (die erste Einheit auf dem Schiff im Report) des Schiffes in Segeln haben muss.  

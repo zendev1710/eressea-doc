@@ -119,7 +119,7 @@ Il arrive parfois qu'un message indique qu'un bateau n'a pas pu partir en raison
 Cependant, après vérification, il s'avère que le bateau n'est en réalité pas surchargé.
 
 Il ne s'agit généralement pas d'un bug, mais plutôt d'une surcharge du bateau liée à un volume trop important d'argent, ensuite dépensé.
-Comme l'ordre `MOVE` précède la maintenance des unités dans la [séquence des ordres][orders-sequence], le bateau était encore surchargé lors de sa tentative de départ.
+Comme l'ordre `MOVE` précède la maintenance des unités dans la [séquence des ordres][orders-sequence-id], le bateau était encore surchargé lors de sa tentative de départ.
 Parfois, l'erreur est également due à des unités exécutant l'ordre `WORK`.
 Tout semble normal dans le rapport, mais l'unité surcharge le bateau en argent, qu'elle consomme ensuite après la phase de déplacement.
 

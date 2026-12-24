@@ -19,7 +19,7 @@ Un bateau venant de l'est (le rapport indique alors "côte est") peut donc parti
 Cependant, si une région dispose d'un port, les bateaux du propriétaire du port et des factions amies (voir [`HELP`][cmd-help-fr-id]) peuvent aller dans d'autres directions à condition qu'il s'agisse de régions océaniques.  
 
 En haute mer - cad des régions océaniques qui ne sont pas bordées par une région terrestre - les bateaux peuvent dériver vers une région voisine et subir des dommages à cause de tempêtes.  
-Cela ne s'applique pas aux bateaux qui ordonnent des [`FOLLOW`][cmd-follow-fr-id] ou [piraterie][piraterie-fr-id].  
+Cela ne s'applique pas aux bateaux qui ordonnent des [`FOLLOW`][cmd-follow-fr-id] ou [piraterie][piracy-fr-id].  
 
 Pour pouvoir naviguer sur un bateau, il faut un équipage formé, c'est-à-dire des unités qui ont appris la [voile][skill-voile-id]{title="Sailing"}.  
 Dans le tableau suivant, le niveau de compétence en voile{title="Sailing"} du capitaine (la première unité sur le bateau dans le rapport) est indiqué sous "Capitaine".  

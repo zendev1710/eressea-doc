@@ -122,7 +122,7 @@ Dieses Talent steigt nicht durch Anwendung, ebenso wenig das entsprechende Waffe
 
 ## Straßenbau
 
-Bau von Straßen aus Steinen. Pro Person und Talentstufe kann ein Stein verbaut werden (siehe [Straßen][strassen-id]).
+Bau von Straßen aus Steinen. Pro Person und Talentstufe kann ein Stein verbaut werden (siehe [Straßen][roads-de-id]).
 
 [](){ #skill-tactics-de-id }
 

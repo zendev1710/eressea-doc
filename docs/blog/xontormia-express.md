@@ -15,7 +15,7 @@ It appeared intermittently in various media and was temporarily discontinued in 
 It was reintroduced in 2015.
 
 It is sent together with the report and appears weekly as long as articles have been submitted.  
-Each issue is stored in the [Archive] after publication.
+Each issue is stored in the [Archive][web-archive] after publication.
 
 ## Structure of the articles
 
@@ -66,16 +66,16 @@ Gibli the Scribe Goblin
 
 ## Xontormia Express Archives
 
-The archive of past issues can be found [at this location][Archive].
+The archive of past issues can be found [at this location][web-archive].
 
 Continue reading: [Thanks][thanks-id].
 
 ## References
 
-- [Announcement of the new XE]
+- [Announcement of the new XE][web-announcement]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Xontormia\_Express&oldid=16988] -->
 
-[Announcement of the new XE]: https://web.archive.org/web/20200926183847/http://www.pbem-spiele.de/forum/viewtopic.php?f=16&t=4025
-[Archive]: https://wiki.eressea.de/Kategorie:Xontormia_Express
+[web-announcement]: https://web.archive.org/web/20200926183847/http://www.pbem-spiele.de/forum/viewtopic.php?f=16&t=4025
+[web-archive]: https://wiki.eressea.de/Kategorie:Xontormia_Express
 [express@eressea.de]: mailto:express@eressea.de

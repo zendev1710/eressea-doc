@@ -102,7 +102,7 @@ In each region, [roads][roads-id] can be built.
 The costs vary depending on the terrain.  
 In addition, roads can be built in glaciers, swamps and deserts only if there are [other Buildings][other-buildings-id].  
 
-In addition, the type of terrain determines which [resources][resources] can be found in the region and with what chance.  
+In addition, the type of terrain determines which [resources][resources-id] can be found in the region and with what chance.  
 For example, in mountains and glaciers where no resources have been mined so far, iron and stone can always be found at mining level 1.  
 However, mountains always have significantly more resources than a glacier.  
 In a volcano, a quarryman has a 50% chance of finding stone at level 1, and a miner only has a 50% chance of finding iron at level 1.  
@@ -151,7 +151,7 @@ This means that there are currently 306 vacant jobs in the region.
 
 There are 36 wild horses living in the region.  
 Horses have no influence on the number of jobs available.  
-With the skill [taming][taming] you can capture the horses and use them for [transport][horse-and-carriage] of goods, for example, or equip fighters with them, who can then receive the [horse bonus][bonuses-and-mali] in battle if they have at least riding 2.  
+With the skill [taming][skill-taming-id] you can capture the horses and use them for [transport][horse-and-carriage] of goods, for example, or equip fighters with them, who can then receive the [horse bonus][bonuses-and-mali] in battle if they have at least riding 2.  
 
 There are also stones in Vîpot, which does not apply to every desert, but it does occur from time to time.  
 There are currently 22 stones at quarrying level 3.  

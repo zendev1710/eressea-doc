@@ -3,16 +3,22 @@
 alias: weapons
 ---
 
+[](){ #weapons-id }
+
 # Weapons
 
 This page lists combat-relevant properties of individual weapons.  
 For the aggregate table, see [this table][weapons-summary-table].
+
+[](){ #weapons-melee-id }
 
 ## Melee weapons
 
 Every melee weapon requires having learned the [melee skill][skill-melee-id].  
 
 Melee weapons deal the same damage on foot and while mounted.  
+
+[](){ #adamantium-axe-id }
 
 ### Adamantium axe
 
@@ -25,6 +31,8 @@ Melee weapons deal the same damage on foot and while mounted.
 | Attack bonus/penalty  |     +2 |
 | Defence bonus/penalty |     -2 |
 | Total bonus/penalty   |      0 |
+
+[](){ #axe-id }
 
 ### Axe
 
@@ -52,6 +60,8 @@ Melee weapons deal the same damage on foot and while mounted.
 | Defence bonus/penalty |    -2 |
 | Total bonus/penalty   |    -3 |
 
+[](){ #weapon-flaming-sword-id }
+
 ### [Flaming sword][flaming-sword-id]
 
 *Characteristics of a flaming sword in combat.*
@@ -63,6 +73,8 @@ Melee weapons deal the same damage on foot and while mounted.
 | Attack bonus/penalty  |     +1 |
 | Defence bonus/penalty |     +1 |
 | Total bonus/penalty   |     +2 |
+
+[](){ #laen-sword-id }
 
 ### Laen sword
 
@@ -76,6 +88,8 @@ Melee weapons deal the same damage on foot and while mounted.
 | Defence bonus/penalty |     +1 |
 | Total bonus/penalty   |     +2 |
 
+[](){ #rusty-axe-id }
+
 ### Rusty axe
 
 *Characteristics of a rusty axe in combat.*
@@ -87,6 +101,8 @@ Melee weapons deal the same damage on foot and while mounted.
 | Attack bonus/penalty  |     0 |
 | Defence bonus/penalty |    -3 |
 | Total bonus/penalty   |    -3 |
+
+[](){ #rusty-sword-id }
 
 ### Rusty sword
 
@@ -100,6 +116,8 @@ Melee weapons deal the same damage on foot and while mounted.
 | Defence bonus/penalty |    -1 |
 | Total bonus/penalty   |    -2 |
 
+[](){ #rusty-claymore-id }
+
 ### Rusty claymore
 
 *Characteristics of a rusty claymore in combat.*
@@ -111,6 +129,8 @@ Melee weapons deal the same damage on foot and while mounted.
 | Attack bonus/penalty  |    -2 |
 | Defence bonus/penalty |    -3 |
 | Total bonus/penalty   |    -5 |
+
+[](){ #sword-id }
 
 ### Sword
 
@@ -124,9 +144,13 @@ Melee weapons deal the same damage on foot and while mounted.
 | Defence bonus/penalty |     0 |
 | Total bonus/penalty   |     0 |
 
+[](){ #weapons-polearms-id }
+
 ## Polearms
 
 Every polearm requires having learned the [polearm skill][skill-polearm-id].
+
+[](){ #halberd-id }
 
 ### Halberd
 
@@ -158,6 +182,8 @@ A halberd deals the same damage on foot and while mounted.
 | Defence bonus/penalty  |    -2 |
 | Total bonus/penalty    |    -2 |
 
+[](){ #mallorn-lance-id }
+
 ### Mallorn lance
 
 As with all **Mallorn weapons**, [magic resistance][war-tables-magic-resistance-id] is increased by **15%**.  
@@ -173,6 +199,8 @@ As with all **Mallorn weapons**, [magic resistance][war-tables-magic-resistance-
 | Attack bonus/penalty   |     0 |
 | Defence bonus/penalty  |    -2 |
 | Total bonus/penalty    |    -2 |
+
+[](){ #mallorn-spear-id }
 
 ### Mallorn spear
 
@@ -190,6 +218,8 @@ As with all **Mallorn weapons**, [magic resistance][war-tables-magic-resistance-
 | Defence bonus/penalty  |      0 |
 | Total bonus/penalty    |      0 |
 
+[](){ #rusty-halberd-id }
+
 ### Rusty halberd
 
 *Characteristics of a rusty halberd in combat.*
@@ -204,6 +234,8 @@ As with all **Mallorn weapons**, [magic resistance][war-tables-magic-resistance-
 | Defence bonus/penalty  |    +1 |
 | Total bonus/penalty    |    -1 |
 
+[](){ #spear-id }
+
 ### Spear
 
 *Characteristics of a spear in combat.*
@@ -217,6 +249,8 @@ As with all **Mallorn weapons**, [magic resistance][war-tables-magic-resistance-
 | Attack bonus/penalty   |      0 |
 | Defence bonus/penalty  |      0 |
 | Total bonus/penalty    |      0 |
+
+[](){ #weapons-ranged-id }
 
 ## Ranged weapons
 
@@ -278,6 +312,8 @@ A crossbow hit **halves the armour protection** of the opponent.
 | Defence bonus/penalty |     0 |
 | Total bonus/penalty   |     0 |
 
+[](){ #elven-bow-id }
+
 ### Elven bow
 
 An elven bow requires having learned the [bow skill][skill-bow-id].  
@@ -294,6 +330,8 @@ This type of bow can only be crafted by [elves][elves].
 | Defence bonus/penalty |     0 |
 | Total bonus/penalty   |    -2 |
 
+[](){ #mallorn-bow-id }
+
 ### Mallorn bow
 
 A mallorn bow requires having learned the [bow skill][skill-bow-id].  
@@ -309,6 +347,8 @@ As with all **Mallorn weapons**, [magic resistance][war-tables-magic-resistance-
 | Attack bonus/penalty  |     -2 |
 | Defence bonus/penalty |      0 |
 | Total bonus/penalty   |    (2) |
+
+[](){ #mallorn-crossbow-id }
 
 ### Mallorn crossbow
 

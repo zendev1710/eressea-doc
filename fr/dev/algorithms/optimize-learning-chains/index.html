@@ -94,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cspelllocale-fr" class="md-skip">
+        <a href="#optimisation-des-chaines-dapprentissage" class="md-skip">
           Aller au contenu
         </a>
       
@@ -7506,6 +7506,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Optimize learning chains
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -7522,6 +7540,170 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#considerations-preliminaires" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Considérations préliminaires
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonction-cout-benefice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonction Coût - Bénéfice
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fonction Coût - Bénéfice">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cas-limites-pour-la-fonction-de-cout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cas limites pour la fonction de coût
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonction-destimateur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonction d'estimateur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-recherche" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A* Recherche
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A* Recherche">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#etats-dapprentissage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        États d’apprentissage
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chaines-dapprentissage-statiques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chaînes d'apprentissage statiques
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Chaînes d&#39;apprentissage statiques">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#chaines-dapprentissage-typiques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chaînes d'apprentissage typiques
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analyse-de-la-chaine-dapprentissage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Analyse de la chaîne d'apprentissage
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#autres-influences-sur-la-vitesse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autres influences sur la vitesse
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Autres influences sur la vitesse">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#5-pyramide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 pyramide
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -7837,6 +8019,159 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#considerations-preliminaires" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Considérations préliminaires
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonction-cout-benefice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonction Coût - Bénéfice
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fonction Coût - Bénéfice">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cas-limites-pour-la-fonction-de-cout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cas limites pour la fonction de coût
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fonction-destimateur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonction d'estimateur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-recherche" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A* Recherche
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A* Recherche">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#etats-dapprentissage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        États d’apprentissage
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chaines-dapprentissage-statiques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chaînes d'apprentissage statiques
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Chaînes d&#39;apprentissage statiques">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#chaines-dapprentissage-typiques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chaînes d'apprentissage typiques
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analyse-de-la-chaine-dapprentissage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Analyse de la chaîne d'apprentissage
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#autres-influences-sur-la-vitesse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autres influences sur la vitesse
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Autres influences sur la vitesse">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#5-pyramide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5 pyramide
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -7947,9 +8282,8 @@
   
 
 
-<hr />
-<h1 id="cspelllocale-fr">cSpell:locale fr<a class="headerlink" href="#cspelllocale-fr" title="Permanent link">&para;</a></h1>
-<hr />
+<!-- cSpell:locale fr -->
+
 <p><a href="" id="learning-chain-optimisation-fr-id"></a></p>
 <h1 id="optimisation-des-chaines-dapprentissage">Optimisation des chaînes d'apprentissage<a class="headerlink" href="#optimisation-des-chaines-dapprentissage" title="Permanent link">&para;</a></h1>
 <h2 id="considerations-preliminaires">Considérations préliminaires<a class="headerlink" href="#considerations-preliminaires" title="Permanent link">&para;</a></h2>

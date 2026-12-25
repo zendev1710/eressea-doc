@@ -14,7 +14,7 @@ Ils sont construits avec l'ordre [`MAKE <type de bâtiment>`][cmd-make-fr-id] et
 Exemple : `MAKE Lighthouse` (création) ou `MAKE [Harbour] xyz` (agrandissement).  
 
 !!! info
-    La construction d'un bâtiment nécessite un niveau de compétence minimal en [maçonnerie][maconnerie]{title="Masonry"}.
+    La construction d'un bâtiment nécessite un niveau de compétence minimal en [maçonnerie][skill-masonry-fr-id]{title="Masonry"}.
 
 !!! note "Remarque"
     Certains bâtiments sont d'une taille maximale déterminée, d'autres non.
@@ -24,7 +24,7 @@ Exemple : `MAKE Lighthouse` (création) ou `MAKE [Harbour] xyz` (agrandissement)
     **Un bâtiment est actif uniquement** si :
 
     - Ses [coûts de maintenance][buildings-maintenance-fr-id] ont été **payés** en début de tour
-    - Le nombre de personnes qui l'occupent est **inférieur ou égal** à sa taille (cette règle ne s'applique pas à certains bâtiments, comme le [phare][phare]{title="Lighthouse"})
+    - Le nombre de personnes qui l'occupent est **inférieur ou égal** à sa taille (cette règle ne s'applique pas à certains bâtiments, comme le [phare][buildings-lighthouse-fr-id]{title="Lighthouse"})
 
 Voir aussi : [construction d'un château][chateaux].
 
@@ -119,7 +119,7 @@ Le coût **total** d'un caravansérail (de taille maximale 10) est de 10 pierres
 
 - Seule la moitié de la pierre extraite par les unités situées à l'intérieur de la carrière est déduite des ressources de la région.
   Cet effet fonctionne de manière cumulative avec tous les avantages raciaux correspondants.
-- Les unités à l'intérieur de la carrière ont **un bonus de +1** en [extraction de pierres][extraction-de-pierres]{title="Quarrying"}, mais ceci ne s'applique pas au niveau requis pour atteindre une couche plus profonde.
+- Les unités à l'intérieur de la carrière ont **un bonus de +1** en [extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}, mais ceci ne s'applique pas au niveau requis pour atteindre une couche plus profonde.
 
 **Exemple :**
 
@@ -182,7 +182,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
 | 2 pierres, 4 bois, 1 fer, 100 silver |      T2       |      150 silver      |     --      | *taille du bâtiment*     |
 
 - Les unités à l'intérieur d'un haras peuvent reproduire des chevaux en utilisant l'ordre [`GROW HORSES`][cmd-grow-fr-id].
-  Pour cela l'unité doit maîtriser l'[apprivoisement][apprivoisement]{title="Taming"} et d'au moins 2 chevaux (en sa possession).
+  Pour cela l'unité doit maîtriser l'[apprivoisement][skill-taming-fr-id]{title="Taming"} et d'au moins 2 chevaux (en sa possession).
 - La chance d'élever des chevaux correspond à la compétence de l'unité.
   De plus, l'unité dispose d'un nombre de tentatives égal à son niveau.
   Si une unité est T5, il dispose de 5 tentatives à 5 % chacune pour élever un cheval.
@@ -204,12 +204,12 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
 
 - Seule la moitié du fer extrait par les unités situées à l'intérieur de la mine est déduite des ressources de la région.
   Cet effet fonctionne de manière cumulative avec tous les avantages raciaux correspondants.
-- Les unités à l'intérieur de la mine ont +1 en [extraction minière][extraction-miniere]{title="Mining"}, mais ceci ne s'applique pas au niveau requis pour atteindre une couche plus profonde.
+- Les unités à l'intérieur de la mine ont +1 en [extraction minière][skill-mining-fr-id]{title="Mining"}, mais ceci ne s'applique pas au niveau requis pour atteindre une couche plus profonde.
 - Pour extraire du laen il est nécessaire d'être dans une mine.
 
 **Exemple :**
 
-- Dans une mine, un humain T2 en [extraction minière][extraction-miniere]{title="Mining"} peut extraire 3 fers à la couche 1 ou 2.
+- Dans une mine, un humain T2 en [extraction minière][skill-mining-fr-id]{title="Mining"} peut extraire 3 fers à la couche 1 ou 2.
   Cependant, en raison de l'arrondi, 2 fers sont déduits de la réserve de la région.
 - 1 unité d'humain de 2 personnes T4.
   Elle produit 8 fers et prélève 8 fers des ressources de la région.
@@ -279,7 +279,7 @@ Les avantages d'un phare :
 
 Le coût **total** d'un port (de taille 25) est de 125 pierres, 125 bois, 6&nbsp;250 silver.  
 
-- Permet aux bateaux plus gros qu'une [barque][barque]{title="Boat"} d'accoster dans des régions qui ne sont ni des plaines ni des forêts.
+- Permet aux bateaux plus gros qu'une [barque][boat-fr-id]{title="Boat"} d'accoster dans des régions qui ne sont ni des plaines ni des forêts.
 - Une région avec un port peut être utilisée comme une « région canal », c'est-à-dire qu'un bateau dans le port peut naviguer dans n'importe quelle autre direction maritime.
 - Dans les deux cas, la condition préalable est que le propriétaire du port soit membre de la même faction ou qu'il ait paramétré un ordre [`HELP GUARD`][cmd-help-fr-id] avec la faction du Capitaine.
 - Le propriétaire du port reçoit 10 % de tout l'argent gagné grâce au commerce, en plus des éventuels revenus provenant des châteaux.
@@ -304,14 +304,14 @@ Le nombre de bateaux dans un port est illimité.
 |---------------------------------------|:-------------:|:--------------------:|:-----------:|--------------------------|
 | 5 pierres, 5 bois, 3 fers, 200 silver |      T3       |      250 silver      |     --      | *taille du bâtiment*     |
 
-- Seule la moitié du bois (des [pousses][jeunes-arbres-ou-pousses]{title="Saplings"}, des mallorns) produit par les unités dans une scierie est déduite des ressources de la région.
+- Seule la moitié du bois (des [pousses][saplings-fr-id]{title="Saplings"}, des mallorns) produit par les unités dans une scierie est déduite des ressources de la région.
   Ce nombre est arrondi au supérieur : quand une unité produit 11 bois dans une scierie, 6 arbres sont abattus.
-- Les unités à l'intérieur d'une scierie bénéficient d'un bonus de +1 en [sylviculture][sylviculture]{title="Forestry"}.
+- Les unités à l'intérieur d'une scierie bénéficient d'un bonus de +1 en [sylviculture][skill-forestry-fr-id]{title="Forestry"}.
 
 **Exemple :**
 
-Avec une potion d'[eau de vie][eau-de-vie]{title="Water of life"} et 10 bois vous pouvez créer du bois dans une scierie.  
-Avec l'ordre [`USE 1 water~of~life`][cmd-use-fr-id] vous créez 10 [pousses][jeunes-arbres-ou-pousses]{title="Saplings"} en utilisant 10 bois.  
+Avec une potion d'[eau de vie][potions-water-of-life-fr-id]{title="Water of life"} et 10 bois vous pouvez créer du bois dans une scierie.  
+Avec l'ordre [`USE 1 water~of~life`][cmd-use-fr-id] vous créez 10 [pousses][saplings-fr-id]{title="Saplings"} en utilisant 10 bois.  
 Vous les coupez instantanément dans la scierie, produisant ainsi 20 bois.
 
 [](){ #buildings-mage-tower-fr-id }

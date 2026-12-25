@@ -7,6 +7,8 @@ alias: le-monde-d-eressea
 
 # Le Monde d'Eressea
 
+[](){ #geography-fr-id }
+
 ## Géographie
 
 <div class="lore-dialogue">
@@ -86,7 +88,7 @@ Ainsi, il est possible de transformer une forêt en plaine en coupant du bois ou
 </div>
 
 Si le nombre d'emplois disponibles est dépassé, il devient très difficile pour les paysans de gagner le salaire hebdomadaire nécessaire.  
-Les paysans ont également besoin [d'argent][argent] (10 **silver** chaque semaine) pour survivre, qu'ils gagnent grâce au [travail][travail].  
+Les paysans ont également besoin [d'argent][argent] (10 **silver** chaque semaine) pour survivre, qu'ils gagnent grâce au [travail][silver-work-fr-id].  
 Les plus grands [châteaux][chateaux]{title="Castle"} donnent un petit bonus de salaire dans la région, de sorte que les paysans qui travaillent peuvent éventuellement subvenir aux besoins de quelques autres paysans de la région, mais le risque que des paysans meurent, par exemple à cause d'une peste, augmente énormément si le nombre d'emplois disponibles est faible.  
 De plus, si tous les emplois sont occupés, aucune unité de joueur ne peut plus travailler dans la région.  
 
@@ -151,22 +153,22 @@ Il reste donc actuellement 306 emplois libres dans la région.
 
 36 chevaux sauvages vivent dans la région.  
 Les chevaux n'ont aucune influence sur le nombre d'emplois disponibles.  
-L'[apprivoisement][apprivoisement]{title="Taming"}  permet de capturer les chevaux et de les utiliser par exemple pour le [transport][horse-and-carriage-fr-id] de marchandises ou d'en équiper des combattants.  
-Ces derniers peuvent alors recevoir le [bonus de cavalerie][bonuses-and-mali-fr-id] au combat s'ils sont au moins N2 en [équitation][equitation]{title="Riding"}.  
+L'[apprivoisement][skill-taming-fr-id]{title="Taming"}  permet de capturer les chevaux et de les utiliser par exemple pour le [transport][horse-and-carriage-fr-id] de marchandises ou d'en équiper des combattants.  
+Ces derniers peuvent alors recevoir le [bonus de cavalerie][bonuses-and-mali-fr-id] au combat s'ils sont au moins N2 en [équitation][skill-riding-fr-id]{title="Riding"}.  
 
 De plus, il y a des pierres à Vîpot, ce qui n'est pas le cas de tous les déserts, mais cela arrive de temps en temps.  
 Actuellement, il y a 22 pierres au niveau d'extraction 3 (couche 3).  
-Pour découvrir ce gisement de pierres, il faut un tailleur de pierre au moins T2 en [extraction de pierres][extraction-de-pierres]{title="Quarrying"} (avec ce niveau, on peut voir des gisements de pierres jusqu'à la couche 4 maximum).  
-Cependant, pour pouvoir effectivement extraire des pierres, l'unité doit être T3 T2 en [extraction de pierres][extraction-de-pierres]{title="Quarrying"}.  
+Pour découvrir ce gisement de pierres, il faut un tailleur de pierre au moins T2 en [extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"} (avec ce niveau, on peut voir des gisements de pierres jusqu'à la couche 4 maximum).  
+Cependant, pour pouvoir effectivement extraire des pierres, l'unité doit être T3 T2 en [extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}.  
 
 On peut en principe construire des [routes][roads-fr-id] dans chaque région non maritime pour augmenter la vitesse de déplacement par voie terrestre.  
 Pour le désert de Vîpot, il faut 100 pierres pour construire une route sur l'un des 6 points cardinaux (W, NW, NE, E, SW, SW).  
 De plus, la région voisine doit également avoir une route aménagée en direction de Vîpot, afin qu'il y ait une liaison routière.  
-Mais comme Vîpot est un désert, il faut en plus un [caravanserail][caravanserail] entièrement construit.  
+Mais comme Vîpot est un désert, il faut en plus un [caravanserail][buildings-caravanserai-fr-id] entièrement construit.  
 Un désert n'est donc pas forcément le premier choix pour construire un réseau routier, mais peut être un investissement rentable selon la géographie de l'île.  
 
 La ligne contient également le montant actuel de silver dans la région (la réserve).  
-Ce montant est important pour estimer l'état de l'approvisionnement des paysans et combien les unités de joueurs peuvent avoir de [revenus][revenus] en divertissant ou en collectant des impôts.  
+Ce montant est important pour estimer l'état de l'approvisionnement des paysans et combien les unités de joueurs peuvent avoir de [revenus][income-fr-id] en divertissant ou en collectant des impôts.  
 
 [](){ #regions-fr-id }
 
@@ -178,7 +180,7 @@ Selen montra du doigt la page ouverte.
 Rahel regarda intensément un instant avant de commencer.
 </div>
 
-Dans le rapport, toutes les régions dans lesquelles vous avez une unité, par lesquelles vous avez voyagé ou les régions océaniques que vous avez aperçues depuis un [phare][phare]{title="Lighthouse"} sont listées :
+Dans le rapport, toutes les régions dans lesquelles vous avez une unité, par lesquelles vous avez voyagé ou les régions océaniques que vous avez aperçues depuis un [phare][buildings-lighthouse-fr-id]{title="Lighthouse"} sont listées :
 
 `Tetos (−1,0), plain, 1042 peasants, 73/5 trees, 10953 silver, 132 horses. To the northwest lies the the forest of Faldorn (−2,1), to the northeast the plain of Litforuvys (−1,1), to the east the plain of Tumyvesfod (0,0), to the southeast the swamp of Titymovut (0,−1), to the southwest the plain of Livedfir (−1,−1) an to the west the mountain of Nipevan (−2,0).`
 
@@ -221,10 +223,10 @@ Dans la partie inférieure, ils indiquent combien d'argent les habitants de la r
 Les dernières lignes indiquent le nombre de personnes de notre peuple qui s'y trouvent et ce qu'elles transportent."
 </div>
 
-Dans `Luxuries`, vous pouvez voir la quantité de marchandises achetées ou vendues par les paysans pour le prix indiqué (voir aussi [Commerce][le-commerce]).  
+Dans `Luxuries`, vous pouvez voir la quantité de marchandises achetées ou vendues par les paysans pour le prix indiqué (voir aussi [Commerce][silver-trade-fr-id]).  
 Échanger plus de marchandises changera le prix durablement !  
 
-Pour plus d'informations, lisez la section [Commerce][le-commerce].  
+Pour plus d'informations, lisez la section [Commerce][silver-trade-fr-id].  
 
 <div class="lore-dialogue">
 — "Excellent, Rahel. Ce que tu as sous les yeux est un rapport complet.
@@ -273,9 +275,9 @@ Même si l'influence des saisons n'est généralement pas très marquée, certai
 
 En voici un bref aperçu :
 
-- Les peuples d'[Insectes][insectes] recrutent difficilement en hiver
+- Les peuples d'[Insectes][insects-fr-id] recrutent difficilement en hiver
 - Les tempêtes en [mer][deplacements] sont plus [fréquentes][storm-frequency-fr-id] en automne
-- Les différentes phases de [croissance des forêts][ressources-forestieres] sont liées à des saisons particulières
+- Les différentes phases de [croissance des forêts][deep-in-the-forest-fr-id] sont liées à des saisons particulières
 - En hiver, la croissance des [plantes][herbs-fr-id] s'arrête
 
 Plus d'information : [le calendrier dans Eressea][calendrier].
@@ -286,7 +288,7 @@ Plus d'information : [le calendrier dans Eressea][calendrier].
 - [`RECRUIT`][cmd-recruit-fr-id]
 - [`ENTERTAIN`][cmd-entertain-fr-id]
 
-Poursuivre la lecture : [faction][faction].
+Poursuivre la lecture : [faction][factions-fr-id].
 
 [^1]: quelque soit le nombre d'arbres.
 

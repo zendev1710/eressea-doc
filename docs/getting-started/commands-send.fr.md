@@ -29,8 +29,10 @@ Voici une liste des plus utilisés :
 - [ehmv][ehmv-fr-id]
 - [Magellan][magellan-fr-id]
   - [`Extended Commands`][extended-commands-fr-id]
-  - [fftools][fftools-id]
+  - [fftools][fftools-fr-id]
 - [Vorlage][vorlage-fr-id]
+
+[](){ #how-to-submit-orders-and-what-you-get-in-return-fr-id }
 
 ## Comment soumettre des ordres et ce que vous obtenez en retour
 
@@ -43,7 +45,7 @@ Le serveur utilise l'heure d'envoi comme base pour écraser les anciens ordres, 
 Attention : les ordres doivent apparaître sous forme de texte normal (texte brut) dans le corps de l'e-mail.  
 Alternativement, ils peuvent être dans un fichier `.txt` envoyé en pièce jointe, mais l'e-mail doit alors être vide (pas de texte dans le corps de l'e-mail).  
 Dans le cas contraire, les ordres ne seront pas reconnus par le serveur de jeu et seront ignorés !  
-Il existe divers [outils][comment-soumettre-des-ordres-et-ce-que-vous-obtenez-en-retour] qui facilitent la saisie des ordres, en particulier pour les grandes factions.  
+Il existe divers [outils][how-to-submit-orders-and-what-you-get-in-return-fr-id] qui facilitent la saisie des ordres, en particulier pour les grandes factions.  
 
 Soyez prudent lorsque vous utilisez des interfaces web telles que GMX ou GMail !  
 Ceux-ci se sont avérés problématiques dans le passé car les e-mails étaient mal formatés.  
@@ -111,6 +113,8 @@ De telles demandes génèrent un trafic inutile.
 |-------------------------------------------------|---------------------------------------------|
 | ERESSEA 2 ORDERS                                | Contient les ordres d'Eressea dans le texte |
 | ERESSEA 2 REPORT <identifiant> "<mot de passe>" | Demande le rapport pour la faction          |
+
+[](){ #what-you-need-to-consider-when-entering-data-fr-id }
 
 ## Ce que vous devez considérer lors de la saisie des ordres
 

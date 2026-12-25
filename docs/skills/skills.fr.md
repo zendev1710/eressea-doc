@@ -30,24 +30,26 @@ Dans la plupart des cas, la valeur de compétence affichée dans le rapport est 
 Elle inclut les bonus des peuples, régionaux et des éléments comme la [famine][starvation-fr-id] ou la magie, qui modifient la valeur de la compétence.  
 Mais parfois, la valeur de compétence "brute" sans bonus est également nécessaire, notamment pour calculer les coûts d'apprentissage de la magie et les temps d'apprentissage.
 
+[](){ #learn-skills-fr-id }
+
 ## Apprendre des compétences
 
 Atteindre un nouveau niveau de compétence devient de plus en plus difficile à chaque niveau.  
 En moyenne, la progression vers un nouveau niveau de compétence avec la commande [`LEARN`][cmd-learn-fr-id] prend environ un nombre de semaines égal au niveau de compétence visé, sans tenir compte des modifications apportées par le [peuple][races-fr-id] ou le terrain.  
 Le temps d'apprentissage minimal est d'1 semaine. La durée maximale d'apprentissage ne dépasse pas (2 x nouveau niveau − 1).  
 Les valeurs extrêmes sont moins fréquentes que la valeur moyenne. Ainsi, passer du niveau 3 au niveau 4 peut prendre jusqu'à 7 semaines, mais prendra en moyenne 4 semaines.  
-Il faut en moyenne deux semaines à un [nain][nains]{title="Dwarves"} pour passer du niveau 3 au niveau 4 dans la compétence Mining, car les nains ont un modificateur de +2 pour cette compétence (4-2=2).
+Il faut en moyenne deux semaines à un [nain][dwarves-fr-id]{title="Dwarves"} pour passer du niveau 3 au niveau 4 dans la compétence Mining, car les nains ont un modificateur de +2 pour cette compétence (4-2=2).
 
 **Exemples :**
 
 Passer du niveau 3 au niveau 4 prend en moyenne 4 semaines, mais parfois aussi peu qu'une semaine et parfois jusqu'à 7 semaines.  
-Une [unité de nains][nains]{title="Dwarves"} avec le minage 3 dans le rapport est en fait de niveau 1 "brut", puisque les nains ont un modificateur de +2 sur le minage.  
+Une [unité de nains][dwarves-fr-id]{title="Dwarves"} avec le minage 3 dans le rapport est en fait de niveau 1 "brut", puisque les nains ont un modificateur de +2 sur le minage.  
 Il faut en moyenne deux semaines pour progresser dans la compétence d'extraction minière du niveau 3 au niveau 4.
 
 Pour réduire le temps nécessaire à l'apprentissage d'une compétence, une seconde unité, plus expérimentée que la première, peut [enseigner][cmd-teach-fr-id] la compétence.  
 Cette unité doit avoir au moins 2 niveaux de plus que l'élève dans la compétence.  
 L'unité élève apprend deux fois plus vite que si elle apprenait sans professeur. L'unité enseignante, elle, n'en tire aucune expérience.  
-Un apprentissage dans une [académie][academie]{title="Academy"} permet d'apprendre plus rapidement.
+Un apprentissage dans une [académie][buildings-academy-fr-id]{title="Academy"} permet d'apprendre plus rapidement.
 
 Un enseignant peut avoir jusqu'à 10 élèves. Une unité enseignante peut contenir autant de personnes que souhaité.  
 Si l'"unité d'élèves" a trop de personnes, cela sera pris en compte dans les chances d'apprentissage.  
@@ -79,17 +81,19 @@ L'unité s2 n'est enseignée qu'à moitié en endurance et n'apprend donc que 50
     Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr-id], le serveur tente d'automatiser l'apprentissage et l'enseignement dans une région.  
     Cependant, comme cela est dû à une simple heuristique, il n’est pas garanti qu’une chaîne d’apprentissage optimale (à long terme) soit créée.  
 
-[La magie][magie-fr-id], [l'alchimie][alchemy-fr-id]{title="Alchemy"}, [l'herboristerie][herboristerie]{title="Herbalism"}, [l'espionnage][skill-espionage-fr-id]{title="Espionage"} et [la tactique][tactics-fr-id] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
+[La magie][magie-fr-id], [l'alchimie][alchemy-fr-id]{title="Alchemy"}, [l'herboristerie][skill-herbalism-fr-id]{title="Herbalism"}, [l'espionnage][skill-espionage-fr-id]{title="Espionage"} et [la tactique][tactics-fr-id] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
 Apprendre l'espionnage coûte 100 Silver par personne et par tour; 200 Silver par personne et par semaine pour l'alchimie, l'herboristerie et la tactique.  
 Apprendre la magie coûte facilement plusieurs milliers de Silver à des niveaux élevés (voir ce [tableau][magie]).  
 L'unité qui apprend une de ces compétences doit avoir en sa possession cette somme.  
 Le fait que l'unité reçoive ou non un enseignement n'a aucune incidence sur le coût.  
-Si l'unité est dans une [académie][academie]{title="Academy"}, le coût d'apprentissage des compétences payantes est doublé.  
+Si l'unité est dans une [académie][buildings-academy-fr-id]{title="Academy"}, le coût d'apprentissage des compétences payantes est doublé.  
 
 Si l'unité en apprentissage ne dispose pas de suffisamment au moment du paiement, elle apprendra au prorata de la quantité de Silver dont elle dispose;  
 par exemple si elle n'a que 500 Silver sur 550, ses chances d'apprendre diminueront d'environ 10 %.  
 
 Dans de rares cas, une unité peut vouloir se débarrasser d'une compétence. Ceci est possible avec l'ordre [`FORGET`][cmd-forget-fr-id].
+
+[](){ #mixing-skills-fr-id }
 
 ## Mélanger les compétences
 
@@ -141,17 +145,17 @@ Ces compétences permettent de fabriquer des objets, des bâtiments, des bateaux
 Les compétences de production sont les suivantes :
 
 - [Alchimie][alchemy-fr-id]{title="Alchemy"} (fabrication de potions)
-- [Apprivoisement][apprivoisement]{title="Taming"}  (obtention de chevaux)
-- [Construction navale][construction-navale]{title="Shipcraft"}
-- [Construction de routes][construction-de-routes]{title="Roadwork"}
-- [Extraction de pierres][extraction-de-pierres]{title="Quarrying"}
-- [Extraction minière][extraction-miniere]{title="Mining"} (production de fer, de laen ou d'adamantium)
-- [Fabrication d'armes][fabrication-darmes]{title="Weaponsmithing"}
-- [Fabrication d'armures][fabrication-darmures]{title="Armoursmithing"}
-- [Fabrication de chariots et de catapultes][fabrication-de-chariots]{title="Cartmaking"}
-- [Herboristerie][herboristerie]{title="Herbalism"} (récolte de plantes)
-- [Maçonnerie][maconnerie]{title="Masonry"}
-- [Sylviculture][sylviculture]{title="Forestry"} (production de bois et de mallorn)
+- [Apprivoisement][skill-taming-fr-id]{title="Taming"}  (obtention de chevaux)
+- [Construction navale][skill-shipcraft-fr-id]{title="Shipcraft"}
+- [Construction de routes][skill-roadwork-fr-id]{title="Roadwork"}
+- [Extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}
+- [Extraction minière][skill-mining-fr-id]{title="Mining"} (production de fer, de laen ou d'adamantium)
+- [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}
+- [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"}
+- [Fabrication de chariots et de catapultes][skill-cartmaking-fr-id]{title="Cartmaking"}
+- [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} (récolte de plantes)
+- [Maçonnerie][skill-masonry-fr-id]{title="Masonry"}
+- [Sylviculture][skill-forestry-fr-id]{title="Forestry"} (production de bois et de mallorn)
 
 Plus d'information :
 
@@ -160,7 +164,7 @@ Plus d'information :
 
 ### Compétences de gain d'argent
 
-Le [commerce][commerce]{title="Trade"}, la [taxation][skill-taxation-fr-id]{title="Taxation"}, et le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} permettent de gagner de l'argent (des silver).
+Le [commerce][skill-trade-fr-id]{title="Trade"}, la [taxation][skill-taxation-fr-id]{title="Taxation"}, et le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} permettent de gagner de l'argent (des silver).
 
 Plus d'information : [l'argent][argent].
 
@@ -172,7 +176,7 @@ Plus d'information: [la discrétion][discretion].
 
 ### Compétences de déplacements
 
-La [voile][voile]{title="Sailing"} et l'[équitation][equitation]{title="Riding"} sont des compétences expliquées dans le chapitre sur les [déplacements][deplacements].  
+La [voile][skill-sailing-fr-id]{title="Sailing"} et l'[équitation][skill-riding-fr-id]{title="Riding"} sont des compétences expliquées dans le chapitre sur les [déplacements][deplacements].  
 
 L'équitation est également abordée dans [les tableaux de combat][tables-war-fr-id].
 
@@ -180,21 +184,23 @@ L'équitation est également abordée dans [les tableaux de combat][tables-war-f
 
 La [magie][magie-fr-id] est une compétence aux pouvoirs particulièrement puissants.
 
+[](){ #combat-skills-fr-id }
+
 ### Compétences de combat
 
 Les compétences de maniement des armes sont les suivantes :
 
-- [combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"}
-- [combat à mains nues][combat-a-mains-nues]{title="Unarmed combat"}
+- [combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"}
+- [combat à mains nues][skill-unarmed-combat-fr-id]{title="Unarmed combat"}
 - [mêlée][skill-melee-fr-id]{title="Melee"} (combat à l'arme coupante)
-- [tir à l'arc][tir-a-larc]{title="Bow"}
-- [tir à l'arbalète][tir-a-larbalete]{title="Crossbow"}
-- [tir à la catapulte][tir-a-la-catapulte]{title="Catapult"}
+- [tir à l'arc][skill-bow-fr-id]{title="Bow"}
+- [tir à l'arbalète][skill-crossbow-fr-id]{title="Crossbow"}
+- [tir à la catapulte][skill-catapult-fr-id]{title="Catapult"}
 
 Les autres compétences essentielles au combat sont :
 
 - [endurance][skill-endurance-fr-id]{title="Endurance"}
-- [équitation][equitation]{title="Riding"}
+- [équitation][skill-riding-fr-id]{title="Riding"}
 - [tactique][tactics-fr-id]{title="Tactics"}
 
 Toutes ces compétences sont particulièrement importantes dans les [batailles][guerre], que ce soit contre d'autres factions ou des [monstres][monstres].

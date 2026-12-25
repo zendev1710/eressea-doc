@@ -10,7 +10,7 @@ alias: ressources
 Les matières premières peuvent être obtenues directement à partir des réserves des [régions][regions-fr-id] sans aucun autre ingrédient.  
 Les ressources sont toutefois limitées et ne se régénèrent que lentement, parfois pas du tout.  
 
-La compétence requise pour obtenir chacune des ressources d'une région est indiquée dans [ce tableau][production-des-objets-synthese-id].
+La compétence requise pour obtenir chacune des ressources d'une région est indiquée dans [ce tableau][items-fr-id].
 
 ## Matières premières
 
@@ -30,8 +30,8 @@ On en trouve à peine un par tour, si tant est qu’il y en ait dans la région.
 
 Ce métal précieux permet de fabriquer :
 
-- une [armure en adamantium][armure-en-adamantium]{title="Adamantium plate"}
-- une [hache en adamantium][hache-en-adamantium]{title="Adamantium axe"}
+- une [armure en adamantium][adamantium-plate-fr-id]{title="Adamantium plate"}
+- une [hache en adamantium][adamantium-axe-fr-id]{title="Adamantium axe"}
 
 #### Liens externes
 
@@ -59,7 +59,7 @@ Ce métal précieux permet de fabriquer :
 |:-----:|:---------------------:|
 |  40   |          100          |
 
-Un chariot facilite le transport des unités en augmentant la [capacité de transport][capacite-de-transport].
+Un chariot facilite le transport des unités en augmentant la [capacité de transport][transport-capacity-fr-id].
 
 [](){ #horse-fr-id }
 
@@ -73,7 +73,7 @@ Un chariot facilite le transport des unités en augmentant la [capacité de tran
 |:-----:|:---------------------:|
 |  50   |          20           |
 
-Un cheval facilite le transport des unités en augmentant la [capacité de transport][capacite-de-transport].  
+Un cheval facilite le transport des unités en augmentant la [capacité de transport][transport-capacity-fr-id].  
 Un cheval augmente également la vitesse de déplacement (d'une région supplémentaire) s'il est monté par une unité suffisamment compétente en équitation.
 
 [](){ #iron-fr-id }
@@ -121,6 +121,8 @@ Un cheval augmente également la vitesse de déplacement (d'une région supplém
 Lors de l'exploitation des ressources, il est important de considérer que les unités en [garde][cmd-guard-fr-id] empêchent l'exploitation, si les factions en garde n'ont ni [`HELP GUARD`][cmd-help-fr-id] ni [`HELP ALL`][cmd-help-fr-id] avec votre faction, ou donné l'ordre [`CONTACT`][cmd-contact-fr-id] avec l'unité ou la faction qui exploite.  
 Ceci ne s'applique pas si la faction en garde ne voit pas le producteur, par exemple parce qu'il est [dissimulé][discretion].  
 
+[](){ #about-mining-fr-id }
+
 ### Ressources minières
 
 Le fer, la pierre, le laen et, dans les régions particulièrement anciennes, parfois même l'adamantium, peuvent être extraits des montagnes, des glaciers et parfois d'autres types de régions.  
@@ -131,7 +133,9 @@ Par exemple, si le rapport indique « 20 fer/4 », cela signifie que 20 fers a
 Une fois ceux-ci extraits, les mineurs auront besoin d'être niveau 5 pour extraire du fer de la couche suivante (5).
 En général, les quantités pouvant être extraites augmentent à chaque nouvelle couche.
 
-Compétences concernées : [extraction minière][extraction-miniere]{title="Mining"}, [extraction de pierres][extraction-de-pierres]{title="Quarrying"}.
+Compétences concernées : [extraction minière][skill-mining-fr-id]{title="Mining"}, [extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}.
+
+[](){ #deep-in-the-forest-fr-id }
 
 ### Ressources forestières
 
@@ -149,13 +153,15 @@ Le mallorn se reproduit certes comme le bois, mais les graines de mallorn ne pou
 Dans les régions à mallorn, l'ordre `MAKE wood` permet également d'abattre du bois à la place du Mallorn.  
 Le nombre d'arbres de mallorn est alors réduit d'autant que si l'on avait abattu des mallorns.  
 
-Compétences concernées : [sylviculture][sylviculture]{title="Forestry"}, [herboristerie][herboristerie]{title="Herbalism"}.
+Compétences concernées : [sylviculture][skill-forestry-fr-id]{title="Forestry"}, [herboristerie][skill-herbalism-fr-id]{title="Herbalism"}.
 
 #### Arbres
 
 <!-- cspell:disable -->
 *Trees (EN), Bäume (DE)*.
 <!-- cspell:enable -->
+
+[](){ #saplings-fr-id }
 
 #### Jeunes arbres (ou pousses)
 
@@ -175,11 +181,15 @@ Compétences concernées : [sylviculture][sylviculture]{title="Forestry"}, [her
 *Mallorn Saplings (EN), Mallornschößlinge (DE)*.
 <!-- cspell:enable -->
 
+[](){ #seeds-fr-id }
+
 #### Graines
 
 <!-- cspell:disable -->
 *Seeds (EN), Samen (DE)*.
 <!-- cspell:enable -->
+
+[](){ #mallornseeds-fr-id }
 
 #### Graines de mallorn
 
@@ -196,7 +206,7 @@ Compétences concernées : [sylviculture][sylviculture]{title="Forestry"}, [her
 
 Les chevaux peuvent également être capturés à volonté avec l'ordre [`MAKE horse`][cmd-make-fr-id].
 Sans aide, seuls les chevaux sauvages se reproduisent.
-Il est toutefois possible de faire naître d'autres chevaux dans un [haras][haras].  
+Il est toutefois possible de faire naître d'autres chevaux dans un [haras][buildings-stable-fr-id].  
 
 Les chevaux sauvages aiment l'espace et la liberté, c'est pourquoi certains d'entre eux migrent vers les régions voisines lorsque les chevaux y sont moins nombreux.
 
@@ -223,7 +233,7 @@ Avec 1&nbsp;000 chevaux il n'y a plus de croissance.
 On peut également récolter des plantes pour concocter des potions.  
 Il n'y a qu'au plus une espèce de plante dans chaque région.  
 
-Plus d'information : [liste des plantes][liste-des-plantes].
+Plus d'information : [liste des plantes][list-of-herbs-fr-id].
 
 ## Voir aussi
 

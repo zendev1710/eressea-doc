@@ -179,6 +179,8 @@ This is accompanied by a large number of revolutionary rule changes, which are s
 However, these are not just changes that affect magic.  
 The vast majority includes races and combat rules.  
 
+[](){ #start-of-the-6th-world-id }
+
 ### Start of the 6th World
 
 <!--- TODO: clarify RdU -->

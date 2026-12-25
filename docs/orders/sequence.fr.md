@@ -70,7 +70,9 @@ MAKE TEMP xyz
 END
 ```
 
-La nouvelle unité est d'abord créée, ne se bat pas, reçoit 300 Silver, recrute 1 personne et apprend finalement la [sylviculture][sylviculture]{title="Forestry"} - bien que cela ne corresponde pas à l'ordre dans lequel les ordres ont été saisis.
+La nouvelle unité est d'abord créée, ne se bat pas, reçoit 300 Silver, recrute 1 personne et apprend finalement la [sylviculture][skill-forestry-fr-id]{title="Forestry"} - bien que cela ne corresponde pas à l'ordre dans lequel les ordres ont été saisis.
+
+[](){ #notes-fr-id }
 
 ## Notes explicatives
 
@@ -98,6 +100,6 @@ Cela ne signifie pas que les unités qui quittent un bateau peuvent attaquer dan
 
 Poursuivre la lecture : [tableau récapitulatif des ordres][list-of-orders-fr-id].
 
-[^1]: ordres divisés "équitablement"; voir les [notes explicatives][notes-explicatives].
+[^1]: ordres divisés "équitablement"; voir les [notes explicatives][notes-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehlsreihenfolge/fr&oldid=13985] -->

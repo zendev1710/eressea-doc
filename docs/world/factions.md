@@ -14,6 +14,8 @@ You can give units  [orders][orders-id] every turn, which they will carry out as
 
 You drop out of the game if your faction has no more members, that is, if all units are destroyed or disbanded, or if no orders have been received for five consecutive turns (5 NMR).
 
+[](){ #units-id }
+
 ## Units
 
 A faction starts a game with one **unit** consisting of one person with 2500 silver, 10 wood, 4 stones and a [race-specific starting gift][start-of-the-6th-world].
@@ -98,6 +100,8 @@ They are describe in [this chapter][races-id].
 You only get limited information on foreign units.  
 Their combat status, injuries, skills, faction, faction stealth, racial stealth, hero status, and spells are hidden.  
 Most items are visible, but silver, herbs and magic items are not visible in detail.
+
+[](){ #dissolving-units-id }
 
 ### Dissolving units
 

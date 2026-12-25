@@ -66,6 +66,8 @@ There's barely one Adamantium per round, assuming there is any Adamantium in the
 When exploiting resources, it is important to consider that units [on guard][cmd-guard-id] prevent non-allied factions - having neither [`HELP GUARD`][cmd-help-id] nor [`HELP ALL`][cmd-help-id] to your faction and not [contacting][cmd-contact-id] your unit or faction - from exploiting them.
 This does not apply if the guarding faction does not see the producer, for example because they are [cloaked][stealth-id].
 
+[](){ #about-mining-id }
+
 ### About Mining
 
 Iron, stone, laen, and, in particularly ancient regions, sometimes even adamantium, can be mined or quarried from mountains, glaciers, and sometimes other types of regions.  
@@ -75,6 +77,8 @@ In your report you can find out by the number after the "/".
 For example, if the report says "20 iron/4", this means that 20 iron can still be mined at skill level 4.
 Once these have been extracted, miners will need to be level 5 to extract iron from the next layer (5).
 In general, the quantities that can be extracted increase with each new layer.
+
+[](){ #deep-in-the-forest-id }
 
 ### Deep in the Forest
 
@@ -94,13 +98,19 @@ Skills: forestry, herbalism
 
 #### Trees
 
+[](){ #saplings-id }
+
 #### Saplings
 
 #### Mallorn trees
 
 #### Mallorn Saplings
 
+[](){ #seeds-id }
+
 #### Seeds
+
+[](){ #mallornseeds-id }
 
 #### Mallornseeds
 

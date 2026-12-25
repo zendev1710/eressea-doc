@@ -30,6 +30,8 @@ Fragment from the Book of Times, written in Althochelfisch, unknown Age, origin 
 
 Learn more: [Illaun spells][illaun-spells].
 
+[](){ #tybied-id }
+
 ## Tybied
 
 <div class="lore-dialogue">
@@ -70,6 +72,8 @@ He too seemed captivated by the singer's voice, and for a moment it seemed to th
 
 Learn more: [Cerddor spells][cerddor-spells].
 
+[](){ #gwyrrd-id }
+
 ## Gwyrrd
 
 <div class="lore-dialogue">
@@ -95,6 +99,8 @@ Draiochean and Llyfr's hearts beat faster and he tentatively took her hand as so
 </div>
 
 Learn more: [Gwyrrd spells][gwyrrd-spells].
+
+[](){ #draig-id }
 
 ## Draig
 

@@ -21,7 +21,7 @@ Pour cela, elles doivent être [armées][armed-fr-id], c'est à dire équipées 
 Lorsqu'une faction garde une région, les unités qui ne lui sont pas alliées sont soumises aux [alliances][alliances-fr-id] ([`HELP GUARD`][cmd-help-fr-id] ou [`CONTACT`][cmd-contact-fr-id]).  
 Ainsi, si vos unités sont dans cette situation (non alliées), les restrictions suivantes s'appliquent :
 
-1. Il n'est plus possible de collecter les taxes, d'extraire des matières premières, de [faire du commerce][le-commerce] ou de recruter des paysans dans cette région
+1. Il n'est plus possible de collecter les taxes, d'extraire des matières premières, de [faire du commerce][silver-trade-fr-id] ou de recruter des paysans dans cette région
 2. Il y a une certaine probabilité que vos unités en mouvement soient stoppées
 3. Si votre unité est sur un bateau, elle ne pourra pas [travailler][cmd-work-fr-id], [divertir][cmd-entertain-fr-id], ou [attaquer][cmd-attack-fr-id], ni se déplacer immédiatement par voie terrestre.
   Afin de pouvoir réaliser ces actions la semaine suivante, elle devra d'abord [quitter][cmd-leave-fr-id] le bateau
@@ -39,7 +39,7 @@ L'unité de garde devient immédiatement visible par toutes les autres unités d
 Si plusieurs factions donnent l'ordre `GUARD` en même temps ou les uns après les autres, ils gardent tous la région.
 Pour les factions où **tout le monde** garde, les factions sont alliées, et les restrictions ci-dessus ne s'appliquent pas.  
 
-Les factions avec **au moins un garde allié** peuvent encore exécuter des ordres longs malgré les combats, éventuellement avec les exceptions ci-dessus (voir [Fin de bataille][fin-du-combat]).
+Les factions avec **au moins un garde allié** peuvent encore exécuter des ordres longs malgré les combats, éventuellement avec les exceptions ci-dessus (voir [Fin de bataille][end-of-battle-fr-id]).
 
 ## Dissolution de la garde
 
@@ -72,7 +72,7 @@ La probabilité que l'unité soit stoppée décroît avec :
     Les [Monstre][monstres] (ii) sont généralement considérés comme armés en raison de leurs griffes, dents et autres extrémités, même si elles ne portent pas d'arme visible.  
     Cela s'applique également aux monstres invoqués par magie par les joueurs
 
-Au cours des [premieres tours][puppy-protection], une faction ne peut pas encore assurer la garde.
+Au cours des [premieres tours][puppy-protection-fr-id], une faction ne peut pas encore assurer la garde.
 
 ## Voir aussi
 

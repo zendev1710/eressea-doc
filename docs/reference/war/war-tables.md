@@ -80,6 +80,8 @@ Aggregate combat values only. Rules and formulas are in [War][war-id].
 
 </div>
 
+[](){ #health-status-id }
+
 ## Health status
 
 <div class="sortable" markdown="1">
@@ -113,6 +115,8 @@ Aggregate combat values only. Rules and formulas are in [War][war-id].
 | Adamantium plate |          7 |                       +10% |
 
 </div>
+
+[](){ #races-and-their-characteristics-id }
 
 ## Races and their characteristics
 

@@ -31,6 +31,8 @@ Each level of camouflage increases the unit's escape chance by 5%.
 A horse increases a person's escape chance by 10% once (so 5 horses do NOT give a person +50%, but only +10%), regardless of whether the unit can ride.  
 The maximum escape chance is 75% (halflings 90%).  
 
+[](){ #theft-of-silver-id }
+
 ## Theft of Silver
 
 Successful stealers can steal silver from other units using the [`STEAL`][cmd-steal-id] command.  

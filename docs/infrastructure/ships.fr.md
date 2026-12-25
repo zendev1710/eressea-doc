@@ -100,7 +100,7 @@ Les bateaux nouvellement construits ne sont situés sur aucune côte et peuvent 
 
 ### Bateaux - Tableau de synthèse
 
-Bateaux - Type, portée, capacité, compétence de [voile][voile]{title="Sailing"} nécessaire, niveau de compétence de construction navale nécessaire, bois nécessaire.
+Bateaux - Type, portée, capacité, compétence de [voile][skill-sailing-fr-id]{title="Sailing"} nécessaire, niveau de compétence de construction navale nécessaire, bois nécessaire.
 
 <div class="sortable" markdown="1">
 
@@ -124,6 +124,8 @@ Vitesse du drakkar en fonction du niveau en compétence de voile du capitaine.
 |-----------|---|---|----|----|:---:|
 | Portée    | 5 | 6 | 7  | 8  |  9  |
 
+[](){ #convoy-fr-id }
+
 ## Convoi
 
 De la même manière que l'on peut avoir plusieurs personnes dans une unité, les convois sont composés de plusieurs bateaux **du même type**.  
@@ -136,7 +138,7 @@ Les unités source et cible de l'ordre **doivent appartenir à la même faction*
 
 L'unité de commandement peut alors diriger tous les bateaux de son convoi, à condition qu'elle possède :
 
-- Le niveau de compétence requis en [voile][voile]{title="Sailing"} pour le type de bateau
+- Le niveau de compétence requis en [voile][skill-sailing-fr-id]{title="Sailing"} pour le type de bateau
 - Au moins autant de personnes que de bateaux du convoi
 
 Le compétence totale de l'équipage en voile doit également être un multiple correspondant au nombre de bateaux.
@@ -145,7 +147,7 @@ La portée du convoi correspond à celle du type de bateau; les dégâts maximum
 
 **Exemple :**
 
-Un convoi de 3 caravelles nécessite un capitaine d'au moins 3 personnes T3 en [voile][voile]{title="Sailing"}, et un équipage avec 90 niveaux de compétence au total.  
+Un convoi de 3 caravelles nécessite un capitaine d'au moins 3 personnes T3 en [voile][skill-sailing-fr-id]{title="Sailing"}, et un équipage avec 90 niveaux de compétence au total.  
 Comme précédemment, elles ont une portée de 5 régions océaniques, mais une capacité de 9&nbsp;000 lbs.  
 La configuration suivante, par exemple, est donc autorisée et en état de naviguer :
 
@@ -162,7 +164,7 @@ Pour le reste, un convoi se comporte comme un unique bateau.
 Par exemple, le convoi entier part à la dérive ensemble, subit des dégâts dans son ensemble, et le commandement peut être transféré.  
 
 !!! note
-    Il n'est pas possible de former un convoi de [barques][barque].  
+    Il n'est pas possible de former un convoi de [barques][boat-fr-id].  
 
 Les bateaux endommagés ou incomplets peuvent également être transférés, leur état se répercute alors proportionnellement sur le convoi.  
 Si un bateau avec 8 % de dommages est remis à un convoi de 3 bateaux, le convoi se compose ensuite de 4 bateaux avec 2 % de dommages.  

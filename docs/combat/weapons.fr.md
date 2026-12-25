@@ -264,9 +264,9 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 *Halberd (EN), Hellebarde (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                                      | Poids |
-|-----------------------------------------------------------------|:-----:|
-| [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} | 2 lbs |
+| Compétence                                                     | Poids |
+|----------------------------------------------------------------|:-----:|
+| [Combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"} | 2 lbs |
 
 *Caractéristiques d'une **hallebarde** au combat.*  
 
@@ -292,9 +292,9 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 *Rusty halberd (EN), Rostige Hellebarde (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                                      | Poids |
-|-----------------------------------------------------------------|:-----:|
-| [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} |  lbs  |
+| Compétence                                                     | Poids |
+|----------------------------------------------------------------|:-----:|
+| [Combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"} |  lbs  |
 
 *Caractéristiques d'une **hallebarde rouillée** au combat.*  
 
@@ -314,9 +314,9 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 *Spear (EN), Speer (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                                      | Poids |
-|-----------------------------------------------------------------|:-----:|
-| [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} |  lbs  |
+| Compétence                                                     | Poids |
+|----------------------------------------------------------------|:-----:|
+| [Combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"} |  lbs  |
 
 *Caractéristiques d'un **javelot** au combat.*  
 
@@ -344,9 +344,9 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 *Mallorn spear (EN), Mallornspeer (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                                      | Poids |
-|-----------------------------------------------------------------|:-----:|
-| [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} |  lbs  |
+| Compétence                                                     | Poids |
+|----------------------------------------------------------------|:-----:|
+| [Combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"} |  lbs  |
 
 Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
@@ -376,9 +376,9 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 *Lance (EN), Lanze (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                                      | Poids |
-|-----------------------------------------------------------------|:-----:|
-| [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} |  lbs  |
+| Compétence                                                     | Poids |
+|----------------------------------------------------------------|:-----:|
+| [Combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"} |  lbs  |
 
 *Caractéristiques d'une **lance** au combat.*  
 
@@ -406,9 +406,9 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 *Mallorn lance (EN), Mallornlanze (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                                      | Poids |
-|-----------------------------------------------------------------|:-----:|
-| [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} |  lbs  |
+| Compétence                                                     | Poids |
+|----------------------------------------------------------------|:-----:|
+| [Combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"} |  lbs  |
 
 Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
@@ -442,9 +442,9 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 *Crossbow (EN), Armbrust (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                            | Poids |
-|-------------------------------------------------------|:-----:|
-| [Tir à l'arbalète][tir-a-larbalete]{title="Crossbow"} |  lbs  |
+| Compétence                                                 | Poids |
+|------------------------------------------------------------|:-----:|
+| [Tir à l'arbalète][skill-crossbow-fr-id]{title="Crossbow"} |  lbs  |
 
 Les arbalètes ne tirent qu'aux 1er et 4ème tours de combat.  
 
@@ -476,9 +476,9 @@ Un tir d'arbalète **réduit de moitié la protection de l'armure** de l'adversa
 *Mallorn crossbow (EN), Mallornarmbrust (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                            | Poids |
-|-------------------------------------------------------|:-----:|
-| [Tir à l'arbalète][tir-a-larbalete]{title="Crossbow"} |  lbs  |
+| Compétence                                                 | Poids |
+|------------------------------------------------------------|:-----:|
+| [Tir à l'arbalète][skill-crossbow-fr-id]{title="Crossbow"} |  lbs  |
 
 Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
@@ -508,9 +508,9 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 *Bow (EN), Bogen (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                             | Poids |
-|----------------------------------------|:-----:|
-| [Tir à l'arc][tir-a-larc]{title="Bow"} |  lbs  |
+| Compétence                                  | Poids |
+|---------------------------------------------|:-----:|
+| [Tir à l'arc][skill-bow-fr-id]{title="Bow"} |  lbs  |
 
 *Caractéristiques d'un **arc** au combat.*  
 
@@ -538,9 +538,9 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 *Elven bow (EN), Elfenbogen (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                             | Poids |
-|----------------------------------------|:-----:|
-| [Tir à l'arc][tir-a-larc]{title="Bow"} |  lbs  |
+| Compétence                                  | Poids |
+|---------------------------------------------|:-----:|
+| [Tir à l'arc][skill-bow-fr-id]{title="Bow"} |  lbs  |
 
 *Caractéristiques d'un **arc elfique** au combat.*  
 
@@ -560,7 +560,7 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 |:----:|:-------:|
 |  T5  |    2    |
 
-Ce type d'arc ne peut être fabriqué que par les [elfes][elfes]{title="Elves"}.  
+Ce type d'arc ne peut être fabriqué que par les [elfes][elves-fr-id]{title="Elves"}.  
 
 [](){ #mallorn-bow-fr-id }
 
@@ -570,9 +570,9 @@ Ce type d'arc ne peut être fabriqué que par les [elfes][elfes]{title="Elves"}.
 *Mallorn bow (EN), Mallornbogen (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                             | Poids |
-|----------------------------------------|:-----:|
-| [Tir à l'arc][tir-a-larc]{title="Bow"} |  lbs  |
+| Compétence                                  | Poids |
+|---------------------------------------------|:-----:|
+| [Tir à l'arc][skill-bow-fr-id]{title="Bow"} |  lbs  |
 
 Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
@@ -602,9 +602,9 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 *Catapult (EN), Katapult (DE)*.
 <!-- cspell:enable -->
 
-| Compétence                                                 | Poids |
-|------------------------------------------------------------|:-----:|
-| [Tir à la catapulte][tir-a-la-catapulte]{title="Catapult"} |  lbs  |
+| Compétence                                                   | Poids |
+|--------------------------------------------------------------|:-----:|
+| [Tir à la catapulte][skill-catapult-fr-id]{title="Catapult"} |  lbs  |
 
 Les catapultes ne tirent que **lors du premier tour** de combat.  
 
@@ -629,4 +629,4 @@ Elles atteignent **6** cibles.
 |  T5  |  10  |
 
 !!! warning "Attention"
-    La compétence requise pour la construction de catapulte est [**la fabrication de chariots**][fabrication-de-chariots]{title="Cartmaking"}.
+    La compétence requise pour la construction de catapulte est [**la fabrication de chariots**][skill-cartmaking-fr-id]{title="Cartmaking"}.

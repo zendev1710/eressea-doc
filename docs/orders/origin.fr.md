@@ -13,6 +13,6 @@ Cet ordre permet à une unité de modifier le système de coordonnées de la fac
 Cette opération place l'origine (0,0) du système de coordonnées de la faction dans la région (x,y).  
 
 !!! note
-    L'ordre s'applique au plan dans lequel se trouve la faction (voir aussi [Astral][lastral]).
+    L'ordre s'applique au plan dans lequel se trouve la faction (voir aussi [Astral][the-astral-space-fr-id]).
 
 <!-- From [https://wiki.eressea.de/index.php?title=ORIGIN/fr&oldid=14966] -->

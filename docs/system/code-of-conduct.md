@@ -5,9 +5,13 @@ alias: code-of-conduct
 
 # Code of Conduct
 
+[](){ #registration-id }
+
 ## Registration
 
 You can register for playing by following [this link].
+
+[](){ #cheating-id }
 
 ## Cheating
 

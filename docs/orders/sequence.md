@@ -71,6 +71,8 @@ END
 
 Here the orders sequence is: The new unit is first created, no longer joins combats, receives 300 silver, recruits 1, and finally learns forestry - although this is not the sequence in which the orders were written.
 
+[](){ #notes-id }
+
 ## Notes
 
 Orders of the same rank from different units are normally processed in the sequence in which they appear in the report.  

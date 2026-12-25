@@ -30,6 +30,8 @@ Fragment du Livre des Temps, écrit en Althochelfisch, Âge inconnu, origine inc
 
 En savoir plus : [les sorts Illaun][sorts-illaun].
 
+[](){ #tybied-fr-id }
+
 ## Tybied
 
 <div class="lore-dialogue">
@@ -70,6 +72,8 @@ Lui aussi semblait captivé par la voix du barde, et pendant un instant, il semb
 
 En savoir plus :  [les sorts Cerddor][sorts-cerddor].
 
+[](){ #gwyrrd-fr-id }
+
 ## Gwyrrd
 
 <div class="lore-dialogue">
@@ -95,6 +99,8 @@ Les cœurs de Draiochean et Llyfr battirent plus vite et il lui prit timidement 
 </div>
 
 En savoir plus :  [les sorts Gwyrrd][sorts-gwyrrd].
+
+[](){ #draig-fr-id }
 
 ## Draig
 

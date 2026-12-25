@@ -7,7 +7,7 @@ alias: cmd-spy-fr
 
 # `SPY`
 
-*Ordre [long][ordres-courts-et-longs]*.
+*Ordre [long][short-and-long-orders-fr-id]*.
 
 **`SPY`**` `*`unit-id`*
 

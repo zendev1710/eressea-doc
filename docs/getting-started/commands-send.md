@@ -32,6 +32,8 @@ Here is a list of the most famous ones:
   - [fftools][fftools-id]
 - [Vorlage][vorlage-id]
 
+[](){ #how-to-submit-orders-and-what-you-get-in-return-id }
+
 ## How to submit orders, and what you get in return
 
 You can send in your orders up to 20 times in each round.  
@@ -108,6 +110,8 @@ Mails an Eressea
 |--------------------------------|-------------------------------------|
 | ERESSEA 2 ORDERS               | Contains orders for Eressea in text |
 | ERESSEA 2 REPORT no "password" | Requests the report for the faction |
+
+[](){ #what-you-need-to-consider-when-entering-data-id }
 
 ## What you need to consider when entering data
 

@@ -10,6 +10,8 @@ For the calculation rules, see [War][war-id]; for the aggregate table, see [this
 
 ## Armour
 
+[](){ #chainmail-id }
+
 ### Chainmail
 
 *Characteristics of chainmail in combat.*
@@ -18,6 +20,8 @@ For the calculation rules, see [War][war-id]; for the aggregate table, see [this
 | -------------------------- | ----: |
 | Protection                 |     3 |
 | Change in chance to be hit |  +15% |
+
+[](){ #platemail-id }
 
 ### Platemail
 
@@ -29,6 +33,8 @@ For the calculation rules, see [War][war-id]; for the aggregate table, see [this
 | Change in chance to be hit |  +30% |
 
 ---
+
+[](){ #adamantium-plate-id }
 
 ### Adamantium plate
 
@@ -43,6 +49,8 @@ This armour offers the **best** protection.
 | Protection                 |     7 |
 | Change in chance to be hit |  +10% |
 
+[](){ #laen-chainmail-id }
+
 ### Laen chainmail
 
 As with all **Laen weapons and armour**, [magic resistance][war-tables-magic-resistance-id] is increased by **30%**.
@@ -54,6 +62,8 @@ As with all **Laen weapons and armour**, [magic resistance][war-tables-magic-res
 | Protection                 |     6 |
 | Change in chance to be hit |    0% |
 
+[](){ #rusty-chainmail-id }
+
 ### Rusty chainmail
 
 *Characteristics of a rusty chainmail in combat.*
@@ -62,6 +72,8 @@ As with all **Laen weapons and armour**, [magic resistance][war-tables-magic-res
 | -------------------------- | ----: |
 | Protection                 |     2 |
 | Change in chance to be hit |  +30% |
+
+[](){ #rusty-platemail-id }
 
 ### Rusty platemail
 
@@ -74,6 +86,8 @@ As with all **Laen weapons and armour**, [magic resistance][war-tables-magic-res
 
 ## Shields
 
+[](){ #shield-id }
+
 ### Shield
 
 *Characteristics of a shield in combat.*
@@ -85,6 +99,8 @@ As with all **Laen weapons and armour**, [magic resistance][war-tables-magic-res
 
 ---
 
+[](){ #laen-shield-id }
+
 ### Laen shield
 
 As with all **Laen weapons and armour**, [magic resistance][war-tables-magic-resistance-id] is increased by **30%**.
@@ -95,6 +111,8 @@ As with all **Laen weapons and armour**, [magic resistance][war-tables-magic-res
 | -------------------------- | ----: |
 | Protection                 |     2 |
 | Change in chance to be hit |  −25% |
+
+[](){ #rusty-shield-id }
 
 ### Rusty shield
 

@@ -7,7 +7,7 @@ alias: cmd-move-fr
 
 # `MOVE`
 
-*Ordre [long][ordres-courts-et-longs].*  
+*Ordre [long][short-and-long-orders-fr-id].*  
 
 **`MOVE`**` `*`direction`*`[`*`direction`*`]...`  
 

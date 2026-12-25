@@ -341,9 +341,9 @@ Les sorts de l'École de magie **Draig** sont décrits ci-dessous par ordre de n
 :   Cette invocation élémentaire invoque un diable de feu, une créature venue des profondeurs des enfers enflammés.  
     Le diable de feu se jettera avec impatience sur les forêts de la région et les incendiera.
 
-|               Composants               | Niv. |  Type  | Rang | B |              D               |
-|:--------------------------------------:|:----:|:------:|:----:|:-:|:----------------------------:|
-| 50 aura, 1 [huile][huile]{title="Oil"} |  10  | Normal |  5   |   | :material-check:{ .success } |
+|                 Composants                 | Niv. |  Type  | Rang | B |              D               |
+|:------------------------------------------:|:----:|:------:|:----:|:-:|:----------------------------:|
+| 50 aura, 1 [huile][oil-fr-id]{title="Oil"} |  10  | Normal |  5   |   | :material-check:{ .success } |
 
 `CAST [REGION x y] "Fire Fiend"`  
 
@@ -425,9 +425,9 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 :   "Et alors frottez le sang d'un féroce combattant dans l'acier de la lame et commencez l'invocation des Sphères du Chaos.  
     Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour imprégner l'épée de son pouvoir..."
 
-|                                                          Composants                                                           | Niv. |  Type  | Rang |              B               | D |
-|:-----------------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 100 aura, 1 [sang de berserker][sang-de-berserker]{title="Berserkers blood"}, 1 [épée][epee]{title="Sword"}, 1 aura permanent |  12  | Normal |  5   | :material-check:{ .success } |   |
+|                                                                     Composants                                                                    | Niv. |  Type  | Rang |              B               | D |
+|:-------------------------------------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
+| 100 aura, 1 [sang de berserker][potions-berserkers-blood-fr-id]{title="Berserkers blood"}, 1 [épée][sword-fr-id]{title="Sword"}, 1 aura permanent |  12  | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST "Create A Flaming Sword"`  
 

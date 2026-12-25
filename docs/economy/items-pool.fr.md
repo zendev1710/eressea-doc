@@ -8,8 +8,7 @@
 
 En particulier avec les factions volumineuses, les joueurs peuvent perdre le fil dans certaines régions, d'autant plus que "distribuer de l'argent" est plutôt ennuyeux, compliqué et n'ajoute pas grand-chose au plaisir du jeu.
 
-<!-- bad anchor -->
-[](){ #reserve-d-argent-id }
+[](){ #the-silver-pool-fr-id }
 
 ## Réserve d'argent
 
@@ -69,6 +68,8 @@ UNIT c; pour stockage, n'a pas de fer
 - Donc l'unité b possède finalement 10 épées
 - L'unité a possède finalement 20 fer
 - L'unité c possède finalement 20 fer
+
+[](){ #reserve-and-give-fr-id }
 
 ## `RESERVE` et `GIVE`
 

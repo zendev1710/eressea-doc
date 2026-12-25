@@ -17,19 +17,21 @@ Vous pouvez donner aux unités des [ordres][ordres] à chaque tour, qu'elles ex�
 
 Vous êtes éliminé du jeu lorsque votre faction n'a plus aucun membre, c'est-à-dire lorsque toutes les unités ont été détruites ou dissoutes, ou lorsque aucun ordre n'a été reçu pendant cinq tours consécutifs (5 NMR).
 
+[](){ #units-fr-id }
+
 ## Unités
 
-La faction commence la partie avec une **unité**, composée d'une personne avec 2&nbsp;500 Silver, 10 Bois, 4 Pierres et un [cadeau de bienvenue spécifique au peuple choisi][debut-du-6eme-monde].
+La faction commence la partie avec une **unité**, composée d'une personne avec 2&nbsp;500 Silver, 10 Bois, 4 Pierres et un [cadeau de bienvenue spécifique au peuple choisi][start-of-the-6th-world-fr-id].
 
 !!! Tip "Astuce"
     Si vous ne savez pas à quoi sert l'objet cadeau, essayez l'ordre [`SHOW <Item>`][cmd-show-fr-id].
 
 Cette première personne n'est en aucun cas spéciale;  
 il s'agit simplement de la première personne appartenant à votre nouvelle faction.  
-Vous pouvez [recruter][recruter] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][buildings-fr-id] ou des [bateaux][ships-fr-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][weapons-fr-id] et ainsi de suite.  
+Vous pouvez [recruter][recruiting-fr-id] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][buildings-fr-id] ou des [bateaux][ships-fr-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][weapons-fr-id] et ainsi de suite.  
 
 Les nouvelles unités sont créées en les générant avec une unité existante à l'aide de l'ordre [`MAKE TEMP`][cmd-make-fr-id].  
-Une nouvelle unité n'a pas encore de personnes : vous devez d'abord y [transférer][cmd-give-fr-id] les personnes d'une autre unité ou en recruter, ce qui nécessite de [l'argent][depenses].  
+Une nouvelle unité n'a pas encore de personnes : vous devez d'abord y [transférer][cmd-give-fr-id] les personnes d'une autre unité ou en recruter, ce qui nécessite de [l'argent][expenses-fr-id].  
 Les unités créées par des unités sur des bateaux ou dans des bâtiments commenceront à l'intérieur du même bateau ou bâtiment.  
 
 Une faction ne peut pas avoir plus d'un certain nombre d'unités, connu sous le nom de **limite d'unités**.  
@@ -71,7 +73,7 @@ Vous pouvez utiliser la langue qui vous convient pour nommer et décrire vos uni
 Cette première unité de l'exemple est l'unité de la faction qui a reçu ce rapport.  
 Elle est composée d'un Humain de sa propre faction (non affiché), possède 20 Silver et peut se battre en [mêlée][skill-melee-fr-id]{title="Melee"}, compétence dans laquelle l'unité est de niveau 1.  
 Il maîtrise [taxation][cmd-tax-fr-id] au niveau 2 (pour plus de détails : les [compétences][skills-fr-id]).  
-Comme vous pouvez le voir, Konrad a également une [épée][epee]{title="Sword"}.  
+Comme vous pouvez le voir, Konrad a également une [épée][sword-fr-id]{title="Sword"}.  
 "`TAX`" est ce qu'on appelle un ordre par [défaut][cmd-default-fr-id].  
 Si l'unité ne reçoit pas de nouveaux ordres pour le prochain tour, elle continuera à collecter des taxes.  
 Un seul ordre par défaut est donné dans le NR, mais les unités peuvent parfois en avoir plus d'un.  
@@ -84,7 +86,7 @@ Les détails sont expliqués dans le chapitre sur la [guerre][guerre] dans la se
 Une unité peut garder une région (pour plus de détails sur les conséquences, voir [`GUARD`][cmd-guard-fr-id]).  
 Cela sera noté par `guards the region` dans le rapport.
 
-Enfin, une unité peut [perdre en vitalité][etat-de-sante] lors d'un [combat][guerre] ou d'une [famine][starvation-fr-id].  
+Enfin, une unité peut [perdre en vitalité][health-status-fr-id] lors d'un [combat][guerre] ou d'une [famine][starvation-fr-id].  
 
 L'unité suivante porte l'identifiant ***2ow***, est composée d'un nain, d'un cheval et d'une [bourse d'argent][silverbag-fr-id]{title="Silverbag"}.  
 Cela signifie qu'elle possède au moins 500 silver.  
@@ -94,12 +96,14 @@ Ce n'est probablement pas un choix très judicieux pour un "Botschafter" (ambass
 La seule chose que vous pouvez faire est de lui envoyer un [`MESSAGE`][cmd-message-fr-id].
 
 Enfin, des alliés [Trolls][trolls-fr-id]{title="Trolls"} transportent des [gemmes]{title="Gems"}.  
-En plus des [Humains][humains]{title="Humans"}, [Nains][nains]{title="Dwarves"}, et [Trolls][trolls-fr-id]{title="Trolls"}, il y a beaucoup d'autres peuples en Eressea.  
+En plus des [Humains][humans-fr-id]{title="Humans"}, [Nains][dwarves-fr-id]{title="Dwarves"}, et [Trolls][trolls-fr-id]{title="Trolls"}, il y a beaucoup d'autres peuples en Eressea.  
 Plus d'information : [les peuples][races-fr-id].
 
 Vous ne disposez que d'informations limitées sur les unités étrangères.  
 Leur statut au combat, leurs blessures, leurs compétences, leur groupe, leur camouflage de faction ou de peuple, leur statut de héros et leurs sorts sont cachés.  
 La plupart des objets sont visibles, mais l'argent, les herbes et les objets magiques ne sont pas visibles en détail.
+
+[](){ #dissolving-units-fr-id }
 
 ### Dissolution des unités
 

@@ -7,7 +7,7 @@ alias: cmd-destroy-fr
 
 # `DESTROY`
 
-*Ordre [long][ordres-courts-et-longs]*.
+*Ordre [long][short-and-long-orders-fr-id]*.
 
 **`DESTROY`**`[`*`niveau`*`]`  
 **`DESTROY`**`[`*`niveau`*`] STREET`*`direction`*  
@@ -26,7 +26,7 @@ L'équipage refuse d'endommager le bateau en haute mer !
 Avec `DESTROY [`*`level`*`] STREET`*`direction`* vous pouvez démolir ou endommager une [route][roads-fr-id].  
 <!-- TODO: check if the sentence below is related to DESTROY -->
 Aucune faction n'est autorisée à garder la région si elle n'a pas défini `HELP GUARD` comme sa propre faction.  
-Pour endommager ou détruire une route, une unité a besoin d'être compétent en [construction de routes][construction-de-routes]{title="Roadwork"}.
+Pour endommager ou détruire une route, une unité a besoin d'être compétent en [construction de routes][skill-roadwork-fr-id]{title="Roadwork"}.
 Vous pouvez détruire un point de taille par point de compétence.
 
 Une unité ne peut détruire qu'une seule structure (bâtiment, bateau ou route) par semaine.

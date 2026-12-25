@@ -7,7 +7,7 @@ alias: cmd-piracy-fr
 
 # `PIRACY`
 
-*Ordre [long][ordres-courts-et-longs].*  
+*Ordre [long][short-and-long-orders-fr-id].*  
 
 **`PIRACY`**`[`*`faction-id`*`[`*`faction-id`*`...]]`  
 

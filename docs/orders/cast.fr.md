@@ -7,7 +7,7 @@ alias: cmd-cast-fr
 
 # `CAST`
 
-*Ordre [court][ordres-courts-et-longs] [^1].*
+*Ordre [court][short-and-long-orders-fr-id] [^1].*
 
 **`CAST`**` [REGION `*`<x>`*` `*`<y>`*`] [LEVEL`` `*`niveau`*`] "`*`<sort>`*`" [`*`parameter`*`] ...`
 
@@ -15,7 +15,7 @@ Avec cet ordre, une unité de mage tentera de lancer le sort spécifié.
 
 Veuillez noter que les modificateurs `REGION` et `LEVEL` ne s'appliquent pas à tous les sorts.  
 
-`REGION` ne peut être utilisé qu'avec des [sorts à distance][magie-a-distance], et `LEVEL` n'a de sens qu'avec des sorts à [coût][composants] variable.
+`REGION` ne peut être utilisé qu'avec des [sorts à distance][ranged-spells-fr-id], et `LEVEL` n'a de sens qu'avec des sorts à [coût][components-fr-id] variable.
 
 !!! note
     Certains sorts ont des paramètres supplémentaires.

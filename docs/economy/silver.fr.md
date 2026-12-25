@@ -12,7 +12,7 @@ alias: argent
 
 L'argent mène le monde - c'est aussi le cas dans Eressea.  
 
-Il y a plusieurs façons d'obtenir de l'argent : une unité peut [travailler][cmd-work-fr-id], [divertir][cmd-entertain-fr-id], [collecter les impôts][cmd-tax-fr-id] ou [commercer][le-commerce].  
+Il y a plusieurs façons d'obtenir de l'argent : une unité peut [travailler][cmd-work-fr-id], [divertir][cmd-entertain-fr-id], [collecter les impôts][cmd-tax-fr-id] ou [commercer][silver-trade-fr-id].  
 
 Le travail (`WORK`) est plus une sorte de palliatif, les unités qui travaillent gagnent à peine de quoi se nourrir.  
 Vous pouvez gagner beaucoup d'argent avec le divertissement (`ENTERTAIN`) et les impôts (`TAX`).  
@@ -25,7 +25,11 @@ Comme les personnes (de la plupart des [peuples][races-fr-id]) peuvent porter 5,
 lorsqu'elles en portent 541 une seule personne est surchargée.  
 Un bateau (capacité de 50 lbs) par exemple, peut transporter une personne (10 lbs dans la plupart des cas) avec 4&nbsp;000 silver; 4&nbsp;001 pièces serait une surcharge.  
 
+[](){ #expenses-fr-id }
+
 ## Dépenses
+
+[](){ #recruiting-fr-id }
 
 ### Recruter
 
@@ -34,6 +38,8 @@ Pour chaque personne recrutée, il faut dépenser, selon le peuple, entre 40 et 
 Le coût du recrutement dépend du peuple et est indiqué dans ce [tableau][races-fr-id].  
 
 Garder empêche le recrutement (sauf en cas d'utilisation de `HELP`).  
+
+[](){ #upkeep-costs-fr-id }
 
 ### Frais d'entretien
 
@@ -57,9 +63,9 @@ En savoir plus : les [bâtiments][buildings-fr-id].
 ### La Famine pour les unités des joueurs
 
 Les unités affamées subissent des dégâts, et perdent donc des points de vie.  
-Les [Halfelins][halfelins] affamés en perdent proportionnellement plus que les autres peuples.  
+Les [Halfelins][halflings-fr-id] affamés en perdent proportionnellement plus que les autres peuples.  
 
-[L'état de santé][etat-de-sante] d'une unité affamée apparaît dans le rapport.  
+[L'état de santé][health-status-fr-id] d'une unité affamée apparaît dans le rapport.  
 Cependant, une unité non déjà affaiblie ne mourra pas au cours du premier tour de famine.  
 
 Une unité affamée ne peut pas donner de personnes à d'autres unités.  
@@ -72,14 +78,14 @@ Les unités de Morts-vivants ne se régénèrent pas
 
 La compétence de [voile][skill-sailing-fr-id]{title="Sailing"} n'est réduite que d'un niveau lorsque les unités sont affamées.  
 Néanmoins, la famine en mer est une situation critique.  
-D'une part, personne d'autre que les [aquariens][aquariens]{title="Aquarians"} ne peut y travailler, on dépend donc d'un apport extérieur de silver.  
+D'une part, personne d'autre que les [aquariens][aquarians-fr-id]{title="Aquarians"} ne peut y travailler, on dépend donc d'un apport extérieur de silver.  
 D'autre part, il peut arriver qu'en raison de la réduction de compétence, on n'ait plus assez de niveaux de [voile][skill-sailing-fr-id]{title="Sailing"} pour manœuvrer le [bateau][ships-fr-id], ce qui fait que ce dernier subit des dommages et dérive.  
 
 La faim est presque mortelle au contact de l'ennemi, par exemple en cas de vol ou d'erreur de planification.  
 Les unités perdent des points de vie et se battent beaucoup moins bien ensuite lors d'un éventuel combat.  
-Si elles survivent malgré tout à un tel combat, elles risquent de continuer à avoir faim parce qu'elles n'ont pas pu travailler à cause du combat (voir [Fin de bataille][fin-du-combat]).  
+Si elles survivent malgré tout à un tel combat, elles risquent de continuer à avoir faim parce qu'elles n'ont pas pu travailler à cause du combat (voir [Fin de bataille][end-of-battle-fr-id]).  
 
-Si l'unité maîtrise l'[endurance][skill-endurance-fr-id]{title="Endurance"} à un niveau élevé, il peut arriver, après avoir été affamé, qu'une unité soit [très forte][etat-de-sante] selon le rapport (c'est-à-dire qu'elle ait plus de points de vie qu'elle ne devrait normalement en avoir).  
+Si l'unité maîtrise l'[endurance][skill-endurance-fr-id]{title="Endurance"} à un niveau élevé, il peut arriver, après avoir été affamé, qu'une unité soit [très forte][health-status-fr-id] selon le rapport (c'est-à-dire qu'elle ait plus de points de vie qu'elle ne devrait normalement en avoir).  
 
 ### Famine des paysans
 
@@ -93,9 +99,13 @@ Cela peut avoir plusieurs causes :
 - Les paysans gagnent suffisamment de silver, mais les unités de joueurs [taxent][cmd-tax-fr-id] avant que les paysans n'aient pu subvenir à leurs besoins.
 - De plus, des rumeurs circulent sur des événements particuliers qui peuvent temporairement ou définitivement dégrader la fertilité d'une région, empêchant les paysans de subvenir à leurs besoins.
 
-Les paysans affamés peuvent ressusciter plus tard sous la forme de [morts-vivants][morts-vivants].  
+Les paysans affamés peuvent ressusciter plus tard sous la forme de [morts-vivants][undead-fr-id].  
+
+[](){ #income-fr-id }
 
 ## Revenus
+
+[](){ #silver-work-fr-id }
 
 ### Travail
 
@@ -111,6 +121,8 @@ Les unités des joueurs travaillant gagnent cependant moins - après tout, ce ne
 Le montant qu'elles peuvent gagner (1 silver de moins que les paysans) est indiqué d'une part dans le rapport, d'autre part dans le tableau de l'ordre [`WORK`][cmd-work-fr-id].  
 
 Garder empêche de travailler uniquement les unités se trouvant à l'intérieur d'un bateau (sauf en cas d'utilisation de `HELP`).  
+
+[](){ #collecting-taxes-fr-id }
 
 ### Collecter les impôts
 
@@ -131,6 +143,8 @@ L'argent qui reste aux paysans après les impôts est ajouté aux réserves de l
 Sur cette réserve, 5 % peuvent être gagnés par le [divertissement][skill-entertainment-fr-id]{title="Entertainment"}.  
 Les statistiques de la région indiquent également ce montant.  
 Chaque personne peut gagner jusqu'à 20 Silver par tour et niveau de compétence en divertissement avec l'ordre [divertir][cmd-entertain-fr-id], si les paysans ont suffisamment d'argent à disposition.  
+
+[](){ #examples-of-potential-income-fr-id }
 
 ### Exemples de possibilités de rémunération
 
@@ -159,6 +173,8 @@ En règle générale, il est donc possible de gagner plus grâce au divertisseme
 
 Garder empêche le divertissement uniquement pour les unités se trouvant à l'intérieur d'un bateau (sauf en cas d'utilisation de `HELP`).
 
+[](){ #stealing-the-dishonest-way-fr-id }
+
 ### Le vol : la méthode malhonnête
 
 Outre les moyens honnêtes de gagner de l'argent, il existe une variante malhonnête : le vol.  
@@ -167,6 +183,8 @@ Les unités qui se sont dissimulées peuvent essayer de voler des Silver à d'au
 Si la compétence de [discrétion][skill-stealth-fr-id]{title="Stealth"} du voleur est supérieure à la [perception][skill-perception-fr-id]{title="Perception"}de la meilleure unité de la faction volée dans la région, il vole 50 silver par point de différence de compétences.  
 
 Plus d'information : [le camouflage et le vol][stealth-fr-id].  
+
+[](){ #silver-trade-fr-id }
 
 ## Le commerce
 
@@ -177,12 +195,12 @@ Pour tout bien de luxe non produit dans une région, il existe une demande toujo
 
 Ceux qui n'ont pas peur des risques liés aux voyages peuvent gagner beaucoup d'argent grâce au commerce.  
 
-Seule une unité ayant acquis la compétence de [commerce][commerce]{title="Trade"} (marchand) peut faire du commerce.  
+Seule une unité ayant acquis la compétence de [commerce][skill-trade-fr-id]{title="Trade"} (marchand) peut faire du commerce.  
 
 Un marchand peut [acheter][cmd-buy-fr-id]{title="BUY"} (ordre `BUY`) et/ou [vendre][cmd-sell-fr-id]{title="SELL"} (ordre `SELL`) au maximum 10 biens de luxe par niveau de compétence.  
 Les quantités respectives de biens échangés sont totalement arbitraires.  
 
-Ainsi, une unité composée d'un marchand T4 peut acheter 20 [gemmes][gemme]{title="Gem"}, et vendre 12 [soies][soie]{title="Silk"} et 8 [baumes][baume]{title="Balm"} par tour.  
+Ainsi, une unité composée d'un marchand T4 peut acheter 20 [gemmes][gem-fr-id]{title="Gem"}, et vendre 12 [soies][silk-fr-id]{title="Silk"} et 8 [baumes][balm-fr-id]{title="Balm"} par tour.  
 
 De plus, il est nécessaire pour faire du commerce qu'il y ait dans la région un château au moins la taille d'un tradepost (comptoir commercial), dans lequel se déroule en quelque sorte le marché.  
 La faction propriétaire du château n'a pas d'importance pour le commerce - les propriétaires du château ne peuvent pas (selon les règles) empêcher le commerce dans la région.  
@@ -206,22 +224,22 @@ Le prix revient à la normale au tour suivant, les produits étant à nouveau di
 
 <div class="sortable" markdown="1">
 
-| Biens de luxe                     | Prix de base | Poids |
-|-----------------------------------|:------------:|:-----:|
-| [Baume][baume]{title="Balm"}      |      4       | 2 lbs |
-| [Encens][encens]{title="Incense"} |      4       | 2 lbs |
-| [Gemme][gemme]{title="Gem"}       |      7       | 1 lbs |
-| [Huile][huile]{title="Oil"}       |      3       | 3 lbs |
-| [Myrrhe][myrrhe]{title="Myrrh"}   |      5       | 2 lbs |
-| [Soie][soie]{title="Silk"}        |      6       | 3 lbs |
-| [Épice][epice]{title="Spice"}     |      5       | 2 lbs |
+| Biens de luxe                            | Prix de base | Poids |
+|------------------------------------------|:------------:|:-----:|
+| [Baume][balm-fr-id]{title="Balm"}        |      4       | 2 lbs |
+| [Encens][incense-fr-id]{title="Incense"} |      4       | 2 lbs |
+| [Gemme][gem-fr-id]{title="Gem"}          |      7       | 1 lbs |
+| [Huile][oil-fr-id]{title="Oil"}          |      3       | 3 lbs |
+| [Myrrhe][myrrh-fr-id]{title="Myrrh"}     |      5       | 2 lbs |
+| [Soie][silk-fr-id]{title="Silk"}         |      6       | 3 lbs |
+| [Épice][spice-fr-id]{title="Spice"}      |      5       | 2 lbs |
 
 </div>
 
 Le prix de vente d'un produit de luxe est un multiple du prix de base et est indiqué dans le rapport de la région.  
 Dès que plus de 1 % des paysans ont acheté un produit au cours d'un tour, le prix de vente diminue du prix de base et n'augmente à nouveau que lentement au cours des tours suivants.  
 Chaque tour, il y a 10 % de chances que le prix de vente de chaque produit de luxe augmente du prix de base.  
-Dans les régions où se trouve un [port][port], cette chance est de 20 %.  
+Dans les régions où se trouve un [port][buildings-harbour-fr-id], cette chance est de 20 %.  
 Si le prix de vente est déjà de 25 fois le prix de base, il n'augmentera pas davantage.  
 
 Les prix et les maxima indiqués sont valables pour toutes les factions de la région et non par faction, mais par produit de luxe.  
@@ -233,11 +251,11 @@ La hausse ou la baisse des prix affecte donc de manière égale tous ceux qui ac
 Exemple :
 
 - Supposons une région comptant 8&nbsp;000 paysans.
-  Elle propose de l'[encens][encens]{title="Incense"} à 4 Silver et demande des [épices][epice]{title="Spice"} à 15 Silver.
+  Elle propose de l'[encens][incense-fr-id]{title="Incense"} à 4 Silver et demande des [épices][spice-fr-id]{title="Spice"} à 15 Silver.
   1 % des paysans correspond à 80.
   Si un commerçant vend 200 épices, les 80 premières épices seront vendues à 15 silver, les 80 suivantes à 10 Silver et les 40 restantes à 5 Silver.
   Le tour suivant, les épices ne pourront plus être vendues qu'à 5 silver.
-  Sauf si le prix est remonté à 10 (10 % de probabilité, 20 % dans un [port][port]).
+  Sauf si le prix est remonté à 10 (10 % de probabilité, 20 % dans un [port][buildings-harbour-fr-id]).
 - Si 100 encens sont achetés dans cette région, les 80 premiers encens coûtent 4 silver chacun, et les 20 suivants 8 silver chacun.
   Le tour suivant, le prix de l'encens est à nouveau de 4 Silver et on peut à nouveau acheter les 80 premiers encens à ce prix.
   Si les 100 encens ont été achetés par des unités de deux factions différentes, les deux paieront (aux effets d'arrondi près) 4,8 Silver par produit de luxe.
@@ -254,6 +272,8 @@ En revanche, si l'on revient d'une île étrangère avec une cargaison de marcha
 
 !!! warning "Attention"
     Un tradepost est un préalable à tout commerce.
+
+[](){ #luxury-goods-fr-id }
 
 ### Biens de luxe
 

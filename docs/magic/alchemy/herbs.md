@@ -34,6 +34,8 @@ Result will be something like :
 Be careful, fresh herbs don't last forever.  
 Herbs will rot with time.  
 
+[](){ #list-of-herbs-id }
+
 ## List of herbs
 
 [](){ #herbs-bubblemorel-id }

@@ -31,6 +31,8 @@ In most cases, the skill value displayed in the report is the one to use.
 It includes racial bonuses, regional bonuses and elements like famine or magic, which modify the value of the skill.  
 But sometimes the "raw" skill value without bonus is also needed, especially for calculating magic learning costs and learning times.
 
+[](){ #learn-skills-id }
+
 ## Learn skills
 
 Reaching a new skill level becomes more and more difficult with each level.  
@@ -90,6 +92,8 @@ If the unit being trained does not have enough at the time of payment, it will l
 for example if she only has 500 Silver out of 550, her chances of learning will decrease by around 10%.
 
 In rare cases, a unit may want to get rid of a skill. This is possible with the [`FORGET`][cmd-forget-id] command.
+
+[](){ #mixing-skills-id }
 
 ## Mixing skills
 
@@ -182,6 +186,8 @@ Riding is also covered in the [combat][tables-war-id] chapter.
 ### Magic
 
 [Magic][magic-id] is a skill with particularly powerful powers that takes up an entire chapter.
+
+[](){ #combat-skills-id }
 
 ### Combat skills
 

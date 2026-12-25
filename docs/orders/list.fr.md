@@ -158,7 +158,7 @@ Plus d'information : [ordres][ordres].
 
 </div>
 
-[^1]: l'ordre n'est pas toujours long, voir [Fin de la bataille][fin-du-combat]
+[^1]: l'ordre n'est pas toujours long, voir [Fin de la bataille][end-of-battle-fr-id]
 [^2]: si l'unité suivie ne bouge pas, un autre ordre long peut être exécuté à la place
 [^3]: un ordre `BUY` et plusieurs ordres `SELL` peuvent être combinés
 [^4]: une unité peut lancer plusieurs sorts

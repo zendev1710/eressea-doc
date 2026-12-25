@@ -3,6 +3,8 @@
 alias: pentagramme-et-tirawon
 ---
 
+[](){ #pentagram-and-tirawon-fr-id }
+
 # Pentagramm et Tirawon
 
 Les alliances **`Pentagramm`** et **`Eternal Fire of Tirawon` / `Green Hand of Salassar`** étaient deux des alliances les plus puissantes du 6ème Monde et régnaient chacune sur plusieurs centaines de régions.  
@@ -13,7 +15,7 @@ Au total, 182&nbsp;686 personnes se sont rencontrées dans le plan Astral au-des
 Cela représentait à l’époque près de 2 % de la population totale d’Eressea.  
 
 Les armées étaient principalement composées d'elfes, de nains et de halfelins (ensemble plus de 80 %).  
-La plus grande armée composée de 32 554 elfes était celle des elfes Garan, qui étaient pratiquement tous armés d'[arcs elfiques][arc-elfique], certainement un facteur décisif dans la victoire de Tirawon.  
+La plus grande armée composée de 32 554 elfes était celle des elfes Garan, qui étaient pratiquement tous armés d'[arcs elfiques][elven-bow-fr-id], certainement un facteur décisif dans la victoire de Tirawon.  
 Il convient également de mentionner les près de 6&nbsp;000 démons qui ont combattu aux côtés de Tirawon, et aucun d'entre eux n'est tombé au combat.  
 
 Ce qui est peut-être unique, c'est le fait que [Igjarjuk][igjarjuk-fr-id] personnellement – ​​ressuscité sous le nom de [Wyrm Mort-Vivant][igjarjuk-fr-id] – a daigné soutenir Pentagramm.
@@ -84,7 +86,7 @@ Du côté de **Pentagramm** 20 peuples, [Igjarjuk][igjarjuk-fr-id] et la faction
 
 Et :
 
-- Armée 37: Faction inconnue (Monstre) -- 38 [Mangeurs de cerveau][mangeurs-de-cerveau]
+- Armée 37: Faction inconnue (Monstre) -- 38 [Mangeurs de cerveau][braineaters-fr-id]
 - Armée 38: Igjarjuks Kundschafter (rr) -- Igjarjuk (igjr), 1 Untoter Wyrm
 <!-- cspell:enable -->
 

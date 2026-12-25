@@ -23,7 +23,11 @@ There is no rounding: even one piece of silver above your carrying limit can ove
 Because persons (of most [races][races-id]) can carry 5.4 UW/lbs, they can carry up to 540 silver with them; when carrying 541 silver a single person is overloaded.  
 A [boat][boat] (50 lbs capacity), for example, can carry one person (10 lbs for most [races][races-id]) with 4000 Silver; even 4001 silver would be too much.
 
+[](){ #expenses-id }
+
 ## Expenses
+
+[](){ #recruiting-id }
 
 ### Recruiting
 
@@ -32,6 +36,8 @@ Depending on the race, you have to spend between 40 and 150 silver as recruitmen
 The amount of the recruitment costs depends on the race and can be found in the [modifiers table][races-id].
 
 Recruitment is prevented by guarding.
+
+[](){ #upkeep-costs-id }
 
 ### Upkeep costs
 
@@ -90,6 +96,8 @@ Peasants also need sustenance, which they normally earn themselves and take from
 
 Starved peasants can later be resurrected as [undead][undead].
 
+[](){ #income-id }
+
 ## Income
 
 [](){ #silver-work-id }
@@ -108,6 +116,8 @@ However, working units of players earn less - after all, they are only auxiliari
 How much they can earn (usually 1 silver less than peasants) is specified in the report and can also be found in the table in the [WORK order page][cmd-work-id].
 
 Work is prevented by guarding only for units working on ships.
+
+[](){ #collecting-taxes-id }
 
 ### Collecting taxes
 
@@ -128,6 +138,8 @@ The silver that remains to peasants after paying taxes is added to the region's 
 Of this silver, 5% can be earned through entertainment.  
 This amount is also stated in the region's statistics.  
 Each person can earn up to 20 silver per round and talent level in entertainment with the [`ENTERTAIN`][cmd-entertain-id] order if the peasants have enough money available.
+
+[](){ #examples-of-potential-income-id }
 
 ### Examples of potential income
 
@@ -155,6 +167,8 @@ The silver available for entertainment is also affected by the amount in the sil
 As a rule, more silver can therefore be earned through entertainment, as the 5% refers to this reserve.
 
 Entertainment is prevented by guarding only for entertaining units on ships.
+
+[](){ #stealing-the-dishonest-way-id }
 
 ### Stealing: the dishonest way
 
@@ -222,6 +236,8 @@ Examples:
 The silver spent by peasants to buy the luxury goods benefits the selling traders. Nevertheless, the region does not lose any silver, because the peasants own luxury goods with which they can pay the taxes. The money is not created out of nothing - it is the value of goods produced in another region. The silver spent by BUY, on the other hand, goes into the region's supply. Clever rulers can take it back from them through entertainment and taxes.
 
 It's worth equipping a ship and setting sail. Although it is possible to trade with the two products usually produced on an island, the profits remain relatively low. On the other hand, if you return from a foreign island with a cargo of rare goods, you can make astronomical profits, whatever the distance between the islands. Remember that a tradepost is a prerequisite for any trade, so if you equip an expedition to a new world, make sure to account for that.
+
+[](){ #luxury-goods-id }
 
 ### Luxury goods
 

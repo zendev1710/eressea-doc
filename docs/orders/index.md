@@ -84,6 +84,8 @@ If you don't send in any orders, the orders in the orders template will still be
 Even if you only send orders for some of your units, the orders in the orders template will be executed for the remaining units.  
 If your evaluation does not contain an orders template (with the `.txt` extension), you can reactivate it with the [`OPTION ZUGVORLAGE`][cmd-option-id] order.  
 
+[](){ #short-and-long-orders-id }
+
 ## Short and long orders
 
 There are short and long orders in Eressea.  

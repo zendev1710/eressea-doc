@@ -19,6 +19,8 @@ Others, such as the [braineaters][braineaters], are (almost) only found in certa
 
 In certain circumstances, players can also own monster units (e.g. skeletons).
 
+[](){ #braineaters-id }
+
 ## Braineaters
 
 Braineaters populate the [Astral Space][the-astral-space].  
@@ -47,6 +49,8 @@ After its death, it evolved into an Undead Wyrm, a monster that intervened in th
 According to rumours, Igjarjuk was last seen in the 13th World.  
 
 Perhaps he has seven lives?  
+
+[](){ #known-dragons-id }
 
 ## Known Dragons
 
@@ -92,10 +96,14 @@ See [Igjarjuk][igjarjuk-id].
 These miniature dragons have little in common with their larger counterparts.  
 They can hardly be counted as monsters  
 
+[](){ #sea-serpents-id }
+
 ### Sea serpents
 
 The dragons are distant relatives **Sea serpents** that make the oceans unsafe and ambush passing ships.  
 However, ships should let them go in peace  
+
+[](){ #known-undead-id }
 
 ## Known Undead
 
@@ -114,6 +122,8 @@ They can attack with their bare hands (and are still considered [armed][armed-id
 
 Until now, seven types of Undead are known.
 
+[](){ #ghosts-id }
+
 ### Ghosts
 
 ### Ghouls
@@ -128,7 +138,11 @@ Ghouls mutate into [Ghosts][ghosts].
 
 Skeletons mutate into [Skeleton Lords][skeleton-lords].
 
+[](){ #skeleton-lords-id }
+
 ### Skeleton Lords
+
+[](){ #undead-id }
 
 ### Undead
 

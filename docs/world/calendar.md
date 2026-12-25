@@ -15,11 +15,15 @@ The year begins with a summer month.
 
 <!-- TODO -->
 
+[](){ #harvest-moon-id }
+
 ### Harvest Moon
 
 <!-- cspell:disable -->
 *Feldsegen (DE).*
 <!-- cspell:enable -->
+
+[](){ #impenetrable-fog-id }
 
 ### Impenetrable Fog
 
@@ -27,11 +31,15 @@ The year begins with a summer month.
 *Nebeltage (DE).*
 <!-- cspell:enable -->
 
+[](){ #storm-moon-id }
+
 ### Storm Moon
 
 <!-- cspell:disable -->
 *Sturmmond (DE).*
 <!-- cspell:enable -->
+
+[](){ #hearth-fire-id }
 
 ### Hearth Fire
 
@@ -39,11 +47,15 @@ The year begins with a summer month.
 *Herdfeuer (DE).*
 <!-- cspell:enable -->
 
+[](){ #icewind-id }
+
 ### Icewind
 
 <!-- cspell:disable -->
 *Eiswind (DE).*
 <!-- cspell:enable -->
+
+[](){ #snowbane-id }
 
 ### Snowbane
 
@@ -51,17 +63,23 @@ The year begins with a summer month.
 *Schneebann (DE).*
 <!-- cspell:enable -->
 
+[](){ #flowerrain-id }
+
 ### Flowerrain
 
 <!-- cspell:disable -->
 *Blütenregen (DE).*
 <!-- cspell:enable -->
 
+[](){ #mild-winds-id }
+
 ### Mild Winds
 
 <!-- cspell:disable -->
 *Mond der milden Winde (DE).*
 <!-- cspell:enable -->
+
+[](){ #sunfire-id }
 
 ### Sunfire
 

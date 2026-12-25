@@ -15,6 +15,8 @@ For alle modes the orders [`MOVE`][cmd-move-id] or [`ROUTE`][cmd-promote-id] are
 !!! info "Information"
     The unit of weight is the **lbs**.  
 
+[](){ #transport-capacity-id }
+
 ## Transport capacity
 
 *Person's transport capacity according to race.*

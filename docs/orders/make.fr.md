@@ -36,7 +36,7 @@ Les détails peuvent être trouvés dans le chapitre sur [l'alchimie][alchemy-fr
 
 ### Plantes
 
-Les plantes sont produites avec l'ordre `MAKE HERBS` par des unités maîtrisant l'[herboristerie][herboristerie]{title="Herbalism"}.  
+Les plantes sont produites avec l'ordre `MAKE HERBS` par des unités maîtrisant l'[herboristerie][skill-herbalism-fr-id]{title="Herbalism"}.  
 Pour plus de détails, voir le chapitre sur les [plantes][herbs-fr-id].
 
 ## Unités
@@ -75,7 +75,7 @@ Cependant, la nouvelle unité doit toujours avoir des membres, sinon elle sera s
 Il faut donc qu'elle recrute ou qu'on lui donne une personne au moins.  
 Si la nouvelle unité veut recruter de nouveaux membres, elle doit également recevoir suffisamment d’argent pour le faire.  
 Si elle ne reçoit pas cette information, l'unité ne pourra recruter personne et sera silencieusement retirée à la fin de la semaine.  
-Si l'unité reçoit de l'argent mais ne recrute aucun membre, elle est également dissoute et l'argent revient aux [autres unités de leur propre faction][dissolution-des-unites].  
+Si l'unité reçoit de l'argent mais ne recrute aucun membre, elle est également dissoute et l'argent revient aux [autres unités de leur propre faction][dissolving-units-fr-id].  
 
 ```text
 UNIT 17;   Combattants [15,700$]
@@ -124,8 +124,8 @@ Avec les bâtiments ainsi que les bateaux, vous pouvez spécifier avec *niveau* 
 ## Routes
 
 Pour faciliter les déplacements dans une région comportant des routes et des ponts, utilisez l'ordre `MAKE ROAD`*`direction`*.  
-Pour construire des [routes][roads-fr-id], l'unité a besoin de la compétence [construction de routes][construction-de-routes]{title="Roadwork"} et des [pierres][objets].  
-Dans les glaciers, il faut au préalable un [tunnel][buildings-tunnel-fr-id], dans les déserts un [caravansérail][caravanserail] et dans les marais un [barrage][barrage]{title="Dam"}.  
+Pour construire des [routes][roads-fr-id], l'unité a besoin de la compétence [construction de routes][skill-roadwork-fr-id]{title="Roadwork"} et des [pierres][objets].  
+Dans les glaciers, il faut au préalable un [tunnel][buildings-tunnel-fr-id], dans les déserts un [caravansérail][buildings-caravanserai-fr-id] et dans les marais un [barrage][buildings-dam-fr-id]{title="Dam"}.  
 Une pierre est utilisée par point de compétence en construction de route.
 Entre 50 et 250 pierres sont nécessaires pour chaque direction souhaitée, selon les [types de terrain][terrain-types-fr-id].  
 Les routes ne fonctionnent que si elles sont complètes.

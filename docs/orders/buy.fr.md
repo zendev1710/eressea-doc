@@ -7,11 +7,11 @@ alias: cmd-buy-fr
 
 # `BUY`
 
-*`BUY` est, comme [`SELL`][cmd-sell-fr-id], un ordre [pseudo-long][ordres-courts-et-longs] [^1].*  
+*`BUY` est, comme [`SELL`][cmd-sell-fr-id], un ordre [pseudo-long][short-and-long-orders-fr-id] [^1].*  
 
 **`BUY <nombre> "produit de luxe"`**  
 
-Si l'unité maîtrise le [commerce][commerce]{title="Trade"}, elle tentera d'acheter le nombre de produits de luxe renseigné.  
+Si l'unité maîtrise le [commerce][skill-trade-fr-id]{title="Trade"}, elle tentera d'acheter le nombre de produits de luxe renseigné.  
 Cela n'est possible que si, d'une part, il existe dans la région un comptoir commercial ou un château de plus grande taille à proximité duquel le marché peut avoir lieu, et d'autre part, si le produit est effectivement fabriqué dans la région.  
 Pour acheter quelque chose, aucun contact avec le seigneur du château n'est nécessaire;  
 Néanmoins, il est bien sûr plus diplomatique de demander au préalable...  
@@ -31,7 +31,7 @@ UNIT hndl;     Barker [1, $1000]
     BUY 10 Incense
 ```
 
-Ce marchand achètera 10 [encens][encens]{title="Incense"} et vendra un total de 20 bijoux et de l'huile.  
+Ce marchand achètera 10 [encens][incense-fr-id]{title="Incense"} et vendra un total de 20 bijoux et de l'huile.  
 Donc aléatoirement entre 5 et 15 par objet d'échange s'il en a.  
 
 Un seul ordre apparaît dans le rapport standard (NR).  
@@ -42,7 +42,7 @@ Dans le rapport informatique (CR) et le [modèle d'ordres][ordres] tous les ordr
 
 ## Voir aussi
 
-- [Le commerce][le-commerce]
+- [Le commerce][silver-trade-fr-id]
 - [`SELL`][cmd-sell-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=BUY&oldid=16746] -->

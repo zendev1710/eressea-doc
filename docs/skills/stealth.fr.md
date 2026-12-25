@@ -24,11 +24,13 @@ Elles peuvent [divertir][cmd-entertain-fr-id], [collecter des impôts][cmd-tax-f
 
 ## Augmenter les chances de fuite
 
-La chance de fuite standard d'une unité en [combat][fleeing-fr-id] est de 25 % (50 % pour les [Halfelins][halfelins]).  
+La chance de fuite standard d'une unité en [combat][fleeing-fr-id] est de 25 % (50 % pour les [Halfelins][halflings-fr-id]).  
 À chaque niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"}, les chances de fuite de l'unité augmentent de 5 %.  
 Qu'une unité sache ou non monter à cheval, en posséder un augmente ses chances de fuite d'un de ses membres de 10 % **une seule fois**;
 5 chevaux n'apportent donc **PAS** +50 % à une personne, mais seulement +10 %.  
 Les chances de fuite maximales sont de 75 % (90 % pour les Halfelins).  
+
+[](){ #theft-of-silver-fr-id }
 
 ## Vol de Silver
 
@@ -82,7 +84,7 @@ Outre ces utilisations passives de la dissimulation, il est bien sûr possible d
 ## Voir aussi
 
 - [`GUARD`][cmd-guard-fr-id]
-- [revenus][le-vol-la-methode-malhonnete]
+- [revenus][stealing-the-dishonest-way-fr-id]
 
 Poursuivre la lecture : [Déplacements][deplacements].
 

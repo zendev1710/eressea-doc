@@ -222,6 +222,8 @@ CAST LEVEL 4 "Miracle doctor"
 This spell will cost 4 aura and earn 200 silver.  
 With a Ring of Power it still costs 4 aura but earns 250 silver.  
 
+[](){ #components-id }
+
 ### Components
 
 If it simply says the number of aura, it means that the costs are fixed:*Ring of invisibility*always costs 50 aura.  
@@ -229,6 +231,8 @@ Is there any information there such as: `3 Aura * Level`, then this means that f
 **Miracle Doctor** costs 1 aura when cast at level 1 and 30 aura when cast at level 30.  
 If the spell requires permanent aura, the unit's maximum aura is permanently reduced by that value.  
 Other components can include herbs, raw materials, silver, potions or even rare items and even farmers.  
+
+[](){ #ranged-spells-id }
 
 ### Ranged spells
 
@@ -322,6 +326,8 @@ Then `Ceee` is cast, because `Aaaa` and `Ceee` have the same rank and `Ceee` com
 `Ceee` is the second spell, so it costs 5 x 2^1 = 10 aura. Then comes `Aaaa`.  
 `Aaaa` is the third spell, so it costs 10 x 2^2 = 40 aura.  
 
+[](){ #blunder-id }
+
 ## Blunder
 
 There is a lot that is not obvious in the magic system and in the spells.  
@@ -391,6 +397,8 @@ Experienced mages will at some point on their wanderings encounter an unusual sp
 Which genus this creature belongs to depends primarily on the area of ​​magic and race.  
 
 More information about these creatures: [Familiars][familiars-id].
+
+[](){ #the-astral-space-id }
 
 ## The Astral Space
 

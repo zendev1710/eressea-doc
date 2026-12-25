@@ -21,7 +21,9 @@ C'est à la seule discrétion du meneur de jeu de donner aux joueurs concernés 
 Les petites erreurs concernent souvent de nombreuses factions, de sorte que dans l'ensemble, cela s'équilibre tout seul.
 
 Tous les joueurs sont tenus de signaler les bugs à l'administrateur du jeu, même et surtout s'ils en tirent un avantage.
-Pour cela, il est préférable de publier un [rapport de bug][rapport-de-bug] sur [Mantis] avec l'extrait du rapport concerné et une explication.
+Pour cela, il est préférable de publier un [rapport de bug][bug-report-fr-id] sur [Mantis] avec l'extrait du rapport concerné et une explication.
+
+[](){ #bug-report-fr-id }
 
 ## Rapport de bug
 

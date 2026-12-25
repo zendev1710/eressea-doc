@@ -65,7 +65,7 @@ J'ai développé moi-même la fonction suivante :
     Apprendre avec le professeur  = (A^Level + B) * (6^C)
 
 Les paramètres A, B et C ont été créés après de longs tests et en partie en assimilant diverses formules.
-La formule peut également être facilement utilisée pour [l'huile de cervelle][huile-de-cervelle]{title="Brain wax"} et [l'académie][academie] en remplaçant le 3 ou le 6 pour le nombre de tentatives d'apprentissage*3 est remplacé.
+La formule peut également être facilement utilisée pour [l'huile de cervelle][potions-brain-wax-fr-id]{title="Brain wax"} et [l'académie][buildings-academy-fr-id] en remplaçant le 3 ou le 6 pour le nombre de tentatives d'apprentissage*3 est remplacé.
 Ainsi, apprendre avec la matière grise donne (1 + 1/3)*3 = 4.
 
 Comme vous pouvez le calculer, apprendre avec un professeur grâce au facteur C n'est pas deux fois plus rentable que sans professeur, mais ne vaut qu'environ 27 % de plus.

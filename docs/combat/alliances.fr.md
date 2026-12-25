@@ -33,18 +33,18 @@ Vos propres unités prêtes au combat (à l'exception de celles ayant `COMBAT FL
 
 ## `HELP SILVER`
 
-Aide la faction alliée en [soutenant][frais-dentretien] ses unités s'il vous reste de l'argent après avoir payé votre propre soutien.  
+Aide la faction alliée en [soutenant][upkeep-costs-fr-id] ses unités s'il vous reste de l'argent après avoir payé votre propre soutien.  
 Si les unités de la faction alliée n'ont pas assez d'argent pour se nourrir, vos unités leur en fourniront.  
 La faction bénéficiaire n'a pas besoin de faire de don pour ce type de transfert.  
 
 ## `HELP GUARD`
 
 Lève toutes les restrictions de [`GUARD`][cmd-guard-fr-id] et étend certaines fonctions utiles à la faction ciblée.  
-Normalement, les factions de garde empêchent les autres factions de [lever des impôts][argent], de [recruter][recruter] ou de [produire][resources-fr-id] des ressources limitées;  
+Normalement, les factions de garde empêchent les autres factions de [lever des impôts][argent], de [recruter][recruiting-fr-id] ou de [produire][resources-fr-id] des ressources limitées;  
 Il arrive aussi que certaines unités soient empêchées de [traverser][cmd-guard-fr-id] votre région.  
 Si ce statut d'aide est activé, les unités des autres factions sont autorisées à faire tout cela ; elles peuvent donc voyager, exploiter des ressources ou recruter librement.  
 
-De plus, la faction alliée peut exécuter des ordres longs [après les combats][fin-du-combat] si vous gardez la région.  
+De plus, la faction alliée peut exécuter des ordres longs [après les combats][end-of-battle-fr-id] si vous gardez la région.  
 
 Enfin, les unités de la faction alliée peuvent [entrer][cmd-enter-fr-id] dans vos bâtiments et sur vos bateaux.  
 

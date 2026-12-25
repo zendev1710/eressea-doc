@@ -9,6 +9,8 @@ alias: items-pool
 
 Particularly with larger factions, players lose track in some regions, especially since "distributing money" is rather boring, hard work and does not add much to the fun of the game.
 
+[](){ #the-silver-pool-id }
+
 ## The silver pool
 
 The silver pool takes over the distribution of money when playing, so that for example with [`RECRUIT`][cmd-recruit-id] the unit automatically gets enough money (if available in the region) or the learning of expensive skills is provided.  
@@ -67,6 +69,8 @@ UNIT c ; for storage, has no iron
 - So unit b has 10 swords
 - Unit a has 20 iron
 - Unit c has 20 iron
+
+[](){ #reserve-and-give-id }
 
 ## `RESERVE` and `GIVE`
 

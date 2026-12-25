@@ -219,9 +219,9 @@ Extrait de « Errants » de Firudin le Sage.
 :   Ce rituel augmente plusieurs fois l'effet de la potion magique.  
     Alors qu’auparavant seul un arbre pouvait germer à partir d’un bâton, chaque branche produit désormais des racines.
 
-| Éc. |                                                 Composants                                                  | Niv. |  Type  | Rang | Bateau |              D               |
-|:---:|:-----------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
-|  G  | 6 x N aura, N [mallorns][mallorn-fr-id]{title="Mallorn"}, 1 [eau de vie][eau-de-vie]{title="Water of life"} |  4   | Normal |  5   |        | :material-check:{ .success } |
+| Éc. |                                                          Composants                                                          | Niv. |  Type  | Rang | Bateau |              D               |
+|:---:|:----------------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
+|  G  | 6 x N aura, N [mallorns][mallorn-fr-id]{title="Mallorn"}, 1 [eau de vie][potions-water-of-life-fr-id]{title="Water of life"} |  4   | Normal |  5   |        | :material-check:{ .success } |
 
 `CAST [REGION x y] [LEVEL n] "Bless Mallorn Logs"`  
 
@@ -250,7 +250,7 @@ Extrait de « Errants » de Firudin le Sage.
 *Bless Stone Circle (EN), Segne Steinkreis (DE)*.
 <!-- cspell:enable -->
 
-:   Ce rituel bénit un [Cercle de Pierres][cercle-de-pierres] qui doit d'abord être construit à partir de pierres et d'un peu de bois.  
+:   Ce rituel bénit un [Cercle de Pierres][buildings-stonecircle-fr-id] qui doit d'abord être construit à partir de pierres et d'un peu de bois.  
     La bénédiction du druide transforme le cercle en un puissant site d'activité magique, offrant une protection contre la magie et une régénération accrue de l'aura.  
     On dit que les vierges rencontraient d'étranges créatures autour des cercles de pierres.
 
@@ -708,9 +708,9 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
     Chaque golem a 15 % de chances de se transformer en poussière à chaque tour.  
     Si vous donnez aux golems l'ordre `MAKE SWORD/CLAYMORE` ou `MAKE SHIELD/CHAIN​​​​MAIL/PLATEMAIL`, 4 fers sont consommés par golem et le golem se dissout.
 
-| Éc. |                                         Composants                                         | Niv. |  Type  | Rang | Bateau | Dist. |
-|:---:|:------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
-|  G  | 2 x N aura, N [fers][fer]{title="Iron"}, 1 [eau de vie][eau-de-vie]{title="Water of life"} |  2   | Normal |  4   |        |       |
+| Éc. |                                                     Composants                                                     | Niv. |  Type  | Rang | Bateau | Dist. |
+|:---:|:------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
+|  G  | 2 x N aura, N [fers][iron-fr-id]{title="Iron"}, 1 [eau de vie][potions-water-of-life-fr-id]{title="Water of life"} |  2   | Normal |  4   |        |       |
 
 `CAST [LEVEL n] "Create Iron Golems"`  
 
@@ -731,9 +731,9 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
     Chaque golem a 10 % de chances de se transformer en poussière à chaque tour.  
     Si vous donnez aux golems l'ordre `MAKE CASTLE` ou `MAKE STREET`, 4 pierres sont utilisées par golem et le golem se dissout.
 
-| Éc. |                                            Composants                                             | Niv. |  Type  | Rang | Bateau | Dist. |
-|:---:|:-------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
-|  G  | 2 x N aura, N [pierres][pierre]{title="Stone"}, 1 [eau de vie][eau-de-vie]{title="Water of life"} |  1   | Normal |  4   |        |       |
+| Éc. |                                                        Composants                                                       | Niv. |  Type  | Rang | Bateau | Dist. |
+|:---:|:-----------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
+|  G  | 2 x N aura, N [pierres][stone-fr-id]{title="Stone"}, 1 [eau de vie][potions-water-of-life-fr-id]{title="Water of life"} |  1   | Normal |  4   |        |       |
 
 `CAST [LEVEL n] "Create Stone Golems"`  
 
@@ -791,7 +791,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 [](){ #create-a-visioneye-fr-id }
 
-### Créer un [DreamEye][dreameye]{title="DreamEye"}
+### Créer un [DreamEye][dreameye-fr-id]{title="DreamEye"}
 
 <!-- cspell:disable -->
 *Create a Visioneye (EN), Erschaffe ein Traumauge (DE)*.
@@ -820,9 +820,9 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 :   Le druide prend du cuir préparé, qu'il nettoie de tous les esprits impurs lors d'un grand rituel de purification, puis lie quelques petits esprits de l'air et de l'eau au matériau.  
     Il utilise désormais le cuir ainsi préparé pour fabriquer un petit sac qui permet de mieux conserver les herbes qui y sont stockées.
 
-| Éc. |                                  Composants                                  | Niv. |  Type  | Rang |            Bateau            | Dist. |
-|:---:|:----------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  G  | 30 aura, 1 aura permanent, 1 [eau de vie][eau-de-vie]{title="Water of life"} |  5   | Normal |  5   | :material-check:{ .success } |       |
+| Éc. |                                           Composants                                          | Niv. |  Type  | Rang |            Bateau            | Dist. |
+|:---:|:---------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
+|  G  | 30 aura, 1 aura permanent, 1 [eau de vie][potions-water-of-life-fr-id]{title="Water of life"} |  5   | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create A magical Herb Pouch"`
 
@@ -892,9 +892,9 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour imprégner l'épée de son pouvoir..."
 </div>
 
-| Éc. |                                                           Composants                                                           | Niv. |  Type  | Rang |            Bateau            | Dist. |
-|:---:|:------------------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  D  | 100 aura, 1 [sang de berserker][sang-de-berserker]{title="Berserkers blood""}, 1 [épée][epee]{title="Sword"}, 1 aura permanent |  12  | Normal |  5   | :material-check:{ .success } |       |
+| Éc. |                                                                     Composants                                                                     | Niv. |  Type  | Rang |            Bateau            | Dist. |
+|:---:|:--------------------------------------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
+|  D  | 100 aura, 1 [sang de berserker][potions-berserkers-blood-fr-id]{title="Berserkers blood""}, 1 [épée][sword-fr-id]{title="Sword"}, 1 aura permanent |  12  | Normal |  5   | :material-check:{ .success } |       |
 
 `CAST "Create A Flaming Sword"`  
 
@@ -1011,9 +1011,9 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 :   Cette invocation élémentaire invoque un diable de feu, une créature venue des profondeurs des enfers enflammés.  
     Le diable du feu se jettera avec impatience sur les forêts de la région et les incendiera.
 
-| Éc. |               Composants               | Niv. |  Type  | Rang | Bateau |              D               |
-|:---:|:--------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
-|  D  | 50 aura, 1 [huile][huile]{title="Oil"} |  10  | Normal |  5   |        | :material-check:{ .success } |
+| Éc. |                 Composants                 | Niv. |  Type  | Rang | Bateau |              D               |
+|:---:|:------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
+|  D  | 50 aura, 1 [huile][oil-fr-id]{title="Oil"} |  10  | Normal |  5   |        | :material-check:{ .success } |
 
 `CAST [REGION x y] "Fire Fiend"`  
 
@@ -1413,9 +1413,9 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
     Et il aura presque certainement oublié certaines de ses meilleures capacités pendant quelques jours, voire deux semaines d'études.  
     Un dernier mot d'avertissement : cela prend beaucoup de temps, et si vous souhaitez lancer d'autres sorts dans la même semaine, ils seront plus difficiles pour vous. »
 
-| Éc. |                                Composants                                | Niv. |  Type  | Rang | Bateau | Dist. |
-|:---:|:------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
-|  C  | 28 aura, 3 [racines de nœud][racine-de-nud]{title="Knotroot"}, 50 silver |  7   | Normal |  5   |        |       |
+| Éc. |                                    Composants                                   | Niv. |  Type  | Rang | Bateau | Dist. |
+|:---:|:-------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
+|  C  | 28 aura, 3 [racines de nœud][herbs-knotroot-fr-id]{title="Knotroot"}, 50 silver |  7   | Normal |  5   |        |       |
 
 `CAST Hangover <unit-id>`  
 
@@ -1692,7 +1692,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 *Dragon Call (EN), Drachenruf (DE)*.
 <!-- cspell:enable -->
 
-:   Avec ce sombre rituel, le mage crée un leurre dont l'odeur est irrésistible pour les [dragons][dragons-connus].  
+:   Avec ce sombre rituel, le mage crée un leurre dont l'odeur est irrésistible pour les [dragons][known-dragons-fr-id].  
     Il n'a pas encore été possible de déterminer si les dragons viennent des environs ou de la Sphère du Chaos.  
     On dit que les deux se sont déjà produits.  
     L'appât dure environ 6 semaines, mais doit être placé sur un terrain adapté aux cerfs-volants.
@@ -1822,9 +1822,9 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 :   Alors qu'auparavant seul un arbre pouvait germer à partir d'un bâton, chaque branche produit désormais des racines.
 
-| Éc. |                                          Composants                                          | Niv. |  Type  | Rang | Bateau |              D               |
-|:---:|:--------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
-|  G  | 4 x N aura, N [bois][bois]{title="Wood"},, 1 [eau de vie][eau-de-vie]{title="Water of life"} |  2   | Normal |  5   |        | :material-check:{ .success } |
+| Éc. |                                                      Composants                                                     | Niv. |  Type  | Rang | Bateau |              D               |
+|:---:|:-------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
+|  G  | 4 x N aura, N [bois][wood-fr-id]{title="Wood"},, 1 [eau de vie][potions-water-of-life-fr-id]{title="Water of life"} |  2   | Normal |  5   |        | :material-check:{ .success } |
 
 `CAST [REGION x y] [LEVEL n] "Grove of Oak Trees"`  
 
@@ -2303,9 +2303,9 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
     Environ 50 âmes trouveront la paix par niveau de sort.  
     Le sort ne peut pas racheter les morts-vivants déjà ressuscités car leurs liens avec ce monde sont trop forts.
 
-| Éc. |                          Composants                           | Niv. |  Type  | Rang | Bateau | Dist. |
-|:---:|:-------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
-|  I  | 3 x N aura, 1 [eau de vie][eau-de-vie]{title="Water of life"} |  2   | Normal |  5   |        |       |
+| Éc. |                                   Composants                                   | Niv. |  Type  | Rang | Bateau | Dist. |
+|:---:|:------------------------------------------------------------------------------:|:----:|:------:|:----:|:------:|:-----:|
+|  I  | 3 x N aura, 1 [eau de vie][potions-water-of-life-fr-id]{title="Water of life"} |  2   | Normal |  5   |        |       |
 
 `CAST [LEVEL n] "Eternal Rest"`  
 
@@ -2625,9 +2625,9 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
     Cela signifie que tous les voyageurs bénéficient des mêmes avantages qui, autrement, ne seraient offerts que par un réseau routier asphalté développé.  
     Même les marécages et les glaciers peuvent être enchantés de cette façon. Plus le mage met de puissance dans le sort, plus le chemin dure longtemps.
 
-| Éc. |                    Composants                     | Niv. |  Type  | Rang |            Bateau            |              D               |
-|:---:|:-------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:----------------------------:|
-|  G  | N aura, 1 [pierre][pierre]{title="Stone"}, 1 bois |  4   | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
+| Éc. |                       Composants                       | Niv. |  Type  | Rang |            Bateau            |              D               |
+|:---:|:------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:----------------------------:|
+|  G  | N aura, 1 [pierre][stone-fr-id]{title="Stone"}, 1 bois |  4   | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
 
 `CAST [REGION x y] [LEVEL n] "Magic Path"`  
 

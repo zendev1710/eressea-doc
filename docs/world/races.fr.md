@@ -6,15 +6,15 @@
 
 # Peuples
 
-En plus des [Humains][humains]{title="Humans"}, il existe beaucoup d'autres peuples (types de faction, ou peuples) dans Eressea.  
-Vous devrez en choisir une pour votre [faction][faction].  
+En plus des [Humains][humans-fr-id]{title="Humans"}, il existe beaucoup d'autres peuples (types de faction, ou peuples) dans Eressea.  
+Vous devrez en choisir une pour votre [faction][factions-fr-id].  
 
 Chaque peuple a des avantages et des inconvénients qui se traduisent par des [bonus et malus][skills-modifiers-fr-id] dans certaines compétences, et parfois des capacités spéciales.  
 
 Chaque peuple a des [coûts de recrutement][skills-modifiers-fr-id] différents.  
 
 En règle générale, une personne (un membre d'unité) **pèse 10** unités de poids (lbs) et **peut porter jusqu'à 5,4 lbs**.  
-Les [Trolls][trolls-fr-id]{title="Trolls"}, les [Gobelins][gobelins]title={"Goblins"} et divers monstres constituent des exceptions.
+Les [Trolls][trolls-fr-id]{title="Trolls"}, les [Gobelins][goblins-fr-id]title={"Goblins"} et divers monstres constituent des exceptions.
 
 Au début du jeu, lors de l'inscription, vous devez choisir le peuple que vous voulez jouer.  
 **Elle ne pourra plus être modifiée par la suite**.  
@@ -50,12 +50,14 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
 - Les démons dévorent des paysans à chaque tour.
   Un paysan nourrit 10 démons. Les démons qui ne reçoivent pas de nourriture (pas assez de paysans) perdent des points de vie et sont soumis à la réduction de compétences selon la règle normale de la [famine][starvation-fr-id].
   Les unités se nourrissent des paysans dans l'ordre où ils apparaissent dans le [rapport][cr-fr-id].
-- Les démons [recrutés][recruter] ne sont pas déduits de la réserve de paysans.
+- Les démons [recrutés][recruiting-fr-id] ne sont pas déduits de la réserve de paysans.
   Cependant, pour des raisons techniques de jeu, la limite de recrutement par région s'applique quand même.
 - Si on rend des démons aux paysans avec l'ordre [`GIVE 0`][cmd-give-fr-id], ils retournent dans leur sphère d'origine et ne s'ajoutent pas à la quantité de paysans de la région.
 - Les démons peuvent [se camoufler][cmd-hide-fr-id] en un autre peuple.
 - Au corps à corps, chaque coup porté par un démon à un adversaire provoque une "panique sur 1 personne" : la personne touchée uniquement (pas l'unité) a -1 à ses compétences de combat.
 - Les démons blessés se régénèrent à hauteur de 7,5 % de leurs points de vie (PV).
+
+[](){ #elves-fr-id }
 
 ## Elfes
 
@@ -69,21 +71,21 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
 
 *Compétences de combat.*
 
-| [Magie][magie]{title="Magie"} | [Discrétion][skill-stealth-fr-id]{title="Stealth"} | [Espionnage][skill-espionage-fr-id]{title="Espionage"} | [Perception][skill-perception-fr-id]{title="Perception"} | [Arme d'hast][combat-a-larme-dhast]{title="Polearm"} | [Endurance][skill-endurance-fr-id]{title="Endurance"} | [Mêlée][skill-melee-fr-id]{title="Melee"} | [Tactique][tactics-fr-id]{title="Tactics"} | [Tir arbalète][tir-a-larbalete]{title="Crossbow"} | [Tir arc][tir-a-larc]{title="Bow"} | [Tir catapulte][tir-a-la-catapulte]{title="Catapult"} |
-|:-----------------------------:|:--------------------------------------------------:|:------------------------------------------------------:|:--------------------------------------------------------:|:----------------------------------------------------:|:-----------------------------------------------------:|:-----------------------------------------:|:------------------------------------------:|:-------------------------------------------------:|:----------------------------------:|:-----------------------------------------------------:|
-|              +1               |                         +1                         |                           0                            |                            +1                            |                          0                           |                           0                           |                     0                     |                     0                      |                         0                         |                 +2                 |                          -2                           |
+| [Magie][magie]{title="Magie"} | [Discrétion][skill-stealth-fr-id]{title="Stealth"} | [Espionnage][skill-espionage-fr-id]{title="Espionage"} | [Perception][skill-perception-fr-id]{title="Perception"} | [Arme d'hast][skill-polearm-fr-id]{title="Polearm"} | [Endurance][skill-endurance-fr-id]{title="Endurance"} | [Mêlée][skill-melee-fr-id]{title="Melee"} | [Tactique][tactics-fr-id]{title="Tactics"} | [Tir arbalète][skill-crossbow-fr-id]{title="Crossbow"} | [Tir arc][skill-bow-fr-id]{title="Bow"} | [Tir catapulte][skill-catapult-fr-id]{title="Catapult"} |
+|:-----------------------------:|:--------------------------------------------------:|:------------------------------------------------------:|:--------------------------------------------------------:|:---------------------------------------------------:|:-----------------------------------------------------:|:-----------------------------------------:|:------------------------------------------:|:------------------------------------------------------:|:---------------------------------------:|:-------------------------------------------------------:|
+|               +1              |                         +1                         |                           0                            |                            +1                            |                          0                          |                           0                           |                     0                     |                     0                      |                           0                            |                    +2                   |                            -2                           |
 
 *Compétences de production.*
 
-| [Apprivoisement][apprivoisement]{title="Taming"} | [Construction routes][construction-de-routes]{title="Roadwork"} | [Construction navale][skill-shipcraft-fr-id]{title="Shipcraft"} | [Extraction pierres][extraction-de-pierres]{title="Quarrying"} | [Extraction minière][extraction-miniere]{title="Mining"} | [Fab. armes][fabrication-darmes]{title="Weaponsmithing"} | [Fab. armures][fabrication-darmures]{title="Armoursmithing"} | [Fab. chariots][fabrication-de-chariots]{title="Cartmaking"} | [Maçonnerie][maconnerie]{title="Masonry"} | [Sylviculture][sylviculture]{title="Forestry"} |
-|:------------------------------------------------:|:---------------------------------------------------------------:|:---------------------------------------------------------------:|:--------------------------------------------------------------:|:--------------------------------------------------------:|:--------------------------------------------------------:|:------------------------------------------------------------:|:------------------------------------------------------------:|:-----------------------------------------:|:----------------------------------------------:|
-|                        +1                        |                               -1                                |                               -1                                |                               -1                               |                            -2                            |                            0                             |                              -1                              |                              0                               |                    -1                     |                       0                        |
+| [Apprivoisement][skill-taming-fr-id]{title="Taming"} | [Construction routes][skill-roadwork-fr-id]{title="Roadwork"} | [Construction navale][skill-shipcraft-fr-id]{title="Shipcraft"} | [Extraction pierres][skill-quarrying-fr-id]{title="Quarrying"} | [Extraction minière][skill-mining-fr-id]{title="Mining"} | [Fab. armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"} | [Fab. armures][skill-armoursmithing-fr-id]{title="Armoursmithing"} | [Fab. chariots][skill-cartmaking-fr-id]{title="Cartmaking"} | [Maçonnerie][skill-masonry-fr-id]{title="Masonry"} | [Sylviculture][skill-forestry-fr-id]{title="Forestry"} |
+|:----------------------------------------------------:|:-------------------------------------------------------------:|:---------------------------------------------------------------:|:--------------------------------------------------------------:|:--------------------------------------------------------:|:----------------------------------------------------------------:|:------------------------------------------------------------------:|:-----------------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------------------:|
+|                          +1                          |                               -1                              |                                -1                               |                               -1                               |                            -2                            |                                0                                 |                                 -1                                 |                              0                              |                         -1                         |                           0                            |
 
 *Autres compétences.*
 
-| [Équitation][equitation]{title="Riding"} | [Voile][voile]{title="Sailing"} | [Commerce][commerce]{title="Trade"} | [Divertissement][skill-entertainment-fr-id]{title="Entertainment"} | [Taxation][skill-taxation-fr-id]{title="Taxation"} | [Alchimie][skill-alchemy-fr-id]{title="Alchemy"} | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} |
-|:----------------------------------------:|:-------------------------------:|:-----------------------------------:|:------------------------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------------:|:---------------------------------------------------------:|
-|                    0                     |               -1                |                  0                  |                                 0                                  |                         0                          |                        -1                        |                            +2                             |
+| [Équitation][skill-riding-fr-id]{title="Riding"} | [Voile][skill-sailing-fr-id]{title="Sailing"} | [Commerce][skill-trade-fr-id]{title="Trade"} | [Divertissement][skill-entertainment-fr-id]{title="Entertainment"} | [Taxation][skill-taxation-fr-id]{title="Taxation"} | [Alchimie][skill-alchemy-fr-id]{title="Alchemy"} | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} |
+|:------------------------------------------------:|:---------------------------------------------:|:--------------------------------------------:|:------------------------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------------:|:---------------------------------------------------------:|
+|                        0                         |                       -1                      |                      0                       |                                 0                                  |                         0                          |                        -1                        |                             +2                            |
 
 | Poids  | Capacité |
 |:------:|:--------:|
@@ -91,13 +93,15 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
 
 Le peuple magique du Royaume des Fées n'est pas fait pour le travail pénible, mais ses archers sont presque aussi redoutés que ses mages.
 
-- Chaque elfe (jusqu'à 1/8 du [nombre maximal de travailleurs][geographie] de la région, par exemple 250 dans un marais) augmente les chances qu'un arbre (y compris les mallorn) sème une graine au cours d'une semaine d'été ou d'automne.
+- Chaque elfe (jusqu'à 1/8 du [nombre maximal de travailleurs][geography-fr-id] de la région, par exemple 250 dans un marais) augmente les chances qu'un arbre (y compris les mallorn) sème une graine au cours d'une semaine d'été ou d'automne.
   Cela peut faire une grande différence en fonction du nombre d'elfes sur la région.
 - Dans les forêts, les Elfes ont un bonus de compétence de +1 en [discrétion][skill-stealth-fr-id]{title="Stealth"} et [perception][skill-perception-fr-id]{title="Perception"}, et +2 en [tactique][tactics-fr-id]{title="Tactics"}.
 - Les elfes peuvent avoir 6 [mages][magie] (au lieu de 5).
 - Les mages elfes régénèrent leur aura beaucoup plus rapidement.
 - Les elfes font 1 point de dégâts supplémentaire avec les arcs.
-- Seuls les elfes peuvent fabriquer des [arcs elfiques][arc-elfique]{title="Elven bow"}.
+- Seuls les elfes peuvent fabriquer des [arcs elfiques][elven-bow-fr-id]{title="Elven bow"}.
+
+[](){ #goblins-fr-id }
 
 ## Gobelins
 
@@ -121,6 +125,8 @@ Les gobelins sont petits et faibles lorsqu'ils sont seuls ; ils préfèrent com
 - Les gobelins non armés ont un bonus de +2 à leur défense.
 - Les gobelins blessés se régénèrent à hauteur de 10 % de leurs points de vie.
 
+[](){ #halflings-fr-id }
+
 ## Halfelins
 
 <!-- cspell:disable -->
@@ -138,8 +144,10 @@ Les gobelins sont petits et faibles lorsqu'ils sont seuls ; ils préfèrent com
 Les halfelins sont de petits compagnons aux pieds poilus. Ils sont de bons commerçants et savent divertir les paysans. Ce sont de bons bâtisseurs, mais ils préfèrent laisser les chevaux et les [bateaux][ships-fr-id] aux autres. Le maniement des armes n'est pas leur point fort.
 
 - Les halfelins qui essaient de [fuir][fleeing-fr-id] un combat, ont une chance de base de 50 % (25 % pour les autres peuples). Leur chance maximale est de 90 % (75 % pour les autres, voir [`COMBAT FLEE`][cmd-combat-fr-id]).
-- Les halfelins ont un bonus de +5 en attaque et dégâts lorsqu'ils affrontent des [dragons][dragons-connus].
+- Les halfelins ont un bonus de +5 en attaque et dégâts lorsqu'ils affrontent des [dragons][known-dragons-fr-id].
 - Les halfelins sont bien plus sensibles que les autres à la famine. Ils perdent entre 8 and 17 points de vie (1d10+7).
+
+[](){ #insects-fr-id }
 
 ## Insectes
 
@@ -170,17 +178,19 @@ Dans les montagnes et les glaciers, ils reçoivent un malus de **-1**.
 Les insectes ne peuvent normalement pas entrer dans les glaciers, et ne peuvent pas y être recrutés, il y fait trop froid.  
 Ceux qui pénètrent malgré tout dans un glacier perdent des points de vie et voient leur compétence réduite de moitié selon la règle normale de la [famine][starvation-fr-id].
 
-Durant les **mois d'hiver** ([Feu du Foyer][feu-du-foyer]{title="Hearth Fire"}, [Vent des Glaces][vent-des-glaces]{title="Icewind"} et [Neiges Envoûtantes][neiges-envoutantes]{title="Snowbane"}), les insectes peuvent **recruter uniquement dans les déserts**.  
-Il est cependant possible grâce à l'[alchimie][alchemy-fr-id]{title="Alchemy"} de [créer][make-potions-fr-id] une [potion de chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"} qui permet de recruter dans d'autres types de région.
+Durant les **mois d'hiver** ([Feu du Foyer][hearth-fire-fr-id]{title="Hearth Fire"}, [Vent des Glaces][icewind-fr-id]{title="Icewind"} et [Neiges Envoûtantes][snowbane-fr-id]{title="Snowbane"}), les insectes peuvent **recruter uniquement dans les déserts**.  
+Il est cependant possible grâce à l'[alchimie][alchemy-fr-id]{title="Alchemy"} de [créer][make-potions-fr-id] une [potion de chaleur du nid][potions-potion-of-nest-warmth-fr-id]{title="Potion of nest warmth"} qui permet de recruter dans d'autres types de région.
 
 Les insectes sont automatiquement protégés par leur armure naturelle de chitine.  
-Cette [armure naturelle][peuples-et-leurs-caracteristiques-pour-le-combat] sera réduite de moitié si les insectes portent une armure additionnelle.  
+Cette [armure naturelle][races-and-their-characteristics-fr-id] sera réduite de moitié si les insectes portent une armure additionnelle.  
 
 Les insectes obtiennent un bonus de [tactique][tactics-fr-id] lorsqu'ils sont en nombre.  
 Un tacticien insecte obtient (log<sub>10</sub> (nombre de combattants dans son groupe))-1 en tactique.  
 Cela peut également entraîner un malus s'il y a très peu de combattants ! Attention, les unités dans différents [groupes][cmd-group-fr-id] sont gérées dans des armées différentes !  
 
-Les insectes n'ont besoin d'aucune construction pour [commercer][le-commerce] dans les déserts et les marais.  
+Les insectes n'ont besoin d'aucune construction pour [commercer][silver-trade-fr-id] dans les déserts et les marais.  
+
+[](){ #cats-fr-id }
 
 ## Chats
 
@@ -199,8 +209,10 @@ Les insectes n'ont besoin d'aucune construction pour [commercer][le-commerce] da
 Connus pour leurs sens développés, les chats font des espions excellents et des gardes hors-pairs . Mais, comme les elfes, ils n’aiment pas les travaux pénibles.
 
 - « Sept vies » : les chats ont 1/7 chance de survivre à un coup mortel ; ils ont dans ce cas leurs points de vie maximum.
-- Les chats ne peuvent porter d'[armure de plaque][armure-de-plaque]{title="Platemail"}.
+- Les chats ne peuvent porter d'[armure de plaque][platemail-fr-id]{title="Platemail"}.
 - Leur Agilité confère aux chats un bonus de +1 en Défense
+
+[](){ #aquarians-fr-id }
 
 ## Aquariens
 
@@ -220,8 +232,10 @@ Les Aquariens sont chez eux dans l’eau, mais sont plutôt mal à l’aise en m
 Ils construisent et dirigent des bateaux de main de maître, alors que d'autres tâches leur sont plus compliquées.
 
 - Tous les bateaux commandés par un capitaine Aquarien appartenant à une faction d'aquariens peuvent se [déplacent][deplacements] d'une région supplémentaire.
-- Les aquariens peuvent exécuter des [ordres longs][ordres-courts-et-longs] sur les bateaux. Attention, cela a quelques conséquences implicites : Les aquariens peuvent par exemple se déplacer d'une région océanique adjacente à une région terrestre vers la région terrestre, voir [nager][nager].
+- Les aquariens peuvent exécuter des [ordres longs][short-and-long-orders-fr-id] sur les bateaux. Attention, cela a quelques conséquences implicites : Les aquariens peuvent par exemple se déplacer d'une région océanique adjacente à une région terrestre vers la région terrestre, voir [nager][swimming-fr-id].
 - Sur une région océanique, jusqu'à 100 aquariens embarqués peuvent gagner 10 silver chacun avec l'ordre [`WORK`][cmd-work-fr-id].
+
+[](){ #humans-fr-id }
 
 ## Humains
 
@@ -284,7 +298,7 @@ Le nombre maximum d'immigrants est indiqué dans le rapport et, pour les grandes
 
 Les Orcs commencent leur vie en tant que combattants et la terminent généralement en tant que combattants. Leur force réside dans le nombre, mais ils manquent de jugeote.
 
-- Combattants nés : Toutes les nouvelles recrues orcs commencent au niveau 1 en [mêlée][skill-melee-fr-id]{title="Melee"} et [combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"}.
+- Combattants nés : Toutes les nouvelles recrues orcs commencent au niveau 1 en [mêlée][skill-melee-fr-id]{title="Melee"} et [combat à l'arme d'hast][skill-polearm-fr-id]{title="Polearm"}.
 - Paresse : les orcs gagnent moins de silver que les autres peuples avec l'ordre [`WORK`][cmd-work-fr-id].
 - Recrues faciles : Pour deux orcs recrutés, un seul paysan est soustrait du pool de paysans de la région. Ainsi vous pouvez recruter deux fois la limite de recrutement d'une région. La soustraction est arrondie au supérieur.
 - De même : si vous donnez des orcs aux paysans avec l'ordre [`GIVE 0`][cmd-give-fr-id], seule la moitié d'entre eux est ajoutée aux paysans. Cela est arrondi à l'inférieur.
@@ -312,11 +326,13 @@ Ces rochers ambulants font partie des créatures les plus puissantes d'Eressea. 
 - Les trolls sont forts et peuvent porter deux fois plus que les autres (10,8 lbs), mais ils pèsent aussi deux fois plus (20 lbs).
 - Il n'y a pas de cavalerie troll, ce qui signifie que les trolls ne reçoivent pas de bonus de cheval. Cela n'a aucun effet sur le transport de marchandises et la vitesse de déplacement des trolls montés.
 - Les pierres extraites par les trolls ne sont déduites qu'à 75 % de la "réserve de la région".  
-  Cet effet est cumulatif avec une [carrière][carriere] (voir également : [Cercle de Piere][cercle-de-pierres]; [Ressource minières][ressources-minieres]).
+  Cet effet est cumulatif avec une [carrière][buildings-quarry-fr-id] (voir également : [Cercle de Piere][buildings-stonecircle-fr-id]; [Ressource minières][about-mining-fr-id]).
 - Contre les trolls, la cavalerie ennemie n'a qu'un bonus de +1 au lieu du +2 habituel.
 - Les trolls sont le seul peuple capable d'utiliser des chariots sans chevaux. Les trolls peuvent tirer un chariot par quatre, mais ils ne peuvent se déplacer que d'une seule région (sauf route). Cela est expliqué plus en détail dans l'ordre [`RIDE`][cmd-ride-fr-id].
 - Les trolls non armés infligent de 2 à 6 points de dégâts.
 - Les trolls blessés se régénèrent à hauteur de 7,5 % de leurs points de vie.
+
+[](){ #dwarves-fr-id }
 
 ## Nains
 
@@ -336,7 +352,7 @@ Les Nains vivent dans les montagnes, leurs armes sont réputées et leurs forter
 En revanche, ils sont tout aussi sceptiques à l'égard de la magie que des chevaux, et leurs compétences en matière de navigation sont parmi les plus mauvaises au monde.
 
 - Le fer extrait par les nains n'est déduit qu'à 60 % de la "réserve de la région".  
-  Cet effet est cumulatif avec une [mine][buildings-mine-fr-id]{title="Mine"} (voir également : [les ressources minières][ressources-minieres]).
+  Cet effet est cumulatif avec une [mine][buildings-mine-fr-id]{title="Mine"} (voir également : [les ressources minières][about-mining-fr-id]).
 - Dans les montagnes et les glaciers, les nains obtiennent un bonus de +1 en [tactique][tactics-fr-id]{title="Tactics"}.
 - Les [mages][magie] nains régénèrent leur aura beaucoup plus lentement que les autres.
 

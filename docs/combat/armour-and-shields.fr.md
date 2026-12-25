@@ -10,6 +10,8 @@ Pour les règles de calcul, voir [Guerre][guerre] ; pour le tableau agrégé, vo
 
 ## Armures
 
+[](){ #platemail-fr-id }
+
 ### Armure de plaque
 
 <!-- cspell:disable -->
@@ -22,6 +24,8 @@ Pour les règles de calcul, voir [Guerre][guerre] ; pour le tableau agrégé, vo
 | ------------------------------------ | -----: |
 | Protection                           |      5 |
 | Variation de la chance d'être touché |  +30 % |
+
+[](){ #chainmail-fr-id }
 
 ### Cotte de mailles
 
@@ -38,6 +42,8 @@ Pour les règles de calcul, voir [Guerre][guerre] ; pour le tableau agrégé, vo
 
 ---
 
+[](){ #rusty-platemail-fr-id }
+
 ### Armure de plaque rouillée
 
 <!-- cspell:disable -->
@@ -51,13 +57,15 @@ Pour les règles de calcul, voir [Guerre][guerre] ; pour le tableau agrégé, vo
 | Protection                           |      3 |
 | Variation de la chance d'être touché |  +45 % |
 
+[](){ #adamantium-plate-fr-id }
+
 ### Armure en adamantium
 
 <!-- cspell:disable -->
 *Adamantium plate (EN), Adamantiumrüstung (DE)*.
 <!-- cspell:enable -->
 
-Armure [fabriquée][fabrication-darmures]{title="Armoursmithing"} à partir d'[adamantium][adamantium-fr-id].
+Armure [fabriquée][skill-armoursmithing-fr-id]{title="Armoursmithing"} à partir d'[adamantium][adamantium-fr-id].
 
 Cette armure offre la **meilleure** protection.
 
@@ -67,6 +75,8 @@ Cette armure offre la **meilleure** protection.
 | ------------------------------------ | -----: |
 | Protection                           |      7 |
 | Variation de la chance d'être touché |  +10 % |
+
+[](){ #laen-chainmail-fr-id }
 
 ### Cotte de mailles en laen
 
@@ -83,6 +93,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | Protection                           |      6 |
 | Variation de la chance d'être touché |    0 % |
 
+[](){ #rusty-chainmail-fr-id }
+
 ### Cotte de mailles rouillée
 
 <!-- cspell:disable -->
@@ -97,6 +109,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | Variation de la chance d'être touché |  +30 % |
 
 ## Boucliers
+
+[](){ #shield-fr-id }
 
 ### Bouclier
 
@@ -113,6 +127,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 
 ---
 
+[](){ #laen-shield-fr-id }
+
 ### Bouclier en laen
 
 <!-- cspell:disable -->
@@ -127,6 +143,8 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 | ------------------------------------ | -----: |
 | Protection                           |      2 |
 | Variation de la chance d'être touché |  −25 % |
+
+[](){ #rusty-shield-fr-id }
 
 ### Bouclier rouillé
 

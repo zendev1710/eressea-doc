@@ -27,6 +27,6 @@ Pour plus d'informations, consultez [`GUARD`][cmd-guard-fr-id].
 
 L’ordre `LEAVE` ne fonctionne pas en haute mer.
 Une façon de laisser les gens sauter par-dessus bord est de donner l'ordre `GIVE 0 [number] MEN`.  
-Une autre solution **réservée aux Aquariens** et qui ne tue pas de membres de l'unité est de [nager][nager].
+Une autre solution **réservée aux Aquariens** et qui ne tue pas de membres de l'unité est de [nager][swimming-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=LEAVE&oldid=15184] -->

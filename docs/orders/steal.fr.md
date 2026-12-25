@@ -7,24 +7,24 @@ alias: cmd-steal-fr
 
 # `STEAL`
 
-*Ordre [long][ordres-courts-et-longs].*
+*Ordre [long][short-and-long-orders-fr-id].*
 
 **`STEAL`**` `*`unit-id`*  
 
 Avec cet ordre, une unité tente de voler l'unité spécifiée.  
 
-Si le niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"} des auteurs de [vol][vol-de-silver] est supérieure au niveau de [Perception][skill-perception-fr-id]{title="Perception"} des victimes (cela prend en compte la compétence de perception de la meilleure unité de la région), les victimes remarquent seulement qu'elles ont été volées, mais non par qui.  
+Si le niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"} des auteurs de [vol][theft-of-silver-fr-id] est supérieure au niveau de [Perception][skill-perception-fr-id]{title="Perception"} des victimes (cela prend en compte la compétence de perception de la meilleure unité de la région), les victimes remarquent seulement qu'elles ont été volées, mais non par qui.  
 Les auteurs volent **50 Silver** par personne et par différence de niveau de compétence (entre les deux compétences vol et perception).  
 
 Si la perception des victimes et la dissimulation des auteurs sont de même niveau, le vol ne réussira pas et les victimes deviendront méfiantes.  
 Si la perception des victimes est plus élevée que la dissimulation des auteurs, ces derniers seront pris sur le fait et identifiés.  
 
 !!! warning "Attention"
-    Les voleurs volent toujours dans la [réserve d'argent][reserve-et-give].  
+    Les voleurs volent toujours dans la [réserve d'argent][reserve-and-give-fr-id].  
     Cela signifie que l'argent peut être volé sur d'autres unités qui n'ont pas été directement ciblées par les voleurs.
 
 !!! note
-    Pendant les premières semaines, une faction est [immunisée][puppy-protection] contre le vol.
+    Pendant les premières semaines, une faction est [immunisée][puppy-protection-fr-id] contre le vol.
 
 ## Voir aussi
 

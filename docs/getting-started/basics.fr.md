@@ -7,7 +7,7 @@ alias: bases
 
 Ce n’est pas parce qu’il n’y a pas de gagnant à Eressea que vous ne pouvez pas perdre.  
 
-Nous voyons souvent des erreurs évitables chez les débutants, qui conduisent à l'élimination précoce d'une [faction][faction] du jeu parce qu'une règle n'a pas été entièrement comprise, ou que le joueur rencontre des problèmes sans être préparé.  
+Nous voyons souvent des erreurs évitables chez les débutants, qui conduisent à l'élimination précoce d'une [faction][factions-fr-id] du jeu parce qu'une règle n'a pas été entièrement comprise, ou que le joueur rencontre des problèmes sans être préparé.  
 
 Pour bien débuter, chaque joueur devrait prendre connaissance des éléments de base qui suivent.  
 
@@ -20,15 +20,15 @@ Le rapport informatique (CR) est un fichier compris par des outils tels que [Mag
 Nous recommandons aux débutants de faire leurs premiers pas avec le rapport normal et un éditeur de texte.  
 Les premières commandes font rarement plus d'une douzaine de lignes et vous n'avez pas besoin d'un outil comme Magellan pour les créer.  
 
-Au contraire, étant donné que ces outils sont conçus pour gérer de grandes factions comptant des centaines d'[unités][unites], ils comportent de nombreuses fonctionnalités qui ont tendance à prêter à confusion au début.  
+Au contraire, étant donné que ces outils sont conçus pour gérer de grandes factions comptant des centaines d'[unités][units-fr-id], ils comportent de nombreuses fonctionnalités qui ont tendance à prêter à confusion au début.  
 Cela peut détourner l’attention des informations importantes, qui sont plus faciles à identifier dans le rapport normal.  
 
 ## Les ordres longs et courts
 
-Chaque unité ne peut effectuer qu'un seul [ordre long][ordres-courts-et-longs] par tour, mais peut effectuer un nombre illimité d'ordres courts.  
+Chaque unité ne peut effectuer qu'un seul [ordre long][short-and-long-orders-fr-id] par tour, mais peut effectuer un nombre illimité d'ordres courts.  
 
 !!! warning "Danger"
-    Le [combat][le-combat] peut être une action longue, même si vous n'avez pas vous-même attaqué.  
+    Le [combat][battle-fr-id] peut être une action longue, même si vous n'avez pas vous-même attaqué.  
 
 ## La bataille
 
@@ -61,7 +61,7 @@ Quand quelque chose est utilisé, par exemple pour fabriquer un objet ou pour re
 
 ## Capacité de chargement
 
-Un [déplacement][deplacements] échouera si la [capacité de chargement][capacite-de-transport] du transporteur est inférieure au poids total des personnes, des objets, des équipements etc.  
+Un [déplacement][deplacements] échouera si la [capacité de chargement][transport-capacity-fr-id] du transporteur est inférieure au poids total des personnes, des objets, des équipements etc.  
 
 N'hésitez pas à vérifier l'emplacement de l'ordre `MOVE` dans la [séquence des ordres][orders-sequence-fr-id].  
 
@@ -72,7 +72,7 @@ Par exemple, l'ordre `ENTERTAIN` s'exécute avant; avec l'argent potentiellement
 Les unités qui ont de l'argent ou qui reçoivent de l'argent utilisent toujours cet argent en premier avant d'accéder à la [réserve d'objets][items-pool-fr-id].  
 
 <!-- TODO: add orders example otherwise it"s unclear  -->
-Par exemple, vous créez une nouvelle unité, recrutez un [Chat][chats]{"title=Cat"} (coûte 90 silver).  
+Par exemple, vous créez une nouvelle unité, recrutez un [Chat][cats-fr-id]{"title=Cat"} (coûte 90 silver).  
 Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr-id]{title="LEARN"} le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} le tour suivant (coûtera 10 silver de plus d'entretien).  
 
 Dans cette situation, il ne suffit pas de lui donner 20 silver pour le temps de trajet et le tour d'apprentissage.  

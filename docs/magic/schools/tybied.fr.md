@@ -269,9 +269,9 @@ Les sorts de l'École de magie **Tybied** sont décrits ci-dessous par ordre de 
     Cela peut alors également être utilisé pour traverser des terres.  
     Pour la couleur des runes, une encre spéciale doit être mélangée à partir d'un chou à la crème et d'un cristal de neige.
 
-|                                                             Composants                                                              | Niv. |  Type  | Rang |              B               | D |
-|:-----------------------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 10 aura, 1 [gousse][gousse]{title="Windbag"}, 1 [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"} |  6   | Normal |  5   | :material-check:{ .success } |   |
+|                                                                      Composants                                                                     | Niv. |  Type  | Rang |              B               | D |
+|:---------------------------------------------------------------------------------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
+| 10 aura, 1 [gousse][herbs-windbag-fr-id]{title="Windbag"}, 1 [pétale de cristal de neige][herbs-snowcrystal-petal-fr-id]{title="Snowcrystal petal"} |  6   | Normal |  5   | :material-check:{ .success } |   |
 
 `CAST Airship <ship-id>`  
 

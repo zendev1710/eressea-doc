@@ -5,6 +5,8 @@ alias: trucs-et-astuces
 
 # Trucs et astuces
 
+[](){ #you-dont-always-have-to-be-able-to-ride-a-horse-fr-id }
+
 ## Il n'est pas toujours nécessaire de savoir monter à cheval
 
 Le commerce et le transport deviennent rentables dès le début de la partie.  
@@ -20,7 +22,7 @@ Un calcul rapide montre qu'un guerrier équipé d'un bouclier, d'une armure et d
 C'est pourquoi, autrefois, les chevaliers avaient des écuyers – et dans Eressea, des chevaux.  
 
 Pour chaque tranche de 20 lbs de poids excédentaire, on équipe l'unité d'un cheval, et les troupes peuvent à nouveau se déplacer.  
-Comme [déjà mentionné][il-nest-pas-toujours-necessaire-de-savoir-monter-a-cheval], il n'est même pas nécessaire de savoir monter à cheval.  
+Comme [déjà mentionné][you-dont-always-have-to-be-able-to-ride-a-horse-fr-id], il n'est même pas nécessaire de savoir monter à cheval.  
 On peut également équiper 100 hommes de 70 armure de plaques et de 30 [cotte de mailles]; l'équipement de l'unité pèse alors exactement 540 lbs, soit sa capacité de charge maximale.  
 
 !!! note
@@ -59,8 +61,8 @@ La condition préalable est bien sûr de disposer de deux unités dans la régio
 
 ## Les paysans comme éclaireurs
 
-Les [paysans nomades][migration-paysanne] apportent des informations précieuses des régions voisines.  
-Si le nombre de paysans dans une région augmente soudainement et bien plus vite que ne le permettrait la [croissance naturelle de la population rurale][population-growth-fr-id], la cause est la [migration de paysans][migration-paysanne] venus des régions voisines.  
+Les [paysans nomades][peasants-hike-fr-id] apportent des informations précieuses des régions voisines.  
+Si le nombre de paysans dans une région augmente soudainement et bien plus vite que ne le permettrait la [croissance naturelle de la population rurale][population-growth-fr-id], la cause est la [migration de paysans][peasants-hike-fr-id] venus des régions voisines.  
 Souvent, des monstres ayant élu domicile dans les environs et chassant les paysans en sont responsables.  
 Une autre possibilité est que certains paysans ne trouvent pas de travail dans leur région d'origine.  
 
@@ -77,6 +79,8 @@ De plus, cela permet de visualiser en un coup d'œil les objets disponibles.
     Si l'entrepôt adopte un camouflage permanent, le stock devrait échapper à un espion peu compétent, errant ou nageant, appartenant à une faction hostile.  
     Une autre théorie suggère un niveau de perception élevé pour rendre l'entrepôt difficile à piller;  
     toutefois, un bon observateur de la même faction, en plus de la présence de l'entrepôt lui-même, suffirait également à empêcher le vol.  
+
+[](){ #escaping-death-by-starvation-fr-id }
 
 ## Échapper à la mort par famine
 

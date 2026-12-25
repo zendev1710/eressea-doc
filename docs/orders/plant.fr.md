@@ -7,7 +7,7 @@ alias: cmd-plant-fr
 
 # `PLANT`
 
-*Ordre [long][ordres-courts-et-longs].*  
+*Ordre [long][short-and-long-orders-fr-id].*  
 
 **`PLANT`**`[`*`quantité`*`] HERBS`  
 **`PLANT`**`[`*`quantité`*`] TREES`  
@@ -16,7 +16,7 @@ alias: cmd-plant-fr
 
 Cet ordre peut être utilisé pour redonner de la verdure à une région vidée ou dévastée, ou pour contrôler la reproduction naturelle des arbres.  
 
-L'ordre `PLANT HERBS` nécessite au moins un **niveau 6** en [Herboristerie][herboristerie]{title="Herbalism"}.  
+L'ordre `PLANT HERBS` nécessite au moins un **niveau 6** en [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"}.  
 L'unité tente de planter le nombre spécifié de plantes, jusqu'à un maximum d'une plante par niveau de compétence;  
 Pour ce faire, elle a besoin du nombre approprié de plantes du type correspondant et d'une et une seule fiole de la potion [Water of life][tableaux-potions-et-plantes].  
 Il n'est possible de replanter que la plante originaire de la région.

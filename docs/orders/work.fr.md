@@ -9,7 +9,7 @@ alias: cmd-work-fr
 
 **`WORK`**  
 
-Avec cet ordre, une unité travaille dans l'agriculture et gagne entre 10 et 15 silver par personne et par tour (voir aussi [ce tableau][exemples-de-possibilites-de-remuneration]).  
+Avec cet ordre, une unité travaille dans l'agriculture et gagne entre 10 et 15 silver par personne et par tour (voir aussi [ce tableau][examples-of-potential-income-fr-id]).  
 
 Salaire en fonction du type de château.
 

@@ -7,6 +7,8 @@ alias: events
 
 <!-- TODO : plague, monsters, storms... -->
 
+[](){ #peasants-hike-id }
+
 ## Peasants hike
 
 Peasants are able to move from region to region.  
@@ -32,6 +34,8 @@ If there are more Peasants than [jobs][cmd-work-id] in a region, some of the une
 
 Peasants emigrate also because of poverty.
 
+[](){ #monster-spawning-id }
+
 ## Monster Spawning
 
 <!-- TODO add documentation for this file that was initially empty -->
@@ -39,6 +43,8 @@ Peasants emigrate also because of poverty.
 ## Storm
 
 <!-- TODO add documentation for this file that was initially empty -->
+
+[](){ #plague-id }
 
 ## Plague
 

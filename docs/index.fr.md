@@ -18,7 +18,7 @@ Ce site reprend les règles du jeu décrites dans le wiki, **entièrement tradui
 - [Les règles][regles]
 - [L'inscription au jeu]
 - [E-Announce] : la mailing list pour les modifications de règles — **IMPORTANT** !
-- [Les outils indispensables pour jouer][ce-que-vous-devez-considerer-lors-de-la-saisie-des-ordres]
+- [Les outils indispensables pour jouer][what-you-need-to-consider-when-entering-data-fr-id]
 - [Conseils pour les nouveaux joueurs][conseils-pour-debutants]
 - [L'histoire d'Eressea][history-of-eressea-fr-id] : Eressea provient d'[Atlantis][atlantis-fr-id]
 - [Questions fréquentes (FAQ)][questions-frequentes]

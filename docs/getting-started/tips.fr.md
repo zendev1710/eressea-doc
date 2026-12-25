@@ -39,13 +39,13 @@ Créez davantage d'unités et apprenez certaines compétences dont vous pensez a
 Le [divertissement][cmd-entertain-fr-id] est essentiel pour gagner de l'argent.  
 Sans suffisamment d'argent, votre faction ne pourra pas se développer.  
 Les [collecteurs d'impôts][cmd-tax-fr-id] constituent également une bonne source de revenus;  
-pour cela, il vous faut, par exemple, des métaux ([exploitation minière][ressources-minieres]) ou du bois ([exploitation forestière][ressources-forestieres]) pour fabriquer des armes comme des épées ou des lances;  
-et bien sûr, les collecteurs d'impôts doivent posséder les compétences d'armes appropriées ([collecte d'impôts][collecter-les-impots], [compétences d'armes][competences-de-combat]).  
+pour cela, il vous faut, par exemple, des métaux ([exploitation minière][about-mining-fr-id]) ou du bois ([exploitation forestière][deep-in-the-forest-fr-id]) pour fabriquer des armes comme des épées ou des lances;  
+et bien sûr, les collecteurs d'impôts doivent posséder les compétences d'armes appropriées ([collecte d'impôts][collecting-taxes-fr-id], [compétences d'armes][combat-skills-fr-id]).  
 
 La [perception][skill-perception-fr-id]{title="Perception"} est une compétence essentielle, souvent sous-estimée par les débutants.  
-Seuls les [percepteurs][cmd-tax-fr-id] peuvent repérer les unités camouflées et les empêcher de [piller][le-vol-la-methode-malhonnete] !  
+Seuls les [percepteurs][cmd-tax-fr-id] peuvent repérer les unités camouflées et les empêcher de [piller][stealing-the-dishonest-way-fr-id] !  
 Il est donc judicieux de recruter et d'entraîner au moins un percepteur par région dès le début.  
-Il est également conseillé de construire des [châteaux][chateaux]{title="Castle"} rapidement, au moins au niveau 2, ainsi que des comptoirs commerciaux (compétences requises : [maconnerie][maconnerie]{title="Masonry"} et [extraction minière][extraction-miniere]{title="Mining"} pour la pierre et [la construction des châteaux][batiments]) afin de pouvoir [commercer][le-commerce].  
+Il est également conseillé de construire des [châteaux][chateaux]{title="Castle"} rapidement, au moins au niveau 2, ainsi que des comptoirs commerciaux (compétences requises : [maconnerie][skill-masonry-fr-id]{title="Masonry"} et [extraction minière][skill-mining-fr-id]{title="Mining"} pour la pierre et [la construction des châteaux][batiments]) afin de pouvoir [commercer][silver-trade-fr-id].  
 Bien sûr, il est également indispensable de former les marchands et les transports nécessaires (généralement de la cavalerie) et de les équiper [de chevaux et de chariots][horse-and-carriage-fr-id].  
 Comprendre le commerce n'est pas chose aisée pour les débutants, mais l'effort en vaut la peine.  
 
@@ -89,7 +89,7 @@ N'oubliez pas les unités qui quittent la région !
 
 Durant les premiers tours, vous pouvez vivre de votre capital de départ, mais **vous aurez rapidement besoin d'un revenu régulier**.  
 Ce capital de départ est généralement épuisé après 4 à 6 tours.  
-Le moyen le plus rapide de générer des revenus est de travailler comme percepteur d'impôts et artiste, et le [commerce][le-commerce] de produits de luxe promet des profits importants à long terme.  
+Le moyen le plus rapide de générer des revenus est de travailler comme percepteur d'impôts et artiste, et le [commerce][silver-trade-fr-id] de produits de luxe promet des profits importants à long terme.  
 
 Planifiez soigneusement les premières semaines.  
 Vous pourrez ainsi calculer précisément le nombre d'artistes, de collecteurs d'impôts, d'armuriers, de bûcherons, etc., que vous pouvez et devez recruter.  

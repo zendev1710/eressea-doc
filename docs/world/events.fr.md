@@ -7,6 +7,8 @@ alias: events-fr
 
 <!-- TODO : plague, monsters, storms... -->
 
+[](){ #peasants-hike-fr-id }
+
 ## Migration paysanne
 
 <!-- From [https://wiki.eressea.de/index.php?title=Bauernwanderung&oldid=2447] -->
@@ -20,7 +22,7 @@ Les paysans migrent pour différentes raisons.
 
 Les paysans fuient les [monstres][monstres].  
 
-Si des monstres [apparaissent][apparition-de-monstres] dans une région, ils chassent chaque semaine certains paysans.  
+Si des monstres [apparaissent][monster-spawning-fr-id] dans une région, ils chassent chaque semaine certains paysans.  
 Le nombre de paysans déplacés dépend du type et du nombre de monstres.  
 
 Les monstres invoqués par un mage peuvent également chasser les paysans.  
@@ -34,6 +36,8 @@ S'il y a plus de paysans que [d'emplois][cmd-work-fr-id] dans une région, une p
 
 Les paysans émigrent également à cause de la pauvreté.
 
+[](){ #monster-spawning-fr-id }
+
 ## Apparition de monstres
 
 <!-- TODO add documentation for this file that was initially empty -->
@@ -41,6 +45,8 @@ Les paysans émigrent également à cause de la pauvreté.
 ## Tempête
 
 <!-- TODO add documentation for this file that was initially empty -->
+
+[](){ #plague-fr-id }
 
 ## Peste
 

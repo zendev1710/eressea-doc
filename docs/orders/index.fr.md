@@ -83,6 +83,8 @@ Si vous n'envoyez aucun ordre, les ordres du modèle d'ordres seront quand même
 Même si vous n'envoyez des ordres que pour certaines de vos unités, les ordres du modèle d'ordres seront exécutés pour les unités restantes.  
 Si votre évaluation ne contient pas de modèle d'ordres (d'extension `.txt`), vous pouvez le réactiver avec l'ordre [`OPTION ZUGVORLAGE`][cmd-option-fr-id].  
 
+[](){ #short-and-long-orders-fr-id }
+
 ## Ordres courts et longs
 
 Il existe des ordres courts et des ordres longs dans Eressea.  

@@ -7,13 +7,13 @@ alias: cmd-research-fr
 
 # `RESEARCH`
 
-*Ordre [long][ordres-courts-et-longs].*  
+*Ordre [long][short-and-long-orders-fr-id].*  
 
 **`RESEARCH`**`HERBS`  
 
 Avec cet ordre, l'unité tente de découvrir quelle plante pousse dans une région et en quelle quantité approximative.  
 
-L'unité doit être au moins **T7** en [herboristerie][herboristerie]{title="Herbalism"}.  
+L'unité doit être au moins **T7** en [herboristerie][skill-herbalism-fr-id]{title="Herbalism"}.  
 
 <!-- TODO: display kind of result -->
 

@@ -7,7 +7,7 @@ alias: cmd-tax-fr
 
 # `TAX`
 
-*Ordre [long][ordres-courts-et-longs]*.
+*Ordre [long][short-and-long-orders-fr-id]*.
 
 **`TAX`**` ``[`*`montant`*`]`  
 

@@ -19,10 +19,10 @@ alias: types-de-terrain
 
 Dans ce milieu hostile, les déplacements et le commerce sont par nature limités.  
 
-Pour y construire des [routes][roads-fr-id] et ainsi faciliter les déplacements, un [caravansérail][caravanserail]{title="Caravanserai"} doit y être au préalable érigé et fonctionnel.  
+Pour y construire des [routes][roads-fr-id] et ainsi faciliter les déplacements, un [caravansérail][buildings-caravanserai-fr-id]{title="Caravanserai"} doit y être au préalable érigé et fonctionnel.  
 Un caravansérail permet également d'y doubler le volume de commerce.  
 
-Les plantes qui poussent dans le désert sont le [tamaris][tamaris]{title="Waterfinder"}, le [peyote][herbs-peyote-fr-id]{title="Peyote"}, et la [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}.  
+Les plantes qui poussent dans le désert sont le [tamaris][herbs-waterfinder-fr-id]{title="Waterfinder"}, le [peyote][herbs-peyote-fr-id]{title="Peyote"}, et la [pourriture de sable][herbs-sand-reeker-fr-id]{title="Sand reeker"}.  
 
 [](){ #forest-fr-id }
 
@@ -32,7 +32,7 @@ Les plantes qui poussent dans le désert sont le [tamaris][tamaris]{title="Water
 *Forest (EN), Wald (DE).*
 <!-- cspell:enable -->
 
-Les plantes qui poussent dans les forêts sont l'[amour d'Elfes][amour-delfes]{title="Elvendear"}, le [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}, l'[œil de chouette][il-de-chouette]{title="Owlsgaze"}, le [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, la [racine plate][racine-plate]{title="Flatroot"} et la [témérité piquante][temerite-piquante]{title="Tangy temerity"}.  
+Les plantes qui poussent dans les forêts sont l'[amour d'Elfes][herbs-elvendear-fr-id]{title="Elvendear"}, le [champignon cobalt][herbs-cobalt-fungus-fr-id]{title="Cobalt fungus"}, l'[œil de chouette][herbs-owlsgaze-fr-id]{title="Owlsgaze"}, le [lierre d'araignée][herbs-spider-ivy-fr-id]{title="Spider ivy"}, la [racine plate][herbs-flatroot-fr-id]{title="Flatroot"} et la [témérité piquante][herbs-tangy-temerity-fr-id]{title="Tangy temerity"}.  
 Ces mêmes plantes poussent dans les plaines.  
 
 [](){ #glacier-fr-id }
@@ -43,7 +43,7 @@ Ces mêmes plantes poussent dans les plaines.
 *Glacier (EN), Gletscher (DE).*
 <!-- cspell:enable -->
 
-Les plantes qui poussent sur les glaciers sont le [bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}, le [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"} et le [tsuga blanc][tsuga-blanc]{title="White hemlocks"}.  
+Les plantes qui poussent sur les glaciers sont le [bégonia des glaces][herbs-ice-begonia-fr-id]{title="Ice begonia"}, le [pétale de cristal de neige][herbs-snowcrystal-petal-fr-id]{title="Snowcrystal petal"} et le [tsuga blanc][herbs-white-hemlocks-fr-id]{title="White hemlocks"}.  
 
 [](){ #highlands-fr-id }
 
@@ -53,7 +53,7 @@ Les plantes qui poussent sur les glaciers sont le [bégonia des glaces][begonia-
 *Highland (EN), Hochland (DE).*
 <!-- cspell:enable -->
 
-Les plantes qui poussent sur les hauts-plateaux sont le [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}, la [mandragore][mandragore]{title="Mandrake"} et la [gousse][gousse]{title="Windbag"}.  
+Les plantes qui poussent sur les hauts-plateaux sont le [champignon des fjords][herbs-fjord-fungus-fr-id]{title="Fjord fungus"}, la [mandragore][herbs-mandrake-fr-id]{title="Mandrake"} et la [gousse][herbs-windbag-fr-id]{title="Windbag"}.  
 
 [](){ #swamp-fr-id }
 
@@ -63,7 +63,7 @@ Les plantes qui poussent sur les hauts-plateaux sont le [champignon des fjords][
 *Swamp (EN), Sumpf (DE).*
 <!-- cspell:enable -->
 
-Les plantes qui poussent dans les marais sont l'[herbe de clairon][herbe-de-clairon]{title="Bugleweed"}, la [morille][morille]{title="Bubblemorel"} et la [racine de nœud][racine-de-nud]{title="Knotroot"}.  
+Les plantes qui poussent dans les marais sont l'[herbe de clairon][herbs-bugleweed-fr-id]{title="Bugleweed"}, la [morille][herbs-bubblemorel-fr-id]{title="Bubblemorel"} et la [racine de nœud][herbs-knotroot-fr-id]{title="Knotroot"}.  
 
 [](){ #mountain-fr-id }
 
@@ -73,7 +73,7 @@ Les plantes qui poussent dans les marais sont l'[herbe de clairon][herbe-de-clai
 *Mountain (EN), Berge (DE).*
 <!-- cspell:enable -->
 
-Les plantes qui poussent dans les montagnes sont la [cire fissurée][cire-fissuree]{title="Gapgrowth"}, l'[herbe de roche][herbe-de-roche]{title="Rock weed"} et le [lichen des cavernes][lichen-des-cavernes]{title="Cave lichen"}.  
+Les plantes qui poussent dans les montagnes sont la [cire fissurée][herbs-gapgrowth-fr-id]{title="Gapgrowth"}, l'[herbe de roche][herbs-rock-weed-fr-id]{title="Rock weed"} et le [lichen des cavernes][herbs-cave-lichen-fr-id]{title="Cave lichen"}.  
 
 [](){ #plain-fr-id }
 
@@ -83,7 +83,7 @@ Les plantes qui poussent dans les montagnes sont la [cire fissurée][cire-fissur
 *Plain (EN), Ebene (DE).*
 <!-- cspell:enable -->
 
-Les plantes qui poussent dans les plaines sont l'[amour d'Elfes][amour-delfes]{title="Elvendear"}, le [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}, l'[œil de chouette][il-de-chouette]{title="Owlsgaze"}, le [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}, la [racine plate][racine-plate]{title="Flatroot"} et la [témérité piquante][temerite-piquante]{title="Tangy temerity"}.  
+Les plantes qui poussent dans les plaines sont l'[amour d'Elfes][herbs-elvendear-fr-id]{title="Elvendear"}, le [champignon cobalt][herbs-cobalt-fungus-fr-id]{title="Cobalt fungus"}, l'[œil de chouette][herbs-owlsgaze-fr-id]{title="Owlsgaze"}, le [lierre d'araignée][herbs-spider-ivy-fr-id]{title="Spider ivy"}, la [racine plate][herbs-flatroot-fr-id]{title="Flatroot"} et la [témérité piquante][herbs-tangy-temerity-fr-id]{title="Tangy temerity"}.  
 Ces mêmes plantes poussent dans les forêts.  
 
 [](){ #volcano-fr-id }

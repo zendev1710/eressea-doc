@@ -7,7 +7,7 @@ alias: cmd-carry-fr
 
 # `CARRY`
 
-*`RIDE` est un ordre [long][ordres-courts-et-longs].*  
+*`RIDE` est un ordre [long][short-and-long-orders-fr-id].*  
 *`CARRY` est un ordre court, mais cela n'a bien sûr de sens que si l'unité exécute un  ordre (long) de mouvement.*  
 
 **`RIDE`**` `*`unit-id`*  
@@ -37,8 +37,8 @@ PARTEI 300:
 
 Règles restrictives :
 
-- **lorsqu'ils [nagent][nager]**, les [aquariens][aquariens]{title="Aquarians"} ne peuvent pas transporter d'autres peuples, ni emmener de chevaux ni des chars avec eux
-- les [Insectes][insectes]{title="Insects"} peuvent être transportés grâce à l'ordre `CARRY`, mais ne peuvent pas être emmenés dans ou à travers un glacier
+- **lorsqu'ils [nagent][swimming-fr-id]**, les [aquariens][aquarians-fr-id]{title="Aquarians"} ne peuvent pas transporter d'autres peuples, ni emmener de chevaux ni des chars avec eux
+- les [Insectes][insects-fr-id]{title="Insects"} peuvent être transportés grâce à l'ordre `CARRY`, mais ne peuvent pas être emmenés dans ou à travers un glacier
 
 ## Voir aussi
 

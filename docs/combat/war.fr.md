@@ -11,6 +11,8 @@ Les conflits sont inévitables dans Eressea.
 Il y aura des disputes pour l'argent, pour les régions, pour les droits de taxes, pour les routes commerciales et ainsi de suite.  
 C'est pourquoi il faut toujours chercher des amis et des alliés, car "les amis vont et viennent, les ennemis se multiplient".  
 
+[](){ #the-sides-in-a-battle-fr-id }
+
 ## Les camps dans une bataille
 
 L'ordre [`ATTACK`][cmd-attack-fr-id] permet de lancer l'attaque contre l'adversaire.  
@@ -103,7 +105,7 @@ Une bataille dure cinq tours de combat, plus un éventuel tour de tactique.
 À chaque tour de combat, les combattants frappent dans un ordre aléatoire.  
 
 Notez que les personnes participant à un combat ( les personnes listées dans le rapport de combat c'est-à-dire attaquées ou attaquantes) ne peuvent en principe pas exécuter d'autres ordres longs.  
-Les exceptions sont [combat en mer][combats-a-bord-et-depuis-les-bateaux] et les combats dans des régions qui, *au début du combat*, sont gardées par au moins une unité de sa propre faction ou par une unité qui a mis [`HELP GUARD`][cmd-help-fr-id] vers la faction du combattant.  
+Les exceptions sont [combat en mer][combat-on-and-with-ships-fr-id] et les combats dans des régions qui, *au début du combat*, sont gardées par au moins une unité de sa propre faction ou par une unité qui a mis [`HELP GUARD`][cmd-help-fr-id] vers la faction du combattant.  
 Dans ce cas, d'autres ordres longs sont possibles.
 
 [](){ #combat-rows-fr-id }
@@ -212,7 +214,7 @@ Dans chaque bataille, les armées s'affrontent personne par personne, quel que s
 - Chance du débutant : si l'attaque échoue, l'attaquant a en plus 10 % de chances de transformer son attaque : Il peut frapper une deuxième fois, avec une chance de toucher augmentée de 90 à 99 % (hasard).
   Les combattants fortement désavantagés ont ainsi la possibilité d'obtenir au moins quelques coups aléatoires.
 
-Chaque personne attaque une fois par tour de combat (sauf les [Héros][heros] et certains monstres).
+Chaque personne attaque une fois par tour de combat (sauf les [Héros][heroes-fr-id] et certains monstres).
 
 Lorsqu'un combattant réussit à toucher son adversaire, il lui inflige des dégâts.  
 Les différentes armes infligent des dégâts différents (points de dégâts, voir [Caractéristiques des armes][tableau-armes-fr-id]).  
@@ -221,7 +223,7 @@ Seuls les niveaux de compétences sont pris en compte, les bonus apportés par l
 Cela vaut aussi bien pour le combat à distance que pour le combat rapproché.  
 En outre, il y a une certaine chance, dépendant de la différence de niveau, de recevoir un coup critique qui peut causer jusqu'à cinq fois plus de dégâts.
 
-Si une personne a subi plus de points de dégâts qu'elle ne peut "en encaisser", elle meurt (voir [Modificateurs de compétences][peuples-et-leurs-caracteristiques-pour-le-combat] les différents coups portés pendant le combat s'additionnent).
+Si une personne a subi plus de points de dégâts qu'elle ne peut "en encaisser", elle meurt (voir [Modificateurs de compétences][races-and-their-characteristics-fr-id] les différents coups portés pendant le combat s'additionnent).
 
 Lorsqu'un combattant porte une armure, celle-ci peut absorber une partie (voire la totalité) des points de dégâts.  
 Cependant, l'armure rend le combattant moins mobile et **augmente** la chance d'être touché, tandis qu'un bouclier la **réduit** (voir [le tableau des armures][tableau-armures-et-boucliers-fr-id]).  
@@ -298,7 +300,7 @@ Cependant les unités en première ligne se défendent avec leur niveau de comp�
 S'il n'en possède pas ou ne peut pas l'utiliser (c'est-à-dire si la compétence correspondante est inférieure à 1), il se défend [à mains nues][bonuses-and-mali-fr-id] !
 
 Les catapultes nécessitent des munitions.  
-Celles-ci peuvent être fabriquées à partir de pierres avec l'ordre [`MAKE ammunition`][cmd-make-fr-id], passé par des maçons T3 en [extraction de pierres][extraction-de-pierres]{title="Quarrying"}.  
+Celles-ci peuvent être fabriquées à partir de pierres avec l'ordre [`MAKE ammunition`][cmd-make-fr-id], passé par des maçons T3 en [extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}.  
 Elles pèsent 10 lbs.  
 Une unité de munitions correspond à une salve (6 cibles).
 
@@ -355,7 +357,7 @@ Voir aussi : [tables de combat][bonuses-and-mali-fr-id]. <!-- TODO replace -->
 #### Bonus de cavalerie
 
 :   Dans les [plaines][plain-fr-id]{title="Plain"}, les [désert][desert-fr-id]{title="Desert"} et les [haut-plateaux][highlands-fr-id]{title="Highland"}, les combattants en première ligne en terrain découvert peuvent utiliser un cheval.  
-    Pour monter un cheval au combat, il faut être T2 en [équitation][equitation]{title="Riding"} et posséder un cheval.  
+    Pour monter un cheval au combat, il faut être T2 en [équitation][skill-riding-fr-id]{title="Riding"} et posséder un cheval.  
     Les cavaliers bénéficient d'un bonus de +2 à l'attaque et à la parade, car ils sont plus rapides et plus agiles.  
     Les cavaliers à l'intérieur d'un château, et bénéficiant du bonus du château, n'ont pas le bonus cavalerie si ils sont attaqués.  
     Les trolls ne peuvent pas utiliser de chevaux au combat.  
@@ -475,7 +477,7 @@ Les unités **touchées au combat** tentent également de fuir si :
 Les coups dont les points de dégâts ont été entièrement absorbés par l'armure et les tentatives de coup ratées comptent également.  
 Ceci a pour but d'empêcher les unités déjà endommagées avant la bataille de fuir même si elles n'étaient pas réellement en danger.  
 
-La chance de base de s'échapper est de 25 % (50 % pour les [Halfelins][halfelins]{title="Halflings"}), plus 10 % si vous possédez un cheval et 5 % par niveau de compétence furtive;  
+La chance de base de s'échapper est de 25 % (50 % pour les [Halfelins][halflings-fr-id]{title="Halflings"}), plus 10 % si vous possédez un cheval et 5 % par niveau de compétence furtive;  
 la valeur maximale est de 75 % (ou 90 % pour les Halfelins).
 
 Les unités en fuite échappent au combat, mais restent à une distance sûre des combats dans la région.  
@@ -495,6 +497,8 @@ De plus, ces unités ne **peuvent pas garder** de régions.
 Toute garde est automatiquement annulée lorsque l'unité de garde passe au statut `FLEE`.  
 Cela se produit au début du tour, ce qui signifie que tous les effets de [`GUARD`][cmd-guard-fr-id] sont immédiatement annulés.
 
+[](){ #combat-on-and-with-ships-fr-id }
+
 ## Combats à bord et depuis les bateaux
 
 Les batailles navales se déroulent comme des batailles terrestres : les [bateaux][ships-fr-id] s'abordent et les unités s'affrontent.  
@@ -507,7 +511,7 @@ Le [tour de tactique][tactician-round-fr-id] et le premier tour ne sont pas pris
 Des dégâts supplémentaires peuvent survenir si des serpents de mer sont impliqués dans la bataille.  
 Ces monstres, comme certains familiers, ont une attaque qui peut causer des dégâts structurels aux bateaux à chaque round de combat.
 
-Si le bateau est en sous-équipage ou vide après la bataille, il dérive sans contrôle dans l'océan et subit davantage de [dommages][dommages-aux-bateaux].
+Si le bateau est en sous-équipage ou vide après la bataille, il dérive sans contrôle dans l'océan et subit davantage de [dommages][damage-to-ships-fr-id].
 
 Si vous souhaitez atterrir dans une région [gardée][cmd-guard-fr-id] par une autre faction, vous devez d'abord [quitter][cmd-leave-fr-id] le bateau et ne pourrez attaquer ou vous déplacer que lors du tour suivant.  
 Cela donne à vos ennemis le temps de se préparer.

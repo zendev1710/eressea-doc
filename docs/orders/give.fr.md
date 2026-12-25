@@ -103,7 +103,7 @@ Expérience de jeu (Solthar) :
 Si vous souhaitez confier des personnes à une unité **d’une autre faction**, un simple [`HELP GIVE`][cmd-help-fr-id] ne suffit pas !  
 **L'unité réceptrice doit également passer l'ordre [`CONTACT`][cmd-contact-fr-id]** sur l'unité cédante.  
 
-De plus, si l’unité d’accueil est une [unité de migrants][humains], elle ne doit contenir personne au moment du transfert.  
+De plus, si l’unité d’accueil est une [unité de migrants][humans-fr-id], elle ne doit contenir personne au moment du transfert.  
 Idéalement, il devrait s'agir d'une unité `TEMP` vide, par exemple :
 
 ```text
@@ -133,13 +133,13 @@ Le commandement ne peut pas être donné à des unités sans membre (par exemple
 
 ## Transfert de convoi
 
-Avec `GIVE`*`unit-id`*` `*`number`*`SHIP` le propriétaire d'un bateau ou d'un [convoi][convoi] remet le nombre de bateaux spécifié.  
+Avec `GIVE`*`unit-id`*` `*`number`*`SHIP` le propriétaire d'un bateau ou d'un [convoi][convoy-fr-id] remet le nombre de bateaux spécifié.  
 Les unités cédantes et réceptrices doivent appartenir à la même faction (`HELP ALL` et `CONTACT` ne le permettent pas).  
-Si l'autre unité possède également un bateau, un [convoi][convoi] est formé.  
+Si l'autre unité possède également un bateau, un [convoi][convoy-fr-id] est formé.  
 Les convois sont toujours constitués de bateaux du même type.  
 Les barques ne peuvent pas former de convois et les bateaux doivent se trouver sur la même côte.  
 
-Plus d'information : [les convois][convoi].
+Plus d'information : [les convois][convoy-fr-id].
 
 ## Voir aussi
 

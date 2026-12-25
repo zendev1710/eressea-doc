@@ -10,7 +10,7 @@ alias: deplacements
 Il existe plusieurs façons de se déplacer : à pied, à cheval, ou en bateau sur les océans.  
 
 <!-- TODO: précision : qui peut voler ? à quelle occasion ? -->
-Parfois vous pouvez même voler ou nager (capacité exclusive des [aquariens][aquariens]{title="Aquarians"}).  
+Parfois vous pouvez même voler ou nager (capacité exclusive des [aquariens][aquarians-fr-id]{title="Aquarians"}).  
 
 Un déplacement n'est possible que dans les six directions suivantes : nord-est (NE), nord-ouest (NW), est (E), ouest (W), sud-est (SE) et sud-ouest (SW).  
 
@@ -27,6 +27,8 @@ De même, un bateau en mer ne pourra se déplacer que si son chargement ne dépa
 !!! info "Information"
     L'unité de poids est le **lbs**.  
 
+[](){ #transport-capacity-fr-id }
+
 ## Capacité de transport
 
 <!-- TODO: check catapult capacity -->
@@ -34,19 +36,19 @@ De même, un bateau en mer ne pourra se déplacer que si son chargement ne dépa
 
 <div class="sortable" markdown="1">
 
-| Peuple                                    | Capacité de transport |
-|-------------------------------------------|----------------------:|
-| [Gobelin][gobelins]{title="Goblins"}      |               **4,4** |
-| [Aquarien][aquariens]{title="Aquarians"}  |                   5,4 |
-| [Chat][chats]{title="Cats"}               |                   5,4 |
-| [Démon][demons-fr-id]{title="Demons"}     |                   5,4 |
-| [Elfe][elfes]{title="Elves"}              |                   5,4 |
-| [Halfelins][halfelins]{title="Halflings"} |                   5,4 |
-| [Humain][humains]{title="Humans"}         |                   5,4 |
-| [Insecte][insectes]{title="Insects"}      |                   5,4 |
-| [Nain][nains]{title="Dwarves"}            |                   5,4 |
-| [Orc][orcs-fr-id]{title="Orcs"}           |                   5,4 |
-| [Troll][trolls-fr-id]{title="Trolls"}     |              **10,8** |
+| Peuple                                          | Capacité de transport |
+|-------------------------------------------------|----------------------:|
+| [Gobelin][goblins-fr-id]{title="Goblins"}       |               **4,4** |
+| [Aquarien][aquarians-fr-id]{title="Aquarians"}  |                   5,4 |
+| [Chat][cats-fr-id]{title="Cats"}                |                   5,4 |
+| [Démon][demons-fr-id]{title="Demons"}           |                   5,4 |
+| [Elfe][elves-fr-id]{title="Elves"}              |                   5,4 |
+| [Halfelins][halflings-fr-id]{title="Halflings"} |                   5,4 |
+| [Humain][humans-fr-id]{title="Humans"}          |                   5,4 |
+| [Insecte][insects-fr-id]{title="Insects"}       |                   5,4 |
+| [Nain][dwarves-fr-id]{title="Dwarves"}          |                   5,4 |
+| [Orc][orcs-fr-id]{title="Orcs"}                 |                   5,4 |
+| [Troll][trolls-fr-id]{title="Trolls"}           |              **10,8** |
 
 </div>
 
@@ -55,24 +57,24 @@ Les Gobelins ont une capacité de transport moindre.
 
 Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chariots][horse-and-carriage-fr-id].  
 
-| Transporteur                     | Capacité de transport |
-|----------------------------------|----------------------:|
-| [Chariot][chariot]{title="Cart"} |                   100 |
-| [Cheval][cheval]{title="Horse"}  |                    20 |
+| Transporteur                         | Capacité de transport |
+|--------------------------------------|----------------------:|
+| [Chariot][cart-fr-id]{title="Cart"}  |                   100 |
+| [Cheval][horse-fr-id]{title="Horse"} |                    20 |
 
 !!! tip "Astuce"
-    Utilisez de l'[Eau de Goliath][eau-de-goliath]{title="Goliath water"} au moment opportun ! Cette potion permet d'augmenter la capacité de transport d'une unité sur une durée limitée.
+    Utilisez de l'[Eau de Goliath][potions-goliath-water-fr-id]{title="Goliath water"} au moment opportun ! Cette potion permet d'augmenter la capacité de transport d'une unité sur une durée limitée.
 
 <div class="sortable" markdown="1">
 
-| Bateau                                       | Capacité de transport |
-|----------------------------------------------|----------------------:|
-| [Barque][boat-fr-id]{title="Boat"}           |                    50 |
-| [Chaloupe][longboat-fr-id]{title="Longboat"} |                   500 |
-| [Drakkar][dragonship]{title="Dragonship"}    |            1&nbsp;000 |
-| [Trirème][trireme-fr-id]{title="Trireme"}    |            2&nbsp;000 |
-| [Caravelle][caravel-fr-id]{title="Caravel"}  |            3&nbsp;000 |
-| [Galion][galleon-fr-id]{title="Galleon"}     |           20&nbsp;000 |
+| Bateau                                          | Capacité de transport |
+|-------------------------------------------------|----------------------:|
+| [Barque][boat-fr-id]{title="Boat"}              |                    50 |
+| [Chaloupe][longboat-fr-id]{title="Longboat"}    |                   500 |
+| [Drakkar][dragonship-fr-id]{title="Dragonship"} |            1&nbsp;000 |
+| [Trirème][trireme-fr-id]{title="Trireme"}       |            2&nbsp;000 |
+| [Caravelle][caravel-fr-id]{title="Caravel"}     |            3&nbsp;000 |
+| [Galion][galleon-fr-id]{title="Galleon"}        |           20&nbsp;000 |
 
 </div>
 
@@ -82,25 +84,25 @@ Une unité peut augmenter sa capacité de transport grâce aux [chevaux et chari
 
 <div class="sortable" markdown="1">
 
-| Peuple                                   | Poids |
-|------------------------------------------|------:|
-| [Gobelin][gobelins]{title="Goblins"}     |     6 |
-| [Aquarien][aquariens]{title="Aquarians"} |    10 |
-| [Chat][chats]{title="Cats"}              |    10 |
-| [Démon][demons-fr-id]{title="Demons"}    |    10 |
-| [Elfe][elfes]{title="Elves"}             |    10 |
-| [Halfelin][halfelins]{title="Halflings"} |    10 |
-| [Humain][humains]{title="Humans"}        |    10 |
-| [Insecte][insectes]{title="Insects"}     |    10 |
-| [Nain][nains]{title="Dwarves"}           |    10 |
-| [Orc][orcs-fr-id]{title="Orcs"}          |    10 |
-| [Troll][trolls-fr-id]{title="Trolls"}    |    20 |
+| Peuple                                         | Poids |
+|------------------------------------------------|------:|
+| [Gobelin][goblins-fr-id]{title="Goblins"}      |     6 |
+| [Aquarien][aquarians-fr-id]{title="Aquarians"} |    10 |
+| [Chat][cats-fr-id]{title="Cats"}               |    10 |
+| [Démon][demons-fr-id]{title="Demons"}          |    10 |
+| [Elfe][elves-fr-id]{title="Elves"}             |    10 |
+| [Halfelin][halflings-fr-id]{title="Halflings"} |    10 |
+| [Humain][humans-fr-id]{title="Humans"}         |    10 |
+| [Insecte][insects-fr-id]{title="Insects"}      |    10 |
+| [Nain][dwarves-fr-id]{title="Dwarves"}         |    10 |
+| [Orc][orcs-fr-id]{title="Orcs"}                |    10 |
+| [Troll][trolls-fr-id]{title="Trolls"}          |    20 |
 
 </div>
 
 <!-- TODO: | [Chariot][chariot]{title="ar"}  |    40 | -->
 
-Le poids des objets les plus courants est répertorié dans le [tableau récapitulatif des objets][production-des-objets-synthese-id].  
+Le poids des objets les plus courants est répertorié dans le [tableau récapitulatif des objets][items-fr-id].  
 
 !!! note "Note"
     Les [potions][potions-fr-id], [plantes][herbs-fr-id]{title="Herbs"} et la plupart des objets magiques (anneaux, amulettes...) ne pèsent rien.
@@ -109,7 +111,7 @@ Le poids des objets les plus courants est répertorié dans le [tableau récapit
 
 À chaque tour, il est possible de parcourir par défaut une région par voie terrestre.  
 
-Si une unité a suffisamment de **chevaux** et qu'elle maîtrise l'[Équitation][equitation]{title="Riding"}, elle peut se déplacer **d'une région supplémentaire**.  
+Si une unité a suffisamment de **chevaux** et qu'elle maîtrise l'[Équitation][skill-riding-fr-id]{title="Riding"}, elle peut se déplacer **d'une région supplémentaire**.  
 Si les régions contiguës sont reliées par des [routes][roads-fr-id], les unités peuvent se déplacer jusqu'à **2 régions à pied** et **3 régions à cheval**.  
 
 [](){ #travel-roads-fr-id }
@@ -176,7 +178,7 @@ Si une unité comprend plusieurs chevaux et chariots, leur capacité de transpor
 ### Transport d'unités par d'autres
 
 Avec l'ordre [`CARRY <ID-du-passager>`][cmd-carry-fr-id], les unités peuvent transporter d'autres unités pendant leur déplacement.  
-L'unité souhaitant être transportée doit donner l'ordre [`RIDE <ID-du-transporteur>`][cmd-ride-fr-id] ([ordre long][ordres-courts-et-longs]).  
+L'unité souhaitant être transportée doit donner l'ordre [`RIDE <ID-du-transporteur>`][cmd-ride-fr-id] ([ordre long][short-and-long-orders-fr-id]).  
 
 Il est ainsi possible de transporter des unités (sans maîtrise de l'Équitation) sur des chevaux et dans des chariots.  
 L'unité de transport doit bien sûr avoir une capacité de transport suffisante pour les passagers et leurs possessions.  

@@ -8,9 +8,9 @@ alias: chateaux
 # Châteaux
 
 Les châteaux augmentent les revenus des paysans, permettent d'échanger des biens de luxe et offrent à leurs occupants une protection en cas d'attaque.  
-Ils réduisent également la probabilité de [peste][peste].  
+Ils réduisent également la probabilité de [peste][plague-fr-id].  
 
-Les châteaux sont construits en pierres à l'aide de l'ordre [`MAKE CASTLE`][cmd-make-fr-id] par des unités maîtrisant la [maçonnerie][maconnerie]{title="Masonry"}.  
+Les châteaux sont construits en pierres à l'aide de l'ordre [`MAKE CASTLE`][cmd-make-fr-id] par des unités maîtrisant la [maçonnerie][skill-masonry-fr-id]{title="Masonry"}.  
 Un château entre dans une nouvelle catégorie selon sa taille :
 
 *Taille d'un château selon son type.*
@@ -92,7 +92,7 @@ Une fondation ne procure aucun avantage réel. Il est conseillé d'augmenter la 
 Château de taille 2 à 9.  
 Il faut être maçon T1 pour bâtir un poste de commerce.  
 
-Les [marchands][skill-trade-fr-id] peuvent pratiquer le [négoce][commerce-des-biens-de-luxe-id] dans la région.  
+Les [marchands][skill-trade-fr-id] peuvent pratiquer le [négoce][luxury-goods-fr-id] dans la région.  
 Les marchands bénéficient d'une part de commerce de 6&nbsp;%.  
 
 [](){ #castles-fortification-fr-id }
@@ -200,7 +200,7 @@ Le tableau ci-dessous définit pour chaque type de château :
 - [Bâtiments spéciaux][batiments-speciaux]
 - [Bâtiments][buildings-fr-id]
 - [bonus et malus][bonuses-and-mali-fr-id]
-- [revenus][revenus]
+- [revenus][income-fr-id]
 
 Poursuivre la lecture : [bâtiments spéciaux][batiments-speciaux].
 

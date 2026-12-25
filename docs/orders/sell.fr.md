@@ -7,12 +7,12 @@ alias: cmd-sell-fr
 
 # `SELL`
 
-*`SELL` est, comme [`BUY`][cmd-buy-fr-id], un ordre [pseudo-long][ordres-courts-et-longs][^1].*  
+*`SELL` est, comme [`BUY`][cmd-buy-fr-id], un ordre [pseudo-long][short-and-long-orders-fr-id][^1].*  
 
 **`SELL`**` `*`nombre`*` `*`produit de luxe`*  
 **`SELL`**` ALL `*`produit de luxe`*  
 
-L'unité compétente en [commerce][commerce]{title="Trade"} peut utiliser cet ordre pour vendre aux paysans les produits de luxe qu'elle possède.  
+L'unité compétente en [commerce][skill-trade-fr-id]{title="Trade"} peut utiliser cet ordre pour vendre aux paysans les produits de luxe qu'elle possède.  
 Cela n'est possible que si, premièrement, il y a un comptoir commercial ou un [château de plus grande taille][chateaux]{title="Castle"} dans la région à proximité duquel le marché peut avoir lieu, et deuxièmement, s'il existe une demande pour le produit.  
 Pour vendre quelque chose, aucun contact avec le seigneur du château n'est nécessaire;  
 Néanmoins, il est bien sûr plus diplomatique de demander au préalable...  
@@ -35,7 +35,7 @@ Dans le rapport informatique (CR) et le [modèle d'ordres][ordres] tous les ordr
 
 ## Voir aussi
 
-- [Le commerce][le-commerce]
+- [Le commerce][silver-trade-fr-id]
 - [`BUY`][cmd-buy-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=SELL&oldid=16784] -->

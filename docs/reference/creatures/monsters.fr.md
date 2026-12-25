@@ -12,12 +12,14 @@ La Faction des Monstres est actuellement la seule faction de PNJ dans Eressea.
 Elle avait l'ID 0, mais a l'ID (ii) depuis le tour 572. Pourquoi (ii) ? Si l'on convertit ii de la base 36 au système décimal, on obtient 666.  
 
 Il existe de nombreux peuples de monstres avec des caractéristiques et des capacités différentes.  
-Les plus répandues sont les différents types de [morts-vivants][morts-vivants-connus], les [dragons][dragons-connus] et leur cortège.  
+Les plus répandues sont les différents types de [morts-vivants][known-undead-fr-id], les [dragons][known-dragons-fr-id] et leur cortège.  
 
 Certains types de monstres sont plutôt rares, voire uniques.  
-D'autres, tels que les [Braineaters][mangeurs-de-cerveau], ne se trouvent (presque) uniquement dans certaines régions.  
+D'autres, tels que les [Braineaters][braineaters-fr-id], ne se trouvent (presque) uniquement dans certaines régions.  
 
 Dans certaines circonstances, les joueurs peuvent également posséder des unités de monstres (par exemple des squelettes).  
+
+[](){ #known-dragons-fr-id }
 
 ## Dragons connus
 
@@ -26,7 +28,7 @@ Ils éclosent d'œufs en tant que jeunes dragons, se transforment plus tard en d
 Des rumeurs courent selon lesquelles les dragons peuvent également atteindre Eressea depuis la Sphère du Chaos.  
 
 Les dragons sont particulièrement désagréables car ils chassent et dévorent les paysans.  
-Souvent, les paysans ainsi tués reviennent plus tard sous forme de [morts-vivants][morts-vivants].  
+Souvent, les paysans ainsi tués reviennent plus tard sous forme de [morts-vivants][undead-fr-id].  
 
 Les dragons peuvent acquérir différentes compétences et devenir ainsi encore plus dangereux.  
 
@@ -63,6 +65,8 @@ Voir [Igjarjuk][igjarjuk-fr-id].
 Ces dragons miniatures ont peu de points communs avec leurs homologues plus grands.  
 Ils peuvent difficilement être considérés comme des monstres.  
 
+[](){ #sea-serpents-fr-id }
+
 ### Serpents de mer
 
 Les dragons sont des parents éloignés des serpents de mer.  
@@ -78,7 +82,7 @@ Les Ents sont de puissantes créatures à l'apparence d'arbres.
 Il peut être parfois bon de les éviter, car généralement ils s'apaisent au bout d'un certain temps.  
 
 !!! info "Information"
-    Les Ent peuvent être invoqués par les druides **[Gwyrrd][gwyrrd]**.  
+    Les Ent peuvent être invoqués par les druides **[Gwyrrd][gwyrrd-fr-id]**.  
     Ils surgissent aussi parfois lorsque les sorts invoqués tournent mal.  
 
 [](){ #igjarjuk-fr-id }
@@ -90,7 +94,7 @@ Il peut être parfois bon de les éviter, car généralement ils s'apaisent au b
 <!-- cspell:enable -->
 
 Igjarjuk est (ou était ?) un dragon des glaces, aussi appelé le **Grand Wyrm**.  
-Après sa mort, celui-ci a évolué en **Wyrm Mort-Vivant**, monstre qui est intervenu dans la bataille entre [Pentagram and Tirawon][pentagram-and-tirawon], pendant laquelle il est mort une seconde fois.  
+Après sa mort, celui-ci a évolué en **Wyrm Mort-Vivant**, monstre qui est intervenu dans la bataille entre [Pentagram and Tirawon][pentagram-and-tirawon-fr-id], pendant laquelle il est mort une seconde fois.  
 Selon la rumeur, Igjarjuk a été vu pour la dernière fois dans le Treizième monde.  
 
 Peut-être a-t-il sept vies ?
@@ -113,7 +117,7 @@ Les attaques réussies provoquent la **panique** chez les ennemis, ce qui **réd
 En combat, un Démon de l'Ombre déclenche **3** attaques : une attaque magique, une attaque à mains nues (2d3), une attaque magique.  
 
 !!! info "Information"
-    Les Démons de l'Ombre peuvent être invoqués par les mages **[Draig][draig]**.  
+    Les Démons de l'Ombre peuvent être invoqués par les mages **[Draig][draig-fr-id]**.  
 
 ### Maîtres de l'Ombre
 
@@ -131,19 +135,23 @@ En combat, un Maître de l'Ombre déclenche **4** attaques : une attaque magique
 Les victimes d'un Maître de l'Ombre peuvent même obtenir l'équivalent d'une semaine d'apprentissage d'une de leurs compétences par coup.  
 
 !!! info "Information"
-    Les Maîtres de l'Ombre peuvent être invoqués par les mages [Draig][draig].  
+    Les Maîtres de l'Ombre peuvent être invoqués par les mages [Draig][draig-fr-id].  
+
+[](){ #braineaters-fr-id }
 
 ## Mangeurs de cerveau
 
-Les mangeurs de cerveau peuplent l'[Astral][lastral].  
+Les mangeurs de cerveau peuplent l'[Astral][the-astral-space-fr-id].  
 Ils attaquent à l'abri des brumes et leurs attaques peuvent faire oublier aux unités certaines des compétences qu'elles ont acquises.  
 Dans le monde normal, on ne les rencontre que lorsqu'ils ont été éjectés de leur sphère par de puissants sorts.  
+
+[](){ #known-undead-fr-id }
 
 ## Morts-vivants connus
 
 Les Morts-Vivants constituent la plus grande partie des monstres.  
 
-Ils apparaissent là où les paysans meurent (de [famine][starvation-fr-id] et de maladie, ou victimes de [dragons][dragons-connus]), ou là où les guerriers tombent au cours d'une [bataille][guerre].  
+Ils apparaissent là où les paysans meurent (de [famine][starvation-fr-id] et de maladie, ou victimes de [dragons][known-dragons-fr-id]), ou là où les guerriers tombent au cours d'une [bataille][guerre].  
 Les Morts-Vivants peuvent acquérir diverses [compétences][skills-fr-id], ce qui les rend plus dangereux.  
 
 Ils peuvent également muter, ce qui les rend nettement plus forts.  
@@ -156,13 +164,15 @@ Ils peuvent attaquer à mains nues (et sont toujours considérés comme [armés]
 
 À ce jour, sept types de Morts-Vivants sont connus.  
 
+[](){ #ghosts-fr-id }
+
 ### Fantômes
 
 <!-- TODO : properties ? -->
 
 ### Goules
 
-Les Goules peuvent muter en [Fantômes][fantomes].
+Les Goules peuvent muter en [Fantômes][ghosts-fr-id].
 
 [](){ #juju-zombies-fr-id }
 
@@ -170,9 +180,13 @@ Les Goules peuvent muter en [Fantômes][fantomes].
 
 <!-- TODO : properties ? -->
 
+[](){ #undead-fr-id }
+
 ### Morts-Vivants
 
 Ceux-ci n'existent que dans les anciens mondes, ou peut-être plus du tout.
+
+[](){ #skeleton-lords-fr-id }
 
 ### Seigneurs Squelettes
 
@@ -180,7 +194,7 @@ Ceux-ci n'existent que dans les anciens mondes, ou peut-être plus du tout.
 
 ### Squelettes
 
-Les Squelettes peuvent muter en [Seigneurs Squelettes][seigneurs-squelettes].
+Les Squelettes peuvent muter en [Seigneurs Squelettes][skeleton-lords-fr-id].
 
 ### Zombies
 

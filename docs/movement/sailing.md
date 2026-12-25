@@ -90,6 +90,8 @@ If units want to leave a ship, they must first do so with [`LEAVE`][cmd-leave-id
 If the region is not guarded by a non-allied faction, the units can move immediately with `MOVE`, otherwise they can only move on the turn following the `LEAVE` order.  
 This also applies to [`RIDE`][cmd-ride-id] and [`CARRY`][cmd-carry-id].
 
+[](){ #swimming-id }
+
 ## Swimming
 
 [Aquarians][aquarians] in a ship can swim from an ocean region onto a directly adjacent land region (with the `MOVE` order), but the reverse is not true.  
@@ -99,6 +101,8 @@ Swimming aquarians can carry items, but not horses.
 [transporting][cmd-carry-id] units of other races is not possible in this way, but aquarians can transport each other.  
 This movement takes place before the movement of ships, so a ship can drop off units and then move on.  
 [`LEAVE`][cmd-leave-id] is not necessary when swimming from a ship, but is not even a mistake.
+
+[](){ #damage-to-ships-id }
 
 ## Damage to Ships
 

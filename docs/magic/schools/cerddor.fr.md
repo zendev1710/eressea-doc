@@ -341,9 +341,9 @@ Cependant, le véritable danger inhérent à l’élixir n’est pas la tentatio
 Et il aura presque certainement oublié certaines de ses meilleures capacités pendant quelques jours, voire deux semaines d'études.  
 Un dernier mot d'avertissement : cela prend beaucoup de temps, et si vous souhaitez lancer d'autres sorts dans la même semaine, ils seront plus difficiles pour vous. »
 
-|                                Composants                                | Niv. |  Type  | Rang | B | D |
-|:------------------------------------------------------------------------:|:----:|:------:|:----:|:-:|:-:|
-| 28 aura, 3 [racines de nœud][racine-de-nud]{title="Knotroot"}, 50 silver |  7   | Normal |  5   |   |   |
+|                                    Composants                                   | Niv. |  Type  | Rang | B | D |
+|:-------------------------------------------------------------------------------:|:----:|:------:|:----:|:-:|:-:|
+| 28 aura, 3 [racines de nœud][herbs-knotroot-fr-id]{title="Knotroot"}, 50 silver |  7   | Normal |  5   |   |   |
 
 `CAST "Hangover" <unit-id>`  
 

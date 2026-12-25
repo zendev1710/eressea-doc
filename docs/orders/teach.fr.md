@@ -7,7 +7,7 @@ alias: cmd-teach-fr
 
 # `TEACH`
 
-*Ordre [long][ordres-courts-et-longs].*
+*Ordre [long][short-and-long-orders-fr-id].*
 
 **`TEACH`**` `*`unit-id`*`[`*`unit-id`*`]...`  
 

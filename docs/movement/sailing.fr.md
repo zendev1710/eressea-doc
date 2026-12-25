@@ -8,9 +8,9 @@ alias: naviguer
 Seuls les [bateaux][ships-fr-id] permettent de quitter son île et ainsi, par exemple, d'ouvrir de nouveaux marchés ou d'établir un contact direct avec d'autres factions.  
 Avec un bateau, on peut naviguer jusqu'à 7 régions, et même plus loin avec des capitaines aquariens ou de la magie.  
 
-Tous les bateaux plus grands qu'une [barque][barque]{title="Boat"} (et cela inclut les [chaloupes][longboat-fr-id]{title="Longboat"}) ne peuvent accoster que dans les plaines et les forêts.  
-Tous les autres types de régions (par exemple les montagnes, les hauts-plateaux, les marais, etc.) ont besoin d'un **[port][port]** pour que les bateaux puissent accoster.  
-Si un bateau tente d'accoster dans une région inappropriée, il subit des [dommages][dommages-aux-bateaux].  
+Tous les bateaux plus grands qu'une [barque][boat-fr-id]{title="Boat"} (et cela inclut les [chaloupes][longboat-fr-id]{title="Longboat"}) ne peuvent accoster que dans les plaines et les forêts.  
+Tous les autres types de régions (par exemple les montagnes, les hauts-plateaux, les marais, etc.) ont besoin d'un **[port][buildings-harbour-fr-id]** pour que les bateaux puissent accoster.  
+Si un bateau tente d'accoster dans une région inappropriée, il subit des [dommages][damage-to-ships-fr-id].  
 Les bateaux peuvent cependant appareiller n'importe où, on peut donc construire des bateaux dans toutes les régions côtières et les mettre à l'eau.  
 
 Les bateaux ne peuvent pas passer directement d'une côte à une région côtière voisine sans naviguer d'abord sur une région océanique.  
@@ -62,7 +62,7 @@ Portée d'un drakkar.
 
 Si un bateau n'est pas doté d'un équipage suffisant, il ne peut pas appareiller.  
 Si cela se produit en mer (par exemple à cause d'un combat ou d'unités affamées par manque d'argent), il dérive jusqu'à ce qu'il touche une région côtière.  
-Il subit alors chaque tour des [dommages][dommages-aux-bateaux], si bien qu'il coule rapidement.  
+Il subit alors chaque tour des [dommages][damage-to-ships-fr-id], si bien qu'il coule rapidement.  
 
 Le poids total de toutes les unités d'un bateau, y compris le poids des chevaux, des voitures, des personnes et, bien sûr, de toutes les marchandises et de l'argent des unités, doit pouvoir être supporté par le bateau.  
 Si ce n'est pas ou plus le cas, le bateau ne peut pas naviguer.  
@@ -74,7 +74,7 @@ Voir aussi :
 - [Les objets et leurs poids][objets]
 - [Poids et capactiés des personnes selon leur Peuple][deplacements]
 
-Il est possible de regrouper plusieurs bateaux en [convoi][convoi].  
+Il est possible de regrouper plusieurs bateaux en [convoi][convoy-fr-id].  
 Les détails à ce sujet sont décrits dans le chapitre sur les [bateaux][ships-fr-id].  
 
 Les unités qui se trouvent à bord d'un bateau ne sont peuvent exécuter d'ordres longs (à l'exception des aquariens).  
@@ -90,14 +90,18 @@ Si des unités veulent quitter un bateau, elles doivent d'abord le faire avec [`
 Si la région n'est pas gardée par une faction non alliée, les unités peuvent se déplacer immédiatement avec `MOVE`, sinon elles ne pourront le faire qu'au tour suivant l'ordre `LEAVE`.  
 Cela s'applique bien sûr aussi à [`RIDE`][cmd-ride-fr-id] et [`CARRY`][cmd-carry-fr-id].  
 
+[](){ #swimming-fr-id }
+
 ## Nager
 
-Les [aquariens][aquariens]{title="Aquarians"} peuvent nager jusqu'à terre à partir d'un bateau qui se trouve dans une région océanique à côté de régions terrestres, mais pas l'inverse.  
+Les [aquariens][aquarians-fr-id]{title="Aquarians"} peuvent nager jusqu'à terre à partir d'un bateau qui se trouve dans une région océanique à côté de régions terrestres, mais pas l'inverse.  
 Cela fonctionne comme un mouvement normal avec [`MOVE`][cmd-move-fr-id] et seulement si l'unité n'est pas surchargée.  
 Ils peuvent emporter des objets, mais pas de chevaux, même si l'unité qui nage peut les porter.  
 De même [transporter][cmd-carry-fr-id] des personnes d'autres peuples n'est pas possible de cette manière, mais les aquariens peuvent se transporter mutuellement.  
 Ce mouvement a lieu avant celui des bateaux, de sorte qu'un bateau peut déposer des unités puis poursuivre sa route.  
 [`LEAVE`][cmd-leave-fr-id] n'est pas nécessaire lorsque l'on nage à partir d'un bateau, mais ce n'est même pas une erreur.  
+
+[](){ #damage-to-ships-fr-id }
 
 ## Dommages aux bateaux
 
@@ -115,7 +119,7 @@ Si un bateau subit 100 % de dégâts, il coule avec son équipage et ses passage
 
 Lors des événements suivants, un bateau subit des dommages :
 
-- le bateau est engagé dans un combat : \[0-20\] % de dommages (voir [combat naval][combats-a-bord-et-depuis-les-bateaux])
+- le bateau est engagé dans un combat : \[0-20\] % de dommages (voir [combat naval][combat-on-and-with-ships-fr-id])
 - le bateau est endommagé par un sort puissant (jusqu'à 90 %)
 - le bateau subit des dommages à cause des raz-de-marée (50 %)
 - si le bateau heurte des écueils, il subit 10 % de dégâts (heurter des écueils : tenter d'accoster dans une région inadaptée)

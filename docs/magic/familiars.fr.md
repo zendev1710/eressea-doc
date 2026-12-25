@@ -68,6 +68,8 @@ Caractéristiques d'un Dauphin.
 |:-----:|:----------:|:--------:|:----------:|:----------:|:---------:|:-------------------:|
 |  +0   |     +0     |    +0    |     +0     |     +1     |    +0     |         +0          |
 
+[](){ #unicorn-fr-id }
+
 ### Licorne
 
 Cette créature mythique vit de préférence dans les forêts les plus profondes et sait parfaitement se dissimuler aux yeux des autres.
@@ -137,7 +139,7 @@ Caractéristiques d'un Fantôme.
 
 ### Gobelin
 
-Les [Gobelins][gobelins] sont lâches et sournois, ils préfèrent se cacher plutôt que d'agir.  
+Les [Gobelins][goblins-fr-id] sont lâches et sournois, ils préfèrent se cacher plutôt que d'agir.  
 
 Caractéristiques d'un Gobelin : voir [Modificateurs de compétences][skills-modifiers-fr-id].
 

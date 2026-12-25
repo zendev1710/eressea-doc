@@ -22,7 +22,7 @@ Les fonctionnalités incluent :
 - Éditeur d'ordres complet avec saisie semi-automatique et vérification de la syntaxe
 - Fonctions de prédiction étendues, par exemple pour la remise d'objets et les itinéraires
 - Vérification approfondie des ordres et affichage des "problèmes en cours".
-  Élimine le besoin d'outils supplémentaires tels que [ECheck][echeck-id]
+  Élimine le besoin d'outils supplémentaires tels que [ECheck][echeck-fr-id]
 - Envoi des ordres par e-mail directement depuis le programme
 - Importation et exportation de rapports (partiels) et de cartes pour échange avec d'autres joueurs
 - Navigation rapide grâce aux raccourcis clavier, recherche d'unités, signets...
@@ -36,7 +36,7 @@ Les fonctionnalités incluent :
 Si vous rencontrez un problème dans Magellan : [signaler un bug][magellan-github-issues-ext].
 
 Magellan offre la possibilité d'envoyer des ordres directement depuis le programme.  
-Ce qui doit être fait, en fonction du fournisseur, est expliqué dans l'[envoi des ordres depuis Magellan][sending-orders-from-magellan].  
+Ce qui doit être fait, en fonction du fournisseur, est expliqué dans l'[envoi des ordres depuis Magellan][sending-orders-from-magellan-fr-id].  
 
 Une ancienne version de Magellan ([Magellan 1]) n'est plus maintenue.  
 Bien qu'elle ait atteint un état stable, les développements plus récents du serveur Eressea n'y sont pas pris en compte.  

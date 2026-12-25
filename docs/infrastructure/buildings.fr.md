@@ -25,6 +25,8 @@ Cela a pour conséquence que les bâtiments qui sont achevés en un seul tour ne
 Si l'on manque de silver, ou si l'on n'utilise pas un certain bâtiment au cours d'un tour et que l'on souhaite économiser sa maintenance, l'unité commandant le bâtiment (voir section suivante) peut faire en sorte que la maintenance ne soit pas payée ce tour en utilisant l'ordre [`PAY-NOT`][cmd-pay-not-fr-id].  
 Le bâtiment n'a alors bien sûr aucune utilité pendant ce tour.  
 
+[](){ #units-and-buildings-fr-id }
+
 ## Unités et bâtiments
 
 Sous un bâtiment sont listées toutes les unités qui se trouvent à l'intérieur.  
@@ -43,7 +45,7 @@ L'ordre [`SORT`][cmd-sort-fr-id] permet de remédier à cette situation.
 
 Les bâtiments sont construits et améliorés (agrandis) avec l'ordre [`MAKE`` `*`type bâtiment`*][cmd-make-fr-id].  
 
-Comme pour les autres ordres de production, la capacité de construction dépend du niveau de compétence en [maçonnerie][maconnerie]{title="Masonry"}, de la taille de l'unité qui bâtit, et du niveau de compétence minimum requis.  
+Comme pour les autres ordres de production, la capacité de construction dépend du niveau de compétence en [maçonnerie][skill-masonry-fr-id]{title="Masonry"}, de la taille de l'unité qui bâtit, et du niveau de compétence minimum requis.  
 
 Une unité peut construire (niveau de compétence x personnes / niveau minimum) points de "taille" par tour;  
 
@@ -54,7 +56,7 @@ Vous pouvez donc facilement construire une tour en un tour avec une unité suffi
 - [Châteaux][chateaux]{title="Castle"}
 - [Bâtiments spéciaux][batiments-speciaux]
 - [Production][production-fr-id]
-- [Dépenses][depenses]
+- [Dépenses][expenses-fr-id]
 
 Poursuivre la lecture : [les châteaux][chateaux]{title="Castle"}.
 

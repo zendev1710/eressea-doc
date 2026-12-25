@@ -29,6 +29,8 @@ Demons are cruel and unpredictable. They devour the local peasants and always su
 - Panic: In close combat, taking a hit from a demon causes panic in the victim. The person receives a modifier of −1 to all combat skills (not the unit).
 - Regeneration: Wounded demons regenerate 7,5% of their hit points per turn.
 
+[](){ #elves-id }
+
 ## Elves
 
 The magical people of the faery kingdom aren't built for heavy labour, but they have a knack for nature as well as hidden things, and their archers are almost as feared as their mages.
@@ -52,6 +54,8 @@ Goblins are small and weak on their own; they prefer to rely on cunning or super
 - Unarmed Defence: Unarmed goblins do not get the usual -2 penalty on defence.
 - Stubborn: A wounded goblin will regenerate 10% of their hit points.
 
+[](){ #halflings-id }
+
 ## Halflings
 
 Halflings are small fellows with hairy feet. They are good traders and know how to entertain the peasants. They are good builders, but prefer to leave horses and [ships][ships-id] to others. Weaponry is not one of their strengths.
@@ -59,6 +63,8 @@ Halflings are small fellows with hairy feet. They are good traders and know how 
 - Halflings who try to [flee][fleeing] in a fight have a basic chance of 50% (all other races 25%). The maximum chance for them is 90% (otherwise 75%, see [`COMBAT FLEE`][cmd-combat-id]).
 - Dragonslayers: Halflings get a +5 bonus on attack and damage when fighting against [Dragons][known-dragons].
 - Always Hungry : Halflings suffer more damage from starvation than other races (between 8 and 17 hit points (1d10+7)).
+
+[](){ #insects-id }
 
 ## Insects
 
@@ -74,6 +80,8 @@ Most insect warriors live in organized hives. They hate the cold and prefer the 
   Mind that fighters in different [groups][cmd-group-id] usually appear in different armies!
 - Nomad Traders: Insects can [trade][silver-trade-id]  in deserts and swamps without needing castles.
 
+[](){ #cats-id }
+
 ## Cats
 
 Known for their enhanced senses, the cat people are excellent spies and master guards. But, like elves, they do not like heavy labour.
@@ -82,6 +90,8 @@ Known for their enhanced senses, the cat people are excellent spies and master g
 - Silent Hunters: Cats cannot use platemail.
 - Evasiveness: Cats receive a +1 bonus on defence.
 
+[](){ #aquarians-id }
+
 ## Aquarians
 
 Aquarians are at home in the water, but they feel uncomfortable in the mountains. They build and drive ships as easily as they were building blocks, while other tasks do not come to them so naturally.
@@ -89,6 +99,8 @@ Aquarians are at home in the water, but they feel uncomfortable in the mountains
 - Expert Sailors: All ships commanded by an Aquarian captain belonging to an Aquarian faction [move][movement] by 1 extra region per week.
 - Sea dwellers: Aquarians can issue [long orders][orders] while on a ship sailing on the ocean. Attention, this has some implicit consequences: for example, aquarians on a ship in an ocean region adjacent to a land region can move to the land region, see [swimming][swimming].
 - Fishermen: Up to 100 aquarians per ocean region can earn 10 silver each per turn with the [`WORK`][cmd-work-id] order.
+
+[](){ #humans-id }
 
 ## Humans
 
@@ -146,6 +158,8 @@ These walking boulders are among the strongest creatures of Eressea. They love t
 - Horsepower: Trolls are the only race able to use carts without horses. Four trolls can pull a cart, making them less dependent on horses, but they can only move one region (without a road). This is explained with the [`RIDE`][cmd-ride-id] order.
 - Unarmed Combat: Unarmed trolls cause 2−6 points of damage.
 - Regeneration: Wounded trolls regenerate at 7,5% of their hit points.
+
+[](){ #dwarves-id }
 
 ## Dwarves
 

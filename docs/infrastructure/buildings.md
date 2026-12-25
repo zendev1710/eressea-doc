@@ -25,6 +25,8 @@ The consequence of this is that buildings that are completed in a single turn do
 If there is a shortage of Silver, or if a certain building is not used during a week and you wish to save on its maintenance, the unit controlling the building (see next section) can ensure that maintenance is not paid for that turn by using the order [`PAY NOT`][cmd-pay-not-id].
 The building then, of course, has no use during that week.
 
+[](){ #units-and-buildings-id }
+
 ## Units and buildings
 
 All the units inside a building are listed underneath.

@@ -28,7 +28,7 @@ Cela fait environ 12 silver pour A et 48 silver pour B.
 
 Les unités à bord d'un bateau présent dans une région gardée ne peuvent ni [travailler][cmd-work-fr-id] ni divertir (voir [`GUARD`][cmd-guard-fr-id] et [`HELP`][cmd-help-fr-id]).
 
-La limite de collecte des impôts d'une région indique la quantité totale d'argent qui peut être retirée aux paysans (hors [commerce][le-commerce]) sans qu'ils partent.  
+La limite de collecte des impôts d'une région indique la quantité totale d'argent qui peut être retirée aux paysans (hors [commerce][silver-trade-fr-id]) sans qu'ils partent.  
 Il est aussi élevé que le surplus de revenu des paysans.
 
 ## Voir aussi

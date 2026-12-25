@@ -7,7 +7,7 @@ alias: cmd-route-fr
 
 # `ROUTE`
 
-*Ordre [long][ordres-courts-et-longs].*  
+*Ordre [long][short-and-long-orders-fr-id].*  
 
 **`ROUTE`**` `*`himmelsrichtung`*`[`*`himmelsrichtung`*`...]`  
 

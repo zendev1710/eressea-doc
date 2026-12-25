@@ -12,7 +12,7 @@ alias: cmd-enter-fr
 
 Permet d'entrer dans le [bâtiment][buildings-fr-id] ou le [bateau][ships-fr-id] spécifié.  
 
-L'unité qui [contrôle][unites-et-batiments] le bâtiment ou le bateau doit autoriser l'accès.  
+L'unité qui [contrôle][units-and-buildings-fr-id] le bâtiment ou le bateau doit autoriser l'accès.  
 L'entrée réussit si l'unité propriétaire appartient à une autre faction mais a défini [`HELP GUARD`][cmd-help-fr-id] pour la faction demandant l'entrée, ou si elle donne l'ordre [`CONTACT`][cmd-contact-fr-id] pour l'unité requérante au même tour de jeu.  
 Dans le cas contraire, l'accès sera refusé.
 

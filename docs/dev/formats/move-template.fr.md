@@ -3,8 +3,7 @@
 alias: modele-d-ordres
 ---
 
-<!-- bad anchor -->
-[](){ #modele-d-ordres-id }
+[](){ #move-template-fr-id }
 
 # Modèle d'ordres
 

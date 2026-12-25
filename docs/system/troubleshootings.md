@@ -22,6 +22,8 @@ Minor mistakes often affect many factions, so that on the whole it balances itse
 Every player is asked to make errors they encounter known to the game masters, also and especially if they profit from them.  
 The best way to do this is to file [bug report][bug-report] on [Mantis].
 
+[](){ #bug-report-id }
+
 ## Bug Report
 
 Eressea is not without errors, but there are not many. If you think that you have found an error, please proceed as follows:

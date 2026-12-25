@@ -11,5 +11,5 @@ Une tête de dragon peut être obtenue lorsqu'un [dragon][dragons-fr-id] est tu�
 
 Les sorts de magie suivants en ont besoin pour être lancés :
 
-- [Invocation du dragon][invocation-du-dragon] (École de Magie Draig)
-- [Créer un DreamEye][creer-un-dreameye] (École de Magie Illaun)
+- [Invocation du dragon][dragon-call-fr-id] (École de Magie Draig)
+- [Créer un DreamEye][create-a-visioneye-fr-id] (École de Magie Illaun)

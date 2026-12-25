@@ -180,6 +180,8 @@ Cela s’accompagne d’un grand nombre de changements de règles révolutionnai
 Cependant, ce ne sont pas seulement des changements qui affectent la magie.  
 La grande majorité de ces changements concerne les peuples et les règles de combat.  
 
+[](){ #start-of-the-6th-world-fr-id }
+
 ### Début du 6ème Monde
 
 <!--- TODO: clarify RdU -->
@@ -189,7 +191,7 @@ La grande majorité de ces changements concerne les peuples et les règles de co
   - Les Orcs obtiennent T4 dans toutes les compétences d'armes
   - Les Chats reçoivent un RdU
   - Les Gobelins reçoivent une unité de départ de 10 personnes et pas seulement une, ainsi qu'un RdU
-  - Les Insectes reçoivent 9 potions [Chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"}, suffisamment pour recruter pour un hiver
+  - Les Insectes reçoivent 9 potions [Chaleur du nid][potions-potion-of-nest-warmth-fr-id]{title="Potion of nest warmth"}, suffisamment pour recruter pour un hiver
   - Les Aquariens reçoivent un bateau et 30 jours d'apprentissage de la voile
   - Les Humains obtiennent une fortification (à cette époque elle n'était composée que de 2 pierres)
   - Les halfelins reçoivent 1 chariot, 2 chevaux, 5 objets de luxe de chaque type et un cheval T1
@@ -221,7 +223,7 @@ La grande majorité de ces changements concerne les peuples et les règles de co
 - L'université est rebaptisée Académie
 - Le calendrier est modifié.
   Au lieu de mois, les calculs se font désormais en semaines. Une année comprend 9 mois de 3 semaines chacun.
-  Les [mois][months-fr-id] sont : [Vent des Glaces][vent-des-glaces]{title="Icewind"}, [Neiges Envoûtantes][neiges-envoutantes]{title="Snowbane"}, [Pluies de Fleurs][pluies-de-fleurs]{title="Flowerrain"}, [Vents Doux][vents-doux]{title="Mild Winds"}, [Feu du Soleil][feu-du-soleil]{title="Sunfire"}, [Lune des Récoltes][lune-des-recoltes]{title="Harvest Moon"}, [Brouillard Impénétrable][brouillard-impenetrable]{title="Impenetrable Fog"}, [Lune des Tempêtes][lune-des-tempetes]{title="Storm Moon"}  et [Feu du Foyer][feu-du-foyer]{title="Hearth Fire"}.
+  Les [mois][months-fr-id] sont : [Vent des Glaces][icewind-fr-id]{title="Icewind"}, [Neiges Envoûtantes][snowbane-fr-id]{title="Snowbane"}, [Pluies de Fleurs][flowerrain-fr-id]{title="Flowerrain"}, [Vents Doux][mild-winds-fr-id]{title="Mild Winds"}, [Feu du Soleil][sunfire-fr-id]{title="Sunfire"}, [Lune des Récoltes][harvest-moon-fr-id]{title="Harvest Moon"}, [Brouillard Impénétrable][impenetrable-fog-fr-id]{title="Impenetrable Fog"}, [Lune des Tempêtes][storm-moon-fr-id]{title="Storm Moon"}  et [Feu du Foyer][hearth-fire-fr-id]{title="Hearth Fire"}.
   L'hiver (important pour le recrutement des insectes) comprend des incendies de foyer, des vents glacials et des interdictions de neige.
   Durant les mois d'interdiction de neige, de jours de brouillard et de lune de tempête, les tempêtes en mer sont particulièrement violentes.
   L'impact des tempêtes est modifié : un bateau pris dans une tempête est désormais confronté à des problèmes plus graves qu'auparavant.

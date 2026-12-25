@@ -15,7 +15,7 @@ Dans Eressea, l'alchimie est l'art de transformer des substances naturelles (pla
 Dans le monde d'Eressea, les potions ne sont pas de simples breuvages.
 Ce sont de puissants outils capables de renverser le cours des événements et d'influencer grandement le destin d'un peuple, par exemple pour soutenir la production, renforcer les troupes au combat ou aider un peuple à prospérer.  
 
-Les potions sont préparées à l'aide de [plantes][herbs-id], et peuvent ensuite être utilisées par n'importe quelle **unité**.  
+Les potions sont préparées à l'aide de [plantes][herbs-fr-id], et peuvent ensuite être utilisées par n'importe quelle **unité**.  
 
 Une potion ne pèse rien.
 
@@ -43,31 +43,31 @@ $$
 *Ex. Un alchimiste **T6** peut produire 1 potion N3 ($6\,/\,(3\,\times\,2)=1$), 1 potion N2 ($6\,/\,(2\,\times\,2)=1$) ou 3 potions N1 ($6\,/\,(1\,\times\,2)=3$).*  
 
 !!! note "Note"
-    Les plantes peuvent être [découvertes][cmd-research-fr-id] dans une région puis [récoltées][cmd-make-fr-id] par une unité compétente en [herboristerie][herboristerie]{title="Herbalism"}.
+    Les plantes peuvent être [découvertes][cmd-research-fr-id] dans une région puis [récoltées][cmd-make-fr-id] par une unité compétente en [herboristerie][skill-herbalism-fr-id]{title="Herbalism"}.
 
 ### Utilisation
 
 L'ordre [`USE [<quantité>] "<nom potion>" [<unit-id>]`][cmd-use-fr-id] permet d'utiliser une ou plusieurs potions en sa possession.  
 
-Remarque: l'identifiant d'unité `<unit-id>` est à renseigner **uniquement** pour le **[pain d'andouille][pain-dandouille]{title="Duncebun"}**.  
+Remarque: l'identifiant d'unité `<unit-id>` est à renseigner **uniquement** pour le **[pain d'andouille][potions-duncebun-fr-id]{title="Duncebun"}**.  
 
 Une potion ne peut pas être partagée entre plusieurs unités.  
 On peut cependant diviser une unité de plusieurs membres en plusieurs unités plus petites après l'utilisation de la potion en en conservant les effets.  
 
-Les potions ont toutes un effet positif, à l'exception du [pain d'andouille][pain-dandouille]{title="Duncebun"}.  
+Les potions ont toutes un effet positif, à l'exception du [pain d'andouille][potions-duncebun-fr-id]{title="Duncebun"}.  
 
 La plupart des potions profitent à l'unité qui les utilise.  
-Mais certaines s'appliquent à une région. Dans ce cas, l'effet est obtenu dans la région où se trouve l'unité au début du tour - ou celles qui affectent d'autres unités ([pain d'andouille][pain-dandouille]{title="Duncebun"}).  
+Mais certaines s'appliquent à une région. Dans ce cas, l'effet est obtenu dans la région où se trouve l'unité au début du tour - ou celles qui affectent d'autres unités ([pain d'andouille][potions-duncebun-fr-id]{title="Duncebun"}).  
 
 En général, une potion affecte 10 personnes ou 10 objets pendant le tour où elle est utilisée, comme indiqué dans sa recette.  
 Les potions qui affectent les objets d'une unité expirent si elles ne peuvent pas être utilisées parce que l'unité ne possède plus ces objets.  
 De nombreuses potions fonctionnent de telle sorte qu'un trop grand nombre de personnes dans l'unité importe peu, c'est-à-dire qu'avec 12 personnes et une potion (qui fonctionne pour 10), l'effet n'affecte que 10 des 12 personnes.  
 
-Cela n'est pas possible avec le [sang de berserker][sang-de-berserker]{title="Berserkers blood"}, car les personnes n'agissent pas comme une unité au combat.  
+Cela n'est pas possible avec le [sang de berserker][potions-berserkers-blood-fr-id]{title="Berserkers blood"}, car les personnes n'agissent pas comme une unité au combat.  
 Ici, il est nécessaire que toutes les personnes de l'unité aient l'effet de la potion avant le combat, sinon cela ne fonctionnera pas !  
 
 L'effet "résiduel" des potions n'expire pas pour toutes les potions.  
-Par exemple, une personne peut bénéficier de l'effet de l'[huile de cervelle][huile-de-cervelle]{title="Brain wax"} ou du [breuvage de labeur][breuvage-de-labeur]{title="Busybeer"} pendant 10 tours après l'avoir utilisé.  
+Par exemple, une personne peut bénéficier de l'effet de l'[huile de cervelle][potions-brain-wax-fr-id]{title="Brain wax"} ou du [breuvage de labeur][potions-busybeer-fr-id]{title="Busybeer"} pendant 10 tours après l'avoir utilisé.  
 
 ## Liste des potions
 
@@ -91,8 +91,8 @@ Vous trouverez ci-dessous la liste des potions par ordre croissant de niveau.
 
 Plantes nécessaires pour concocter cette potion :
 
-- [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}
-- [herbe de clairon][herbe-de-clairon]{title="Bugleweed"}
+- [champignon des fjords][herbs-fjord-fungus-fr-id]{title="Fjord fungus"}
+- [herbe de clairon][herbs-bugleweed-fr-id]{title="Bugleweed"}
 
 [](){ #potions-water-of-life-fr-id }
 
@@ -110,8 +110,8 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [amour d'Elfes][amour-delfes]{title="Elvendear"}
-- [racine de nœud][racine-de-nud]{title="Knotroot"}
+- [amour d'Elfes][herbs-elvendear-fr-id]{title="Elvendear"}
+- [racine de nœud][herbs-knotroot-fr-id]{title="Knotroot"}
 
 [](){ #potions-potion-of-truth-fr-id }
 
@@ -128,8 +128,8 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}
-- [racine plate][racine-plate]{title="Flatroot"}
+- [champignon des fjords][herbs-fjord-fungus-fr-id]{title="Fjord fungus"}
+- [racine plate][herbs-flatroot-fr-id]{title="Flatroot"}
 
 [](){ #potions-seven-mile-tea-fr-id }
 
@@ -147,8 +147,8 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}
-- [gousse][gousse]{title="Windbag"}
+- [champignon cobalt][herbs-cobalt-fungus-fr-id]{title="Cobalt fungus"}
+- [gousse][herbs-windbag-fr-id]{title="Windbag"}
 
 ### Niveau 2
 
@@ -168,9 +168,9 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [cire fissurée][cire-fissuree]{title="Gapgrowth"}
-- [mandragore][mandragore]{title="Mandrake"}
-- [témérité piquante][temerite-piquante]{title="Tangy temerity"}
+- [cire fissurée][herbs-gapgrowth-fr-id]{title="Gapgrowth"}
+- [mandragore][herbs-mandrake-fr-id]{title="Mandrake"}
+- [témérité piquante][herbs-tangy-temerity-fr-id]{title="Tangy temerity"}
 
 [](){ #potions-ointment-fr-id }
 
@@ -188,9 +188,9 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}
-- [témérité piquante][temerite-piquante]{title="Tangy temerity"}
-- [tsuga blanc][tsuga-blanc]{title="White hemlocks"}
+- [champignon cobalt][herbs-cobalt-fungus-fr-id]{title="Cobalt fungus"}
+- [témérité piquante][herbs-tangy-temerity-fr-id]{title="Tangy temerity"}
+- [tsuga blanc][herbs-white-hemlocks-fr-id]{title="White hemlocks"}
 
 [](){ #potions-peasant-blood-fr-id }
 
@@ -211,9 +211,9 @@ Plantes nécessaires pour concocter cette potion :
 
 Éléments nécessaires pour concocter cette potion :
 
-- [champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}
-- [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}
-- [lichen des cavernes][lichen-des-cavernes]{title="Cave lichen"}
+- [champignon cobalt][herbs-cobalt-fungus-fr-id]{title="Cobalt fungus"}
+- [champignon des fjords][herbs-fjord-fungus-fr-id]{title="Fjord fungus"}
+- [lichen des cavernes][herbs-cave-lichen-fr-id]{title="Cave lichen"}
 - paysan
 
 !!! note
@@ -239,10 +239,10 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [Champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}
+- [Champignon cobalt][herbs-cobalt-fungus-fr-id]{title="Cobalt fungus"}
 - [Peyote][herbs-peyote-fr-id]{title="Peyote"}
-- [Pourriture de sable][pourriture-de-sable]{title="Sand reeker"}
-- [Racine de nœud][racine-de-nud]{title="Knotroot"}
+- [Pourriture de sable][herbs-sand-reeker-fr-id]{title="Sand reeker"}
+- [Racine de nœud][herbs-knotroot-fr-id]{title="Knotroot"}
 
 [](){ #potions-potion-of-nest-warmth-fr-id }
 
@@ -252,7 +252,7 @@ Plantes nécessaires pour concocter cette potion :
 *Potion of nest warmth (EN), Nestwärme (DE)*.
 <!-- cspell:enable -->
 
-:   Permet aux [**insectes**][insectes]{title="Insects"} de recruter **même en hiver**.
+:   Permet aux [**insectes**][insects-fr-id]{title="Insects"} de recruter **même en hiver**.
 
 *Objectif :* permettre le recrutement d'Insectes en hiver.  
 *Niveau :* **3**.  
@@ -260,9 +260,9 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}
-- [cire fissurée][cire-fissuree]{title="Gapgrowth"}
-- [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
+- [bégonia des glaces][herbs-ice-begonia-fr-id]{title="Ice begonia"}
+- [cire fissurée][herbs-gapgrowth-fr-id]{title="Gapgrowth"}
+- [lierre d'araignée][herbs-spider-ivy-fr-id]{title="Spider ivy"}
 - [peyote][herbs-peyote-fr-id]{title="Peyote"}
 
 [](){ #potions-brain-wax-fr-id }
@@ -281,10 +281,10 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [gousse][gousse]{title="Windbag"}
-- [herbe de clairon][herbe-de-clairon]{title="Bugleweed"}
-- [herbe de roche][herbe-de-roche]{title="Rock weed"}
-- [tamaris][tamaris]{title="Waterfinder"}
+- [gousse][herbs-windbag-fr-id]{title="Windbag"}
+- [herbe de clairon][herbs-bugleweed-fr-id]{title="Bugleweed"}
+- [herbe de roche][herbs-rock-weed-fr-id]{title="Rock weed"}
+- [tamaris][herbs-waterfinder-fr-id]{title="Waterfinder"}
 
 [](){ #potions-duncebun-fr-id }
 
@@ -302,17 +302,17 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}
-- [lichen des cavernes][lichen-des-cavernes]{title="Cave lichen"}
-- [lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
-- [œil de chouette][il-de-chouette]{title="Owlsgaze"}
+- [champignon des fjords][herbs-fjord-fungus-fr-id]{title="Fjord fungus"}
+- [lichen des cavernes][herbs-cave-lichen-fr-id]{title="Cave lichen"}
+- [lierre d'araignée][herbs-spider-ivy-fr-id]{title="Spider ivy"}
+- [œil de chouette][herbs-owlsgaze-fr-id]{title="Owlsgaze"}
 
 [À l'utilisation][cmd-use-fr-id], l'effet de la potion peut durer jusqu'à **10 tours** par personne.
 
 !!! note
     Vous pouvez l'appliquer à une unité avec l'ordre `USE "Duncebun" <id unité cible>`.  
     L'effet de la potion échoue si le niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"} de l'unité agissante est inférieur ou égal **au niveau de [perception][skill-perception-fr-id]{title="Perception"} + 2** de la victime.  
-    Dans ce cas, vous obtenez un message d'erreur et le [pain d'andouille][pain-dandouille]{title="Duncebun"} n'est pas consommé (il reste à l'unité).
+    Dans ce cas, vous obtenez un message d'erreur et le [pain d'andouille][potions-duncebun-fr-id]{title="Duncebun"} n'est pas consommé (il reste à l'unité).
 
 [](){ #potions-berserkers-blood-fr-id }
 
@@ -330,10 +330,10 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [mandragore][mandragore]{title="Mandrake"}
-- [pourriture de sable][pourriture-de-sable]{title="Sand reeker"}
-- [racine plate][racine-plate]{title="Flatroot"}
-- [tsuga blanc][tsuga-blanc]{title="White hemlocks"}
+- [mandragore][herbs-mandrake-fr-id]{title="Mandrake"}
+- [pourriture de sable][herbs-sand-reeker-fr-id]{title="Sand reeker"}
+- [racine plate][herbs-flatroot-fr-id]{title="Flatroot"}
+- [tsuga blanc][herbs-white-hemlocks-fr-id]{title="White hemlocks"}
 
 ### Niveau 4
 
@@ -353,11 +353,11 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [amour d'Elfes][amour-delfes]{title="Elvendear"}
-- [herbe de roche][herbe-de-roche]{title="Rock weed"}
-- [mandragore][mandragore]{title="Mandrake"}
-- [morille][morille]{title="Bubblemorel"}
-- [pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"}
+- [amour d'Elfes][herbs-elvendear-fr-id]{title="Elvendear"}
+- [herbe de roche][herbs-rock-weed-fr-id]{title="Rock weed"}
+- [mandragore][herbs-mandrake-fr-id]{title="Mandrake"}
+- [morille][herbs-bubblemorel-fr-id]{title="Bubblemorel"}
+- [pétale de cristal de neige][herbs-snowcrystal-petal-fr-id]{title="Snowcrystal petal"}
 
 [](){ #potions-elixir-of-power-fr-id }
 
@@ -375,12 +375,12 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [Amour d'Elfes][amour-delfes]{title="Elvendear"}
-- [Gousse][gousse]{title="Windbag"}
-- [Lierre d'araignée][lierre-daraignee]{title="Spider ivy"}
-- [Morille][morille]{title="Bubblemorel"}
+- [Amour d'Elfes][herbs-elvendear-fr-id]{title="Elvendear"}
+- [Gousse][herbs-windbag-fr-id]{title="Windbag"}
+- [Lierre d'araignée][herbs-spider-ivy-fr-id]{title="Spider ivy"}
+- [Morille][herbs-bubblemorel-fr-id]{title="Bubblemorel"}
 - [Sang de dragon][dragonblood-fr-id]{title="Dragonblood"}
-- [Tamaris][tamaris]{title="Waterfinder"}
+- [Tamaris][herbs-waterfinder-fr-id]{title="Waterfinder"}
 
 [](){ #potions-healing-potion-fr-id }
 
@@ -398,33 +398,33 @@ Plantes nécessaires pour concocter cette potion :
 
 Plantes nécessaires pour concocter cette potion :
 
-- [Amour d'Elfes][amour-delfes]{title="Elvendear"}
-- [Bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}
-- [Cire fissurée][cire-fissuree]{title="Gapgrowth"}
-- [Gousse][gousse]{title="Windbag"}
-- [Herbe de clairon][herbe-de-clairon]{title="Bugleweed"}
+- [Amour d'Elfes][herbs-elvendear-fr-id]{title="Elvendear"}
+- [Bégonia des glaces][herbs-ice-begonia-fr-id]{title="Ice begonia"}
+- [Cire fissurée][herbs-gapgrowth-fr-id]{title="Gapgrowth"}
+- [Gousse][herbs-windbag-fr-id]{title="Windbag"}
+- [Herbe de clairon][herbs-bugleweed-fr-id]{title="Bugleweed"}
 
 ## Potions - Synthèse
 
 <div class="sortable" markdown="1">
 
-| Potion                                                                    | Niv. | Cible               |
-|---------------------------------------------------------------------------|:----:|---------------------|
-| [Eau de Goliath][eau-de-goliath]{title="Goliath water"}                   |  1   | Unité               |
-| [Eau de vie][eau-de-vie]{title="Water of life"}                           |  1   | Région              |
-| [Potion de vérité][potion-de-verite]{title="Potion of truth"}             |  1   | Région              |
-| [Thé des sept lieues][the-des-sept-lieues]{title="Seven mile tea"}        |  1   | Unité               |
-| [Breuvage de labeur][breuvage-de-labeur]{title="Busybeer"}                |  2   | Unité               |
-| [Onguent de soin][onguent-de-soin]{title="Ointment"}                      |  2   | Unité               |
-| [Sang de paysan][sang-de-paysan]{title="Peasant blood"}                   |  2   | Unité[^1]           |
-| [Bien-être des chevaux][bien-etre-des-chevaux]{title="Horsepower potion"} |  3   | Région              |
-| [Chaleur du nid][chaleur-du-nid]{title="Potion of nest warmth"}           |  3   | Région              |
-| [Huile de cervelle][huile-de-cervelle]{title="Brain wax"}                 |  3   | Unité               |
-| [Pain d'andouille][pain-dandouille]{title="Duncebun"}                     |  3   | Unité étrangère[^2] |
-| [Sang de berserker][sang-de-berserker]{title="Berserkers blood"}          |  3   | Unité               |
-| [Amour des paysans][amour-des-paysans]{title="Peasant love potion"}       |  4   | Région              |
-| [Élixir de pouvoir][elixir-de-pouvoir]{title="Elixir of power"}           |  4   | Unité               |
-| [Potion de guérison][potion-de-guerison]{title="Healing potion"}          |  4   | Unité               |
+| Potion                                                                               | Niv. | Cible               |
+|--------------------------------------------------------------------------------------|:----:|---------------------|
+| [Eau de Goliath][potions-goliath-water-fr-id]{title="Goliath water"}                 |  1   | Unité               |
+| [Eau de vie][potions-water-of-life-fr-id]{title="Water of life"}                     |  1   | Région              |
+| [Potion de vérité][potions-potion-of-truth-fr-id]{title="Potion of truth"}           |  1   | Région              |
+| [Thé des sept lieues][potions-seven-mile-tea-fr-id]{title="Seven mile tea"}          |  1   | Unité               |
+| [Breuvage de labeur][potions-busybeer-fr-id]{title="Busybeer"}                       |  2   | Unité               |
+| [Onguent de soin][potions-ointment-fr-id]{title="Ointment"}                          |  2   | Unité               |
+| [Sang de paysan][potions-peasant-blood-fr-id]{title="Peasant blood"}                 |  2   | Unité[^1]           |
+| [Bien-être des chevaux][potions-horsepower-potion-fr-id]{title="Horsepower potion"}  |  3   | Région              |
+| [Chaleur du nid][potions-potion-of-nest-warmth-fr-id]{title="Potion of nest warmth"} |  3   | Région              |
+| [Huile de cervelle][potions-brain-wax-fr-id]{title="Brain wax"}                      |  3   | Unité               |
+| [Pain d'andouille][potions-duncebun-fr-id]{title="Duncebun"}                         |  3   | Unité étrangère[^2] |
+| [Sang de berserker][potions-berserkers-blood-fr-id]{title="Berserkers blood"}        |  3   | Unité               |
+| [Amour des paysans][potions-peasant-love-potion-fr-id]{title="Peasant love potion"}  |  4   | Région              |
+| [Élixir de pouvoir][potions-elixir-of-power-fr-id]{title="Elixir of power"}          |  4   | Unité               |
+| [Potion de guérison][potions-healing-potion-fr-id]{title="Healing potion"}           |  4   | Unité               |
 
 </div>
 
@@ -432,38 +432,38 @@ Plantes nécessaires pour concocter cette potion :
 
 <div class="sortable" markdown="1">
 
-| Plante                                                                              | [SM][the-des-sept-lieues]{title="Thé des sept lieues (Seven mile tea)"} | [GW][eau-de-goliath]{title="Eau de Goliath (Goliath water)"} | [WL][eau-de-vie]{title="Eau de vie (Water of life)"} | [PB][sang-de-paysan]{title="Sang de paysan (Peasant blood)"} | [BZ][breuvage-de-labeur]{title="Breuvage de labeur (Busybeer)"} | [OM][onguent-de-soin]{title="Onguent de soin (Ointment)"} | [BK][sang-de-berserker]{title="Sang de berserker (Berserkers blood)"} | [DB][pain-dandouille]{title="Pain d'andouille (Duncebun)"} | [BW][huile-de-cervelle]{title="Huile de cervelle (Brain wax)"} | [HP][bien-etre-des-chevaux]{title="Bien-être des chevaux (Horsepower potion)"} | [NW][chaleur-du-nid]{title="Chaleur du nid (Potion of nest warmth)"} | [PL][amour-des-paysans]{title="Amour des paysans (Peasant love potion)"} | [EP][elixir-de-pouvoir]{title="Élixir de pouvoir (Elixir of power)"} | [HL][potion-de-guerison]{title="Potion de guérison (Healing potion)"} |
-|-------------------------------------------------------------------------------------|:-----------------------------------------------------------------------:|:------------------------------------------------------------:|:----------------------------------------------------:|:------------------------------------------------------------:|:---------------------------------------------------------------:|:---------------------------------------------------------:|:---------------------------------------------------------------------:|:----------------------------------------------------------:|:--------------------------------------------------------------:|:------------------------------------------------------------------------------:|:--------------------------------------------------------------------:|:------------------------------------------------------------------------:|:--------------------------------------------------------------------:|:---------------------------------------------------------------------:|
-| [Amour d'Elfes][amour-delfes]{title="Elvendear"}                                    |                                                                         |                                                              |             :material-check:{ .success }             |                                                              |                                                                 |                                                           |                                                                       |                                                            |                                                                |                                                                                |                                                                      |                       :material-check:{ .success }                       |                     :material-check:{ .success }                     |                     :material-check:{ .success }                      |
-| [Bégonia des glaces][begonia-des-glaces]{title="Ice begonia"}                       |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                                                                |                                                                                |                     :material-check:{ .success }                     |                                                                          |                                                                      |                     :material-check:{ .success }                      |
-| [Champignon des fjords][champignon-des-fjords]{title="Fjord fungus"}                |                                                                         |                 :material-check:{ .success }                 |                                                      |                 :material-check:{ .success }                 |                                                                 |                                                           |                                                                       |                :material-check:{ .success }                |                                                                |                                                                                |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Cire fissurée][cire-fissuree]{title="Gapgrowth"}                                   |                                                                         |                                                              |                                                      |                                                              |                  :material-check:{ .success }                   |                                                           |                                                                       |                                                            |                                                                |                                                                                |                     :material-check:{ .success }                     |                                                                          |                                                                      |                     :material-check:{ .success }                      |
-| [Herbe de clairon][herbe-de-clairon]{title="Bugleweed"}                             |                                                                         |                 :material-check:{ .success }                 |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                  :material-check:{ .success }                  |                                                                                |                                                                      |                                                                          |                                                                      |                     :material-check:{ .success }                      |
-| [Herbe de roche][herbe-de-roche]{title="Rock weed"}                                 |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                  :material-check:{ .success }                  |                                                                                |                                                                      |                       :material-check:{ .success }                       |                                                                      |                                                                       |
-| [Lichen des cavernes][lichen-des-cavernes]{title="Cave lichen"}                     |                                                                         |                                                              |                                                      |                 :material-check:{ .success }                 |                                                                 |                                                           |                                                                       |                :material-check:{ .success }                |                                                                |                                                                                |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Lierre d'araignée][lierre-daraignee]{title="Spider ivy"}                           |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                :material-check:{ .success }                |                                                                |                                                                                |                     :material-check:{ .success }                     |                                                                          |                     :material-check:{ .success }                     |                                                                       |
-| [Mandragore][mandragore]{title="Mandrake"}                                          |                                                                         |                                                              |                                                      |                                                              |                  :material-check:{ .success }                   |                                                           |                     :material-check:{ .success }                      |                                                            |                                                                |                                                                                |                                                                      |                       :material-check:{ .success }                       |                                                                      |                                                                       |
-| [Morille][morille]{title="Bubblemorel"}                                             |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                                                                |                                                                                |                                                                      |                       :material-check:{ .success }                       |                     :material-check:{ .success }                     |                                                                       |
-| [Œil de chouette][il-de-chouette]{title="Owlsgaze"}                                 |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                :material-check:{ .success }                |                                                                |                                                                                |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Peyote][herbs-peyote-fr-id]{title="Peyote"}                                        |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                                                                |                          :material-check:{ .success }                          |                     :material-check:{ .success }                     |                                                                          |                                                                      |                                                                       |
-| [Pourriture de sable][pourriture-de-sable]{title="Sand reeker"}                     |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                     :material-check:{ .success }                      |                                                            |                                                                |                          :material-check:{ .success }                          |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Pétale de cristal de neige][petale-de-cristal-de-neige]{title="Snowcrystal petal"} |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                                                                |                                                                                |                                                                      |                       :material-check:{ .success }                       |                                                                      |                                                                       |
-| [Racine de nœud][racine-de-nud]{title="Knotroot"}                                   |                                                                         |                                                              |             :material-check:{ .success }             |                                                              |                                                                 |                                                           |                                                                       |                                                            |                                                                |                          :material-check:{ .success }                          |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Racine plate][racine-plate]{title="Flatroot"}                                      |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                     :material-check:{ .success }                      |                                                            |                                                                |                                                                                |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Tamaris][tamaris]{title="Waterfinder"}                                             |                                                                         |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                  :material-check:{ .success }                  |                                                                                |                                                                      |                                                                          |                     :material-check:{ .success }                     |                                                                       |
-| [Témérité piquante][temerite-piquante]{title="Tangy temerity"}                      |                                                                         |                                                              |                                                      |                                                              |                  :material-check:{ .success }                   |               :material-check:{ .success }                |                                                                       |                                                            |                                                                |                                                                                |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Tsuga blanc][tsuga-blanc]{title="White hemlocks"}                                  |                                                                         |                                                              |                                                      |                                                              |                                                                 |               :material-check:{ .success }                |                     :material-check:{ .success }                      |                                                            |                                                                |                                                                                |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Champignon cobalt][champignon-cobalt]{title="Cobalt fungus"}                       |                      :material-check:{ .success }                       |                                                              |                                                      |                 :material-check:{ .success }                 |                                                                 |               :material-check:{ .success }                |                                                                       |                                                            |                                                                |                          :material-check:{ .success }                          |                                                                      |                                                                          |                                                                      |                                                                       |
-| [Gousse][gousse]{title="Windbag"}                                                   |                      :material-check:{ .success }                       |                                                              |                                                      |                                                              |                                                                 |                                                           |                                                                       |                                                            |                  :material-check:{ .success }                  |                                                                                |                                                                      |                                                                          |                     :material-check:{ .success }                     |                     :material-check:{ .success }                      |
+| Plante                                                                                 | [SM][potions-seven-mile-tea-fr-id]{title="Thé des sept lieues (Seven mile tea)"} | [GW][potions-goliath-water-fr-id]{title="Eau de Goliath (Goliath water)"} | [WL][potions-water-of-life-fr-id]{title="Eau de vie (Water of life)"} | [PB][potions-peasant-blood-fr-id]{title="Sang de paysan (Peasant blood)"} | [BZ][potions-busybeer-fr-id]{title="Breuvage de labeur (Busybeer)"} | [OM][potions-ointment-fr-id]{title="Onguent de soin (Ointment)"} | [BK][potions-berserkers-blood-fr-id]{title="Sang de berserker (Berserkers blood)"} | [DB][potions-duncebun-fr-id]{title="Pain d'andouille (Duncebun)"} | [BW][potions-brain-wax-fr-id]{title="Huile de cervelle (Brain wax)"} | [HP][potions-horsepower-potion-fr-id]{title="Bien-être des chevaux (Horsepower potion)"} | [NW][potions-potion-of-nest-warmth-fr-id]{title="Chaleur du nid (Potion of nest warmth)"} | [PL][potions-peasant-love-potion-fr-id]{title="Amour des paysans (Peasant love potion)"} | [EP][potions-elixir-of-power-fr-id]{title="Élixir de pouvoir (Elixir of power)"} | [HL][potions-healing-potion-fr-id]{title="Potion de guérison (Healing potion)"} |
+|----------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------:|:-------------------------------------------------------------------------:|:---------------------------------------------------------------------:|:-------------------------------------------------------------------------:|:-------------------------------------------------------------------:|:----------------------------------------------------------------:|:----------------------------------------------------------------------------------:|:-----------------------------------------------------------------:|:--------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------:|
+| [Amour d'Elfes][herbs-elvendear-fr-id]{title="Elvendear"}                              |                                                                                  |                                                                           |                      :material-check:{ .success }                     |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                                                                      |                                                                                          |                                                                                           |                               :material-check:{ .success }                               |                           :material-check:{ .success }                           |                           :material-check:{ .success }                          |
+| [Bégonia des glaces][herbs-ice-begonia-fr-id]{title="Ice begonia"}                     |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                                                                      |                                                                                          |                                :material-check:{ .success }                               |                                                                                          |                                                                                  |                           :material-check:{ .success }                          |
+| [Champignon des fjords][herbs-fjord-fungus-fr-id]{title="Fjord fungus"}                |                                                                                  |                        :material-check:{ .success }                       |                                                                       |                        :material-check:{ .success }                       |                                                                     |                                                                  |                                                                                    |                    :material-check:{ .success }                   |                                                                      |                                                                                          |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Cire fissurée][herbs-gapgrowth-fr-id]{title="Gapgrowth"}                              |                                                                                  |                                                                           |                                                                       |                                                                           |                     :material-check:{ .success }                    |                                                                  |                                                                                    |                                                                   |                                                                      |                                                                                          |                                :material-check:{ .success }                               |                                                                                          |                                                                                  |                           :material-check:{ .success }                          |
+| [Herbe de clairon][herbs-bugleweed-fr-id]{title="Bugleweed"}                           |                                                                                  |                        :material-check:{ .success }                       |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                     :material-check:{ .success }                     |                                                                                          |                                                                                           |                                                                                          |                                                                                  |                           :material-check:{ .success }                          |
+| [Herbe de roche][herbs-rock-weed-fr-id]{title="Rock weed"}                             |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                     :material-check:{ .success }                     |                                                                                          |                                                                                           |                               :material-check:{ .success }                               |                                                                                  |                                                                                 |
+| [Lichen des cavernes][herbs-cave-lichen-fr-id]{title="Cave lichen"}                    |                                                                                  |                                                                           |                                                                       |                        :material-check:{ .success }                       |                                                                     |                                                                  |                                                                                    |                    :material-check:{ .success }                   |                                                                      |                                                                                          |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Lierre d'araignée][herbs-spider-ivy-fr-id]{title="Spider ivy"}                        |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                    :material-check:{ .success }                   |                                                                      |                                                                                          |                                :material-check:{ .success }                               |                                                                                          |                           :material-check:{ .success }                           |                                                                                 |
+| [Mandragore][herbs-mandrake-fr-id]{title="Mandrake"}                                   |                                                                                  |                                                                           |                                                                       |                                                                           |                     :material-check:{ .success }                    |                                                                  |                            :material-check:{ .success }                            |                                                                   |                                                                      |                                                                                          |                                                                                           |                               :material-check:{ .success }                               |                                                                                  |                                                                                 |
+| [Morille][herbs-bubblemorel-fr-id]{title="Bubblemorel"}                                |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                                                                      |                                                                                          |                                                                                           |                               :material-check:{ .success }                               |                           :material-check:{ .success }                           |                                                                                 |
+| [Œil de chouette][herbs-owlsgaze-fr-id]{title="Owlsgaze"}                              |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                    :material-check:{ .success }                   |                                                                      |                                                                                          |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Peyote][herbs-peyote-fr-id]{title="Peyote"}                                           |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                                                                      |                               :material-check:{ .success }                               |                                :material-check:{ .success }                               |                                                                                          |                                                                                  |                                                                                 |
+| [Pourriture de sable][herbs-sand-reeker-fr-id]{title="Sand reeker"}                    |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                            :material-check:{ .success }                            |                                                                   |                                                                      |                               :material-check:{ .success }                               |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Pétale de cristal de neige][herbs-snowcrystal-petal-fr-id]{title="Snowcrystal petal"} |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                                                                      |                                                                                          |                                                                                           |                               :material-check:{ .success }                               |                                                                                  |                                                                                 |
+| [Racine de nœud][herbs-knotroot-fr-id]{title="Knotroot"}                               |                                                                                  |                                                                           |                      :material-check:{ .success }                     |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                                                                      |                               :material-check:{ .success }                               |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Racine plate][herbs-flatroot-fr-id]{title="Flatroot"}                                 |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                            :material-check:{ .success }                            |                                                                   |                                                                      |                                                                                          |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Tamaris][herbs-waterfinder-fr-id]{title="Waterfinder"}                                |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                     :material-check:{ .success }                     |                                                                                          |                                                                                           |                                                                                          |                           :material-check:{ .success }                           |                                                                                 |
+| [Témérité piquante][herbs-tangy-temerity-fr-id]{title="Tangy temerity"}                |                                                                                  |                                                                           |                                                                       |                                                                           |                     :material-check:{ .success }                    |                   :material-check:{ .success }                   |                                                                                    |                                                                   |                                                                      |                                                                                          |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Tsuga blanc][herbs-white-hemlocks-fr-id]{title="White hemlocks"}                      |                                                                                  |                                                                           |                                                                       |                                                                           |                                                                     |                   :material-check:{ .success }                   |                            :material-check:{ .success }                            |                                                                   |                                                                      |                                                                                          |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Champignon cobalt][herbs-cobalt-fungus-fr-id]{title="Cobalt fungus"}                  |                           :material-check:{ .success }                           |                                                                           |                                                                       |                        :material-check:{ .success }                       |                                                                     |                   :material-check:{ .success }                   |                                                                                    |                                                                   |                                                                      |                               :material-check:{ .success }                               |                                                                                           |                                                                                          |                                                                                  |                                                                                 |
+| [Gousse][herbs-windbag-fr-id]{title="Windbag"}                                         |                           :material-check:{ .success }                           |                                                                           |                                                                       |                                                                           |                                                                     |                                                                  |                                                                                    |                                                                   |                     :material-check:{ .success }                     |                                                                                          |                                                                                           |                                                                                          |                           :material-check:{ .success }                           |                           :material-check:{ .success }                          |
 
 </div>
 
 Poursuivre la lecture : [plantes][herbs-fr-id].
 
-[^1]: Le [sang de paysan][sang-de-paysan]{title="Peasant blood"} agit sur l'unité, mais tous les démons de la faction dans la région s'en servent s'il en reste.  
+[^1]: Le [sang de paysan][potions-peasant-blood-fr-id]{title="Peasant blood"} agit sur l'unité, mais tous les démons de la faction dans la région s'en servent s'il en reste.  
     Il suffit donc d'en équiper une unité (par région), tant qu'elle boit assez de sang de paysan pour tous les démons.
 [^2]: la potion agit à une unité ciblée avec l'ordre `USE Duncebun <unit-id>`.  
     À cet égard, il convient de noter que si le **niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"}** de l'utilisateur est **inférieur ou égal** au **niveau de [perception][skill-perception-fr-id]{title="Perception"} + 2** de la victime, la tentative échoue.  
-    Si la tentative échoue, le [pain d'andouille][pain-dandouille]{title="Duncebun"} reste chez l'utilisateur et il reçoit un message d'erreur.
+    Si la tentative échoue, le [pain d'andouille][potions-duncebun-fr-id]{title="Duncebun"} reste chez l'utilisateur et il reçoit un message d'erreur.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tränke/fr&oldid=16931] -->

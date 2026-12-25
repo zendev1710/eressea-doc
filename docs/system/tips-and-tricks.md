@@ -7,6 +7,8 @@ alias: tips-and-tricks
 
 <!-- TODO: translate in english -->
 
+[](){ #you-dont-always-have-to-be-able-to-ride-a-horse-id }
+
 ## You don't always have to be able to ride a horse
 
 Le commerce et le transport deviennent rentables dès le début de la partie.
@@ -73,6 +75,8 @@ Il est important que l'entrepôt soit prioritaire car [`RESERVE`][cmd-reserve-id
     Si l'entrepôt adopte un camouflage permanent, le stock devrait échapper à un espion peu compétent, errant ou nageant, appartenant à une faction hostile.  
     Une autre théorie suggère un niveau de perception élevé pour rendre l'entrepôt difficile à piller;  
     toutefois, un bon observateur de la même faction, en plus de la présence de l'entrepôt lui-même, suffirait également à empêcher le vol.
+
+[](){ #escaping-death-by-starvation-id }
 
 ## Escaping death by starvation
 

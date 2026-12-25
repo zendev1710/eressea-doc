@@ -17,7 +17,7 @@ Chaque faction doit choisir l'une des cinq [écoles de magie][schools-of-magic-f
 
 L'École de Magie de la faction est déterminée par la toute première unité qui apprend la magie dans la faction.
 Cela se fait à l'aide de l'ordre [`LEARN MAGIC "<école de magie>"`][cmd-learn-fr-id].  
-En conséquence, l'ordre est maintenant simplement appelé `LEARN MAGIC <école de magie>"` et tous les mages d'une [faction][faction] apprennent alors automatiquement l'École de Magie choisie par la faction.  
+En conséquence, l'ordre est maintenant simplement appelé `LEARN MAGIC <école de magie>"` et tous les mages d'une [faction][factions-fr-id] apprennent alors automatiquement l'École de Magie choisie par la faction.  
 Il est cependant possible de passer l'ordre `LEARN MAGIC "<école de magie>"` pour plusieurs unités si vous ne savez pas quelle unité viendra en premier.  
 
 !!! note
@@ -54,7 +54,7 @@ S’il est déjà Magie T5, il doit payer 1&nbsp;100 silver par tour d’apprent
     Il n’y a aucun moyen de savoir lequel des deux est vrai.  
     Il vaut donc mieux planifier un peu plus généreusement.  
 
-Apprendre dans une **[académie][academie]** coûte **deux fois plus cher**.
+Apprendre dans une **[académie][buildings-academy-fr-id]** coûte **deux fois plus cher**.
 
 Seuls les mages de la même école de magie que le professeur peuvent être formés.
 Un mage Draig ne peut donc pas enseigner à un mage Illaun.  
@@ -149,7 +149,7 @@ Syntax:
     COMBATSPELL [LEVEL n] 'Song of Fear'
 ```
 <!-- TODO check if below is what german text meant -->
-Si un mage active des sorts de combat, ceux-ci sont automatiquement lancés dès qu'il participe au combat : soit en donnant l'ordre `ATTACK` lui-même, soit en étant entraîné dans la bataille par une attaque ciblant son camp (voir [Les camps dans une bataille][les-camps-dans-une-bataille]).  
+Si un mage active des sorts de combat, ceux-ci sont automatiquement lancés dès qu'il participe au combat : soit en donnant l'ordre `ATTACK` lui-même, soit en étant entraîné dans la bataille par une attaque ciblant son camp (voir [Les camps dans une bataille][the-sides-in-a-battle-fr-id]).  
 Cela peut également se produire même s'il est au statut de combat `COMBAT NOT` ou `FLEE`, dès lors qu'il est explicitement attaqué avec l'ordre [`ATTACK`][cmd-attack-fr-id] !
 
 Un sort de pré-combat ou de post-combat est lancé une fois avant ou après le début du combat.  
@@ -185,7 +185,7 @@ Le premier sort lancé par l'unité au cours d'un round coûte l'aura normale sp
 Le deuxième coûte deux fois plus cher, le troisième quatre fois plus, le quatrième huit fois, etc.
 
 Les sorts de combat sont traités séparément; ils n'augmentent pas le coût des sorts normaux ou d'autres sorts de combat et ne coûtent toujours que l'aura spécifiée.  
-Les [sorts à distance][magie-a-distance] augmentent également le coût de lancement.  
+Les [sorts à distance][ranged-spells-fr-id] augmentent également le coût de lancement.  
 
 ### Niveau de lanceur de sorts
 
@@ -205,11 +205,11 @@ Avec ces sorts variables, vous pouvez spécifier un niveau auquel le sort doit �
 Celui-ci doit être égal ou inférieur au niveau en magie de l'unité, mais il peut être supérieur ou inférieur au niveau normal du sort.  
 Cela vous permet de lancer le sort à un niveau inférieur à votre propre compétence.
 
-En utilisant un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"}, une [Tour de mage][magic-mage-tower-fr-id]{title="Magic Tower"} ou un [Cercle de pierres bénies][cercle-de-pierres], la force peut être augmentée d'un point supplémentaire.  
+En utilisant un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"}, une [Tour de mage][magic-mage-tower-fr-id]{title="Magic Tower"} ou un [Cercle de pierres bénies][buildings-stonecircle-fr-id], la force peut être augmentée d'un point supplémentaire.  
 Ce bonus est ajouté au niveau spécifié.
 
 Si le niveau n'est pas précisé, le sort est lancé au niveau maximum possible, c'est à dire le niveau de compétence de l'unité (les modifications comme les bonus raciaux ou les bonus spéciaux comme ceux des Insectes dans les déserts sont pris en compte).  
-Une raison pour laquelle cela n'est pas toujours souhaitable est que le niveau auquel le sort est lancé affecte également la [probabilité d'erreurs][gaffe].
+Une raison pour laquelle cela n'est pas toujours souhaitable est que le niveau auquel le sort est lancé affecte également la [probabilité d'erreurs][blunder-fr-id].
 
 Spécifier un niveau fonctionne également pour les sorts de combat :
 
@@ -225,17 +225,21 @@ Ceci peut être utile, par exemple, lorsque vous souhaitez conserver de l'aura p
 CAST LEVEL 4 "Miracle doctor"
 ```
 
-Ce sort [Tybied][tybied] coûtera 4 aura et rapportera 200 silver.  
+Ce sort [Tybied][tybied-fr-id] coûtera 4 aura et rapportera 200 silver.  
 Avec un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power'}, cela coûtera toujours 4 auras, mais rapportera 250 silver.
+
+[](){ #components-fr-id }
 
 ### Composants
 
 S'il est simplement indiqué le nombre d'aura, cela signifie que les coûts sont fixes : **Créer un Anneau d'invisibilité** coûte toujours 50 aura.  
 Si les composants d'in sort indiquent par exemple `3 Aura * Level`, cela signifie que pour lancer un sort une fois, le coût de l'aura est de 3 aura multiplié par le niveau auquel le sort est lancé.  
-Ainsi, le sort [**Docteur Miracle**][t-spell-docteur-miracle-id]{title="Miracle Doctor"} coûte 1 aura lorsqu'il est lancé au niveau 1, 30 aura lorsqu'il est lancé au niveau 30.  
+Ainsi, le sort [**Docteur Miracle**][miracle-doctor-fr-id]{title="Miracle Doctor"} coûte 1 aura lorsqu'il est lancé au niveau 1, 30 aura lorsqu'il est lancé au niveau 30.  
 
 Si le sort nécessite une aura permanente, l'aura maximale de l'unité est définitivement réduite de cette valeur.  
 D'autres composants peuvent inclure des plantes, des matières premières, de l'argent, des potions ou même des objets rares ou bien des paysans.  
+
+[](){ #ranged-spells-fr-id }
 
 ### Magie à distance
 
@@ -338,6 +342,8 @@ Ensuite, `Ceee` est lancé, car `Aaaa` et `Ceee` ont le même rang et `Ceee` vie
 `Ceee` est le deuxième sort, il coûte donc 5 X 2^1 = 10 aura. Vient ensuite `Aaaa`.  
 `Aaaa` est le troisième sort, il coûte donc  10 X 2^2 = 40 aura.
 
+[](){ #blunder-fr-id }
+
 ## Gaffe
 
 Il y a beaucoup de choses qui ne sont pas évidentes dans le système de magie et dans les sorts.  
@@ -377,7 +383,7 @@ La résistance à la magie d'une unité s'obtient par l'addition de :
 - +5 % par niveau de compétence en magie
 - *+10 % x Nombre de licornes* par personne
 - Éventuellement un bonus ou un malus dû au [sort][liste-des-sorts] sur l'unité ou la région
-- Éventuellement un bonus de [bâtiment][cercle-de-pierres]
+- Éventuellement un bonus de [bâtiment][buildings-stonecircle-fr-id]
 
 Le résultat ne peut jamais être supérieur à 90 %.  
 
@@ -397,7 +403,7 @@ Il peut également être renforcé par certains sorts.
 
 La chance de base est de 0 % pour les humains, de 10 % pour les [elfes][skills-modifiers-fr-id], et de -5 % pour les [gobelins][skills-modifiers-fr-id].  
 
-Une unité Mining 10 a 50 % de chances de résister à un sort comme [Malédiction du Chaos][malediction-du-chaos] lancé par une unité de T10 en magie.  
+Une unité Mining 10 a 50 % de chances de résister à un sort comme [Malédiction du Chaos][chaos-curse-fr-id] lancé par une unité de T10 en magie.  
 Si le niveau en magie est T12, les chances tombent à 40 %.  
 Si l'unité cible est composée de gobelins, les chances diminuent encore à 35 %.  
 
@@ -419,6 +425,8 @@ Les mages expérimentés rencontreront à un moment donné au cours de leurs pé
 Le genre auquel appartient cette créature dépend principalement de l' École de Magie et du peuple.  
 
 Plus d'information sur ces créatures : les [familiers][familiars-fr-id].  
+
+[](){ #the-astral-space-fr-id }
 
 ## L'Astral
 
@@ -462,7 +470,7 @@ Ce n'est que grâce à la magie que la réalité peut être modifiée de telle m
 De plus, vous ne pouvez pas emmener de pierres, de chevaux, de chars ou de catapultes dans le monde des Esprits.  
 Seulement les **Chevaux elfiques** semblent être capables de survivre en tant que montures magiques dans l'Astral.  
 
-En général, tout le monde devrait être mis en garde contre une traversée imprudente dans l'Astral, car celui-ci est habité par des [créatures monstrueuses][morts-vivants-connus] qui ne peuvent être vaincus par des armes ordinaires et qui privent impitoyablement leurs victimes de leur volonté et de leur mémoire.  
+En général, tout le monde devrait être mis en garde contre une traversée imprudente dans l'Astral, car celui-ci est habité par des [créatures monstrueuses][known-undead-fr-id] qui ne peuvent être vaincus par des armes ordinaires et qui privent impitoyablement leurs victimes de leur volonté et de leur mémoire.  
 Seuls ceux qui portent avec eux des armes magiques puissantes  ou sont capables de se cacher extrêmement bien des regards hostiles seront immunisés contre ces horreurs de l'Astral.  
 Les autres devront compter sur leurs alliés !  
 

@@ -3,6 +3,8 @@
 alias: pentagram-and-tirawon
 ---
 
+[](){ #pentagram-and-tirawon-id }
+
 # Pentagram and Tirawon
 
 The alliances **"The Pentagram"** and **"Eternal Fire of Tirawon /Green Hand of Salassar"** were two of the most powerful alliances in the 6th world and each ruled over several hundred regions.  

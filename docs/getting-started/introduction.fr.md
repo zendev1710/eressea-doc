@@ -10,7 +10,7 @@ alias: introduction-fr
 <!-- TODO: logo 180X180 - should be to the left or right part of the page -->
 ![Eressea logo](../assets/images/logo.png "Eressea map view")
 
-Dans Eressea, chaque joueur prend en charge une [faction][faction] de personnes d'un [peuple][races-fr-id] donné, qu'il devra choisir lors de l'[inscription][inscription].  
+Dans Eressea, chaque joueur prend en charge une [faction][factions-fr-id] de personnes d'un [peuple][races-fr-id] donné, qu'il devra choisir lors de l'[inscription][registration-fr-id].  
 
 Les joueurs sont ensuite plongés avec quelques autres dans [le monde d'Eressea][world-fr-id] et peuvent alors commencer à explorer les alentours.
 
@@ -19,9 +19,9 @@ Les joueurs sont ensuite plongés avec quelques autres dans [le monde d'Eressea]
 
 Eressea est un monde fantastique.  
 
-Des êtres comme les [Elfes][elfes]{title="Elves"} et les [Nains][nains]{title="Dwarves"} peuplent le monde, et la [magie][magie] fait partie du quotidien.  
-Même des [dragons][dragons-connus] ont été aperçus, des [monstres][monstres] imposants, puissants et surtout dangereux, qui nécessitent des centaines de soldats pour les affronter.  
-On peut aussi y rencontrer des [serpents de mer][serpents-de-mer], des [Ents][ents-fr-id]{title="Ents"} et d'autres créatures étranges.
+Des êtres comme les [Elfes][elves-fr-id]{title="Elves"} et les [Nains][dwarves-fr-id]{title="Dwarves"} peuplent le monde, et la [magie][magie] fait partie du quotidien.  
+Même des [dragons][known-dragons-fr-id] ont été aperçus, des [monstres][monstres] imposants, puissants et surtout dangereux, qui nécessitent des centaines de soldats pour les affronter.  
+On peut aussi y rencontrer des [serpents de mer][sea-serpents-fr-id], des [Ents][ents-fr-id]{title="Ents"} et d'autres créatures étranges.
 
 Eressea est un vaste monde. Des centaines de peuples vivent sur les îles d'Eressea, et la plupart ne se rencontreront probablement jamais, car il peut falloir des années pour combler les distances.  
 
@@ -61,8 +61,8 @@ En réponse à votre **lot d'ordres**, vous recevrez un **rapport** qui contient
 Le rapport complet (fichier d'extension `.zip`) se compose de plusieurs éléments :
 
 - un [rapport standard][nr-fr-id] (fichier d'extension `.nr`, pour « normal report »), qui présente un rapport textuel, lisible par un humain
-- un [rapport informatique][cr-fr-id] (fichier d'extension `.cr`, pour « computer report »), qui présente les mêmes informations, mais sous une forme utilisable par des [programmes][ce-que-vous-devez-considerer-lors-de-la-saisie-des-ordres] adaptés
-- un [modèle d'ordres][modele-d-ordres-id] (fichier d'extension `.txt`) pouvant servir de modèle pour votre prochain tour de jeu
+- un [rapport informatique][cr-fr-id] (fichier d'extension `.cr`, pour « computer report »), qui présente les mêmes informations, mais sous une forme utilisable par des [programmes][what-you-need-to-consider-when-entering-data-fr-id] adaptés
+- un [modèle d'ordres][move-template-fr-id] (fichier d'extension `.txt`) pouvant servir de modèle pour votre prochain tour de jeu
 
 Le rapport peut aussi contenir un [point hebdomadaire][rapport-hebdomadaire], qui présente différentes statistiques sur l'état général du monde d'Eressea, et enfin, parfois, le [Xontormia Express], la gazette alimentée par les écrits des joueurs.  
 

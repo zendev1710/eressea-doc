@@ -7,6 +7,8 @@ alias: world
 
 # World
 
+[](){ #geography-id }
+
 ## Geography
 
 <div class="lore-dialogue">

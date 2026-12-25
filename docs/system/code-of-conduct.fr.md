@@ -5,9 +5,13 @@ alias: code-de-conduite
 
 # Code de conduite
 
+[](){ #registration-fr-id }
+
 ## Inscription
 
 Vous pouvez vous enregistrer en suivant [ce lien].
+
+[](){ #cheating-fr-id }
 
 ## Triche
 

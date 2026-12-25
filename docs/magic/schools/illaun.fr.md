@@ -83,9 +83,9 @@ Les sorts de l'École de magie **Illaun** sont décrits ci-dessous par ordre de 
     Environ 50 âmes trouveront la paix par niveau de sort.  
     Le sort ne peut pas racheter les morts-vivants déjà ressuscités car leurs liens avec ce monde sont trop forts.
 
-|                          Composants                           | Niv. |  Type  | Rang | B | D |
-|:-------------------------------------------------------------:|:----:|:------:|:----:|:-:|:-:|
-| 3 x N aura, 1 [eau de vie][eau-de-vie]{title="Water of life"} |  2   | Normal |  5   |   |   |
+|                                   Composants                                   | Niv. |  Type  | Rang | B | D |
+|:------------------------------------------------------------------------------:|:----:|:------:|:----:|:-:|:-:|
+| 3 x N aura, 1 [eau de vie][potions-water-of-life-fr-id]{title="Water of life"} |  2   | Normal |  5   |   |   |
 
 `CAST [LEVEL n] "Eternal Rest"`  
 

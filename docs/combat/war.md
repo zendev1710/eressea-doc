@@ -12,6 +12,8 @@ Conflict is bound to arise in Eressea.
 There will be quarrels over money, over regions, over taxes, over trade routes and so on.  
 That's why you should always look for friends and allies, because "friends come and go, enemies multiply".  
 
+[](){ #the-sides-in-a-battle-id }
+
 ## The sides in a battle
 
 The [`ATTACK`][cmd-attack-id] order launches an attack against the opponent.  
@@ -466,6 +468,8 @@ These units can still move after combat, even if they would otherwise not be abl
 Furthermore, these units cannot guard regions.  
 Any guarding performed is automatically cancelled when the unit assumes the `FLEE` status.  
 This happens at the beginning of the turn, which means that all effects of [`GUARD`][cmd-guard-id] are immediately negated.
+
+[](){ #combat-on-and-with-ships-id }
 
 ## Combat on and with ships
 

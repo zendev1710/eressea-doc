@@ -10,6 +10,8 @@ Spielende führen sogenannte **Parteien** auf Eressea. Eine Partei besteht zunä
 
 Du scheidest aus dem Spiel aus, wenn deine Partei keine Mitglieder mehr hat - wenn also alle Einheiten zerstört oder aufgelöst worden sind, oder wenn über fünf Runden nacheinander keine Befehle eingetroffen sind (5 NMR).
 
+[](){ #units-de-id }
+
 ## Einheiten
 
 Das Spiel beginnt die Partei mit einer **Einheit**, bestehend aus einer Person mit 2&nbsp;500 Silber, 10 Holz, 4 Steinen und einem [rassenspezifischen Startgeschenk][start-of-the-6th-world-de-id].  

@@ -300,23 +300,23 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 <div class="sortable" markdown="1">
 
-| Name                                               | Stufe | Wirkung              |
-|----------------------------------------------------|:-----:|----------------------|
-| [Trank der Wahrheit]                               |   1   | Region               |
-| [Siebenmeilentee][potions-seven-mile-tea-de-id]    |   1   | Einheit              |
-| [Goliathwasser][potions-goliath-water-de-id]       |   1   | Einheit              |
-| [wasser-des-lebens]                                |   1   | Region               |
-| [Bauernblut][potions-peasant-blood-de-id]          |   2   | Einheit[^1]          |
-| [Schaffenstrunk][potions-busybeer-de-id]           |   2   | Einheit              |
-| [Wundsalbe][potions-ointment-de-id]                |   2   | Einheit              |
-| [Berserkerblut][potions-berserkers-blood-de-id]    |   3   | Einheit              |
-| [Dumpfbackenbrot][potions-duncebun-de-id]          |   3   | (fremde) Einheit[^2] |
-| [Gehirnschmalz][potions-brain-wax-de-id]           |   3   | Einheit              |
-| [Pferdeglück][potions-horsepower-potion-de-id]     |   3   | Region               |
-| [Nestwärme][potions-potion-of-nest-warmth-de-id]   |   3   | Region               |
-| [Bauernlieb][potions-peasant-love-potion-de-id]    |   4   | Region               |
-| [Elixier der Macht][potions-elixir-of-power-de-id] |   4   | Einheit              |
-| [Heiltrank][potions-healing-potion-de-id]          |   4   | Einheit              |
+| Name                                                 |  Stufe  | Wirkung                |
+| ---------------------------------------------------- | :-----: | ---------------------- |
+| [Trank der Wahrheit][potions-potion-of-truth-de-id]  |    1    | Region                 |
+| [Siebenmeilentee][potions-seven-mile-tea-de-id]      |    1    | Einheit                |
+| [Goliathwasser][potions-goliath-water-de-id]         |    1    | Einheit                |
+| [Wasser des Lebens][potions-water-of-life-de-id]     |    1    | Region                 |
+| [Bauernblut][potions-peasant-blood-de-id]            |    2    | Einheit[^1]            |
+| [Schaffenstrunk][potions-busybeer-de-id]             |    2    | Einheit                |
+| [Wundsalbe][potions-ointment-de-id]                  |    2    | Einheit                |
+| [Berserkerblut][potions-berserkers-blood-de-id]      |    3    | Einheit                |
+| [Dumpfbackenbrot][potions-duncebun-de-id]            |    3    | (fremde) Einheit[^2]   |
+| [Gehirnschmalz][potions-brain-wax-de-id]             |    3    | Einheit                |
+| [Pferdeglück][potions-horsepower-potion-de-id]       |    3    | Region                 |
+| [Nestwärme][potions-potion-of-nest-warmth-de-id]     |    3    | Region                 |
+| [Bauernlieb][potions-peasant-love-potion-de-id]      |    4    | Region                 |
+| [Elixier der Macht][potions-elixir-of-power-de-id]   |    4    | Einheit                |
+| [Heiltrank][potions-healing-potion-de-id]            |    4    | Einheit                |
 
 </div>
 

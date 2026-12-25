@@ -323,7 +323,7 @@ Für Draigmagier sind es 10&nbsp;% mehr. Mögliche Folgen (in absteigender Häuf
 
 - Der Zauber funktioniert, aber nachfolgende Sprüche werden viel teurer.
 - Alle Aura geht verloren, der Zauber funktioniert oder auch nicht.
-- Der Zauber funktioniert nicht und du wirst zur [Kröte] für 2 oder mehr Wochen.
+- Der Zauber funktioniert nicht und du wirst zur [Kröte][toad-de-id] für 2 oder mehr Wochen.
 - Der Zauber funktioniert nicht und es gibt einen speziellen Effekt.
 
 Spezielle Effekte betreffen vor allem Gwyrrd (wütende Ents entstehen) und Draig (Bauernmobs oder andere Folgen).

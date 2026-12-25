@@ -62,7 +62,7 @@ Pro Schicht gib es gerade mal ein Adamantium, so es überhaupt Adamantium in der
 
 ## Abbau von Rohstoffen
 
-Beim Abbau aller Rohstoffe ist zu beachten, dass bewachende Einheiten den Abbau verhindern, wenn die bewachende Partei weder ` `[`HELFE BEWACHE`][cmd-help-de-id] oder [`HELFE ALLES`][cmd-help-de-id] zur eigenen Partei gesetzt hat oder die abbauende Einheit oder Partei [kontaktiert].
+Beim Abbau aller Rohstoffe ist zu beachten, dass bewachende Einheiten den Abbau verhindern, wenn die bewachende Partei weder ` `[`HELFE BEWACHE`][cmd-help-de-id] oder [`HELFE ALLES`][cmd-help-de-id] zur eigenen Partei gesetzt hat oder die abbauende Einheit oder Partei [kontaktiert][cmd-contact-de-id].
 Dies gilt nicht, wenn die bewachende Einheit die Produzenten nicht sieht, beispielsweise weil diese [getarnt][stealth-de-id] sind.
 
 [](){ #about-mining-de-id }
@@ -101,7 +101,7 @@ Bereits eingefangene Pferde vermehren sich nur, wenn eine Einheit mit dem Talent
 
 Spielererfahrung (Solthar):
 
-Die maximale Anzahl Pferde in einer Region entspricht der Anzahl der [Arbeitsplätze] / 10.
+Die maximale Anzahl Pferde in einer Region entspricht der Anzahl der [Arbeitsplätze][cmd-work-de-id] / 10.
 
 In einer relativ leeren Region vermehren sie sich mit ca. 4&nbsp;%.
 Je näher sie dem Limit kommen, desto langsamer das Wachstum.

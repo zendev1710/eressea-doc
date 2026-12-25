@@ -155,7 +155,7 @@ Im folgenden werden einige typische Lehrer-Schüler-Ketten vorgestellt und bespr
   Die zweite Ebene 3 Einheiten mit 5-facher Grösse, die dritte Ebene 3 Einheiten 25-facher Grösse.
   Von den Zwischenebenen lehrt jeweils eine Einheit und 2 werden gelehrt.
   In der oberste Ebene Lehrt einer und die anderen 5 Einheiten lernen ohne Lehrer, dafür mit Gehirnschmalz und/oder Akademie.
-- **Lernen von zwei Talenten** -- Kampfeinheiten (S) lernen in der Regel zwei Talente, ihr [Waffentalent] und [Ausdauer][skill-endurance-de-id].
+- **Lernen von zwei Talenten** -- Kampfeinheiten (S) lernen in der Regel zwei Talente, ihr [Waffentalent][combat-skills-de-id] und [Ausdauer][skill-endurance-de-id].
   Es erweist sich als sinnvoll dafür auch verschiedene Lehrer (L\_K,L\_A) zu verwenden.
   Prinzipiell hat man zwei Möglichkeiten: Die Lehrer sind Spezialisten und lernen nur ein Talent.
   Das ist zwar von der Lerngeschwindigkeit her günstiger, dafür sind solche Spezialisten im Kampffall sehr anfällig (bzw. nicht zu gebrauchen).

@@ -21,7 +21,7 @@ The computer report (CR) is a file that is understood by tools such as [Magellan
 We recommend that beginners make their first moves with the normal report and a text editor.  
 The first few commands are rarely more than a dozen lines, and you don't need a tool like Magellan to create them.  
 
-On the contrary, because these tools are designed for managing large factions with hundreds of [units], they have a lot of features that tend to be confusing at first.
+On the contrary, because these tools are designed for managing large factions with hundreds of [units][units-id], they have a lot of features that tend to be confusing at first.
 It could distract from the important information that is easier to see in the normal report.  
 
 ## Long and short orders
@@ -29,7 +29,7 @@ It could distract from the important information that is easier to see in the no
 A unit can only perform one [long order][short-and-long-orders-id] per week, but can perform any number of short ones.  
 
 !!! warning "Danger"
-    [Combat] can be a long action, even if you haven't attacked yourself.  
+    [Combat][war-id] can be a long action, even if you haven't attacked yourself.  
 
 ## Battle
 

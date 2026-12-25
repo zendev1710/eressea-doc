@@ -106,7 +106,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 <!-- cspell:enable -->
 
 :   Crée un esprit gardien qui empêche l'exploitation du fer et des métaux dans les glaciers et les montagnes par des factions non alliées (`HELP GUARD`) tant qu'il garde la région.  
-    Le [Gardien de la Montagne] est lié au lieu de l'invocation.
+    Le [Gardien de la Montagne][mountain-guard-fr-id] est lié au lieu de l'invocation.
 
 | Composants | Niv. |  Type  | Rang | B |              D               |
 |:----------:|:----:|:------:|:----:|:-:|:----------------------------:|
@@ -300,7 +300,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 *Create An Amulet of True Sight (EN), Erschaffe ein Amulett des wahren Sehens (DE)*.
 <!-- cspell:enable -->
 
-:   Le sort permet à un mage de créer une [amulette de vision décuplée].  
+:   Le sort permet à un mage de créer une [amulette de vision décuplée][amulet-of-true-sight-fr-id].  
     L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
     Cependant, les unités qui utilisent leur compétence de [discrétion][skill-stealth-fr-id]{title="Stealth"} pour se cacher ne sont toujours pas détectées.
 

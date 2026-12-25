@@ -36,7 +36,7 @@ Ein Zug ähnelt einem Computerprogramm, damit der *Server*, das Computerprogramm
 Der Zugrhythmus liegt bei einer Woche, ZAT (Zug-Abgabe-Termin) ist jeweils Samstag Abend 21:00 Uhr (CET).  
 Als Antwort auf deinen Zug bekommst du einen *Report*, der den Zustand der Welt enthält, soweit er deiner Partei bekannt ist.  
 Die Auswertung besteht aus mehreren Teilen: Einem [NR][nr-de-id] (Normalreport), der den Report in einer für Menschen gut lesbaren Form darstellt.  
-Einem [CR][cr-de-id] (Computerreport), der die gleichen Informationen, aber in einer computerlesbaren Form darstellt, mit der [was-man-bei-der-eingabe-beachten-muss] gut zurechtkommen.  
+Einem [CR][cr-de-id] (Computerreport), der die gleichen Informationen, aber in einer computerlesbaren Form darstellt, mit der [Was man bei der Eingabe beachten muss][what-you-need-to-consider-when-entering-data-de-id] gut zurechtkommen.  
 Und einer [Zugvorlage][orders-de-id], die als Schablone für deinen nächsten Zug dienen kann.  
 Außerdem kann es noch einen [Wochenbericht][weekly-report-de-id] geben, der ein paar Statistiken über den Zustand des Spiels enthält.  
 Und manchmal den [Xontormia Express], eine Zeitung, die Beiträge von Spielenden aus Sicht der Spielwelt enthält.

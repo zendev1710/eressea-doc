@@ -72,19 +72,19 @@ So kann man durch Holzfällen einen Wald zu einer Ebene machen oder umgekehrt du
 
 <div class="sortable" markdown="1">
 
-| Gelände     | max. Anzahl Arbeitsplätze | Mindestanzahl Arbeitsplätze (trotz vieler Bäume) | Steine für Straße (je Richtung) | mögliche Kräuter                                                                        |
-|-------------|--------------------------:|--------------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------|
-| [Berge]     |                1&nbsp;000 | 100                                              | 250                             | Steinbeißer, Spaltwachs, Höhlenglimm                                                    |
-| [Ebene]     |               10&nbsp;000 | 200                                              | 50                              | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb |
-| [Wald]      |               10&nbsp;000 | 200                                              | 50                              | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb |
-| [Gletscher] |                       100 | 10                                               | 250                             | Eisblume, Weißer Wüterich, Schneekristall                                               |
-| [Hochland]  |                4&nbsp;000 | 200                                              | 100                             | Windbeutel, Fjordwuchs, Alraune                                                         |
-| [Sumpf]     |                2&nbsp;000 | 200                                              | 75                              | Gurgelkraut, Knotiger Saugwurz, Blasenmorchel                                           |
-| [Vulkan]    |                       500 | 50                                               | 250                             | --                                                                                      |
+| Gelände                     |   max. Anzahl Arbeitsplätze | Mindestanzahl Arbeitsplätze (trotz vieler Bäume)   | Steine für Straße (je Richtung)   | mögliche Kräuter                                                                          |
+| --------------------------- | --------------------------: | -------------------------------------------------- | --------------------------------- | ----------------------------------------------------------------------------------------- |
+| [Berge][mountain-de-id]     |                  1&nbsp;000 | 100                                                | 250                               | Steinbeißer, Spaltwachs, Höhlenglimm                                                      |
+| [Ebene][plain-de-id]        |                 10&nbsp;000 | 200                                                | 50                                | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb   |
+| [Wald][forest-de-id]        |                 10&nbsp;000 | 200                                                | 50                                | Flachwurz, Würziger Wagemut, Eulenauge, Grüner Spinnerich, Blauer Baumringel, Elfenlieb   |
+| [Gletscher][glacier-de-id]  |                         100 | 10                                                 | 250                               | Eisblume, Weißer Wüterich, Schneekristall                                                 |
+| [Hochland][highlands-de-id] |                  4&nbsp;000 | 200                                                | 100                               | Windbeutel, Fjordwuchs, Alraune                                                           |
+| [Sumpf][swamp-de-id]        |                  2&nbsp;000 | 200                                                | 75                                | Gurgelkraut, Knotiger Saugwurz, Blasenmorchel                                             |
+| [Vulkan][volcano-de-id]     |                         500 | 50                                                 | 250                               | --                                                                                        |
 
 </div>
 
-Wird die Zahl vorhandener Arbeitsplätze überschritten, wird es für die Bauern sehr schwierig den benötigen Wochenlohn zu erwirtschaften - auch Bauern brauchen jede Runde 10 Silber um zu überleben, die sie durch [Arbeit] verdienen.  
+Wird die Zahl vorhandener Arbeitsplätze überschritten, wird es für die Bauern sehr schwierig den benötigen Wochenlohn zu erwirtschaften - auch Bauern brauchen jede Runde 10 Silber um zu überleben, die sie durch [Arbeit][cmd-work-de-id] verdienen.  
 Größere [Burgen][castles-de-id] geben zwar einen kleinen Bonus auf den Silberverdienst durch Arbeit in der Region, so dass eventuell die arbeitenden Bauern einige andere Bauern der Region mitversorgen können, aber das Risiko, dass Bauern sterben, zum Beispiel durch eine Pest, steigt enorm, wenn die Anzahl der verfügbaren Arbeitsplätze klein ist.  
 Des Weiteren können auch keine Spieler-Einheiten in dieser Region mehr arbeiten, sollten alle Arbeitsplätze belegt sein.  
 
@@ -92,15 +92,15 @@ Die Geländeart legt außerdem fest, welche [Kräuter][herbs-de-id] in der Regio
 Ein Alchemist wird aus unterschiedlichen Zutaten hilfreiche [Tränke][potions-de-id] brauen können.  
 Manche Kräuter gedeihen nur in Wüsten, andere brauchen das sumpfige Klima eines Moors, so gibt es für jedes Terrain Kräuter, die nur dort wachsen können.  
 Das dort wachsende Kraut kann allerdings nicht verändert werden.  
-Selbst wenn alle Kräuter aus der Region gezupft wurden, kann nur das ursprünglich dort wachsende Kraut wieder [angepflanzt] werden.  
+Selbst wenn alle Kräuter aus der Region gezupft wurden, kann nur das ursprünglich dort wachsende Kraut wieder [angepflanzt][cmd-plant-de-id] werden.  
 Im Zweifelsfall muss man ausprobieren, welches Kraut jemals hier gewachsen ist.  
 In Vulkanen wachsen generell keine Kräuter.  
 
-In jeder Region können [Straßen] gebaut werden.  
+In jeder Region können [Straßen][roads-de-id] gebaut werden.  
 Die Kosten variieren je nach Terrain.  
-Außerdem ist Straßenbau in Gletschern, Sümpfen und Wüsten nur möglich, wenn dort [spezielle Gebäude] stehen.  
+Außerdem ist Straßenbau in Gletschern, Sümpfen und Wüsten nur möglich, wenn dort [spezielle Gebäude][other-buildings-de-id] stehen.  
 
-Zusätzlich bestimmt die Geländeart, welche [Ressourcen] in der Region mit welcher Chance vorkommen können.  
+Zusätzlich bestimmt die Geländeart, welche [Ressourcen][resources-de-id] in der Region mit welcher Chance vorkommen können.  
 So findet man in Bergen und Gletschern, in denen bisher keine Rohstoffe abgebaut wurden, stets Eisen und Steine bereits auf Abbaustufe 1.  
 Berge haben jedoch stets deutlich mehr Rohstoffe als ein Gletscher.  
 In einem Vulkan findet ein Steinbauer mit 50&nbsp;% Chance Steine auf Abbautiefe 1, ebenso wird ein Bergbauer nur mit 50&nbsp;% Chance Eisen dort auf Stufe 1 finden.  
@@ -120,7 +120,7 @@ Neben Eisen und Steinen gibt es auch noch das deutlich seltenere Metall Laen.
 Wenn ein Berg, Gletscher oder Vulkan Laen beheimatet, dann findet man es ab Abbautiefe 7.  
 In anderen Regionstypen kann man mit Glück auch Laen finden, dann aber eventuell erst auf Abbaustufe 7 bis 10.  
 Man benötigt also einen Geologen mit Bergbau 5 um Laen in jeder Landregion ausschließen zu können.  
-Wenn man großes Glück hatte und eine Region mit Laen gefunden hat, benötigt man zum Abbau allerdings noch ein [Bergwerk].  
+Wenn man großes Glück hatte und eine Region mit Laen gefunden hat, benötigt man zum Abbau allerdings noch ein [Bergwerk][buildings-mine-de-id].  
 
 <div class="lore-dialogue">
 Selen blickte zur jungen Katze Rahel, die sich offensichtlich bemühte sich all die Zahlen und Daten einzuprägen.
@@ -137,7 +137,7 @@ Für die nachfolgende Region werden die Infos ausführlich erläutert:
 
 `Vîpot (3,-4), Wüste, 0/1 Bäume, 22 Steine/3, 190 Bauern, 5765 Silber, 36 Pferde.`
 
-Die Region trägt den Namen "Vîpot" und hat die Koordinaten (3,-4) vom [URSPRUNG] der Partei aus gesehen.  
+Die Region trägt den Namen "Vîpot" und hat die Koordinaten (3,-4) vom [`URSPRUNG`][cmd-origin-de-id] der Partei aus gesehen.  
 Ein anderer Spieler - mit einem anderen URSPRUNG - kennt dieselbe Region unter demselben Namen aber mit anderen Koordinaten.  
 Der Regionstyp ist Wüste.  
 In einer Wüste gibt es maximal 500 freie Arbeitsplätze.  
@@ -149,21 +149,21 @@ Damit verbleiben aktuell in der Region 306 freie Arbeitsplätze.
 
 In der Region leben 36 wilde Pferde.  
 Pferde haben keinen Einfluss auf die verfügbare Anzahl Arbeitsplätze.  
-Mit dem Talent [Pferdedressur] kann man die Pferde einfangen und zum Beispiel für den [Transport] von Waren benutzen oder Kämpfer damit ausrüsten, die dann im Kampf den [Pferdebonus] bekommen können, wenn sie mindestens Reiten 2 beherrschen.  
+Mit dem Talent [Pferdedressur][skill-taming-de-id] kann man die Pferde einfangen und zum Beispiel für den [Transport][horse-and-carriage-de-id] von Waren benutzen oder Kämpfer damit ausrüsten, die dann im Kampf den [Pferdebonus][horse-bonus-de-id] bekommen können, wenn sie mindestens Reiten 2 beherrschen.  
 
 Außerdem gibt es Steine in Vîpot, dies trifft nicht auf jede Wüste zu, kommt aber ab und zu vor.  
 Aktuell gibt es 22 Steine auf Abbaustufe 3.  
 Um dieses Steinvorkommen zu entdecken, ist ein Geologe mit mindestens Steinbau 2 nötig (Hinweis: Mit Steinbau 2 kann man Steinvorkommen bis maximal Abbaustufe 4 sehen).  
 Um tatsächlich Steine abzubauen, muss die Einheit jedoch Steinbau 3 beherrschen.  
 
-Man kann im Prinzip in jeder Landregion [Straßen] bauen, um die Reisegeschwindigkeit über Land zu erhöhen.  
+Man kann im Prinzip in jeder Landregion [Straßen][roads-de-id] bauen, um die Reisegeschwindigkeit über Land zu erhöhen.  
 Für die Wüste Vîpot benötigt man 100 Steine um eine Straße in eine der 6 Himmelsrichtungen (W, NW, NO, O, SO, SW) zu bauen.  
 Außerdem muss in der Nachbarregion ebenfalls eine ausgebaute Straße in Richtung Vîpot existieren, damit es eine geschlossene Straßenverbindung gibt.  
-Da es sich bei Vîpot aber um eine Wüste handelt benötigt man zusätzlich eine voll ausgebaute [Karawanserei].  
+Da es sich bei Vîpot aber um eine Wüste handelt benötigt man zusätzlich eine voll ausgebaute [Karawanserei][buildings-caravanserai-de-id].  
 Eine Wüste ist also nicht unbedingt die erste Wahl um ein Straßennetz zu erbauen, kann aber je nach Geographie der Insel auch hier eine lohnende Investition sein.  
 
 Die Zeile beinhaltet zudem noch den aktuellen Stand des Regionssilbers.  
-Dieser Betrag ist wichtig um abschätzen zu können, wie es um die Versorgung der Bauern steht und wie viel Silber Spielereinheiten hier durch Unterhaltung oder Steuereintreiben [verdienen] können.  
+Dieser Betrag ist wichtig um abschätzen zu können, wie es um die Versorgung der Bauern steht und wie viel Silber Spielereinheiten hier durch Unterhaltung oder Steuereintreiben [verdienen][income-de-id] können.  
 
 ## Die Regionen Eresseas
 
@@ -173,7 +173,7 @@ Selen deutete auf die aufgeschlagene Seite.
 Rahel sah nur einen Moment angestrengt hin, bevor sie begann.
 </div>
 
-Im Report werden alle Regionen, in denen man eine Einheit hat, durch die man gereist ist oder Ozean-Regionen, die man von einem [Leuchtturm] erblickt hat, aufgeführt:.
+Im Report werden alle Regionen, in denen man eine Einheit hat, durch die man gereist ist oder Ozean-Regionen, die man von einem [Leuchtturm][buildings-lighthouse-de-id] erblickt hat, aufgeführt:.
 
 `Tetos (-1,0), Ebene, 1042 Bauern, 73/5 Bäume, 10953 Silber, 132 Pferde. Im Nordwesten der Region liegt der Wald von Faldorn (-2,1), im Nordosten die Ebene von Litforuvys (-1,1), im Osten die Ebene von Tumyvesfod (0,0), im Südosten der Sumpf von Titymovut (0,-1), im Südwesten die Ebene von Livedfir (-1,-1) und im Westen das Gebirge von Nipevan (-2,0).`
 
@@ -185,7 +185,7 @@ Und es ist auch vermerkt, wie viele Bäume und Reittiere in dem Landstrich gefun
 Steine und Eisen wurden dort bisher nicht entdeckt."
 </div>
 
-Die in der Region lebenden Bauern können mit dem Befehl [REKRUTIERE] in die eigene Partei rekrutiert werden, die Bäume und Pferde mit dem Befehl [MACHE] eingeschlagen bzw. gezähmt werden.  
+Die in der Region lebenden Bauern können mit dem Befehl [`REKRUTIERE`][cmd-recruit-de-id] in die eigene Partei rekrutiert werden, die Bäume und Pferde mit dem Befehl [`MACHE`][cmd-make-de-id] eingeschlagen bzw. gezähmt werden.  
 
 <div class="lore-dialogue">
 — "Sehr gut, Rahel. Und was steht in den Zeilen darunter vermerkt?"
@@ -218,10 +218,10 @@ In dem Abschnitt darunter ist vermerkt, wie viel Silber die Bewohner der Region 
 In den letzten Zeilen ist dann vermerkt, wie viele Personen unseres Volkes sich dort aufhalten, und was sie mit sich führen."
 </div>
 
-Bei Luxusgüter steht die Anzahl von Luxusgütern, die zum "Listenpreis" (siehe auch [Handel]), von den Bauern ver- bzw. gekauft werden.  
+Bei Luxusgüter steht die Anzahl von Luxusgütern, die zum "Listenpreis" (siehe auch [Handel][silver-trade-de-id]), von den Bauern ver- bzw. gekauft werden.  
 Werden mehr Güter gehandelt, verändert sich der Preis, unter Umständen dauerhaft!
 
-Näheres dazu siehe im Kapitel [Handel].  
+Näheres dazu siehe im Kapitel [Handel][silver-trade-de-id].  
 
 <div class="lore-dialogue">
 — "Ausgezeichnet, Rahel. Was du da vor dir siehst, ist ein vollständiger Bericht.

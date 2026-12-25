@@ -18,20 +18,20 @@ Cela permet même à un petit groupe de transporter des pierres, des marchandise
 
 ## Comment équiper mes troupes
 
-La meilleure armure est composée d'une [armure de plaques] et d'un bouclier.  
+La meilleure armure est composée d'une [armure de plaques][platemail-fr-id] et d'un bouclier.  
 Un calcul rapide montre qu'un guerrier équipé d'un bouclier, d'une armure et d'une épée pèse 6 lbs et est immobilisé.  
 C'est pourquoi, autrefois, les chevaliers avaient des écuyers – et dans Eressea, des chevaux.  
 
 Pour chaque tranche de 20 lbs de poids excédentaire, on équipe l'unité d'un cheval, et les troupes peuvent à nouveau se déplacer.  
 Comme [déjà mentionné][you-dont-always-have-to-be-able-to-ride-a-horse-fr-id], il n'est même pas nécessaire de savoir monter à cheval.  
-On peut également équiper 100 hommes de 70 armure de plaques et de 30 [cotte de mailles]; l'équipement de l'unité pèse alors exactement 540 lbs, soit sa capacité de charge maximale.  
+On peut également équiper 100 hommes de 70 armure de plaques et de 30 [cotte de mailles][chainmail-fr-id]; l'équipement de l'unité pèse alors exactement 540 lbs, soit sa capacité de charge maximale.  
 
 !!! note
     Si l'adversaire inflige des dégâts très élevés par coup, il peut être préférable de remplacer l'armure de plates par une cotte de mailles, voire de l'omettre complètement, car sinon la probabilité de coup plus élevée n'est pas compensée par la protection de l'armure.
 
 ## Que doivent apprendre mes troupes ?
 
-Les troupes apprennent l'[endurance][skill-endurance-fr-id]{title="Endurance"} et la [maîtrise des armes].  
+Les troupes apprennent l'[endurance][skill-endurance-fr-id]{title="Endurance"} et la [maîtrise des armes][combat-skills-fr-id].  
 Selon le peuple, il arrive un moment où il est plus avantageux d'apprendre l'endurance que la maîtrise des armes.  
 Finalement, chaque nouveau niveau de maîtrise des armes coûte autant de temps d'apprentissage que plusieurs niveaux d'endurance.  
 Vous pouvez calculer quand ce point est atteint, ou vous baser sur la maîtrise des armes de vos ennemis – car il est absolument crucial de ne pas prendre beaucoup de retard sur eux.  

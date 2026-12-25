@@ -6,7 +6,7 @@
 
 # Talente
 
-Eine der wesentlichen Eigenschaften, die [Einheiten] in Eressea definieren, sind ihre Talente.  
+Eine der wesentlichen Eigenschaften, die [Einheiten][units-de-id] in Eressea definieren, sind ihre Talente.  
 Alle Mitglieder einer Einheit haben dieselben Talente.  
 Jedes Talent hat eine Stufe.  
 Je höher die Stufe desto besser kann die Einheit das Talent benutzen.  

@@ -19,24 +19,24 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 <div class="sortable" markdown="1">
 
-| Gebäude                                      | Baukosten |      |       |        | Talent |  Unterhalt |            | Max.  | Kapazität   |
-|----------------------------------------------|-----------|------|-------|--------|--------|-----------:|------------|-------|-------------|
-|                                              | Stein     | Holz | Eisen | Silber |        |     Silber | Ressourcen |       |             |
-| [Leuchtturm][buildings-lighthouse-de-id]     | 2         | 1    | 1     | 100    | 3      |        100 | --         | keins | 4 Einheiten |
-| [Bergwerk][buildings-mine-de-id]             | 5         | 10   | 1     | 250    | 4      |        500 | --         | keins | Größe       |
-| [Steinbruch][buildings-quarry-de-id]         | 1         | 5    | 1     | 250    | 2      |        250 | --         | keins | Größe       |
-| [Sägewerk][buildings-sawmill-de-id]          | 5         | 5    | 3     | 200    | 3      |        250 | --         | keins | Größe       |
-| [Schmiede][buildings-smithy-de-id]           | 5         | 5    | 2     | 200    | 3      |        300 | 1 Holz     | keins | Größe       |
-| [Pferdezucht][buildings-stable-de-id]        | 2         | 4    | 1     | 100    | 2      |        150 | --         | keins | Größe       |
-| [Hafen][buildings-harbour-de-id]             | 5         | 5    | --    | 250    | 3      |        250 | --         | 25    | Größe       |
-| [Karawanserei][buildings-caravanserai-de-id] | 1         | 5    | 1     | 500    | 2      | 3&nbsp;000 | 2 Pferde   | 10    | Größe       |
-| [Akademie][buildings-academy-de-id]          | 5         | 5    | 1     | 500    | 3      | 1&nbsp;000 | --         | 25    | Größe       |
-| [Magierturm][buildings-mage-tower-de-id]\*   | 5         | 3    | 3     | 500    | 5      | 1&nbsp;000 | --         | 50    | 2 Personen  |
-| [Damm][buildings-dam-de-id]                  | 5         | 10   | 1     | 500    | 4      | 1&nbsp;000 | 3 Holz     | 50    | Größe       |
-| [Tunnel][buildings-tunnel-de-id]             | 10        | 5    | 1     | 300    | 6      |        100 | 2 Stein    | 100   | Größe       |
-| [Taverne][buildings-inn-de-id]               | 4         | 3    | 1     | 200    | 2      |   5\*Größe | --         | keins | Größe       |
-| [Monument][buildings-monument-de-id]         | 1         | 1    | 1     | 400    | 4      |         -- | --         | keins | Größe       |
-| [Steinkreis]                                 | 5         | 5    | --    | --     | 2      |         -- | --         | 100   | 3 Personen  |
+| Gebäude                                        | Baukosten   |        |         |          | Talent   |    Unterhalt |              | Max.    | Kapazität     |
+| ---------------------------------------------- | ----------- | ------ | ------- | -------- | -------- | -----------: | ------------ | ------- | ------------- |
+|                                                | Stein       | Holz   | Eisen   | Silber   |          |       Silber | Ressourcen   |         |               |
+| [Leuchtturm][buildings-lighthouse-de-id]       | 2           | 1      | 1       | 100      | 3        |          100 | --           | keins   | 4 Einheiten   |
+| [Bergwerk][buildings-mine-de-id]               | 5           | 10     | 1       | 250      | 4        |          500 | --           | keins   | Größe         |
+| [Steinbruch][buildings-quarry-de-id]           | 1           | 5      | 1       | 250      | 2        |          250 | --           | keins   | Größe         |
+| [Sägewerk][buildings-sawmill-de-id]            | 5           | 5      | 3       | 200      | 3        |          250 | --           | keins   | Größe         |
+| [Schmiede][buildings-smithy-de-id]             | 5           | 5      | 2       | 200      | 3        |          300 | 1 Holz       | keins   | Größe         |
+| [Pferdezucht][buildings-stable-de-id]          | 2           | 4      | 1       | 100      | 2        |          150 | --           | keins   | Größe         |
+| [Hafen][buildings-harbour-de-id]               | 5           | 5      | --      | 250      | 3        |          250 | --           | 25      | Größe         |
+| [Karawanserei][buildings-caravanserai-de-id]   | 1           | 5      | 1       | 500      | 2        |   3&nbsp;000 | 2 Pferde     | 10      | Größe         |
+| [Akademie][buildings-academy-de-id]            | 5           | 5      | 1       | 500      | 3        |   1&nbsp;000 | --           | 25      | Größe         |
+| [Magierturm][buildings-mage-tower-de-id]\*     | 5           | 3      | 3       | 500      | 5        |   1&nbsp;000 | --           | 50      | 2 Personen    |
+| [Damm][buildings-dam-de-id]                    | 5           | 10     | 1       | 500      | 4        |   1&nbsp;000 | 3 Holz       | 50      | Größe         |
+| [Tunnel][buildings-tunnel-de-id]               | 10          | 5      | 1       | 300      | 6        |          100 | 2 Stein      | 100     | Größe         |
+| [Taverne][buildings-inn-de-id]                 | 4           | 3      | 1       | 200      | 2        |     5\*Größe | --           | keins   | Größe         |
+| [Monument][buildings-monument-de-id]           | 1           | 1      | 1       | 400      | 4        |           -- | --           | keins   | Größe         |
+| [Steinkreis][buildings-stonecircle-de-id]      | 5           | 5      | --      | --       | 2        |           -- | --           | 100     | 3 Personen    |
 
 </div>
 

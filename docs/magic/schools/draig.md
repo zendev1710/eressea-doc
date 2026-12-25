@@ -237,9 +237,9 @@ With the help of this spell, the mage can transfer his own aura at a ratio of 2:
 :   This elemental summoning calls a fire fiend, a creature from the deepest hell.  
     The demon will eagerly rush into the forests of a region and set them ablaze.
 
-|     Components     | Lvl |  Type  | Rank | Ship |            Dist.             |
-|:------------------:|:---:|:------:|:----:|:----:|:----------------------------:|
-| 50 aura, 1 [huile] | 10  | Normal |  5   |      | :material-check:{ .success } |
+|        Components        |  Lvl  |   Type   |  Rank  |  Ship  |             Dist.              |
+| :----------------------: | :---: | :------: | :----: | :----: | :----------------------------: |
+| 50 aura, 1 [oil][oil-id] |  10   |  Normal  |   5    |        |  :material-check:{ .success }  |
 
 `CAST [REGION x y] "Fire Fiend"`  
 
@@ -299,9 +299,9 @@ With the help of this spell, the mage can transfer his own aura at a ratio of 2:
 :   "And so rub the blood of a fierce fighter into the steel of the blade and begin the invocation of the Spheres of Chaos.  
     And if you have done everything to please them, they will send one of their own to imbue the sword with his power..."
 
-|                         Components                          | Lvl |  Type  | Rank |             Ship             | Dist. |
-|:-----------------------------------------------------------:|:---:|:------:|:----:|:----------------------------:|:-----:|
-| 100 aura, 1 [berserkers blood], 1 [sword], 1 permanent aura | 12  | Normal |  5   | :material-check:{ .success } |       |
+|                                             Components                                             |  Lvl  |   Type   |  Rank  |              Ship              |  Dist.  |
+| :------------------------------------------------------------------------------------------------: | :---: | :------: | :----: | :----------------------------: | :-----: |
+| 100 aura, 1 [berserkers blood][potions-berserkers-blood-id], 1 [sword][sword-id], 1 permanent aura |  12   |  Normal  |   5    |  :material-check:{ .success }  |         |
 
 `CAST "Create A Flaming Sword"`  
 

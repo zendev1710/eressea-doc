@@ -43,7 +43,7 @@ Die Befehle von Eressea werden in einer festen Reihenfolge ausgewertet. Befehle,
 33. [`VERKAUFE`][cmd-sell-de-id] \*
 34. [`BEKLAUE`][cmd-steal-de-id] \*
 35. Schiffe mit mangelnder Besatzung nehmen Schäden
-36. `BETRETE`[cmd-enter-de-id]; 4. Versuch
+36. [`BETRETE`][cmd-enter-de-id]; 4. Versuch
 37. [`NACH`][cmd-move-de-id] und [`ROUTE`][cmd-route-de-id], dabei wird auch [`FAHRE`][cmd-ride-de-id] und [`TRANSPORTIERE`][cmd-carry-de-id] ausgeführt und Verfolger folgen
 38. [`BEWACHE`][cmd-guard-de-id] an; das geht nur, wenn die Einheit sich nicht bewegt hat
 39. Schiffe treiben auf hoher See

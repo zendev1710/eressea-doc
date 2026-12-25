@@ -6,7 +6,7 @@
 
 # Magellan
 
-[Magellan] is a full client for Eressea.  
+[Magellan][magellan-id] is a full client for Eressea.  
 You can use it to display your map, search, give orders, and all you have to do is leave the program to write emails to your allies.  
 Almost. Magellan undergoes sporadic development, mainly when there are changes to the server.  
 

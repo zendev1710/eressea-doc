@@ -184,9 +184,9 @@
 :   These magic runes allow a ship with a capacity of up to 50 weight units to fly for a week and allow the ship to cross land.  
     The enchanted ink's components include a windbag and a snowcrystal petal.
 
-|                     Components                      | Lvl |  Type  | Rank |             Ship             | Dist. |
-|:---------------------------------------------------:|:---:|:------:|:----:|:----------------------------:|:-----:|
-| 10 aura, 1 [gousse], 1 [pétale de cristal de neige] |  6  | Normal |  5   | :material-check:{ .success } |       |
+|                                        Components                                         |  Lvl  |   Type   |  Rank  |              Ship              |  Dist.  |
+| :---------------------------------------------------------------------------------------: | :---: | :------: | :----: | :----------------------------: | :-----: |
+| 10 aura, 1 [windbag][herbs-windbag-id], 1 [snowcrystal petal][herbs-snowcrystal-petal-id] |   6   |  Normal  |   5    |  :material-check:{ .success }  |         |
 
 `CAST Airship <ship-id>`  
 

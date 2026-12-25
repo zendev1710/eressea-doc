@@ -168,7 +168,7 @@
 
 `ZAUBERE [STUFE n] 'Astraler Ruf' <x> <y> <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-### Erschaffe ein [Amulett des wahren Sehens]
+### Erschaffe ein [Amulett des wahren Sehens][amulet-of-true-sight-de-id]
 
 :   Der Spruch ermöglicht es einem Magier, ein Amulett des Wahren Sehens zu erschaffen.  
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
@@ -180,7 +180,7 @@
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
-### Erschaffe einen [Ring der Unsichtbarkeit]
+### Erschaffe einen [Ring der Unsichtbarkeit][ring-of-invisibility-de-id]
 
 :   Mit diesem Spruch kann der Zauberer einen Ring der Unsichtbarkeit erschaffen.  
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  
@@ -198,9 +198,9 @@
     Damit kann dann auch Land überquert werden.  
     Für die Farbe der Runen muss eine spezielle Tinte aus einem Windbeutel und einem Schneekristall angerührt werden.  
 
-|               Komponenten               | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:---------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:------|
-| 10 aura, 1 [gousse], 1 [schneekristall] |   6   | Normal |  5   | :material-check:{ .success } |       |
+|                                           Komponenten                                           |  Stufe  |   Art    |  Rang  |             Schiff             | Fern.   |
+| :---------------------------------------------------------------------------------------------: | :-----: | :------: | :----: | :----------------------------: | :------ |
+| 10 aura, 1 [Windbeutel][herbs-windbag-de-id], 1 [schneekristall][herbs-snowcrystal-petal-de-id] |    6    |  Normal  |   5    |  :material-check:{ .success }  |         |
 
 `ZAUBERE Luftschiff <Schiff-Nr>`  
 
@@ -227,7 +227,9 @@
 
 ## Stufe 7
 
-### Erschaffe [Antimagiekristall]
+[](){ #t-create-an-antimagic-crystal-de-id }
+
+### Erschaffe [Antimagiekristall][antimagic-crystal-de-id]
 
 :   Mit Hilfe dieses Zauber entzieht der Magier einem Quarzkristall all seine magischen Energien.  
     Der Kristall wird dann, wenn er zu feinem Staub zermahlen und verteilt wird, die beim Zaubern freigesetzten magischen Energien aufsaugen und die Kraft aller Zauber reduzieren, welche in der betreffenden Woche in der Region gezaubert werden.  
@@ -297,7 +299,7 @@
 
 `KAMPFZAUBER [STUFE n] Beschleunigung`  
 
-### Erschaffe einen [Ring der Macht]
+### Erschaffe einen [Ring der Macht][ring-of-power-de-id]
 
 :   Dieses mächtige Ritual erschafft einen Ring der Macht.  
     Ein Ring der Macht erhöht die Stärke jedes Zaubers, den sein Träger zaubert, als wäre der Magier eine Stufe besser.  
@@ -320,7 +322,7 @@
 
 `ZAUBERE 'Blick in die Realität'`  
 
-### Erschaffe einen [Beutel des Negativen Gewichts]
+### Erschaffe einen [Beutel des Negativen Gewichts][sack-of-holding-de-id]
 
 :   Dieser Beutel umschließt eine kleine Dimensionsfalte, in der bis zu 200 Gewichtseinheiten transportiert werden können, ohne dass sie auf das Traggewicht angerechnet werden.  
     Pferde und andere Lebewesen sowie besonders sperrige Dinge (Wagen und Katapulte) können nicht in dem Beutel transportiert werden.  

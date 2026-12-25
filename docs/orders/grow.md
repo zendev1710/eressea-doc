@@ -30,5 +30,3 @@ It is not possible to change herb types of a region, the unit always tries to pl
 - [`PLANT`][cmd-plant-id] (for herbs, trees or seeds).
 
 <!-- From [https://wiki.eressea.de/index.php?title=GROW/en&oldid=14482] -->
-
-cmd-plant-id]: [cmd-plant-id]]

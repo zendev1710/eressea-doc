@@ -139,51 +139,51 @@ Aucune ressource n'est nécessaire pour cela.
 
 <div class="sortable" markdown="1">
 
-| Objet                                                                    | compétence                                                                  | min. |           ressources | Poids |
-|--------------------------------------------------------------------------|-----------------------------------------------------------------------------|-----:|---------------------:|------:|
-| [Silver]                                                                 | -                                                                           |    - |                    - |  0,01 |
-| [Baume][balm-fr-id]{title="Balm"}                                        | [Commerce][skill-trade-fr-id]{title="Trade"}                                |   T1 |                    - |     2 |
-| [Encens][incense-fr-id]{title="Incense"}                                 | [Commerce][skill-trade-fr-id]{title="Trade"}                                |   T1 |                    - |     2 |
-| [Gemme][gem-fr-id]{title="Gem"}                                          | [Commerce][skill-trade-fr-id]{title="Trade"}                                |   T1 |                    - |     1 |
-| [Huile][oil-fr-id]{title="Oil"}                                          | [Commerce][skill-trade-fr-id]{title="Trade"}                                |   T1 |                    - |     3 |
-| [Myrrhe][myrrh-fr-id]{title="Myrrh"}                                     | [Commerce][skill-trade-fr-id]{title="Trade"}                                |   T1 |                    - |     2 |
-| [Soie][silk-fr-id]{title="Silk"}                                         | [Commerce][skill-trade-fr-id]{title="Trade"}                                |   T1 |                    - |     3 |
-| [Épice][spice-fr-id]{title="Spice"}                                      | [Commerce][skill-trade-fr-id]{title="Trade"}                                |   T1 |                    - |     2 |
-| [Plantes][herbs-fr-id]{title="Herbs"}                                    | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"}                   |   T1 |                    - |     0 |
-| [Graine][seeds-fr-id]{title="Seeds"}                                     | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"}                   |   T3 |                    - |   0,1 |
-| [Graine de mallorn][mallornseeds-fr-id]{title="Mallornseeds"}            | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"}                   |   T4 |                    - |   0,1 |
-| [Bois][wood-fr-id]{title="Wood"}                                         | [Sylviculture][skill-forestry-fr-id]{title="Forestry"}                      |   T1 |                    - |     5 |
-| [Mallorn][mallorn-fr-id]{title="Mallorn"}                                | [Sylviculture][skill-forestry-fr-id]{title="Forestry"}                      |   T2 |                    - |     5 |
-| [Fer][iron-fr-id]{title="Iron"}                                          | [Extraction minière][skill-mining-fr-id]{title="Mining"}                    |   T1 |                    - |     5 |
-| [Laen][laen-fr-id]{title="Laen"}[^1]                                     | [Extraction minière][skill-mining-fr-id]{title="Mining"}                    |   T7 |                    - |     2 |
-| [Adamantium][adamantium-fr-id]{title="Adamantium"}[^1]                   | [Extraction minière][skill-mining-fr-id]{title="Mining"}                    |   T8 |                    - |     2 |
-| [Pierre][stone-fr-id]{title="Stone"}                                     | [Extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}           |   T1 |                    - |    60 |
-| [Munition][ammunition-fr-id]{title="Ammunition"}                         | [Extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}           |   T3 |             1 pierre |    10 |
-| [Cheval][horse-fr-id]{title="Horse"}                                     | [Apprivoisement][skill-taming-fr-id]{title="Taming"}                        |   T1 |                    - |    50 |
-| [Chariot][cart-fr-id]{title="Cart"}                                      | [Fabrication de chariots][skill-cartmaking-fr-id]{title="Cartmaking"}       |   T1 |               5 bois |    40 |
-| [Catapulte][weapon-catapult-fr-id]{title="Catapult"}                     | [Fabrication de chariots][skill-cartmaking-fr-id]{title="Cartmaking"}       |   T5 |              10 bois |   100 |
-| [Arc][weapon-bow-fr-id]{title="Bow"}                                     | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T2 |               1 bois |     1 |
-| [Javelot][spear-fr-id]{title="Spear"}                                    | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T2 |               1 bois |     1 |
-| [Lance][lance-fr-id]{title="Lance"}                                      | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T2 |               2 bois |     2 |
-| [Épée][sword-fr-id]{title="Sword"}                                       | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T3 |               1  fer |     1 |
-| [Arbalète][weapon-crossbow-fr-id]{title="Crossbow"}                      | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T3 |               1 bois |     1 |
-| [Hache de guerre][axe-fr-id]{title="Axe"}                                | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T3 |        1 fer, 1 bois |     2 |
-| [Hallebarde][halberd-fr-id]{title="Halberd"}                             | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T3 |        1 fer, 2 bois |     2 |
-| [Claymore][claymore-fr-id]{title="Claymore"}                             | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T4 |               2 fers |     2 |
-| [Arbalète en mallorn][mallorn-crossbow-fr-id]{title="Mallorn crossbow"}  | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T5 |            1 mallorn |     1 |
-| [Arc en mallorn][mallorn-bow-fr-id]{title="Mallorn bow"}                 | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T5 |            1 mallorn |     1 |
-| [Javelot en mallorn][mallorn-spear-fr-id]{title="Mallorn spear"}         | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T5 |            1 Mallorn |     1 |
-| [Lance en mallorn][mallorn-lance-fr-id]{title="Mallorn lance"}           | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T5 |            2 mallorn |     1 |
-| [Arc elfique][elven-bow-fr-id]{title="Elven bow"}[^2]                    | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T5 |            2 mallorn |     1 |
-| [épée en laen][laen-sword-fr-id]{title="Laen sword"}                     | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T8 |               1 Laen |     1 |
-| [Hache en adamantium][adamantium-axe-fr-id]{title="Adamantium axe"}      | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}   |   T8 | 1 adamantium, 1 bois |     1 |
-| [Bouclier][shield-fr-id]{title="Shield"}                                 | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"} |   T2 |               1  fer |     1 |
-| [Cotte de mailles][chainmail-fr-id]{title="Chainmail"}                   | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"} |   T3 |               3 fers |     2 |
-| [Armure de plaque][platemail-fr-id]{title="Platemail"}                   | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"} |   T4 |               5 fers |     4 |
-| [Bouclier en laen][laen-shield-fr-id]{title="Laen shield"}               | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"} |   T7 |               1 laen |     0 |
-| [Cotte de mailles en laen][laen-chainmail-fr-id]{title="Laen chainmail"} | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"} |   T9 |               3 laen |     1 |
-| [Armure en adamantium][adamantium-plate-fr-id]{title="Adamantium plate"} | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"} |  T10 |         3 adamantium |     1 |
-| Potions                                                                  | [Alchimie][alchemy-fr-id]{title="Alchemy"}                                  |   T2 |              Plantes |     0 |
+| Objet                                                                      | compétence                                                                    |   min. |             ressources |   Poids |
+| -------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | -----: | ---------------------: | ------: |
+| [Silver][money-fr-id]                                                      | -                                                                             |      - |                      - |    0,01 |
+| [Baume][balm-fr-id]{title="Balm"}                                          | [Commerce][skill-trade-fr-id]{title="Trade"}                                  |     T1 |                      - |       2 |
+| [Encens][incense-fr-id]{title="Incense"}                                   | [Commerce][skill-trade-fr-id]{title="Trade"}                                  |     T1 |                      - |       2 |
+| [Gemme][gem-fr-id]{title="Gem"}                                            | [Commerce][skill-trade-fr-id]{title="Trade"}                                  |     T1 |                      - |       1 |
+| [Huile][oil-fr-id]{title="Oil"}                                            | [Commerce][skill-trade-fr-id]{title="Trade"}                                  |     T1 |                      - |       3 |
+| [Myrrhe][myrrh-fr-id]{title="Myrrh"}                                       | [Commerce][skill-trade-fr-id]{title="Trade"}                                  |     T1 |                      - |       2 |
+| [Soie][silk-fr-id]{title="Silk"}                                           | [Commerce][skill-trade-fr-id]{title="Trade"}                                  |     T1 |                      - |       3 |
+| [Épice][spice-fr-id]{title="Spice"}                                        | [Commerce][skill-trade-fr-id]{title="Trade"}                                  |     T1 |                      - |       2 |
+| [Plantes][herbs-fr-id]{title="Herbs"}                                      | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"}                     |     T1 |                      - |       0 |
+| [Graine][seeds-fr-id]{title="Seeds"}                                       | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"}                     |     T3 |                      - |     0,1 |
+| [Graine de mallorn][mallornseeds-fr-id]{title="Mallornseeds"}              | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"}                     |     T4 |                      - |     0,1 |
+| [Bois][wood-fr-id]{title="Wood"}                                           | [Sylviculture][skill-forestry-fr-id]{title="Forestry"}                        |     T1 |                      - |       5 |
+| [Mallorn][mallorn-fr-id]{title="Mallorn"}                                  | [Sylviculture][skill-forestry-fr-id]{title="Forestry"}                        |     T2 |                      - |       5 |
+| [Fer][iron-fr-id]{title="Iron"}                                            | [Extraction minière][skill-mining-fr-id]{title="Mining"}                      |     T1 |                      - |       5 |
+| [Laen][laen-fr-id]{title="Laen"}[^1]                                       | [Extraction minière][skill-mining-fr-id]{title="Mining"}                      |     T7 |                      - |       2 |
+| [Adamantium][adamantium-fr-id]{title="Adamantium"}[^1]                     | [Extraction minière][skill-mining-fr-id]{title="Mining"}                      |     T8 |                      - |       2 |
+| [Pierre][stone-fr-id]{title="Stone"}                                       | [Extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}             |     T1 |                      - |      60 |
+| [Munition][ammunition-fr-id]{title="Ammunition"}                           | [Extraction de pierres][skill-quarrying-fr-id]{title="Quarrying"}             |     T3 |               1 pierre |      10 |
+| [Cheval][horse-fr-id]{title="Horse"}                                       | [Apprivoisement][skill-taming-fr-id]{title="Taming"}                          |     T1 |                      - |      50 |
+| [Chariot][cart-fr-id]{title="Cart"}                                        | [Fabrication de chariots][skill-cartmaking-fr-id]{title="Cartmaking"}         |     T1 |                 5 bois |      40 |
+| [Catapulte][weapon-catapult-fr-id]{title="Catapult"}                       | [Fabrication de chariots][skill-cartmaking-fr-id]{title="Cartmaking"}         |     T5 |                10 bois |     100 |
+| [Arc][weapon-bow-fr-id]{title="Bow"}                                       | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T2 |                 1 bois |       1 |
+| [Javelot][spear-fr-id]{title="Spear"}                                      | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T2 |                 1 bois |       1 |
+| [Lance][lance-fr-id]{title="Lance"}                                        | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T2 |                 2 bois |       2 |
+| [Épée][sword-fr-id]{title="Sword"}                                         | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T3 |                 1  fer |       1 |
+| [Arbalète][weapon-crossbow-fr-id]{title="Crossbow"}                        | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T3 |                 1 bois |       1 |
+| [Hache de guerre][axe-fr-id]{title="Axe"}                                  | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T3 |          1 fer, 1 bois |       2 |
+| [Hallebarde][halberd-fr-id]{title="Halberd"}                               | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T3 |          1 fer, 2 bois |       2 |
+| [Claymore][claymore-fr-id]{title="Claymore"}                               | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T4 |                 2 fers |       2 |
+| [Arbalète en mallorn][mallorn-crossbow-fr-id]{title="Mallorn crossbow"}    | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T5 |              1 mallorn |       1 |
+| [Arc en mallorn][mallorn-bow-fr-id]{title="Mallorn bow"}                   | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T5 |              1 mallorn |       1 |
+| [Javelot en mallorn][mallorn-spear-fr-id]{title="Mallorn spear"}           | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T5 |              1 Mallorn |       1 |
+| [Lance en mallorn][mallorn-lance-fr-id]{title="Mallorn lance"}             | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T5 |              2 mallorn |       1 |
+| [Arc elfique][elven-bow-fr-id]{title="Elven bow"}[^2]                      | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T5 |              2 mallorn |       1 |
+| [épée en laen][laen-sword-fr-id]{title="Laen sword"}                       | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T8 |                 1 Laen |       1 |
+| [Hache en adamantium][adamantium-axe-fr-id]{title="Adamantium axe"}        | [Fabrication d'armes][skill-weaponsmithing-fr-id]{title="Weaponsmithing"}     |     T8 |   1 adamantium, 1 bois |       1 |
+| [Bouclier][shield-fr-id]{title="Shield"}                                   | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"}   |     T2 |                 1  fer |       1 |
+| [Cotte de mailles][chainmail-fr-id]{title="Chainmail"}                     | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"}   |     T3 |                 3 fers |       2 |
+| [Armure de plaque][platemail-fr-id]{title="Platemail"}                     | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"}   |     T4 |                 5 fers |       4 |
+| [Bouclier en laen][laen-shield-fr-id]{title="Laen shield"}                 | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"}   |     T7 |                 1 laen |       0 |
+| [Cotte de mailles en laen][laen-chainmail-fr-id]{title="Laen chainmail"}   | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"}   |     T9 |                 3 laen |       1 |
+| [Armure en adamantium][adamantium-plate-fr-id]{title="Adamantium plate"}   | [Fabrication d'armures][skill-armoursmithing-fr-id]{title="Armoursmithing"}   |    T10 |           3 adamantium |       1 |
+| Potions                                                                    | [Alchimie][alchemy-fr-id]{title="Alchemy"}                                    |     T2 |                Plantes |       0 |
 
 </div>
 

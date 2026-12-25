@@ -40,7 +40,7 @@ For alle modes the orders [`MOVE`][cmd-move-id] or [`ROUTE`][cmd-promote-id] are
 
 Trolls have a greater carrying capacity. Goblins have a lesser one.  
 
-A unit can increase its transport capacity through [horses and carts].  
+A unit can increase its transport capacity through [horses and carts][horse-and-carriage-id].  
 
 | Transporter | Transport capacity |
 |-------------|-------------------:|
@@ -48,7 +48,7 @@ A unit can increase its transport capacity through [horses and carts].
 | Cart        |              100.0 |
 
 !!! tip "Tip"
-    Use [Goliath Water] at the opportune moment! This potion allows you to increase the carrying capacity of a unit for a limited time.
+    Use [Goliath Water][potions-goliath-water-id] at the opportune moment! This potion allows you to increase the carrying capacity of a unit for a limited time.
 
 <div class="sortable" markdown="1">
 
@@ -85,7 +85,7 @@ A unit can increase its transport capacity through [horses and carts].
 
 </div>
 
-The weight of the most common items is listed in the [summary table of items].  
+The weight of the most common items is listed in the [summary table of items][items-id].  
 
 !!! note "Note"
     [Potions][potions-id], [herbs][herbs-id], and most magical items (rings, amulets, etc.) weigh nothing.
@@ -95,7 +95,7 @@ The weight of the most common items is listed in the [summary table of items].
 ## Travel: By land or by sea
 
 On land, it is possible to travel a distance of one region, so a unit can more from one region to the next.  
-If the unit has enough **horses** and the [Riding] skill, it can travel **one region further**.  
+If the unit has enough **horses** and the [Riding][skill-riding-id] skill, it can travel **one region further**.  
 If the regions are connected by [road][roads-id], it is possible to move up **to 2 regions on foot** or even up **to 3 regions on horseback**.  
 
 Movement is only possible in six directions: north-east (NE), north-west (NW), east (E), west (W), south-east (SE) and south-west (SW).  

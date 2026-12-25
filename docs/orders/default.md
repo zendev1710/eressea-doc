@@ -10,6 +10,8 @@
 
 `DEFAULT` changes the [order][orders-id] that a unit normally issues **in the next week**.  
 
+[](){ #orders-template-and-default-orders-id }
+
 ## Orders template and default orders
 
 After I have sent in my orders and the server has created the evaluation, specific orders come for each unit zurück.
@@ -57,7 +59,7 @@ The same applies to other invalid orders.
 
 The `DEFAULT` order changes this behaviour by changing the default orders that come back from the server.  
 If the unit has received a `DEFAULT` order, its **long** orders will not be included in the template.  
-[long orders] with `//` and short `@` orders are accepted.
+[long orders][short-and-long-orders-id] with `//` and short `@` orders are accepted.
 The given orders are validated to a certain extent.
 Invalid orders are therefore not accepted.  
 However, this test has limitations, it is better not to rely on it.

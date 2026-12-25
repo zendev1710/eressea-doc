@@ -50,7 +50,7 @@ The unit attempts to flee when it still has 90% of its hit points.
 
 If a unit that is ready to [flee][fleeing-id] is involved in combat, it will attempt to flee before each round of combat.  
 <!-- TODO: find escape section and combat chapter -->
-For more information about "escape behaviour", see the [Escape] section in the Combat chapter.  
+For more information about "escape behaviour", see the [Escape][fleeing-id] section in the Combat chapter.  
 
 This combat status is used to advantage for almost all "civilians".  
 If even one person in a unit successfully escapes from a fight, they automatically leave buildings or land-based ships in which they are located.  

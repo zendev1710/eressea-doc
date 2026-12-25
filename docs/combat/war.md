@@ -122,7 +122,7 @@ For more information on combat status, see [`COMBAT`][cmd-combat-id].
 2. row: This is where you'll find all the units that have set [`COMBAT REAR`][cmd-combat-id] or [`COMBAT DEFENSIVE`][cmd-combat-id]
 3. row: This is where you'll find all the units that have set [`COMBAT NOT`][cmd-combat-id].
 4. row: This is where you'll find all the units that are simply trying to escape.
-   So those that have set [`COMBAT FLEE`][cmd-combat-id] and those that have lost an appropriate number of hit points (see also [fleeing]).
+   So those that have set [`COMBAT FLEE`][cmd-combat-id] and those that have lost an appropriate number of hit points (see also [fleeing][fleeing-id]).
 
 Only the first two combat rows actively take part in the battle, i.e. they can strike, shoot and be hit.  
 Units that are not combat ready and are directly attacked only really take part in the battle when one of the front rows is overrun.  
@@ -226,7 +226,7 @@ Only skill levels are considered, and the bonuses provided by horses, castles, e
 This applies to both ranged and close combat.  
 In addition, there is a certain chance, depending on the level difference, of receiving a critical hit that can cause up to five times more damage.
 
-If a person has received more damage than he can "take", he dies (see [races-and-their-characteristics] the different hits taken during the fight are added together).
+If a person has received more damage than he can "take", he dies (see [races-and-their-characteristics][races-and-their-characteristics-id] the different hits taken during the fight are added together).
 
 When a fighter wears armour, it can absorb some (or all) of the damage points.  
 However, armour makes the fighter less mobile and **increases** the chance of being hit, while a shield **reduces** it (see [this armour table][armour-summary-table-id]).  

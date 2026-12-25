@@ -42,7 +42,7 @@ and of course, tax collectors need the appropriate weapon skill ([tax collection
 
 [Perception][skill-perception-id] is a very important skill that is often underestimated by beginners.
 Only tax collectors are able to see camouflaged units and prevent them from [stealing][stealing-the-dishonest-way-id]! It's therefore worthwhile to recruit and train at least one Perceiver for each of your home regions right from the start.
-It's also advisable to build [castles][castles-id] early, at least at level 2, and "trading posts" (required skills: [masonry][skill-masonry-id] and [mining] for the stone and [castles building][buildings-id]) so that [trade][silver-trade-id] can be conducted.
+It's also advisable to build [castles][castles-id] early, at least at level 2, and "trading posts" (required skills: [masonry][skill-masonry-id] and [mining][skill-mining-id] for the stone and [castles building][buildings-id]) so that [trade][silver-trade-id] can be conducted.
 Of course, training the necessary merchants and transports (usually cavalry) and equipping them with [horses and wagons][horse-and-carriage-id] is also essential.
 Understanding trade isn't easy for beginners, but it's worth the effort.
 
@@ -117,7 +117,7 @@ You don't need to be allied with trading partners.
 Use the [`CONTACT`][cmd-contact-id] command to exchange goods and silver with other factions without being allied.
 
 One of the most important tables in this guide is the [Orders sequence][orders-sequence-id], which shows the order in which orders are processed by the server.
-It illustrates, for example, that you can certainly give raw materials to a weaponsmith in the same week before he starts production ([`GIVE`]][cmd-give-id] is at position 14, [`MAKE`][cmd-make-id] is at position 22), but you cannot give him potions and then use them immediately ([`USE`][cmd-use-id] is at position 7).
+It illustrates, for example, that you can certainly give raw materials to a weaponsmith in the same week before he starts production ([`GIVE`][cmd-give-id] is at position 14, [`MAKE`][cmd-make-id] is at position 22), but you cannot give him potions and then use them immediately ([`USE`][cmd-use-id] is at position 7).
 
 There are no winners in this game.
 The game lasts until you despair of yourselves or your enemies have wiped you out.

@@ -113,7 +113,7 @@ The long orders are:
 - [`DESTROY`][cmd-destroy-id],
 - [`GROW`][cmd-grow-id].
 
-All other orders are short orders ([short description] of all orders).  
+All other orders are short orders ([short description][list-of-orders-id] of all orders).  
 
 You can enter as many short orders as you want per unit.  
 A unit can usually only have one long order.  
@@ -122,7 +122,7 @@ There are a few exceptions, called pseudo-long orders (`ATTACK, FOLLOW, BUY, SEL
 Further information can be found in the description of the individual orders.  
 
 If a unit is given a long order, it will adopt it as the default order, replacing the previous default order.  
-The default order is always in the [orders template] as a suggestion for a long order.  
+The default order is always in the [orders template][orders-id] as a suggestion for a long order.  
 So you only need to give a horse trainer the order `MAKE Horse` once, and this order will appear in the orders template until she receives another long order (e.g. `LEARN Tazming`).  
 It makes sense that not all long orders are adopted as default orders.  
 This applies, for example, to `MOVE`, `ATTACK` and `FOLLOW`.  

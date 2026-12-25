@@ -112,7 +112,7 @@ Les ordres **longs** sont les suivants :
 - [`DESTROY`][cmd-destroy-fr-id],
 - [`GROW`][cmd-grow-fr-id].
 
-Tous les autres ordres sont des ordres courts ([brève description] de tous les ordres).  
+Tous les autres ordres sont des ordres courts ([brève description][list-of-orders-fr-id] de tous les ordres).  
 
 Vous pouvez passer **autant d'ordres courts que vous le souhaitez par unité**.  
 Une unité ne peut généralement avoir **qu’un seul ordre long**.  
@@ -121,7 +121,7 @@ Il existe quelques exceptions, appelées ordres pseudo-longs (`ATTACK`, `FOLLOW`
 De plus amples informations peuvent être trouvées dans la description des différents ordres.  
 
 Si une unité reçoit un ordre long, elle l'adoptera comme ordre par défaut, remplaçant l'ordre par défaut précédent.  
-L'ordre par défaut est toujours dans le [modèle d'ordres] comme suggestion pour un ordre long.  
+L'ordre par défaut est toujours dans le [modèle d'ordres][orders-fr-id] comme suggestion pour un ordre long.  
 Il vous suffit donc de donner à un éleveur de chevaux l'ordre `MAKE Horse` une seule fois, et cet ordre apparaîtra dans le modèle d'ordres jusqu'à ce qu'il reçoive un autre ordre long (par exemple `LEARN Tazming`).  
 Il est logique que tous les ordres longs ne soient pas adoptés comme ordres par défaut.  
 Par exemple, les ordres longs `MOVE`, `ATTACK` et `FOLLOW` ne sont pas exécutés comme ordres par défaut.  

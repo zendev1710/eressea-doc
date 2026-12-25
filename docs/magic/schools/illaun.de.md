@@ -60,9 +60,9 @@
     Je Stufe des Zaubers werden ungefähr 50 Seelen ihre Ruhe finden.  
     Der Zauber vermag nicht, bereits wieder auferstandene lebende Tote zu erlösen, da deren Bindung an diese Welt zu stark ist.  
 
-|            Komponenten            | Stufe |  Art   | Rang | Schiff | Fern. |
-|:---------------------------------:|:-----:|:------:|:----:|:------:|:------|
-| 3 x T aura, 1 [wasser des lebens] |   2   | Normal |  5   |        |       |
+|                          Komponenten                           |  Stufe  |   Art    |  Rang  |  Schiff  | Fern.   |
+| :------------------------------------------------------------: | :-----: | :------: | :----: | :------: | :------ |
+| 3 x T aura, 1 [wasser des lebens][potions-water-of-life-de-id] |    2    |  Normal  |   5    |          |         |
 
 `ZAUBERE [STUFE n] Seelenfrieden`  
 
@@ -152,7 +152,7 @@
 
 ## Stufe 6
 
-### Erschaffe ein [Amulett des wahren Sehens]
+### Erschaffe ein [Amulett des wahren Sehens][amulet-of-true-sight-de-id]
 
 :   Der Spruch ermöglicht es einem Magier, ein Amulett des Wahren Sehens zu erschaffen.  
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
@@ -164,7 +164,7 @@
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
-### Erschaffe einen [Ring der Unsichtbarkeit]
+### Erschaffe einen [Ring der Unsichtbarkeit][ring-of-invisibility-de-id]
 
 :   Mit diesem Spruch kann der Zauberer einen Ring der Unsichtbarkeit erschaffen.  
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  
@@ -287,7 +287,7 @@
 
 ## Stufe 13
 
-### Erschaffe eine [Sphäre der Unsichtbarkeit]
+### Erschaffe eine [Sphäre der Unsichtbarkeit][sphere-of-invisibility-de-id]
 
 :   Mit diesem Spruch kann der Zauberer eine Sphäre der Unsichtbarkeit erschaffen.  
     Die Sphäre macht ihren Träger sowie neunundneunzig weitere Personen in derselben Einheit unsichtbar.  
@@ -300,7 +300,7 @@
 
 ## Stufe 14
 
-### Erschaffe ein [Traumauge]
+### Erschaffe ein [Traumauge][dreameye-de-id]
 
 :   Ein mit diesem Zauber belegtes Drachenauge, welches zum Abendmahle verzehrt wird, erlaubt es dem Benutzer, in die Träume einer anderen Person einzudringen und diese zu lesen.  
     Lange Zeit wurde eine solche Fähigkeit für nutzlos erachtet, bis die ehemalige waldelfische Magistra für Kampfmagie, Liarana Sonnentau von der Akademie Thall, eine besondere Anwendung vorstellte: Feldherren träumen vor großen Kämpfen oft unruhig und verraten im Traum ihre Pläne.  

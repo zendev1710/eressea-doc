@@ -11,7 +11,7 @@ There are five Schools of Magic in Eressea.
 Each faction must choose one the first time they learn [magic][magic-id];  
 **once chosen, the School of Magic cannot be changed**.  
 
-Before choosing your School of Magic, don't hesitate to consult the [list of spells]!  
+Before choosing your School of Magic, don't hesitate to consult the [list of spells][list-of-spells-id]!  
 
 Below are descriptions of the five Schools of Magic and links to their spells.  
 

@@ -37,7 +37,7 @@ Erschafft weitere Einheiten und lernt ein paar Talente, die ihr in den nächsten
 Hier ist vor allem [Unterhaltung][cmd-entertain-de-id] essenziell, um Geld zu verdienen.
 Ohne entsprechendes Silber wird eure Partei nicht wachsen können.
 Auch [Steuereintreiber][collecting-taxes-de-id] sind eine gute Einnahmequelle;
-hierfür braucht man z.B. Metalle ([vom-bergbau]) oder Holz ([Holzfällen][deep-in-the-forest-de-id]), um Waffen wie Schwerter oder Speere zu bauen;
+hierfür braucht man z.B. Metalle ([Vom Bergbau][about-mining-de-id]) oder Holz ([Holzfällen][deep-in-the-forest-de-id]), um Waffen wie Schwerter oder Speere zu bauen;
 und natürlich brauchen die Steuereintreiber ein entsprechendes Waffentalent ([Steuereintreiben][collecting-taxes-de-id], [Waffentalente][combat-skills-de-id]).
 
 [Wahrnehmung][stealth-de-id] ist ein sehr wichtiges Talent, das von Anfängern häufig unterschätzt wird.
@@ -73,7 +73,7 @@ EINHEIT sjur;          Fuhrmann Sjur [2;243$]
     Route Südwest West Pause Ost Nordost Pause
 ```
 
-Der Kommentar hinter dem [EINHEIT-Befehl] wird vom Programm in die Zugvorlage eingesetzt;
+Der Kommentar hinter dem [`EINHEIT`-Befehl][cmd-unit-de-id] wird vom Programm in die Zugvorlage eingesetzt;
 hinter dem Namen der Einheit steht in \[ \], wie viele Personen in der Einheit sind und wieviel Geld sie dabei hat (hier also 4 Personen mit 100 Silber und 2 mit 243 Silber).
 
 Vorsicht vor den Unterhaltskosten.
@@ -114,7 +114,7 @@ Kauft euch einen Wagen und zwei Pferde vom Burgherren oder baut selber einen.
 Man muss mit Handelspartnern nicht alliiert sein.
 Verwendet den Befehl [`KONTAKTIERE`][cmd-contact-de-id], um mit anderen Parteien Waren und Silber austauschen zu können, ohne alliiert zu sein.
 
-Eine der wichtigsten Tabellen in dieser Anleitung ist die [Befehlsreihenfolge], also die Reihenfolge, in der die Befehle beim Server bearbeitet werden.
+Eine der wichtigsten Tabellen in dieser Anleitung ist die [Befehlsreihenfolge][orders-sequence-de-id], also die Reihenfolge, in der die Befehle beim Server bearbeitet werden.
 Aus ihr ist ersichtlich, dass man z.B. einem Waffenbauer durchaus noch in derselben Woche Rohstoffe geben kann, bevor er produziert ([`GIB`][cmd-give-de-id] kommt an Position 14, [`MACHE`][cmd-make-de-id] an Position 22), man aber keine Tränke übergeben und dann sofort benutzen kann ([`BENUTZE`][cmd-use-de-id] ist an Stelle 7).
 
 Es gibt keine Gewinner in diesem Spiel.
@@ -127,8 +127,8 @@ Lasst euch nicht ärgern und zu unüberlegten Dingen hinreißen - wahrscheinlich
 ## Siehe auch
 
 - [Verhaltenskodex][code-of-conduct-de-id]
-- [Tipps und Tricks]
-- [Der erste Zug]
+- [Tipps und Tricks][tips-and-tricks-de-id]
+- [Der erste Zug][first-round-de-id]
 - [Grundlagen][basics-de-id]
 
 Weiterlesen: [Xontormia-Express][xontormia-express-de-id].

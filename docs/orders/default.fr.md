@@ -10,6 +10,8 @@
 
 L'ordre `DEFAULT` définit [l'ordre][orders-fr-id] par défaut qu'une unité exécutera **le tour suivant**.  
 
+[](){ #orders-template-and-default-orders-fr-id }
+
 ## Modèle d'ordres et ordres par défaut
 
 Une fois que vous avez envoyé vos ordres et que le serveur a créé l'évaluation, des ordres spécifiques sont définis pour chaque unité.  

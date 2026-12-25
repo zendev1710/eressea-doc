@@ -307,6 +307,8 @@ Les sorts de l'École de magie **Tybied** sont décrits ci-dessous par ordre de 
 
 ## Niveau 7
 
+[](){ #t-create-an-antimagic-crystal-fr-id }
+
 ### Créer un [Cristal d'Antimagie][antimagic-crystal-fr-id]{title="Antimagic Crystal"}
 
 <!-- cspell:disable -->

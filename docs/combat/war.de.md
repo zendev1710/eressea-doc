@@ -110,7 +110,7 @@ Dieses Verhältnis wird vor jeder Kampfrunde überprüft.
 Nun bewaffnen sich die Einheiten: jede Person in einer Einheit rüstet sich mit einer Nah- und Fernkampfwaffe und einer Rüstung, die sie gebrauchen kann, aus.
 Dabei bevorzugt sie diejenigen Waffen, bei denen sie in der Summe aus Attacke und Parade das höchste Talent hat.
 Magier, die einen Kampfzauber gesetzt haben, benutzen diesen zum Angriff.
-Für die Verteidigung benötigen sie aber eine Waffe (und ein passendes Kampftalent), sonst gelten sie als [unbewaffnet].
+Für die Verteidigung benötigen sie aber eine Waffe (und ein passendes Kampftalent), sonst gelten sie als [unbewaffnet][bonuses-and-mali-de-id].
 
 **Vorsicht:** ungebrauchte Waffen oder Rüstungen werden nicht automatisch an unbewaffnete oder ungerüstete Einheiten weiter verteilt.
 
@@ -160,7 +160,7 @@ In jeder Schlacht kämpfen die Armeen personenweise gegeneinander, egal wie gro�
 Dabei wird folgendermaßen vorgegangen:
 
 - Die Attacke des Angreifers und die Parade des Verteidigers sind (zunächst) so hoch, wie ihr Waffentalent.
-- Boni/Mali addieren: Zur Attacke des Angreifers und zur Parade des Verteidigers werden eventuelle [Boni und Mali] addiert.
+- Boni/Mali addieren: Zur Attacke des Angreifers und zur Parade des Verteidigers werden eventuelle [Boni und Mali][bonuses-and-mali-de-id] addiert.
 - Handelt es sich bei dem Angreifer um einen Fernkämpfer, wird der so modifizierte Paradewert seines Gegners halbiert.
 - Die Basis-Trefferchance (BT) eines Angreifers liegt grundsätzlich bei 30&nbsp;%.
 - Werte voneinander abziehen: Für jeden Punkt Differenz zwischen der Attacke des Angreifers und der Parade des Verteidigers wird jetzt die BT um 5&nbsp;% erhöht bzw erniedrigt. Die tatsächliche Trefferchance ergibt sich also aus folgender Formel: (Attacke(Angreifer)-Parade(Verteidiger)) \* 5&nbsp;% + 30&nbsp;%.
@@ -249,10 +249,10 @@ Gegen Fernkampfwaffen parieren angegriffene Personen nur mit ihrem halben Talent
 Einheiten in der ersten Reihe verteidigen sich aber mit ihrem vollem Talentwert, wenn die Fernkämpfereinheit auch in der ersten Reihe steht.
 
 **Achtung!** Wenn ein Fernkämpfer in die erste Reihe gerät (z.B. weil diese [überrannt][battle-de-id] wurde), muss er sich mit einer Nahkampfwaffe verteidigen.
-Wenn er diese nicht hat oder nicht damit umgehen kann (also sein entsprechendes Talent kleiner als 1 ist), verteidigt er sich [unbewaffnet]!
+Wenn er diese nicht hat oder nicht damit umgehen kann (also sein entsprechendes Talent kleiner als 1 ist), verteidigt er sich [unbewaffnet][bonuses-and-mali-de-id]!
 
 Katapulte benötigen Munition.
-Diese kann mittels [MACHE Katapultmunition] durch einen Steinbauer mit Talent 3 aus Steinen produziert werden und wiegt 10 Gewichtseinheiten.
+Diese kann mittels [`MACHE` Katapultmunition][cmd-make-de-id] durch einen Steinbauer mit Talent 3 aus Steinen produziert werden und wiegt 10 Gewichtseinheiten.
 Eine Munitionseinheit entspricht dabei einer Salve.
 
 Schusswaffen - Proben, Zeitaufwand und Treffer

@@ -8,7 +8,7 @@
 
 ## Stufe 1
 
-### Erschaffe [Steingolems]
+### Erschaffe [Steingolems][stone-golem-de-id]
 
 <div class="lore-dialogue">
 "Man befeuchte einen kluftfreien Block aus feinkristallinen Gestein mit einer Phiole des Lebenswassers bis dieses vollständig vom Gestein aufgesogen wurde.
@@ -49,7 +49,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 `ZAUBERE [STUFE n] Viehheilung`  
 
-### Erschaffe [Eisengolems]
+### Erschaffe [Eisengolems][iron-golem-de-id]
 
 :   Je mehr Kraft der Magier investiert, desto mehr Golems können geschaffen werden.  
     Jeder Golem hat jede Runde eine Chance von 15 Prozent zu Staub zu zerfallen.  
@@ -71,7 +71,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 `ZAUBERE [REGION x y] [STUFE n] Hainzauber`  
 
-### [Bergwächter]
+### [Bergwächter][mountain-guard-de-id]
 
 :   Erschafft einen Wächtergeist, der in Gletschern und Bergen Eisen- und Laenabbau durch nichtalliierte Parteien (HELFE BEWACHE) verhindert, solange er die Region bewacht.  
     Der Bergwächter ist an den Ort der Beschwörung gebunden.  
@@ -178,7 +178,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 `KAMPFZAUBER [STUFE n] Astralschutzgeister`  
 
-### Erschaffe einen [magischen Kräuterbeutel]
+### Erschaffe einen [magischen Kräuterbeutel][magical-herb-pouch-de-id]
 
 :   Der Druide nehme etwas präpariertes Leder, welches er in einem großen Ritual der Reinigung von allen unreinen Geistern befreie, und binde dann einige kleine Geister der Luft und des Wassers in das Material.  
     Aus dem so vorbereiteten Leder fertige er nun ein kleines Beutelchen, welches in ihm aufbewahrte Kräuter besser zu konservieren vermag.  
@@ -222,7 +222,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 `ZAUBERE [REGION x y] Erdelementar`  
 
-### Erschaffe ein [Amulett des wahren Sehens]
+### Erschaffe ein [Amulett des wahren Sehens][amulet-of-true-sight-de-id]
 
 :   Der Spruch ermöglicht es einem Magier, ein Amulett des Wahren Sehens zu erschaffen.  
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
@@ -234,7 +234,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
-### Erschaffe einen [Ring der Unsichtbarkeit]
+### Erschaffe einen [Ring der Unsichtbarkeit][ring-of-invisibility-de-id]
 
 :   Mit diesem Spruch kann der Zauberer einen Ring der Unsichtbarkeit erschaffen.  
     Der Träger des Ringes wird für alle Einheiten anderer Parteien unsichtbar, egal wie gut ihre Wahrnehmung auch sein mag.  

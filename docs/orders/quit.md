@@ -18,7 +18,7 @@ Only those who have been given a [HELP SILVER][cmd-help-id] are considered frien
 The receiving faction must have put HELP GIVE on the dying faction.  
 The items go to the faction's first unit in the region.  
 If there is no friendly unit in a region, all items go to the farmers.  
-The faction's people are always handed over to the farmers (exceptions apply to [Orcs][orcs-id], [Demons][demons-id] and [Monsters]).  
+The faction's people are always handed over to the farmers (exceptions apply to [Orcs][orcs-id], [Demons][demons-id] and [Monsters][monsters-id]).  
 
 **`QUIT`**` "<password>" FACTION `*`faction-id`*  
 
@@ -59,5 +59,3 @@ It is therefore better to ensure in advance that the merged faction complies wit
     ```
 
 <!-- From [https://wiki.eressea.de/index.php?title=QUIT&oldid=16825] -->
-
-cmd-help-id]: [cmd-help-id]]

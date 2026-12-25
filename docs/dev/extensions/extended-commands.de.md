@@ -6,7 +6,7 @@
 
 # Extended-Commands-Plugin
 
-`Extended Commands` sind ein Plugin für [Magellan], das im Standardlieferumfang enthalten ist und mit dem man Befehle automatisieren kann.
+`Extended Commands` sind ein Plugin für [Magellan][magellan-de-id], das im Standardlieferumfang enthalten ist und mit dem man Befehle automatisieren kann.
 
 Auf der [offiziellen Seite] gibt es eine Einführung und ein paar Beispielscripte.
 

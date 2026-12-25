@@ -253,9 +253,9 @@
     And he will almost certainly have forgotten some of his best abilities for a few days, even up to two weeks, of study.  
     One more word of warning: This is very time-consuming, and if you wish to cast other spells in the same week, they will be more difficult for you.
 
-|            Components            | Lvl |  Type  | Rank | Ship | Dist. |
-|:--------------------------------:|:---:|:------:|:----:|:----:|:-----:|
-| 28 aura, 3 [knotroot], 50 silver |  7  | Normal |  5   |      |       |
+|                     Components                      |  Lvl  |   Type   |  Rank  |  Ship  |  Dist.  |
+| :-------------------------------------------------: | :---: | :------: | :----: | :----: | :-----: |
+| 28 aura, 3 [knotroot][herbs-knotroot-id], 50 silver |   7   |  Normal  |   5    |        |         |
 
 `CAST Hangover <unit-id>`  
 

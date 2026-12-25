@@ -140,7 +140,7 @@ Bei einem Kampf hat die Seite mit dem besten Taktiker einige Attacken frei (sieh
 ## Tarnung
 
 Die Einheit ist immer getarnt und nur für Einheiten mit gleichem oder größeren Wahrnehmungstalent sichtbar.  
-Erfolgreich getarnte Einheiten können andere Einheiten [beklauen][stealth-de-id] und [Bewachungen] umgehen.
+Erfolgreich getarnte Einheiten können andere Einheiten [beklauen][stealth-de-id] und [Bewachungen][cmd-guard-de-id] umgehen.
 
 ## Unterhaltung
 

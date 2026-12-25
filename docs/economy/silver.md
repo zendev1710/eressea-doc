@@ -43,7 +43,7 @@ Recruitment is prevented by guarding.
 Every person of a faction and each peasant require 10 silver each turn to buy themselves the supplies needed to survive.  
 Units of a faction help each other with silver when staying in the same region, i.e. it is basically enough if one unit has enough silver for all persons present (which can lead to catastrophes when done wrong and nobody else has any silver!). If your own faction does not have enough silver, other factions that have set [HELP SILVER][cmd-help-id] to your own faction will also help (see [Alliances][alliances-id]).  
 Units that move must be supplied where they arrive.  
-Silver, which was previously [reserved], is also used for unit maintenance.  
+Silver, which was previously [reserved][cmd-reserve-id], is also used for unit maintenance.  
 Without enough silver, people will starve (see below).
 
 Some buildings also require a weekly maintenance cost in order to function.  

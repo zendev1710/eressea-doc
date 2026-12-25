@@ -17,7 +17,7 @@ Der Parteipool wird nur vom Spielleiter benutzt, um dem Spieler spezielle Gegens
 Der Parteipool oder der `BEANSPRUCHE`-Befehl wird aber nicht oft benötigt werden.
 
 Der Gegenstande gehen an die Einheit, die den `BEANSPRUCHE`-Befehl gegeben hat.
-Die direkte Weitergabe des Gegenstandes ist noch in der selben Runde möglich, [Benutzt] werden kann er aber erst in der Folgewoche.
+Die direkte Weitergabe des Gegenstandes ist noch in der selben Runde möglich, [Benutzt][cmd-use-de-id] werden kann er aber erst in der Folgewoche.
 
 !!! warning "Achtung"
     Nicht verwechseln mit dem Materialpool, auf den man mit [`RESERVIERE`][cmd-reserve-de-id] zugreifen muss!

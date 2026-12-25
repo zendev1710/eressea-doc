@@ -46,12 +46,12 @@ $$
 
 If you want to use a potion, you do so with [`USE [<amount>] "<potion name>" [<unit-id>]`][cmd-use-id] order.  
 
-Remark: *Unit ID* is required **only** for **[duncebun]** potion.  
+Remark: *Unit ID* is required **only** for **[duncebun][potions-duncebun-id]** potion.  
 
 A potion cannot be divided between several units.  
 However, a large unit can be divided into several smaller units after the potion has been used, retaining its effects.  
 
-All the potions have a positive effect, with the exception of [duncebun].  
+All the potions have a positive effect, with the exception of [duncebun][potions-duncebun-id].  
 
 Most potions give their benefits to the unit giving the order.  
 Exceptions are potions which affect a region -then the region where the unit was at the beginning of turn is affected- or those that affect other units (duncebun potion).  
@@ -60,11 +60,11 @@ Usually a potion affects 10 people or 10 goods during the turn it is used, as me
 Potions that affect a unit's items expire if they cannot be used because the unit no longer has these items.  
 Many potions work in such a way that too many people in the unit make no difference, i.e. with 12 people and a potion (works for 10) the effect only affects 10 of the 12 people.  
 
-This is not possible with [berserkers blood] potion, as the persons do not act as a unit in battle.  
+This is not possible with [berserkers blood][potions-berserkers-blood-id] potion, as the persons do not act as a unit in battle.  
 Here it is necessary that all persons in the unit have the effect of the potion before the fight, otherwise it will not work!  
 
 The "residual effect" of potions does not expire with all potions.  
-For example, a person can benefit from the effect of a [brain wax] or [busybeer] for ten weeks after using it.  
+For example, a person can benefit from the effect of a [brain wax][potions-brain-wax-id] or [busybeer][potions-busybeer-id] for ten weeks after using it.  
 
 ## List of potions
 
@@ -396,6 +396,6 @@ Continue reading: [herbs][herbs-id].
 So you only need to equip one unit (per region), as long as it drinks enough peasant blood for all the demons.  
 [^2]: You can apply it to a unit with the order `USE Duncebun <unit−id>`.  
 The application of the potion fails if the [stealth][skill-stealth-id] skill of the acting unit is **less or equal** to the victim's **[perception][skill-perception-id] level + 2**.
-In this case, you get an error message and the [duncebun] is not used up (thus it remains to the unit).
+In this case, you get an error message and the [duncebun][potions-duncebun-id] is not used up (thus it remains to the unit).
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tränke/en&oldid=16929] -->

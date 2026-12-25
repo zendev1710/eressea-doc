@@ -95,7 +95,7 @@ Vous ne pouvez pas voir à quelle faction appartient l'unité car elle est [masq
 Ce n'est probablement pas un choix très judicieux pour un "Botschafter" (ambassadeur), car vous n'avez même pas l'adresse e-mail de la faction.  
 La seule chose que vous pouvez faire est de lui envoyer un [`MESSAGE`][cmd-message-fr-id].
 
-Enfin, des alliés [Trolls][trolls-fr-id]{title="Trolls"} transportent des [gemmes]{title="Gems"}.  
+Enfin, des alliés [Trolls][trolls-fr-id]{title="Trolls"} transportent des [gemmes][gem-fr-id]{title="Gems"}.  
 En plus des [Humains][humans-fr-id]{title="Humans"}, [Nains][dwarves-fr-id]{title="Dwarves"}, et [Trolls][trolls-fr-id]{title="Trolls"}, il y a beaucoup d'autres peuples en Eressea.  
 Plus d'information : [les peuples][races-fr-id].
 

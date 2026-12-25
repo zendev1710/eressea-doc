@@ -10,7 +10,7 @@ Buildings are built with the [`MAKE "building type"`][cmd-make-id] order and can
 
 Examples:
 
-`MAKE`&nbsp;[Lighthouse] or `MAKE`&nbsp;[Harbour]&nbsp;`xyz`.
+`MAKE`&nbsp;[Lighthouse][buildings-lighthouse-id] or `MAKE`&nbsp;[Harbour][buildings-harbour-id]&nbsp;`xyz`.
 These buildings require a minimum level in Masonry skill, which is indicated in the table. Some buildings are of a specific size.
 
 Here is a summarized table, more detailed explanations follow below.

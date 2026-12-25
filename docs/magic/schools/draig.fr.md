@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: sorts-draig
 ---
+
+[](){ #draig-spells-fr-id }
 
 # Sorts Draig
 
@@ -376,9 +377,9 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
     On dit que les deux se sont déjà produits.  
     L'appât dure environ 6 semaines, mais doit être placé sur un terrain adapté aux cerfs-volants.
 
-|                           Composants                            | Niv. |  Type  | Rang | B |              D               |
-|:---------------------------------------------------------------:|:----:|:------:|:----:|:-:|:----------------------------:|
-| 80 aura, 1 [tête de dragon][tete-de-dragon]{title="Dragonhead"} |  11  | Normal |  5   |   | :material-check:{ .success } |
+|                            Composants                             |  Niv.  |   Type   |  Rang  |  B  |               D                |
+| :---------------------------------------------------------------: | :----: | :------: | :----: | :-: | :----------------------------: |
+| 80 aura, 1 [tête de dragon][dragonhead-fr-id]{title="Dragonhead"} |   11   |  Normal  |   5    |     |  :material-check:{ .success }  |
 
 `CAST [REGION x y] "Dragon Call"`  
 

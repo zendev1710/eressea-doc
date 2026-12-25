@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-guard
 ---
 
 [](){ #cmd-guard-id }
@@ -10,7 +9,7 @@ alias: cmd-guard
 **`GUARD`**`[NOT]`
 
 Units can guard their region.
-To do so, the unit must be [armed][armed-id] with at least one [weapon][weapons-summary-table] and possess the appropriate weapon skill.
+To do so, the unit must be [armed][armed-id] with at least one [weapon][weapons-summary-table-id] and possess the appropriate weapon skill.
 
 !!! note
     Ocean regions cannot be guarded.
@@ -59,7 +58,7 @@ It is reduced by :
     [Monster][monsters-id] faction (ii) units are generally considered armed due to their claws, teeth and other extremities, even if they do not carry a visible weapon.  
     This also applies to monsters magically summoned by players.
 
-In the [first few weeks][puppy-protection] a faction cannot guard yet.
+In the [first few weeks][puppy-protection-id] a faction cannot guard yet.
 
 ## See also
 

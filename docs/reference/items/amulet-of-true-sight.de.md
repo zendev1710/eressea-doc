@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: amulett-des-wahren-sehens
 ---
 [](){ #amulet-of-true-sight-de-id }
 

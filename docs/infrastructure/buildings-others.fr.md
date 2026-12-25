@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: batiments-speciaux
 ---
 
 [](){ #other-buildings-fr-id }
@@ -26,7 +25,7 @@ Exemple : `MAKE Lighthouse` (création) ou `MAKE [Harbour] xyz` (agrandissement)
     - Ses [coûts de maintenance][buildings-maintenance-fr-id] ont été **payés** en début de tour
     - Le nombre de personnes qui l'occupent est **inférieur ou égal** à sa taille (cette règle ne s'applique pas à certains bâtiments, comme le [phare][buildings-lighthouse-fr-id]{title="Lighthouse"})
 
-Voir aussi : [construction d'un château][chateaux].
+Voir aussi : [construction d'un château][castles-fr-id].
 
 ## Les bâtiments
 
@@ -417,9 +416,9 @@ Le tableau récapitulatif ci-dessous définit les **coûts de maintenance par to
 ## Voir aussi
 
 - [Bâtiments][buildings-fr-id]
-- [Châteaux][chateaux]{title="Castle"}
+- [Châteaux][castles-fr-id]{title="Castle"}
 - [Production][production-fr-id]
 
-Poursuivre la lecture : [réserve de faction][reserve-de-faction].
+Poursuivre la lecture : [réserve de faction][faction-pool-fr-id].
 
 [^1]: nécessite également 2 mallorns et 2 laens par point de taille.

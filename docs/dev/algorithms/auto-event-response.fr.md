@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: reponse-automatisee-a-un-evenement
 ---
 
 [](){ #event-response-automation-fr-id }

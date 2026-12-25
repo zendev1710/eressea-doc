@@ -18,16 +18,16 @@ You drop out of the game if your faction has no more members, that is, if all un
 
 ## Units
 
-A faction starts a game with one **unit** consisting of one person with 2500 silver, 10 wood, 4 stones and a [race-specific starting gift][start-of-the-6th-world].
+A faction starts a game with one **unit** consisting of one person with 2500 silver, 10 wood, 4 stones and a [race-specific starting gift][start-of-the-6th-world-id].
 
 !!! Tip
     if you do not know what you have there, try the order [`SHOW "`*`Item`*`"`][cmd-show-id].
 
 This first person is not special in any way; they are just the first person belonging to your new faction.  
-You can [recruit][recruiting] new persons, and eventually produce [items][items-id], and build [buildings][buildings-id] and [ships][ships-id], tame [horses][horse-and-carriage], forge [weapons][tables-war-id] and so on.
+You can [recruit][recruiting-id] new persons, and eventually produce [items][items-id], and build [buildings][buildings-id] and [ships][ships-id], tame [horses][horse-and-carriage-id], forge [weapons][tables-war-id] and so on.
 
 New units are created by generating them with an existing unit using the [`MAKE TEMP`][cmd-make-id] order.  
-A new unit has no people, yet: you first have to [transfer][cmd-give-id] them from another unit or recruit them, which requires [money][expenses].  
+A new unit has no people, yet: you first have to [transfer][cmd-give-id] them from another unit or recruit them, which requires [money][expenses-id].  
 Units created by units on ships or buildings will start inside the same ship or building.
 
 A faction can only have a certain number of units, known as the **unit limit**.  
@@ -77,12 +77,12 @@ They will be only listed in the CR or in the template orders.
 More on this in the chapter on  [orders][orders-id].
 
 Units have a "combat status", which is "front" in this case.  
-The details are explained in the chapter about [war][war-id] in the section on [combat rows][combat-rows] and the explanation of the order [`COMBAT`][cmd-combat-id].
+The details are explained in the chapter about [war][war-id] in the section on [combat rows][combat-rows-id] and the explanation of the order [`COMBAT`][cmd-combat-id].
 
 A unit may guard a region (for more on the consequences, see [`GUARD`][cmd-guard-id]).  
 This will be noted with "guards the region" in the report.
 
-At last, a unit may be wounded by a [combat][war-id] or [Hunger][starvation].  
+At last, a unit may be wounded by a [combat][war-id] or [Hunger][starvation-id].  
 This will be noted with "exhausted", "wounded", or even "badly wounded".
 
 The next unit has the number 2ow, consists of a dwarf and has a horse and a silver bag.  
@@ -94,7 +94,7 @@ This is probably not a very smart choice for a "Botschafter" (ambassador), becau
 The only thing you can do is sending it a [`MESSAGE`][cmd-message-id].
 
 Finally you have some allied [trolls][trolls-id] carrying gems.  
-In addition to [humans][humans], [dwarves][dwarves], and [trolls][trolls-id], there are a lot of other races in Eressea.  
+In addition to [humans][humans-id], [dwarves][dwarves-id], and [trolls][trolls-id], there are a lot of other races in Eressea.  
 They are describe in [this chapter][races-id].
 
 You only get limited information on foreign units.  

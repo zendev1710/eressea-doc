@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: kriegstabellen
 ---
 
 [](){ #tables-war-de-id }
@@ -52,7 +51,7 @@ Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][war-de-id].
 - [Trolle][trolls-de-id] machen unbewaffnet mehr Schaden, können aber nicht zu Pferd kämpfen
 - [Orks][orcs-de-id] kämpfen mit bestem Nahkampftalent -3
 - [Katzen][cats-de-id] bekommen ihren üblichen Bonus, haben also unbewaffnet -1 auf Defensive
-- Manche Rassen (i.A. nur Monster und [Vertraute][vertraute]) können das Talent *Unbewaffneter Kampf* lernen und haben dann keinen Abzug, wenn sie ohne Waffe kämpfen
+- Manche Rassen (i.A. nur Monster und [Vertraute][familiars-de-id]) können das Talent *Unbewaffneter Kampf* lernen und haben dann keinen Abzug, wenn sie ohne Waffe kämpfen
 
 *Legende:* `d` = Würfel (`1d11+1` = 2 bis 12 Schadenspunkte). `⌀` ist der Durchschnittsschaden.  
 `OB`/`DB` sind Offensiv-/Defensivbonus. Der Schaden zu Pferd gilt nur mit dem [Pferdebonus][bonuses-and-mali-de-id].  

@@ -1,11 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: sending-orders
 ---
 
 [](){ #sending-orders-id }
 
 # Sending orders
+
+[](){ #what-you-need-to-play-eressea-id }
 
 ## What you need to play Eressea
 
@@ -44,12 +45,12 @@ The server uses the send time as the basis for overwriting old orders, not the r
 Please note: The trains must appear as normal text (text/plain) in the text of the email (mail body).  
 Alternatively, they can be in one `.txt` file can be sent as an attachment, but then the email must otherwise be empty (no text in the email body).  
 Otherwise the orders will not be recognized by the game server and will be ignored!  
-There are various [tools][how-to-submit-orders-and-what-you-get-in-return] that make entering orders easier, especially for larger factions.  
+There are various [tools][how-to-submit-orders-and-what-you-get-in-return-id] that make entering orders easier, especially for larger factions.  
 
 Be careful when using web interfaces such as GMX or GMail!  
 These have proven to be problematic in the past because emails were formatted incorrectly.  
 
-Users of [Magellan][magellan-id] can most conveniently [send orders directly from the program][sending-orders-from-magellan], without having to go through email programs or web mailers.  
+Users of [Magellan][magellan-id] can most conveniently [send orders directly from the program][sending-orders-from-magellan-id], without having to go through email programs or web mailers.  
 
 The orders must always be sent to [eressea-server@kn-bremen.de] with the subject **ERESSEA 2 ORDERS**.  
 If these subjects are not used, the emails will not be recognized by the game server and will be ignored.  
@@ -188,7 +189,7 @@ Between the quotation marks, multiple spaces, line breaks and tabs are always co
 
 Any text that follows a semicolon (`;`) is considered a [comment][cmd-comment-id].  
 Comments can make it much easier to understand the moves you made next time.  
-If you write comments using the [comment order `//`][cmd-comment-with-slashes-id], the comment is automatically included in the [move template][orders] of the next round.  
+If you write comments using the [comment order `//`][cmd-comment-with-slashes-id], the comment is automatically included in the [move template][orders-id] of the next round.  
 
 Multiple trains can be sent in.  
 You can certainly send in orders for only a few units and thus save yourself and the server transfer volume.  
@@ -201,7 +202,7 @@ The date of the email (Date: header) is used as the order.
 - [The first round][first-round-id]
 - [Orders][orders-id]
 
-Continue reading: [Code of Conduct][code-of-conduct].
+Continue reading: [Code of Conduct][code-of-conduct-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehle\_einschicken&oldid=16786] -->
 

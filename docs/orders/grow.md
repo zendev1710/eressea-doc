@@ -1,18 +1,17 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-grow
 ---
 
 [](){ #cmd-grow-id }
 
 # `GROW`
 
-*[long order][short-and-long-orders].*  
+*[long order][short-and-long-orders-id].*  
 
 **`GROW`**`HORSES`  
 **`GROW`**`[`*`amount`*`] HERBS`  
 
-With **`GROW`**, a unit tries to plant herbs in a region, or breed horses if in a [stable][stable].  
+With **`GROW`**, a unit tries to plant herbs in a region, or breed horses if in a [stable][buildings-stable-id].  
 
 With `GROW HORSES` a unit can breed one horse per person and skill level in [taming][skill-taming-id], with a probability of ***\[Taming skill level\]***%.  
 e.g. 3 persons level 5 would therefore have `3 x 5 = 15` attempts at 5% each to get a horse.  

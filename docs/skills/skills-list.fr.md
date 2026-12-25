@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: liste-des-competences
 ---
 
 [](){ #list-of-skills-fr-id }
@@ -87,7 +86,7 @@ Seuls les monstres et autres peuples spéciaux ont cette compétence de combat �
 *Trade (EN), Handeln (DE)*.
 <!-- cspell:enable -->
 
-Cette compétence permet d'acheter et de vendre des [biens de luxe][luxury-goods-fr-id], dans les **régions comportant un [château][chateaux]{title="Castle"}**.  
+Cette compétence permet d'acheter et de vendre des [biens de luxe][luxury-goods-fr-id], dans les **régions comportant un [château][castles-fr-id]{title="Castle"}**.  
 
 10 biens de luxe peuvent être échangés par personne, niveau de compétence et tour.  
 
@@ -306,7 +305,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un herboris
 *Masonry (EN), Burgenbau (DE)*.
 <!-- cspell:enable -->
 
-Permet de construire des [bâtiments spéciaux][batiments-speciaux] et des [châteaux][chateaux]{title="Castle"}.  
+Permet de construire des [bâtiments spéciaux][other-buildings-fr-id] et des [châteaux][castles-fr-id]{title="Castle"}.  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un maçon (ou bâtisseur).  
 
@@ -320,7 +319,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un maçon (
 
 Permet de lancer des sorts de combat et d'autres types de sorts.  
 
-L'apprentissage de la magie [coûte de l'argent][magie] par personne et par tour, en fonction du niveau.  
+L'apprentissage de la magie [coûte de l'argent][magie-fr-id] par personne et par tour, en fonction du niveau.  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un mage.  
 
@@ -447,7 +446,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un artilleu
 
 Capacité à naviguer.  
 
-Avec un bateau : permet de [naviguer][naviguer]..  
+Avec un bateau : permet de [naviguer][sailing-fr-id]..  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un marin.  
 

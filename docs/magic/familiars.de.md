@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: vertraute
 ---
 
 [](){ #familiars-de-id }

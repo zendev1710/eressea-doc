@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-teach-fr
 ---
 
 [](){ #cmd-teach-fr-id }

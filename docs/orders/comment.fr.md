@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-comment-fr
 ---
 
 [](){ #cmd-comment-fr-id }
@@ -11,7 +10,7 @@ Le point-virgule `;` est utilisé dans les ordres Eressea pour marquer les comme
 
 Certains de ces commentaires sont insérés automatiquement.  
 
-Par exemple, le [modèle d'ordres][ordres] standard contient toujours les noms des régions et des unités, le nombre de personnes et leur réserve d'argent en guise de commentaire.  
+Par exemple, le [modèle d'ordres][orders-fr-id] standard contient toujours les noms des régions et des unités, le nombre de personnes et leur réserve d'argent en guise de commentaire.  
 De plus, les commentaires sont également utilisés pour fournir au programme [ECheck][echeck-fr-id] certaines informations, comme les salaires dans une région.
 
 ```text

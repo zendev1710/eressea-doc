@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: mitwirkende
 ---
+
+[](){ #contributors-de-id }
 
 # Mitwirkende
 

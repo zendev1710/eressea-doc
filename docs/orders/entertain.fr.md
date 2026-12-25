@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-entertain-fr
 ---
 
 [](){ #cmd-entertain-fr-id }
@@ -33,6 +32,6 @@ Il est aussi élevé que le surplus de revenu des paysans.
 
 ## Voir aussi
 
-- [Argent][argent]
+- [Argent][money-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=ENTERTAIN&oldid=16748] -->

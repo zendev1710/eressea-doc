@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: echeck-de
 ---
 
 [](){ #echeck-de-id }
@@ -80,7 +79,7 @@ Benutzung: ./echeck [Optionen] Befehlsdatei
 
 ## Siehe auch
 
-- [Befehle einschicken][befehle-einschicken]
+- [Befehle einschicken][sending-orders-de-id]
 
 ## Externe Links und Downloads
 

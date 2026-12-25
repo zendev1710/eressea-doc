@@ -36,7 +36,7 @@ Und schließlich wieder wie am Anfang.
 
 ## Siehe auch
 
-- [Reisen][reisen]
+- [Reisen][movement-de-id]
 - [`NACH`][cmd-move-de-id]
 - [`FOLGE`][cmd-follow-de-id]
 

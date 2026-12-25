@@ -1,12 +1,13 @@
 ---
 # cSpell:locale en-GB
-alias: armour-and-shields
 ---
+
+[](){ #armour-and-shields-id }
 
 # Armour and shields
 
 This page lists combat-relevant properties of individual suits of armour and shields.  
-For the calculation rules, see [War][war-id]; for the aggregate table, see [this armour table][armour-summary-table].
+For the calculation rules, see [War][war-id]; for the aggregate table, see [this armour table][armour-summary-table-id].
 
 ## Armour
 

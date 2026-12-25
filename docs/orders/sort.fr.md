@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-sort-fr
 ---
 
 [](){ #cmd-sort-fr-id }

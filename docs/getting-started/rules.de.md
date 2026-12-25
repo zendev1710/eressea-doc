@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: regeln
 ---
 
 [](){ #rules-de-id }

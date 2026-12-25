@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: xontormia-express
 ---
 
 [](){ #xontormia-express-id }

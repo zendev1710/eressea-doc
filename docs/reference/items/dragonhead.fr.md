@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: tete-de-dragon
 ---
 
 [](){ #dragonhead-fr-id }

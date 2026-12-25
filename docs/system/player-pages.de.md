@@ -1,7 +1,9 @@
 ---
 # cSpell:locale de
-alias: spielerseiten
 ---
+
+[](){ #players-de-id }
+
 # Spielerseiten
 
 Seit eh und je machen Spieler ihre eigenen Eressea-Seiten. Wenn Du eine eigene hast, oder eine kennst, die hier noch fehlt, füge sie doch bitte einfach dazu.

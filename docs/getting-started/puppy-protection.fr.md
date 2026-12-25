@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: protection-du-chiot
 ---
 
 [](){ #puppy-protection-fr-id }

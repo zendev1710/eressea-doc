@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: mistelzweig
 ---
 
 [](){ #mistletoe-de-id }

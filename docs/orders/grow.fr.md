@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-grow-fr
 ---
 
 [](){ #cmd-grow-fr-id }

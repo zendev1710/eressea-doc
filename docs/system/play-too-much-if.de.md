@@ -1,7 +1,9 @@
 ---
 # cSpell:locale de
-alias: du-spielst-zuviel-eressea-wenn
 ---
+
+[](){ #you-play-too-much-if-de-id }
+
 # Du spielst zuviel Eressea, wenn
 
 - du eine Mail an deinen Root mit "Seid gegrüßt!" einleitest

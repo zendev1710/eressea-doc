@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: vous-jouez-trop-a-eressea-si
 ---
+
+[](){ #you-play-too-much-if-fr-id }
+
 # Vous jouez trop à Eressea si
 
 - Vous commencez un courriel à votre boss par « Salutations ! »

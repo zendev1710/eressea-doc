@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-move
 ---
 
 [](){ #cmd-move-id }
 
 # `MOVE`
 
-*[long order][short-and-long-orders].*  
+*[long order][short-and-long-orders-id].*  
 
 **`MOVE`**` `*`direction`*`[`*`direction`*`]...`  
 
@@ -31,7 +30,7 @@ The cardinal directions in Eressea are north-east, north-west, east, west, south
 !!! note
     The coordinates (X, Y) are not used for this order.
 
-The order has a special behaviour when it comes to [default orders], i.e. orders that the unit receives in the [move template][orders] the following week.
+The order has a special behaviour when it comes to [default orders], i.e. orders that the unit receives in the [move template][orders-id] the following week.
 The `MOVE` order is not included in the template.
 Instead, the long orders that the unit had in the template last week are adopted.  
 

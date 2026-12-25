@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: geld
 ---
 
 [](){ #money-de-id }
@@ -32,7 +31,7 @@ Ein Boot (50 GE Tragekapazität) kann z.B. eine Person (10 GE bei den meisten [R
 
 Um Personen zu [rekrutieren][cmd-recruit-de-id], benötigst du nichts weiter als genügend Kleingeld, denn die Rekrutierungswilligen sind oft besonders durstig.  
 Pro angeheuerter Person musst du je nach Rasse zwischen 40 und 150 Silber an Rekrutierungskosten ausgeben.  
-Die Höhe der Rekrutierungskosten hängt von der Rasse ab und ist in der [Tabelle der Rasseneigenschaften][talentmodifikatoren] nachzulesen.
+Die Höhe der Rekrutierungskosten hängt von der Rasse ab und ist in der [Tabelle der Rasseneigenschaften][skills-modifiers-de-id] nachzulesen.
 
 Rekrutieren wird durch Bewachung verhindert.
 
@@ -40,7 +39,7 @@ Rekrutieren wird durch Bewachung verhindert.
 
 Jede Person der Spieler und jeder Bauer benötigen jede Runde 10 Silber, um sich die nötigen Vorräte kaufen zu können.  
 Einheiten einer Partei in derselben Region helfen sich allerdings gegenseitig mit Silber aus, d.h. es reicht prinzipiell, wenn eine Einheit genug Silber für alle anwesenden Personen hat (was aber bei Fehlern sehr fatal sein kann, wenn sonst keiner Silber hat!).  
-Sollte die eigene Partei nicht genügen Silber haben, so helfen auch andere Parteien, die [HELFE SILBER][cmd-help-de-id] zur eigenen Partei gesetzt haben (siehe [hier][allianz]).  
+Sollte die eigene Partei nicht genügen Silber haben, so helfen auch andere Parteien, die [HELFE SILBER][cmd-help-de-id] zur eigenen Partei gesetzt haben (siehe [hier][alliances-de-id]).  
 Einheiten, die sich bewegen, müssen dort versorgt werden, wo sie ankommen.  
 Für den Einheitenunterhalt wird auch Silber genutzt, das vorher [reserviert][cmd-reserve-de-id] wurde.  
 Ohne ausreichend Silber leiden die Leute Hunger (siehe unten).
@@ -62,7 +61,7 @@ Eine hungernde Einheit kann keine Personen an andere Einheiten abgeben. Zudem fa
 
 Im Laufe der Zeit erholen sich verwundete Einheiten wieder. Dabei regenerieren Einheiten normalerweise 5&nbsp;% (einige Rassen mehr) ihrer maximalen Trefferpunkte pro Runde hinzu, mindestens aber je einen Punkt pro Person in der Einheit. Untote Einheiten regenerieren nicht.
 
-Das Talent Segeln wird bei hungernden Einheiten nur um eine Stufe reduziert. Dennoch ist Hunger auf See eine kritische Situation. Zum einen kann dort niemand außer [Meermenschen][aquarians-de-id] arbeiten, die Besatzung ist also auf Silber von außen angewiesen. Zum anderen kann es geschehen, dass auf Grund der Talentreduzierung nicht mehr genügend Segeltalent zum Manövrieren des Schiffes vorhanden ist, wodurch das Schiff [Schaden][schiff] nimmt und abtreiben kann.
+Das Talent Segeln wird bei hungernden Einheiten nur um eine Stufe reduziert. Dennoch ist Hunger auf See eine kritische Situation. Zum einen kann dort niemand außer [Meermenschen][aquarians-de-id] arbeiten, die Besatzung ist also auf Silber von außen angewiesen. Zum anderen kann es geschehen, dass auf Grund der Talentreduzierung nicht mehr genügend Segeltalent zum Manövrieren des Schiffes vorhanden ist, wodurch das Schiff [Schaden][ships-de-id] nimmt und abtreiben kann.
 
 Nahezu tödlich ist Hunger bei Feindkontakt, hervorgerufen z.B. durch Diebstahl oder wegen Fehlplanung. Einheiten verlieren Trefferpunkte und kämpfen in einem eventuell folgenden Kampf deutlich schwächer. Sollten sie so einen Kampf trotzdem überleben, besteht noch die Gefahr, dass sie weiter hungern, weil sie wegen des Kampfes nicht arbeiten konnten (siehe [Kampfende][end-of-battle-de-id]).
 
@@ -173,7 +172,7 @@ Wem diese Burg gehört, spielt für den Handel grundsätzlich keine Rolle, doch 
 Die Einheit, die Besitzer der größten Burg einer Region ist, bekommt von allen Verkäufen der anderen Parteien einen Erlösanteil.  
 Dieser Erlösanteil wird von den Einnahmen der Händler abgezogen.  
 Sind zwei Burgen der Region gleich groß, erhält niemand diesen Anteil.  
-Die Höhe des "Steuersatzes" geht aus der Tabelle im Kapitel [Burgen][burgen] hervor.
+Die Höhe des "Steuersatzes" geht aus der Tabelle im Kapitel [Burgen][castles-de-id] hervor.
 
 Handel wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
@@ -279,10 +278,10 @@ Für eine TEMP-Einheit (besonders relevant beim Rekrutieren) zählt die "Mutter"
 - [`GIB`][cmd-give-de-id]
 - [`RESERVIERE`][cmd-reserve-de-id]
 - [`REKRUTIERE`][cmd-recruit-de-id]
-- [Materialpool][materialpool]
+- [Materialpool][items-pool-de-id]
 - [Tarnung][skill-stealth-de-id]
 - [`BEWACHE`][cmd-guard-de-id]
 
-Weiterlesen: [Materialpool][materialpool].
+Weiterlesen: [Materialpool][items-pool-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Geld&oldid=16840] -->

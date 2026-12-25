@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: magischer-kraeuterbeutel
 ---
 
 [](){ #magical-herb-pouch-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: weapons
 ---
 
 [](){ #weapons-id }
@@ -8,7 +7,7 @@ alias: weapons
 # Weapons
 
 This page lists combat-relevant properties of individual weapons.  
-For the aggregate table, see [this table][weapons-summary-table].
+For the aggregate table, see [this table][weapons-summary-table-id].
 
 [](){ #weapons-melee-id }
 
@@ -318,7 +317,7 @@ A crossbow hit **halves the armour protection** of the opponent.
 
 An elven bow requires having learned the [bow skill][skill-bow-id].  
 
-This type of bow can only be crafted by [elves][elves].  
+This type of bow can only be crafted by [elves][elves-id].  
 
 *Characteristics of an elven bow in combat.*
 

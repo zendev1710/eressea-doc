@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: anfangertipps
 ---
 
 [](){ #beginner-tips-de-id }
@@ -25,7 +24,7 @@ Dann gibt es noch [ECheck][echeck-de-id], ein Programm, mit dem man seine Züge 
 ECheck wird vom Server automatisch auf die eingehenden Züge angesetzt und das Ergebnis zurückgeschickt.
 Verwendet ECheck zu Hause mit der Option -e um zu überprüfen, ob eure Befehle wie erwartet interpretiert werden.
 ECheck überprüft nur die Schreibweise der Befehle und die Reihenfolge der Parameter.
-Die Semantik (also Sinn und Unsinn der Befehle) wird von ECheck nicht erfasst, wobei ECheck jedoch verschiedene Tests bezüglich Silber ausführen kann, wenn die [Zugvorlage][befehl] des Servers benutzt wird.
+Die Semantik (also Sinn und Unsinn der Befehle) wird von ECheck nicht erfasst, wobei ECheck jedoch verschiedene Tests bezüglich Silber ausführen kann, wenn die [Zugvorlage][orders-de-id] des Servers benutzt wird.
 
 Steckt euch mehrere Ziele, die ihr erreichen wollt.
 Eines der ersten Ziele sollte die Erkundung der Umgebung sein.
@@ -43,7 +42,7 @@ und natürlich brauchen die Steuereintreiber ein entsprechendes Waffentalent ([S
 
 [Wahrnehmung][stealth-de-id] ist ein sehr wichtiges Talent, das von Anfängern häufig unterschätzt wird.
 Nur Wahrnehmer sind in der Lage, getarnte Einheiten zu sehen und diese an einem [Diebstahl][stealing-the-dishonest-way-de-id] zu hindern! Es lohnt sich also, gleich zu Anfang zumindest für die Heimatregion(en) je einen Wahrnehmer zu rekrutieren und durchlernen zu lassen.
-Ratsam ist auch das frühe Bauen von [Burgen][burgen], zumindest auf Stufe 2, "Handelsposten", (benötigte Talente: [Steinbau][about-mining-de-id] für die Steine und [Burgenbau][buildings-de-id] zum Bau der Burg), damit [Handel][silver-trade-de-id] getrieben werden kann.
+Ratsam ist auch das frühe Bauen von [Burgen][castles-de-id], zumindest auf Stufe 2, "Handelsposten", (benötigte Talente: [Steinbau][about-mining-de-id] für die Steine und [Burgenbau][buildings-de-id] zum Bau der Burg), damit [Handel][silver-trade-de-id] getrieben werden kann.
 Natürlich die Ausbildung der nötigen Händler und Transporteure (in der Regel Reiter) sowie deren Ausstattung ([Pferde und ggf. Wägen][horse-and-carriage-de-id]).
 Handel zu verstehen ist für Anfänger nicht ganz leicht, aber es lohnt sich.
 
@@ -56,7 +55,7 @@ Also ein Plan, wie man seine Partei zum Ende der anfänglichen Immunität vor An
 
 Schreibt reichhaltig Kommentare in eure Befehlsdateien, damit ihr in den nächsten Runden auch wisst, wofür dies oder das gemacht wurde.
 Es ist eine gute Idee, die Befehle nach Regionen zu gruppieren, so dass man ein paar Zeilen an Kommentaren für die Region zur Verfügung hat.
-Ein guter Ausgangspunkt für eure neue Befehlsdatei ist die an der Auswertung angehängte [Zugvorlage][befehl] für den nächsten Zug.
+Ein guter Ausgangspunkt für eure neue Befehlsdatei ist die an der Auswertung angehängte [Zugvorlage][orders-de-id] für den nächsten Zug.
 Bei jeder Einheit kann man noch anmerken, was sie produziert, für wen sie es produziert, wohin sie unterwegs ist, oder welche Art von Handel sie treibt.
 Hier ein Beispiel für diese Kommentare:
 
@@ -127,10 +126,10 @@ Lasst euch nicht ärgern und zu unüberlegten Dingen hinreißen - wahrscheinlich
 
 ## Siehe auch
 
-- [Verhaltenskodex][verhaltenskodex]
+- [Verhaltenskodex][code-of-conduct-de-id]
 - [Tipps und Tricks]
 - [Der erste Zug]
-- [Grundlagen][grundlagen]
+- [Grundlagen][basics-de-id]
 
 Weiterlesen: [Xontormia-Express][xontormia-express-de-id].
 

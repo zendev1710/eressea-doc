@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-destroy-fr
 ---
 
 [](){ #cmd-destroy-fr-id }

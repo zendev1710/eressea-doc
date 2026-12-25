@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: gui
 ---
 
 [](){ #mistletoe-fr-id }

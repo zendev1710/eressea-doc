@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: monster
 ---
 
 [](){ #monsters-de-id }
@@ -14,7 +13,7 @@ Es gibt viele verschiedene Monster-Rassen mit unterschiedlichen Eigenschaften un
 Am verbreitetsten sind die verschiedenen [Untoten-Typen][known-undead-de-id] sowie [Drachen][known-dragons-de-id] und ihr Gefolge.
 Einige Monsterarten sind eher selten, wenn nicht gar einmalig. Andere, wie z.b. die [Hirntöter][braineaters-de-id], findet man (fast) nur in bestimmten Gegenden.
 
-Auch Spieler können unter bestimmten Umständen Einheiten mit Monster-Rassen (z.B. Skelette) besitzen. Diese können in der Regel mit Ausnahme von  [Vertrauten][vertraute]  nichts lernen, nicht lehren und keine Gegenstände bekommen.
+Auch Spieler können unter bestimmten Umständen Einheiten mit Monster-Rassen (z.B. Skelette) besitzen. Diese können in der Regel mit Ausnahme von  [Vertrauten][familiars-de-id]  nichts lernen, nicht lehren und keine Gegenstände bekommen.
 
 [](){ #known-undead-de-id }
 
@@ -51,7 +50,7 @@ Es gibt verschiedene Arten von Drachen:
 - **Drachen** entwickeln sich zu:
 - **Wyrme**
 - Eine Klasse für sich ist (bzw. war) **[Igjarjuk][igjarjuk-de-id] (igjr)**, der **Große Wyrm**, der nach seinem Tod als  
-  **Untoter Wyrm** in den Kampf zwischen [Pentagramm und Tirawon][pentagramm-und-tirawon] eingriff (und dabei ein zweites Mal starb).  
+  **Untoter Wyrm** in den Kampf zwischen [Pentagramm und Tirawon][pentagram-and-tirawon-de-id] eingriff (und dabei ein zweites Mal starb).  
   Gerüchten zu Folge soll Igjarjuk zuletzt in der 13. Welt gesichtet worden sein -- vielleicht hat er ja auch sieben Leben?
 - Entfernte Verwandte der Drachen sind die **Seeschlangen**, die die Ozeane unsicher machen und vorbeifahrenden Schiffen auflauern. Boote sollen sie jedoch in Frieden ziehen lassen.
 - Der Vollständigkeit halber seinen noch die **Singdrachen** erwähnt. Diese Miniatur-Drachen haben aber nur wenig mit ihren großen Artgenossen gemein und können kaum zu den Monstern gezählt werden.

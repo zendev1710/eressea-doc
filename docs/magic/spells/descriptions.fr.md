@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: description-des-sorts
 ---
 
 [](){ #description-of-spells-fr-id }
@@ -698,7 +697,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 [](){ #create-iron-golems-fr-id }
 
-### Créer des [Golems de Fer][golem-de-fer]
+### Créer des [Golems de Fer][iron-golem-fr-id]
 
 <!-- cspell:disable -->
 *Create Iron Golems (EN), Erschaffe Eisengolems (DE)*.
@@ -716,7 +715,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 [](){ #create-stone-golems-fr-id }
 
-### Créer des [Golems de pierre][golem-de-pierre]
+### Créer des [Golems de pierre][stone-golem-fr-id]
 
 <!-- cspell:disable -->
 *Create Stone Golems (EN), Erschaffe Steingolems (DE)*.
@@ -803,9 +802,9 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
     Cela peut donner à l'utilisateur un énorme avantage dans la bataille à venir.  
     Mais attention : interpréter les rêves est une affaire difficile.
 
-| Éc. |                                Composants                                 | Niv. |  Type  | Rang |            Bateau            | Dist. |
-|:---:|:-------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
-|  I  | 1 [tête de dragon][tete-de-dragon]{title="Dragonhead"}, 5 aura permanents |  14  | Normal |  5   | :material-check:{ .success } |       |
+|  Éc.  |                                 Composants                                  |  Niv.  |   Type   |  Rang  |             Bateau             |  Dist.  |
+| :---: | :-------------------------------------------------------------------------: | :----: | :------: | :----: | :----------------------------: | :-----: |
+|   I   | 1 [tête de dragon][dragonhead-fr-id]{title="Dragonhead"}, 5 aura permanents |   14   |  Normal  |   5    |  :material-check:{ .success }  |         |
 
 `CAST "Create a Visioneye"`  
 
@@ -1312,7 +1311,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 <!-- cspell:enable -->
 
 :   Crée un esprit gardien qui empêche l'exploitation du fer et des métaux dans les glaciers et les montagnes par des factions non alliées (`HELP GUARD`) tant qu'il garde la région.  
-    Le [Gardien de la Montagne][garde-des-montagnes]{title="Mountain Guard"} est lié au lieu de l'invocation.
+    Le [Gardien de la Montagne][mountain-guard-fr-id]{title="Mountain Guard"} est lié au lieu de l'invocation.
 
 | Éc. | Composants | Niv. |  Type  | Rang | Bateau |              D               |
 |:---:|:----------:|:----:|:------:|:----:|:------:|:----------------------------:|
@@ -1697,9 +1696,9 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
     On dit que les deux se sont déjà produits.  
     L'appât dure environ 6 semaines, mais doit être placé sur un terrain adapté aux cerfs-volants.
 
-| Éc. |                           Composants                            | Niv. |  Type  | Rang | Bateau |              D               |
-|:---:|:---------------------------------------------------------------:|:----:|:------:|:----:|:------:|:----------------------------:|
-|  D  | 80 aura, 1 [tête de dragon][tete-de-dragon]{title="Dragonhead"} |  11  | Normal |  5   |        | :material-check:{ .success } |
+|  Éc.  |                            Composants                             |  Niv.  |   Type   |  Rang  |  Bateau  |               D                |
+| :---: | :---------------------------------------------------------------: | :----: | :------: | :----: | :------: | :----------------------------: |
+|   D   | 80 aura, 1 [tête de dragon][dragonhead-fr-id]{title="Dragonhead"} |   11   |  Normal  |   5    |          |  :material-check:{ .success }  |
 
 `CAST [REGION x y] "Dragon Call"`  
 
@@ -1808,7 +1807,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 | Éc. |                                       Composants                                       | Niv. |  Type  | Rang |              Bateau              | Dist. |
 |:---:|:--------------------------------------------------------------------------------------:|:----:|:------:|:----:|:--------------------------------:|:-----:|
-|  G  | 200 aura, 1 [tête de serpent de mer][tete-de-serpent-de-mer]{title="Sea Serpent Head"} |  15  | Normal |  5   | :material-check:{ .success }[^3] |       |
+|  G  | 200 aura, 1 [tête de serpent de mer][sea-serpent-head-fr-id]{title="Sea Serpent Head"} |  15  | Normal |  5   | :material-check:{ .success }[^3] |       |
 
 `CAST "Maelstrom"`  
 

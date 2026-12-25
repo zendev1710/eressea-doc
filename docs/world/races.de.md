@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: rassen
 ---
 
 [](){ #races-de-id }
@@ -8,7 +7,7 @@ alias: rassen
 # Rassen
 
 Neben den Menschen gibt es in Eressea noch viele andere Rassen (Parteitypen), unter denen du wählen kannst.
-Jede Rasse hat gewisse Vor- und Nachteile, die sich durch [Boni bzw. Mali][bonuses-and-mali-de-id] in einigen Talenten äußern und manchmal gewisse andere spezielle Fähigkeiten; außerdem hat jede Rasse verschiedene [Rekrutierungskosten][talentmodifikatoren].
+Jede Rasse hat gewisse Vor- und Nachteile, die sich durch [Boni bzw. Mali][bonuses-and-mali-de-id] in einigen Talenten äußern und manchmal gewisse andere spezielle Fähigkeiten; außerdem hat jede Rasse verschiedene [Rekrutierungskosten][skills-modifiers-de-id].
 Eine Person wiegt in der Regel 10 Gewichtseinheit (GE) und kann 5,4 GE tragen.
 Ausnahmen sind Trolle, Goblins und verschiedene Monster.
 
@@ -16,7 +15,7 @@ Zu Anfang des Spiels musst du dir eine Rasse aussuchen, die du fortan spielen wi
 Diese Rasse wird bei der Anmeldung angegeben und kann danach nicht mehr geändert werden.
 Die Auswahl sollte also gut überdacht werden.
 
-Einen schnellen Überblick gibt es in der [Tabelle rassenspezifischer Vor- und Nachteile][talentmodifikatoren].
+Einen schnellen Überblick gibt es in der [Tabelle rassenspezifischer Vor- und Nachteile][skills-modifiers-de-id].
 
 [](){ #demons-de-id }
 
@@ -42,7 +41,7 @@ Sie fressen die Bauern der Umgebung und überraschen immer wieder mit neuen Fäh
 
 Elfen sind ein geradezu magisches Volk. Schwere Arbeiten sind nicht unbedingt ihre Stärke, dafür umso mehr die Magie der Natur und des Verborgenen, sowie ihre Bogenschützen.
 
-- Jeder Elf in der Region (bis zu maximal 1/8 der [Regionskapazität][welt] für Bauern, das entspricht z.B. bis zu 250 Elfen in einem Sumpf) erhöht die Chance eines Baums, in einer Sommer- oder Herbstwoche einen Samen abzuwerfen. Das kann je nach Anzahl der Elfen einen ganz deutlichen Unterschied ausmachen.
+- Jeder Elf in der Region (bis zu maximal 1/8 der [Regionskapazität][world-de-id] für Bauern, das entspricht z.B. bis zu 250 Elfen in einem Sumpf) erhöht die Chance eines Baums, in einer Sommer- oder Herbstwoche einen Samen abzuwerfen. Das kann je nach Anzahl der Elfen einen ganz deutlichen Unterschied ausmachen.
 - Elfen haben in Wäldern zusätzlich Tarnung und Wahrnehmung +1 und Taktik +2.
 - Elfen dürfen sechs (statt fünf) [Magier][magie-de-id] besitzen.
 - Elfenmagier regenerieren Aura 25&nbsp;% schneller
@@ -68,7 +67,7 @@ Bei ihnen gilt: "Masse statt Klasse."
 
 Halblinge sind kleine Gesellen mit haarigen Füßen.
 Sie sind gute Händler und verstehen es, die Bauern zu unterhalten.
-Sie sind gute Baumeister, Pferde und [Schiffe][schiff] überlassen sie aber lieber anderen.
+Sie sind gute Baumeister, Pferde und [Schiffe][ships-de-id] überlassen sie aber lieber anderen.
 Der Umgang mit Waffen zählt nicht gerade zu ihren Stärken.
 
 - Halblinge, die in einem Kampf versuchen zu [fliehen][fleeing-de-id], haben dabei eine Grundchance von 50&nbsp;% (alle anderen Rassen 25&nbsp;%).
@@ -107,8 +106,8 @@ Die Katzen zählen kaum zu den Handwerkern. Ihre feinen Sinne und ihre Geschmeid
 
 Meermenschen sind im Wasser zu Hause, im Gebirge fühlen sie sich dagegen unwohl. Schiffe bauen und bedienen sie so leicht, als seien es Bauklötzchen, während ihnen andere Arbeiten nicht ganz so leicht fallen.
 
-- Alle Schiffe mit Meermenschen-Kapitän einer Meermenschen-Partei können sich ein Feld weiter [bewegen][reisen].
-- Meermenschen können auch auf Schiffen [lange Befehle][befehl] ausführen. Achtung, dies hat einige implizite Folgen: Meermenschen können sich z.B. von einer an eine Landregion angrenzende Ozeanregion auf die Landregion begeben, siehe [Anschwimmen][swimming-de-id].
+- Alle Schiffe mit Meermenschen-Kapitän einer Meermenschen-Partei können sich ein Feld weiter [bewegen][movement-de-id].
+- Meermenschen können auch auf Schiffen [lange Befehle][orders-de-id] ausführen. Achtung, dies hat einige implizite Folgen: Meermenschen können sich z.B. von einer an eine Landregion angrenzende Ozeanregion auf die Landregion begeben, siehe [Anschwimmen][swimming-de-id].
 - Bis zu 100 Meermenschen pro Ozeanfeld können auf hoher See mit dem Befehl [`ARBEITE`][cmd-work-de-id] je 10 Silber verdienen.
 
 [](){ #humans-de-id }
@@ -117,7 +116,7 @@ Meermenschen sind im Wasser zu Hause, im Gebirge fühlen sie sich dagegen unwohl
 
 Menschen können alles ein bisschen, nichts so richtig schlecht aber auch nichts so richtig gut. Deshalb können sie die Schwächen ihrer Verbündeten oft ausgleichen und sind überall zu finden.
 
-- Eine Menschenpartei kann einige Personen anderer Rassen haben, so genannte *Migranten*. Ein Mischen von verschiedenen Rassen in einer Einheit ist aber nicht möglich. Diese Personen kann die Partei nicht selber rekrutieren, sondern muss sie sich von anderen Parteien der entsprechenden Rassen [geben lassen][cmd-give-de-id]. Es gibt keine Migranten mit [teuren Talenten][talente], also Magie, Alchemie, Kräuterkunde, Spionage und Taktik.
+- Eine Menschenpartei kann einige Personen anderer Rassen haben, so genannte *Migranten*. Ein Mischen von verschiedenen Rassen in einer Einheit ist aber nicht möglich. Diese Personen kann die Partei nicht selber rekrutieren, sondern muss sie sich von anderen Parteien der entsprechenden Rassen [geben lassen][cmd-give-de-id]. Es gibt keine Migranten mit [teuren Talenten][skills-de-id], also Magie, Alchemie, Kräuterkunde, Spionage und Taktik.
 
 Die Anzahl der Migranten errechnet sich als:
 
@@ -184,6 +183,6 @@ Magie ist ihnen ein Gräuel, Pferde nicht ganz geheuer und auch das Wasser ist n
 - Zwerge haben im Gebirge in Gletschern und in Eisbergen +1 auf [Taktik][skill-tactics-de-id].
 - [Zwergenmagier][magie-de-id] regenerieren Aura 50&nbsp;% langsamer.
 
-Weiterlesen: [Talentmodifikatoren][talentmodifikatoren].
+Weiterlesen: [Talentmodifikatoren][skills-modifiers-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Rassen&oldid=16044] -->

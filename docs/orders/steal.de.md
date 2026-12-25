@@ -21,11 +21,11 @@ Ist die Wahrnehmung der Opfer sogar höher als die Tarnung der Täter, werden di
     Diebe klauen immer aus dem [Silberpool][the-silver-pool-de-id].  
     Dadurch kann auch Silber von anderen Einheiten geklaut werden, die nicht direkt Ziel der Diebe waren.
 
-In den ersten Wochen ist deine Partei [immun][welpenschutz] gegen Diebstahl.
+In den ersten Wochen ist deine Partei [immun][puppy-protection-de-id] gegen Diebstahl.
 
 ## Siehe auch
 
-- [Geld][geld]
+- [Geld][money-de-id]
 - [Tarnung und Wahrnehmung][stealth-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=BEKLAUE&oldid=16749] -->

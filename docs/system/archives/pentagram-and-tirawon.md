@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: pentagram-and-tirawon
 ---
 
 [](){ #pentagram-and-tirawon-id }

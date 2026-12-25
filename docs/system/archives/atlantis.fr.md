@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: atlantis-fr
 ---
 
 [](){ #atlantis-fr-id }

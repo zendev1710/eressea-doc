@@ -1,13 +1,12 @@
 ---
 # cSpell:locale de
-alias: talentmodifikatoren
 ---
 
 [](){ #skills-modifiers-de-id }
 
 # Talentmodifikatoren
 
-Die verschiedenen [Rassen][races-de-id] haben neben ihren Spezialfähigkeiten unterschiedliche Rekrutierungskosten und Modifikatoren auf [Talente][talente].  
+Die verschiedenen [Rassen][races-de-id] haben neben ihren Spezialfähigkeiten unterschiedliche Rekrutierungskosten und Modifikatoren auf [Talente][skills-de-id].  
 Diese sind in dieser Tabelle zusammengefasst.  
 Im Report sind diese Modifikatoren bereits berücksichtigt, das heißt, es wird immer die effektive Stufe angezeigt.  
 
@@ -53,6 +52,6 @@ Rassenmodifikatoren
 
 </div>
 
-Weiterlesen: [Talente][talente].
+Weiterlesen: [Talente][skills-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Talentmodifikatoren&oldid=14857] -->

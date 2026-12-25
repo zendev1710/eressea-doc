@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: waffen
 ---
 
 [](){ #weapons-de-id }

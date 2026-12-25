@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: format-cr
 ---
 
 [](){ #cr-format-fr-id }

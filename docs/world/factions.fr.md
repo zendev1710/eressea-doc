@@ -12,8 +12,8 @@ Une faction est au départ composée d'une seule **unité** d'une personne, puis
 
 Une unité est composée d'une, de quelques ou même de milliers de personnes du **[peuple][races-fr-id]** de la faction.  
 
-Chaque unité peut posséder autant d'objets et [d'argent][argent] (***silver***) qu'elle le souhaite, et peut apprendre toutes les [compétences][skills-fr-id] d'Eressea.  
-Vous pouvez donner aux unités des [ordres][ordres] à chaque tour, qu'elles exécuteront du mieux possible.
+Chaque unité peut posséder autant d'objets et [d'argent][money-fr-id] (***silver***) qu'elle le souhaite, et peut apprendre toutes les [compétences][skills-fr-id] d'Eressea.  
+Vous pouvez donner aux unités des [ordres][orders-fr-id] à chaque tour, qu'elles exécuteront du mieux possible.
 
 Vous êtes éliminé du jeu lorsque votre faction n'a plus aucun membre, c'est-à-dire lorsque toutes les unités ont été détruites ou dissoutes, ou lorsque aucun ordre n'a été reçu pendant cinq tours consécutifs (5 NMR).
 
@@ -28,7 +28,7 @@ La faction commence la partie avec une **unité**, composée d'une personne avec
 
 Cette première personne n'est en aucun cas spéciale;  
 il s'agit simplement de la première personne appartenant à votre nouvelle faction.  
-Vous pouvez [recruter][recruiting-fr-id] de nouvelles personnes, également [produire des objets][objets], construire des [bâtiments][buildings-fr-id] ou des [bateaux][ships-fr-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][weapons-fr-id] et ainsi de suite.  
+Vous pouvez [recruter][recruiting-fr-id] de nouvelles personnes, également [produire des objets][items-fr-id], construire des [bâtiments][buildings-fr-id] ou des [bateaux][ships-fr-id], capturer des [chevaux][horse-and-carriage-fr-id], forger des [armes][weapons-fr-id] et ainsi de suite.  
 
 Les nouvelles unités sont créées en les générant avec une unité existante à l'aide de l'ordre [`MAKE TEMP`][cmd-make-fr-id].  
 Une nouvelle unité n'a pas encore de personnes : vous devez d'abord y [transférer][cmd-give-fr-id] les personnes d'une autre unité ou en recruter, ce qui nécessite de [l'argent][expenses-fr-id].  
@@ -78,15 +78,15 @@ Comme vous pouvez le voir, Konrad a également une [épée][sword-fr-id]{title="
 Si l'unité ne reçoit pas de nouveaux ordres pour le prochain tour, elle continuera à collecter des taxes.  
 Un seul ordre par défaut est donné dans le NR, mais les unités peuvent parfois en avoir plus d'un.  
 Ils ne seront listés que dans le CR ou dans les modèles d'ordres.  
-Plus d'informations à ce sujet dans le chapitre [ordres][ordres].
+Plus d'informations à ce sujet dans le chapitre [ordres][orders-fr-id].
 
 Les unités ont un statut de combat (posture en combat), qui dans ce cas est "front" (devant).  
-Les détails sont expliqués dans le chapitre sur la [guerre][guerre] dans la section sur [lignes de combat][combat-rows-fr-id] et l'explication de l'ordre [`COMBAT`][cmd-combat-fr-id].
+Les détails sont expliqués dans le chapitre sur la [guerre][war-fr-id] dans la section sur [lignes de combat][combat-rows-fr-id] et l'explication de l'ordre [`COMBAT`][cmd-combat-fr-id].
 
 Une unité peut garder une région (pour plus de détails sur les conséquences, voir [`GUARD`][cmd-guard-fr-id]).  
 Cela sera noté par `guards the region` dans le rapport.
 
-Enfin, une unité peut [perdre en vitalité][health-status-fr-id] lors d'un [combat][guerre] ou d'une [famine][starvation-fr-id].  
+Enfin, une unité peut [perdre en vitalité][health-status-fr-id] lors d'un [combat][war-fr-id] ou d'une [famine][starvation-fr-id].  
 
 L'unité suivante porte l'identifiant ***2ow***, est composée d'un nain, d'un cheval et d'une [bourse d'argent][silverbag-fr-id]{title="Silverbag"}.  
 Cela signifie qu'elle possède au moins 500 silver.  
@@ -119,8 +119,8 @@ Cependant, ils n'étaient plus sous le contrôle de leur ancienne faction.
 
 ## Voir aussi
 
-- [Réserve de faction][reserve-de-faction]
-- [Ordres][ordres]
+- [Réserve de faction][faction-pool-fr-id]
+- [Ordres][orders-fr-id]
 
 Poursuivre la lecture : [les peuples][races-fr-id].
 

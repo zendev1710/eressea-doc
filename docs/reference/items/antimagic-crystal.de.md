@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: antimagiekristall
 ---
 
 [](){ #antimagic-crystal-de-id }

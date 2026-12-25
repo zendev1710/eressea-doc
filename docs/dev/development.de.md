@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: entwicklung
 ---
 
 [](){ #development-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: flammenschwert
 ---
 
 [](){ #flaming-sword-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: familiars
 ---
 
 [](){ #familiars-id }
@@ -50,7 +49,7 @@ Features of an Eagle.
 [Demons][demons-id] are cruel and unpredictable.
 They eat the farmers in the area and always surprise people with new abilities or their loss.  
 
-Features of a Demon: see [skills modifiers][skill-modifiers].
+Features of a Demon: see [skills modifiers][skill-modifiers-id].
 
 ### Dolphin
 
@@ -141,7 +140,7 @@ Features of a Ghost.
 
 [Goblins][goblins-id] are cowardly and devious, preferring to hide rather than take action.  
 
-Features of a Goblin: see [Skills modifiers][skill-modifiers].
+Features of a Goblin: see [Skills modifiers][skill-modifiers-id].
 
 ### Hellcat
 
@@ -373,6 +372,8 @@ Features of a Wolf.
 | Magie | Espionnage | Tactique | Vol | Perception | Endurance | Combat à mains nues |
 |:-----:|:----------:|:--------:|:---:|:----------:|:---------:|:-------------------:|
 |  +0   |     +0     |    +0    | +0  |     +2     |    +0     |         +0          |
+
+[](){ #skill-modifiers-id }
 
 ## Skill modifiers
 

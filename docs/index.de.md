@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: hauptseite
 ---
+
+[](){ #home-de-id }
 
 # Hauptseite
 
@@ -20,20 +21,20 @@ Diese Seite gibt die im Wiki beschriebenen Spielregeln wieder.
 - [E-Announce] – Mailingliste Für Regeländerungen WICHTIG!
 - [Hilfsmittel][what-you-need-to-consider-when-entering-data-de-id]
 - [Anfängertipps][beginner-tips-de-id]
-- Die [Geschichte von Eressea][geschichte-von-eressea]
+- Die [Geschichte von Eressea][history-of-eressea-de-id]
 - Eressea stammt von [Atlantis][atlantis-de-id] ab
 - [Häufig gestellte Fragen][faq-de-id] an die Spielleitung.
 
 ## Sehenswerte Seiten
 
-- [Befehlsreihenfolge][befehlsreihenfolge] – die wichtigste Seite der Regeln
+- [Befehlsreihenfolge][orders-sequence-de-id] – die wichtigste Seite der Regeln
 - [Taktik][skill-tactics-de-id] – Wieviele Taktiker brauche ich für welchen Bonus?
-- [Vertraute][vertraute] – alle Informationen rund um diese magischen Wesen
+- [Vertraute][familiars-de-id] – alle Informationen rund um diese magischen Wesen
 - [Entwicklung][development-de-id] von Tools oder toolbasierten Skripten
 - [Xontormia Express] mit [Archiv alter Ausgaben]
 - Archiv mit [Ankündigungen] von Regeländerungen
-- [Spielerseiten][spielerseiten]
-- [Du spielst zuviel Eressea, wenn...][du-spielst-zuviel-eressea-wenn]
+- [Spielerseiten][players-de-id]
+- [Du spielst zuviel Eressea, wenn...][you-play-too-much-if-de-id]
 
 ## Partien
 
@@ -44,12 +45,12 @@ Seit einigen Regeländerungen im Jahre 2000 läuft es als "Das Zweite Zeitalter"
 
 ### E3 (eingestellt)
 
-Am 24. Juni 2009 begann das dritte Zeitalter von Eressea. [Das dritte Zeitalter][das-dritte-zeitalter] ist eine neue Welt, in der sich einiges an den Eressea-Regeln geändert hat.  
+Am 24. Juni 2009 begann das dritte Zeitalter von Eressea. [Das dritte Zeitalter][the-third-age-de-id] ist eine neue Welt, in der sich einiges an den Eressea-Regeln geändert hat.  
 Weniger Micromanagement und eine klarere Trennung der Rassen waren die beiden obersten Designziele.  
 Das Spiel endete am 11. August 2019 nach 517 Auswertungen.  
 
 - [Eine Übersicht der Gedanken, die wir uns bei den Rassen gemacht haben]
-- [Eine Liste aller Regeländerungen gegenüber dem alten Eressea-Spiel][das-dritte-zeitalter]
+- [Eine Liste aller Regeländerungen gegenüber dem alten Eressea-Spiel][the-third-age-de-id]
 - [Ankündigungen aus der e3-announce Mailingliste]
 
 #### Deveron (eingestellt)

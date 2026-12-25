@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: sorts-illaun
 ---
+
+[](){ #illaun-spells-fr-id }
 
 # Sorts Illaun
 
@@ -412,9 +413,9 @@ Les sorts de l'École de magie **Illaun** sont décrits ci-dessous par ordre de 
     Cela peut donner à l'utilisateur un énorme avantage dans la bataille à venir.  
     Mais attention : interpréter les rêves est une affaire difficile.
 
-|                                Composants                                 | Niv. |  Type  | Rang |              B               | D |
-|:-------------------------------------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 1 [tête de dragon][tete-de-dragon]{title="Dragonhead"}, 5 aura permanents |  14  | Normal |  5   | :material-check:{ .success } |   |
+|                                 Composants                                  |  Niv.  |   Type   |  Rang  |               B                |  D  |
+| :-------------------------------------------------------------------------: | :----: | :------: | :----: | :----------------------------: | :-: |
+| 1 [tête de dragon][dragonhead-fr-id]{title="Dragonhead"}, 5 aura permanents |   14   |  Normal  |   5    |  :material-check:{ .success }  |     |
 
 `CAST "Create a Visioneye"`  
 

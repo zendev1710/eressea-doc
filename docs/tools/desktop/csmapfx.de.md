@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: cs-map-de
 ---
 
 [](){ #csmap-de-id }

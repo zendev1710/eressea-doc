@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: events
 ---
+
+[](){ #events-id }
 
 # Events
 

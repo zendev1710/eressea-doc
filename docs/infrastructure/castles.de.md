@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: burgen
 ---
 
 [](){ #castles-de-id }

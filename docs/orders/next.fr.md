@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-next-fr
 ---
 
 [](){ #cmd-next-fr-id }

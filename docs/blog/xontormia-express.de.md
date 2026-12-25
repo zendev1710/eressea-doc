@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: xontormia-express-de
 ---
 
 [](){ #xontormia-express-de-id }
@@ -55,7 +54,7 @@ Ein **Beispielartikel** könnte so aussehen:
 
 Das Archiv der vergangenen Ausgaben befindet sich [an dieser Stelle][Archiv].
 
-Weiterlesen: [Danksagung][danksagung].
+Weiterlesen: [Danksagung][thanks-de-id].
 
 ## Referenzen
 

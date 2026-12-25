@@ -68,7 +68,7 @@ I developed the following function for myself:
 ```
 
 The parameters A, B and C were created after long tests and partly by equating various formulas.  
-The formula can also easily be used for [brain wax][brain-wax] and [academy][academy] use by substituting the 3 or 6 for the number of learning attempts*3 is replaced.  
+The formula can also easily be used for [brain wax][potions-brain-wax-id] and [academy][buildings-academy-id] use by substituting the 3 or 6 for the number of learning attempts*3 is replaced.  
 So learning with brainpower results in (1 + 1/3)*3 = 4.  
 
 As you can calculate, learning with a teacher due to factor C is not twice as profitable as without a teacher, but is only worth around 27% more.  
@@ -137,7 +137,7 @@ Some typical teacher-student chains are presented and discussed below.
   Disadvantage: slow learning pace, advantages: only two units are required, easy to automate.  
   Useful for units where learning is not a priority, e.g. for miners who mainly only learn to reach deeper ore layers, or for tax collectors who gradually increase their combat skills in order to be able to fight smaller groups of monsters independently.  
 - **Pyramid** --Further development of the simple teacher-student chain, consisting of a teacher unit (L) and several layers of student units (S1, S2,...) with 10*|L|=|S1|, 10*|S1|=|S2|...  
-  If the aim is to minimize costs when learning [expensive skills][skills], then the teacher learns and then teaches the first student unit (S1).  
+  If the aim is to minimize costs when learning [expensive skills][skills-id], then the teacher learns and then teaches the first student unit (S1).  
   These then teach S2 etc. Students only learn when they are taught.  
   Although this minimizes costs, it is faster if the students in the intermediate shifts learn even if they do not have a teacher.  
   However, it doesn't make sense if that too*lowest*Student shift learns without a teacher.  

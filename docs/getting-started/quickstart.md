@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: quickstart
 ---
 
 [](){ #quickstart-id }
@@ -9,7 +8,7 @@ alias: quickstart
 
 This page gives you the minimum to play your first weeks in Eressea.  
 For a complete guided example with a real report and orders file, see [The first round][first-round-id].  
-For general advice, see [Beginner tips][beginner-tips].
+For general advice, see [Beginner tips][beginner-tips-id].
 
 ## 1. Subscribe
 
@@ -40,7 +39,7 @@ UNIT vdko
 ```
 
 A unit can only perform **one long order** per week, but any number of short ones.  
-See [Long and short orders][short-and-long-orders] and the [orders list][list-of-orders-id].
+See [Long and short orders][short-and-long-orders-id] and the [orders list][list-of-orders-id].
 
 !!! warning "Danger"
     [Combat][war-id] can be a long action, even if you haven't attacked yourself: a battle in a region you don't [guard][cmd-guard-id] blocks the long order of **all** attacked units. Guard your regions from the first week you can be attacked.
@@ -60,6 +59,6 @@ See [Long and short orders][short-and-long-orders] and the [orders list][list-of
 ## Next steps
 
 - [The first round][first-round-id] — a complete example with a real report and orders file.
-- [Beginner tips][beginner-tips] — what to do (and avoid) in the first weeks.
+- [Beginner tips][beginner-tips-id] — what to do (and avoid) in the first weeks.
 - [Orders sequence][orders-sequence-id] — the fixed order in which the server evaluates your orders.
-- [Skills][skills] — how learning and teaching work.
+- [Skills][skills-id] — how learning and teaching work.

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-learn-auto
 ---
 
 [](){ #cmd-learn-auto-id }

@@ -71,9 +71,9 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
 
 *Compétences de combat.*
 
-| [Magie][magie]{title="Magie"} | [Discrétion][skill-stealth-fr-id]{title="Stealth"} | [Espionnage][skill-espionage-fr-id]{title="Espionage"} | [Perception][skill-perception-fr-id]{title="Perception"} | [Arme d'hast][skill-polearm-fr-id]{title="Polearm"} | [Endurance][skill-endurance-fr-id]{title="Endurance"} | [Mêlée][skill-melee-fr-id]{title="Melee"} | [Tactique][tactics-fr-id]{title="Tactics"} | [Tir arbalète][skill-crossbow-fr-id]{title="Crossbow"} | [Tir arc][skill-bow-fr-id]{title="Bow"} | [Tir catapulte][skill-catapult-fr-id]{title="Catapult"} |
-|:-----------------------------:|:--------------------------------------------------:|:------------------------------------------------------:|:--------------------------------------------------------:|:---------------------------------------------------:|:-----------------------------------------------------:|:-----------------------------------------:|:------------------------------------------:|:------------------------------------------------------:|:---------------------------------------:|:-------------------------------------------------------:|
-|               +1              |                         +1                         |                           0                            |                            +1                            |                          0                          |                           0                           |                     0                     |                     0                      |                           0                            |                    +2                   |                            -2                           |
+| [Magie][magie-fr-id]{title="Magie"} |  [Discrétion][skill-stealth-fr-id]{title="Stealth"}  |  [Espionnage][skill-espionage-fr-id]{title="Espionage"}  |  [Perception][skill-perception-fr-id]{title="Perception"}  |  [Arme d'hast][skill-polearm-fr-id]{title="Polearm"}  |  [Endurance][skill-endurance-fr-id]{title="Endurance"}  |  [Mêlée][skill-melee-fr-id]{title="Melee"}  |  [Tactique][tactics-fr-id]{title="Tactics"}  |  [Tir arbalète][skill-crossbow-fr-id]{title="Crossbow"}  |  [Tir arc][skill-bow-fr-id]{title="Bow"}  |  [Tir catapulte][skill-catapult-fr-id]{title="Catapult"}  |
+| :---------------------------------: | :--------------------------------------------------: | :------------------------------------------------------: | :--------------------------------------------------------: | :---------------------------------------------------: | :-----------------------------------------------------: | :-----------------------------------------: | :------------------------------------------: | :------------------------------------------------------: | :---------------------------------------: | :-------------------------------------------------------: |
+|                 +1                  |                          +1                          |                            0                             |                             +1                             |                           0                           |                            0                            |                      0                      |                      0                       |                            0                             |                    +2                     |                            -2                             |
 
 *Compétences de production.*
 
@@ -96,7 +96,7 @@ Le peuple magique du Royaume des Fées n'est pas fait pour le travail pénible, 
 - Chaque elfe (jusqu'à 1/8 du [nombre maximal de travailleurs][geography-fr-id] de la région, par exemple 250 dans un marais) augmente les chances qu'un arbre (y compris les mallorn) sème une graine au cours d'une semaine d'été ou d'automne.
   Cela peut faire une grande différence en fonction du nombre d'elfes sur la région.
 - Dans les forêts, les Elfes ont un bonus de compétence de +1 en [discrétion][skill-stealth-fr-id]{title="Stealth"} et [perception][skill-perception-fr-id]{title="Perception"}, et +2 en [tactique][tactics-fr-id]{title="Tactics"}.
-- Les elfes peuvent avoir 6 [mages][magie] (au lieu de 5).
+- Les elfes peuvent avoir 6 [mages][magie-fr-id] (au lieu de 5).
 - Les mages elfes régénèrent leur aura beaucoup plus rapidement.
 - Les elfes font 1 point de dégâts supplémentaire avec les arcs.
 - Seuls les elfes peuvent fabriquer des [arcs elfiques][elven-bow-fr-id]{title="Elven bow"}.
@@ -231,7 +231,7 @@ Connus pour leurs sens développés, les chats font des espions excellents et de
 Les Aquariens sont chez eux dans l’eau, mais sont plutôt mal à l’aise en montagne.
 Ils construisent et dirigent des bateaux de main de maître, alors que d'autres tâches leur sont plus compliquées.
 
-- Tous les bateaux commandés par un capitaine Aquarien appartenant à une faction d'aquariens peuvent se [déplacent][deplacements] d'une région supplémentaire.
+- Tous les bateaux commandés par un capitaine Aquarien appartenant à une faction d'aquariens peuvent se [déplacent][movement-fr-id] d'une région supplémentaire.
 - Les aquariens peuvent exécuter des [ordres longs][short-and-long-orders-fr-id] sur les bateaux. Attention, cela a quelques conséquences implicites : Les aquariens peuvent par exemple se déplacer d'une région océanique adjacente à une région terrestre vers la région terrestre, voir [nager][swimming-fr-id].
 - Sur une région océanique, jusqu'à 100 aquariens embarqués peuvent gagner 10 silver chacun avec l'ordre [`WORK`][cmd-work-fr-id].
 
@@ -354,7 +354,7 @@ En revanche, ils sont tout aussi sceptiques à l'égard de la magie que des chev
 - Le fer extrait par les nains n'est déduit qu'à 60 % de la "réserve de la région".  
   Cet effet est cumulatif avec une [mine][buildings-mine-fr-id]{title="Mine"} (voir également : [les ressources minières][about-mining-fr-id]).
 - Dans les montagnes et les glaciers, les nains obtiennent un bonus de +1 en [tactique][tactics-fr-id]{title="Tactics"}.
-- Les [mages][magie] nains régénèrent leur aura beaucoup plus lentement que les autres.
+- Les [mages][magie-fr-id] nains régénèrent leur aura beaucoup plus lentement que les autres.
 
 Poursuivre la lecture : [Modificateurs de compétences][skills-modifiers-fr-id].
 

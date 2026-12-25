@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: familiers
 ---
 
 [](){ #familiars-fr-id }

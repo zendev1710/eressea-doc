@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-piracy-fr
 ---
 
 [](){ #cmd-piracy-fr-id }

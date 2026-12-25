@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-tax
 ---
 
 [](){ #cmd-tax-id }
 
 # `TAX`
 
-*[long order][short-and-long-orders].*
+*[long order][short-and-long-orders-id].*
 
 **`TAX`**`[`*`Amount`*`]`  
 
@@ -21,7 +20,7 @@ Up to **20 Silver** are collected from farmers per [armed][armed-id] person (and
 If you specify an amount, a maximum of this amount will be collected in taxes.  
 Only full 10s can be specified; everything else is rounded down to the next full 10s.  
 
-The farmers even give away silver that they actually need to survive, which can lead to [hunger][starvation].  
+The farmers even give away silver that they actually need to survive, which can lead to [hunger][starvation-id].  
 
 If several factions want to collect taxes, the money is divided between the factions.  
 If you want to prevent non-allied factions from collecting taxes, you can do this with the [`GUARD`][cmd-guard-id] order.  

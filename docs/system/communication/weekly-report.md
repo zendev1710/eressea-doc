@@ -1,7 +1,9 @@
 ---
 # cSpell:locale en-GB
-alias: weekly-report
 ---
+
+[](){ #weekly-report-id }
+
 # Weekly report
 
 The weekly report is a small statistic for Eressea.  

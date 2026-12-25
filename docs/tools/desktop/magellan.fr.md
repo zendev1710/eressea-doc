@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: magellan-fr
 ---
 
 [](){ #magellan-fr-id }

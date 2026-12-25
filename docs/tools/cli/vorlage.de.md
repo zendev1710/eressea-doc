@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: vorlage-de
 ---
 
 [](){ #vorlage-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-leave
 ---
 
 [](){ #cmd-leave-id }
@@ -25,6 +24,6 @@ For more information, see [`GUARD`][cmd-guard-id].
 
 The `LEAVE` order does not work on the open sea.
 One way to still let people jump overboard is `GIVE 0 [number] MEN`.  
-Another **Aquarian-only** solution that doesn't kill people is [swimming][swimming].
+Another **Aquarian-only** solution that doesn't kill people is [swimming][swimming-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=LEAVE&oldid=15184] -->

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-route-fr
 ---
 
 [](){ #cmd-route-fr-id }
@@ -48,7 +47,7 @@ Et finalement, l'ordre devient identique à l'ordre initial.
 
 ## Voir aussi
 
-- [Déplacements][deplacements]
+- [Déplacements][movement-fr-id]
 - [`MOVE`][cmd-move-fr-id]
 - [`FOLLOW`][cmd-follow-fr-id]
 

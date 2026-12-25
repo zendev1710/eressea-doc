@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: orders-sequence-fr-id
 ---
 
 [](){ #orders-sequence-fr-id }
@@ -96,7 +95,7 @@ Cela ne signifie pas que les unités qui quittent un bateau peuvent attaquer dan
 
 ## Voir aussi
 
-- [Ordres][ordres]
+- [Ordres][orders-fr-id]
 
 Poursuivre la lecture : [tableau récapitulatif des ordres][list-of-orders-fr-id].
 

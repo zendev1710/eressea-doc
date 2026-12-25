@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: pot-of-toadslime
 ---
 
 [](){ #pot-of-toadslime-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: skills
 ---
 
 [](){ #skills-id }
@@ -39,18 +38,18 @@ Reaching a new skill level becomes more and more difficult with each level.
 On average, progressing to a new skill level with the [`LEARN`][cmd-learn-id] order takes approximately a number of weeks equal to the targeted skill level, regardless of changes made by [race][races-id] or terrain.
 The minimum learning time is 1 week. The maximum learning time does not exceed (2 x new level − 1).
 Extreme values ​​are less frequent than the average value. So moving from level 3 to level 4 can take up to 7 weeks, but will take an average of 4 weeks.  
-It takes an average of two weeks for a [dwarf][dwarves] to go from level 3 to level 4 in the Mining skill, as dwarves have a +2 modifier for this skill (4-2=2).
+It takes an average of two weeks for a [dwarf][dwarves-id] to go from level 3 to level 4 in the Mining skill, as dwarves have a +2 modifier for this skill (4-2=2).
 
 **Examples:**
 
 Moving up from Level 3 to Level 4 takes an average of 4 weeks, but sometimes as little as a week and sometimes up to 7 weeks.  
-A [dwarven unit][dwarves] with mining 3 in the report is actually level 1 "raw", since dwarves have a modifier of +2 on mining.  
+A [dwarven unit][dwarves-id] with mining 3 in the report is actually level 1 "raw", since dwarves have a modifier of +2 on mining.  
 It takes an average of two weeks to advance in the mining skill from level 3 to level 4.
 
 To reduce the time required to learn a skill, a second unit, more experienced than the first, can [teach][cmd-teach-id] the skill.  
 This unit must be at least 2 levels higher than the student in the skill.  
 The student unit learns twice as fast as if it learned without a teacher. The teaching unit does not gain any experience from it.  
-Learning in an [academy][academy] allows you to learn more quickly.
+Learning in an [academy][buildings-academy-id] allows you to learn more quickly.
 
 A teacher can have up to 10 students. A teaching unit can contain as many people as desired.  
 If the "student unit" has too many people, this will be taken into account in the learning chances.  
@@ -83,10 +82,10 @@ Unit s2 is only half taught in endurance and therefore only learns 50% faster.
 
 [magic][skill-magic-id], [alchemy][skill-alchemy-id], [herbalism][skill-herbalism-id], [espionage][skill-espionage-id] and [tactics][skill-tactics-id] are particularly difficult and expensive.  
 Learning espionage costs 100 Silver per person per turn; 200 Silver per person per week for Alchemy, Herbalism and Tactics.  
-Learning magic easily costs several thousand Silver at high levels (see [this table][magic]).  
+Learning magic easily costs several thousand Silver at high levels (see [this table][magic-id]).  
 The unit that learns one of these skills must have this amount in its possession.  
 Whether or not the unit receives instruction has no bearing on the cost.  
-If the unit is in an [academy][academy], the cost of learning paid skills is doubled.  
+If the unit is in an [academy][buildings-academy-id], the cost of learning paid skills is doubled.  
 
 If the unit being trained does not have enough at the time of payment, it will learn in proportion to the amount of Silver it has;  
 for example if she only has 500 Silver out of 550, her chances of learning will decrease by around 10%.
@@ -147,15 +146,15 @@ The production skills are as follows :
 
 - [Alchemy][skill-alchemy-id] (potion making)
 - [Taming][skill-taming-id] (obtaining horses)
-- [Shipcraft][shipcraft]
-- [Roadwork][roadwork]
+- [Shipcraft][skill-shipcraft-id]
+- [Roadwork][skill-roadwork-id]
 - [Quarrying][skill-quarrying-id]
 - [Mining][skill-mining-id] (production of iron, laen or adamantium)
 - [Weaponsmithing][skill-weaponsmithing-id]
 - [Armoursmithing][skill-armoursmithing-id]
 - [Cartmaking][skill-cartmaking-id]
 - [Herbalism][skill-herbalism-id] (harvesting plants)
-- [Masonry][masonry]
+- [Masonry][skill-masonry-id]
 - [Forestry][skill-forestry-id] (wood and mallorn production)
 
 More information:
@@ -177,7 +176,7 @@ More information: [stealth][stealth-id].
 
 ### Movement skills
 
-[Sailing][skill-sailing-id] and [riding][riding] are explained in the chapter on [movement].
+[Sailing][skill-sailing-id] and [riding][skill-riding-id] are explained in the chapter on [movement][movement-id].
 
 Riding is also covered in the [combat][tables-war-id] chapter.
 
@@ -196,14 +195,14 @@ Weapon handling skills are as follows :
 - [Bow][skill-bow-id]
 - [Catapult][skill-catapult-id]
 - [Crossbow][skill-crossbow-id]
-- [Melee][melee]
-- [Polearm][polearm]
-- [Unarmed combat][unarmed-combat]
+- [Melee][skill-melee-id]
+- [Polearm][skill-polearm-id]
+- [Unarmed combat][skill-unarmed-combat-id]
 
 Other essential combat skills are:
 
 - [Endurance][skill-endurance-id]
-- [Riding][riding]
+- [Riding][skill-riding-id]
 - [Tactics][tactics-id]
 
 All of these skills are particularly important in [battles][war-id], whether against other factions or monsters.

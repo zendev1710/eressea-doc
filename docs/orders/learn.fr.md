@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-learn-fr
 ---
 
 [](){ #cmd-learn-fr-id }
@@ -12,7 +11,7 @@ alias: cmd-learn-fr
 **`LEARN`**` `*`<compétence>`*  
 **`LEARN`**`Magic "`*`<École de Magie>`*`"`  
 
-Avec cet ordre, l'unité passe un tour à [apprendre][learn-skills-fr-id] une [compétence][skills-fr-id] donnée parmi cette [liste de compétences][liste-des-competences]).  
+Avec cet ordre, l'unité passe un tour à [apprendre][learn-skills-fr-id] une [compétence][skills-fr-id] donnée parmi cette [liste de compétences][list-of-skills-fr-id]).  
 
 En moyenne, accéder à un nouveau niveau de compétence par apprentissage pur prend environ un nombre de semaines correspondant au niveau de compétence visé, sans tenir compte des modifications dues au peuple ou au terrain.  
 
@@ -37,7 +36,7 @@ Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr-id], le serveur **tentera d'automa
 
 ## École de Magie
 
-L'ordre `LEARN Magic "<Magic School>"` détermine [l'École de Magie][magie] pour une faction qui n'en a pas déjà une.
+L'ordre `LEARN Magic "<Magic School>"` détermine [l'École de Magie][magie-fr-id] pour une faction qui n'en a pas déjà une.
 
 ## Voir aussi
 

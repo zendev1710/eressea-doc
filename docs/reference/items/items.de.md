@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: waren
 ---
 
 [](){ #items-de-id }
@@ -72,10 +71,10 @@ Gewicht, Talente und Materialbedarf
 ## Siehe auch
 
 - [Produktion][production-de-id]
-- [Rohstoffe][rohstoffe]
+- [Rohstoffe][resources-de-id]
 - [Straßen][roads-de-id]
 - [Gebäude][buildings-de-id]
-- [Kriegstabellen][kriegstabellen]
+- [Kriegstabellen][tables-war-de-id]
 
 Weiterlesen: [Straße][roads-de-id].
 

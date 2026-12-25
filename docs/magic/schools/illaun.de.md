@@ -1,7 +1,9 @@
 ---
 # cSpell:locale de
-alias: illaunzauber
 ---
+
+[](){ #illaun-spells-de-id }
+
 # Illaunzauber
 
 ## Stufe 1

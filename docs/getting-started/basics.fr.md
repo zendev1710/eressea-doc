@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: bases
 ---
+
+[](){ #basics-fr-id }
 
 # Bases
 
@@ -48,7 +49,7 @@ Le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} et la [col
 
 ## Mage
 
-Chaque [École de Magie][ecoles-de-magie] possède un sort de niveau 1 qui produit 50 silver par niveau de lanceur de sorts.  
+Chaque [École de Magie][schools-of-magic-fr-id] possède un sort de niveau 1 qui produit 50 silver par niveau de lanceur de sorts.  
 Si votre peuple n'a pas de pénalité en magie, former des mages tôt peut être intéressant comme source alternative de revenus.  
 Mais attention, parfois les sorts échouent.  
 
@@ -61,7 +62,7 @@ Quand quelque chose est utilisé, par exemple pour fabriquer un objet ou pour re
 
 ## Capacité de chargement
 
-Un [déplacement][deplacements] échouera si la [capacité de chargement][transport-capacity-fr-id] du transporteur est inférieure au poids total des personnes, des objets, des équipements etc.  
+Un [déplacement][movement-fr-id] échouera si la [capacité de chargement][transport-capacity-fr-id] du transporteur est inférieure au poids total des personnes, des objets, des équipements etc.  
 
 N'hésitez pas à vérifier l'emplacement de l'ordre `MOVE` dans la [séquence des ordres][orders-sequence-fr-id].  
 

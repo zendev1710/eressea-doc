@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-tax-fr
 ---
 
 [](){ #cmd-tax-fr-id }
@@ -12,7 +11,7 @@ alias: cmd-tax-fr
 **`TAX`**` ``[`*`montant`*`]`  
 
 Avec cet ordre, une unité armée et entraînée collecte les impôts auprès des paysans.  
-Pour ce faire, elle a besoin d'une arme et de maîtriser la [compétence][liste-des-competences] correspondante, ainsi que de la compétence de [collecte des impôts][skill-taxation-fr-id].  
+Pour ce faire, elle a besoin d'une arme et de maîtriser la [compétence][list-of-skills-fr-id] correspondante, ainsi que de la compétence de [collecte des impôts][skill-taxation-fr-id].  
 Jusqu'à **20 Silver** sont collectées auprès des paysans par personne [armée et formée à l'arme portée][armed-fr-id] et par niveau de compétence en matière de collecte des impôts.  
 
 !!! note

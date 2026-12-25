@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: schools-of-magic
 ---
 
 [](){ #schools-of-magic-id }
@@ -28,7 +27,7 @@ The boundaries blur..."
 
 Fragment from the Book of Times, written in Althochelfisch, unknown Age, origin unknown, whereabouts of the original unknown, no copies known, translation of the fragment by Rehlan Staubnix, librarian in the Department of Esoteric Writings, Library of the Academy of Xontormia.  
 
-Learn more: [Illaun spells][illaun-spells].
+Learn more: [Illaun spells][illaun-spells-id].
 
 [](){ #tybied-id }
 
@@ -49,7 +48,7 @@ Which, hmm, I have to admit, can also be quite useful in, hmm, practice."
 
 From a lecture to beginner students, Feoral Birnkern, lecturer in theoretical magic, Academy of Thall.
 
-Learn more: [Tybied spells][tybied-spells].
+Learn more: [Tybied spells][tybied-spells-id].
 
 ## Cerddor
 
@@ -70,7 +69,7 @@ The right side of his face was marred by a deep scar, the result of a war ax hit
 He too seemed captivated by the singer's voice, and for a moment it seemed to the elf as if the scar on the old man's face was fading and new life was pulsating through his gray skin.
 </div>
 
-Learn more: [Cerddor spells][cerddor-spells].
+Learn more: [Cerddor spells][cerddor-spells-id].
 
 [](){ #gwyrrd-id }
 
@@ -98,7 +97,7 @@ The mage shouted arcane words loudly into the forest.
 Draiochean and Llyfr's hearts beat faster and he tentatively took her hand as something ancient and large grabbed the two of them and lifted them into the air...
 </div>
 
-Learn more: [Gwyrrd spells][gwyrrd-spells].
+Learn more: [Gwyrrd spells][gwyrrd-spells-id].
 
 [](){ #draig-id }
 
@@ -119,7 +118,7 @@ Know then that the Draig has no need of servants, for the Draig was in the begin
 
 Prophecy of Igjarjuk, one of the elders of the Wyrms, on his deathbed after the Battle of Melvaunt, to Casandra, master thief of the Deathhawk Clan.
 
-Learn more: [Draig spells][draig-spells].
+Learn more: [Draig spells][draig-spells-id].
 
 Continue reading: [list of spells][list-of-spells-id].
 

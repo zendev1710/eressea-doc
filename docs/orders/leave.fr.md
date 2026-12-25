@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-leave-fr
 ---
 
 [](){ #cmd-leave-fr-id }

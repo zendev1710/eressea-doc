@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: anneau-de-pouvoir
 ---
 
 [](){ #ring-of-power-fr-id }

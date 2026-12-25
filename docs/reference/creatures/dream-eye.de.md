@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: traumauge
 ---
 
 [](){ #dreameye-de-id }

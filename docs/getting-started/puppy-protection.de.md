@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: welpenschutz
 ---
 
 [](){ #puppy-protection-de-id }
@@ -20,6 +19,6 @@ In der Vergangenheit hieß die Meldung "Deine Partei ist noch x Wochen immun geg
 
     Wenn in deinem Report steht, "Deine Partei ist noch 1 Wochen immun", bedeutet das, dass du in der Woche, für die du nun deine Befehle einsendest, schon beklaut und angegriffen werden kannst!
 
-Weiterlesen: [Befehle einschicken][befehle-einschicken].
+Weiterlesen: [Befehle einschicken][sending-orders-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Welpenschutz&oldid=7255] -->

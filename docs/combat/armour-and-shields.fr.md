@@ -1,12 +1,13 @@
 ---
 # cSpell:locale fr
-alias: armures-et-boucliers
 ---
+
+[](){ #armour-and-shields-fr-id }
 
 # Armures et boucliers
 
 Cette page répertorie les propriétés des armures et boucliers individuels.  
-Pour les règles de calcul, voir [Guerre][guerre] ; pour le tableau agrégé, voir [cette synthèse][tableau-armures-et-boucliers-fr-id].
+Pour les règles de calcul, voir [Guerre][war-fr-id] ; pour le tableau agrégé, voir [cette synthèse][tableau-armures-et-boucliers-fr-id].
 
 ## Armures
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-recruit
 ---
 
 [](){ #cmd-recruit-id }
@@ -14,10 +13,10 @@ This involves hiring new people from the region's farmers.
 Depending on the [race][races-id], you have to spend between 40 and 150 silver in [recruitment costs][skills-modifiers-id] per person hired.  
 The unit recruiting new members must carry this Silver with it.  
 When a new unit is created, you must give the new unit the necessary money so that it can recruit.  
-If the unit doesn't have enough Silver, it gets it from the [silver pool][the-silver-pool].  
+If the unit doesn't have enough Silver, it gets it from the [silver pool][the-silver-pool-id].  
 
 You can only recruit people from your own faction race.  
-So [migrant][humans] units do not recruit any more migrants.  
+So [migrant][humans-id] units do not recruit any more migrants.  
 The farmers of a region have no race.  
 They only “decide” what race they belong to when they are recruited.  
 
@@ -40,12 +39,12 @@ Whatever the division, Faction C's second unit doesn't get any recruits because 
 So you shouldn't rely too much on the exact division and it's best to always discuss it with other factions.  
 
 If you hire additional members in an existing unit, **the skills in the unit are diluted** because the new ones have no skill.  
-The accumulated skill levels of the old unit are simply distributed among the new number of members (see [Mixing skills][mixing-skills]).  
+The accumulated skill levels of the old unit are simply distributed among the new number of members (see [Mixing skills][mixing-skills-id]).  
 
 After you have recruited people, you can certainly carry out other orders.  
 
 ## See also
 
-- [recruiting][recruiting]
+- [recruiting][recruiting-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=RECRUIT&oldid=15790] -->

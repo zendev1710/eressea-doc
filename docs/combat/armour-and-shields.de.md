@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: ruestungen-und-schilde
 ---
+
+[](){ #armour-and-shields-de-id }
 
 # Rüstungen und Schilde
 

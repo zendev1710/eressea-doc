@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: tips-and-tricks
 ---
+
+[](){ #tips-and-tricks-id }
 
 # Tips and tricks
 
@@ -13,7 +14,7 @@ alias: tips-and-tricks
 
 Le commerce et le transport deviennent rentables dès le début de la partie.
 Même sans savoir monter à cheval, on peut emmener un cheval par personne, ce qui augmente la capacité de l'unité de 5,4 à 25,4 lbs.
-4 [trolls][trolls] peuvent même transporter un chariot et, avec 4 chevaux, atteindre une capacité de 223,2 lbs.
+4 [trolls][trolls-id] peuvent même transporter un chariot et, avec 4 chevaux, atteindre une capacité de 223,2 lbs.
 
 Cela permet même à un petit groupe de transporter des pierres, des marchandises et autres objets lourds.
 
@@ -24,7 +25,7 @@ Un calcul rapide montre qu'un guerrier équipé d'un bouclier, d'une armure et d
 C'est pourquoi, autrefois, les chevaliers avaient des écuyers – et dans Eressea, des chevaux.
 
 Pour chaque tranche de 20 lbs de poids excédentaire, on équipe l'unité d'un cheval, et les troupes peuvent à nouveau se déplacer.
-Comme [déjà mentionné][you-dont-always-have-to-be-able-to-ride-a-horse], il n'est même pas nécessaire de savoir monter à cheval.
+Comme [déjà mentionné][you-dont-always-have-to-be-able-to-ride-a-horse-id], il n'est même pas nécessaire de savoir monter à cheval.
 On peut également équiper 100 hommes de 70 armure de plaques et de 30 [cotte de mailles]; l'équipement de l'unité pèse alors exactement 540 lbs, soit sa capacité de charge maximale.
 
 > Si l'adversaire inflige des dégâts très élevés par coup, il peut être préférable de remplacer l'armure de plates par une cotte de mailles, voire de l'omettre complètement, car sinon la probabilité de coup plus élevée n'est pas compensée par la protection de l'armure.
@@ -58,8 +59,8 @@ Parfois, avec une petite astuce, on peut faire les deux en un seul tour : l’u
 
 ## Farmers as scouts
 
-Les [paysans nomades][peasants-hike] apportent des informations précieuses des régions voisines.
-Si le nombre de paysans dans une région augmente soudainement et bien plus vite que ne le permettrait la [croissance naturelle de la population rurale][population-growth-id], la cause est la [migration de paysans][peasants-hike] venus des régions voisines.
+Les [paysans nomades][peasants-hike-id] apportent des informations précieuses des régions voisines.
+Si le nombre de paysans dans une région augmente soudainement et bien plus vite que ne le permettrait la [croissance naturelle de la population rurale][population-growth-id], la cause est la [migration de paysans][peasants-hike-id] venus des régions voisines.
 Souvent, des monstres ayant élu domicile dans les environs et chassant les paysans en sont responsables.
 Une autre possibilité est que certains paysans ne trouvent pas de travail dans leur région d'origine.
 
@@ -129,6 +130,6 @@ Tout semble normal dans le rapport, mais l'unité surcharge le bateau en argent,
 
 ## See also
 
-- [Code of Conduct][code-of-conduct]
+- [Code of Conduct][code-of-conduct-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tipps\_und\_Tricks&oldid=6990] -->

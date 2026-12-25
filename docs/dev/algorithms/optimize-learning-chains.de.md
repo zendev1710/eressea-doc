@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: optimierung-lernketten
 ---
 
 [](){ #learning-chain-optimisation-de-id }
@@ -134,7 +133,7 @@ Im folgenden werden einige typische Lehrer-Schüler-Ketten vorgestellt und bespr
   Nachteil: Geringes Lerntempo, Vorteile: es werden nur zwei Einheiten benötigt, leicht zu automatisieren.
   Sinnvoll bei Einheiten bei denen das Lernen nicht im Vordergrund steht, z.B. bei Bergleuten, die hauptsächlich nur lernen um tiefere Erzschichten zu erreichen, oder bei Steuereintreibern, die nach und nach ihre Kampffähigkeiten erhöhen, um kleinere Monstergruppen selbständig bekämpfen zu können.
 - **Pyramide** -- Weiterentwicklung der einfachen Lehrer-Schüler-Kette, bestehend aus einer Lehrer-Einheit (L) und mehreren Schichten Schüler-Einheiten (S1,S2,...) mit 10\*|L|=|S1|, 10\*|S1|=|S2|...
-  Geht es darum beim Lernen [teurer Talente][talente] die Kosten zu minimieren, dann lernt der Lehrer und lehrt anschließend die erste Schüler-Einheit (S1).
+  Geht es darum beim Lernen [teurer Talente][skills-de-id] die Kosten zu minimieren, dann lernt der Lehrer und lehrt anschließend die erste Schüler-Einheit (S1).
   Diese lehren anschließend S2 usw. Schüler lernen dabei nur, wenn sie gelehrt werden.
   Das minimiert zwar die Kosten, schneller geht es aber, wenn die Schüler der Zwischen-Schichten auch dann lernen, wenn sie keinen Lehrer haben.
   Nicht sinnvoll hingegen ist es, wenn auch die *unterste* Schülerschicht ohne Lehrer lernt.

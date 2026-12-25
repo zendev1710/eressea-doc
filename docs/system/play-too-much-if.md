@@ -1,7 +1,9 @@
 ---
 # cSpell:locale en-GB
-alias: you-play-too-much-if
 ---
+
+[](){ #you-play-too-much-if-id }
+
 # You play too much if
 
 - you send an email to your root with “Greetings!” initiate

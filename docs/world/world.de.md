@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: welt
 ---
 
 [](){ #world-de-id }
@@ -266,20 +265,20 @@ Das Jahr ist in der Welt von Eressea in [neun Monate][storm-frequency-de-id] zu 
 Jede Runde des Spiels entspricht einer Woche in der Welt.  
 In dieser Zeit kann man viel unternehmen.  
 Es gibt aber ein paar Sachen, für die man fast die gesamte Woche aufwenden muss.  
-Von diesen Aktionen, den sogenannten langen Befehlen, kann man jeweils nur eine pro Woche ausführen (mehr dazu im Kapitel [Befehle][befehl]).
+Von diesen Aktionen, den sogenannten langen Befehlen, kann man jeweils nur eine pro Woche ausführen (mehr dazu im Kapitel [Befehle][orders-de-id]).
 
 Wenngleich der Einfluss der Jahreszeiten im allgemeinen nicht überaus stark hervortritt, so gibt es doch einige Bereiche bzw. Ereignisse die durchaus nennenswert beeinflusst werden.  
 
 Hier eine kurze Übersicht:
 
 - Völker der Rasse [Insekt][insects-de-id] können im Winter kaum rekrutieren
-- Stürme auf [See][reisen] sind im Herbst weitaus häufiger
+- Stürme auf [See][movement-de-id] sind im Herbst weitaus häufiger
 - Die einzelnen Phasen des [Waldwachstums][deep-in-the-forest-de-id] sind an bestimmte Jahreszeiten gekoppelt
 - Im Winter kommt das Wachstum der [Kräuter][herbs-de-id] zum Erliegen
 
 ## Siehe auch
 
-- [Geld][geld]
+- [Geld][money-de-id]
 - [`REKRUTIERE`][cmd-recruit-de-id]
 - [`UNTERHALTE`][cmd-entertain-de-id]
 

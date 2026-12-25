@@ -39,7 +39,7 @@ Partei 300:
 
 ## Siehe auch
 
-- [Reisen][reisen]
+- [Reisen][movement-de-id]
 - [NACH][cmd-move-de-id]
 - [`ROUTE`][cmd-route-de-id]
 

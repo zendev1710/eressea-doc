@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: move-template
 ---
 
 [](){ #move-template-id }

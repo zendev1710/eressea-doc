@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: regles
 ---
 
 [](){ #rules-fr-id }

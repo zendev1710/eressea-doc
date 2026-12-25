@@ -1,19 +1,18 @@
 ---
 # cSpell:locale fr
-alias: tableau-recapitulatif-des-ordres
 ---
 
 [](){ #list-of-orders-fr-id }
 
 # Tableau récapitulatif des ordres
 
-`C`/`L`indique si l'[ordre][ordres] est un ordre Court ou Long.  
+`C`/`L`indique si l'[ordre][orders-fr-id] est un ordre Court ou Long.  
 Une unité ne peut exécuter qu’un seul ordre long par tour, mais peut exécuter n’importe quel nombre d’ordres courts.
 
-`PL` désigne un [ordre Pseudo-Long][ordres], qui peut être donné plusieurs fois à une unité.  
+`PL` désigne un [ordre Pseudo-Long][orders-fr-id], qui peut être donné plusieurs fois à une unité.  
 Toutefois, aucun autre ordre long ne peut être exécuté.  
 
-Plus d'information : [ordres][ordres].
+Plus d'information : [ordres][orders-fr-id].
 
 <div class="sortable" markdown="1">
 
@@ -165,9 +164,9 @@ Plus d'information : [ordres][ordres].
 
 ## Voir aussi
 
-- [Ordres][ordres]
+- [Ordres][orders-fr-id]
 - [Séquence des ordres][orders-sequence-fr-id]
 
-Poursuivre la lecture : [premier tour][premier-tour].
+Poursuivre la lecture : [premier tour][first-round-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Kurzbeschreibung&oldid=16741] -->

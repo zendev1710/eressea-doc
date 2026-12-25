@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: materialpool
 ---
 
 [](){ #items-pool-de-id }
@@ -69,7 +68,7 @@ LERNE Tarnung
 
 ## RESERVIERE und GIB
 
-Bei [`RESERVIERE`][cmd-reserve-de-id] und [GIB][cmd-give-de-id], die vor den meisten anderen Befehlen in der [Befehlsreihenfolge][befehlsreihenfolge] kommen, gilt es ein paar besondere Dinge zu beachten.
+Bei [`RESERVIERE`][cmd-reserve-de-id] und [GIB][cmd-give-de-id], die vor den meisten anderen Befehlen in der [Befehlsreihenfolge][orders-sequence-de-id] kommen, gilt es ein paar besondere Dinge zu beachten.
 Diese gelten für den Silber- und den Materialpool gleichermaßen:
 
 Erstens stehen Gegenstände die übergeben oder reserviert wurden nicht mehr im Pool zur Verfügung.
@@ -191,7 +190,7 @@ Nun ist der Silber- und der Materialpool für alle Parteien automatisch aktiv un
 
 - [GIB][cmd-give-de-id]
 - [`RESERVIERE`][cmd-reserve-de-id]
-- [Befehlsreihenfolge][befehlsreihenfolge]
+- [Befehlsreihenfolge][orders-sequence-de-id]
 
 Weiterlesen: [Krieg][war-de-id].
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: chateaux
 ---
 
 [](){ #castles-fr-id }
@@ -41,7 +40,7 @@ Les unités dans un château sont protégées, à savoir qu'une personne est pro
 Seules les personnes protégées bénéficient du bonus qu'un château donne à ses occupants en cas de raid.  
 Plus d'informations :
 
-- [la guerre][guerre]
+- [la guerre][war-fr-id]
 - [bonus et malus][bonuses-and-mali-fr-id]
 
 Chaque unité de taille du château nécessite une pierre.  
@@ -197,11 +196,11 @@ Le tableau ci-dessous définit pour chaque type de château :
 
 ## Voir aussi
 
-- [Bâtiments spéciaux][batiments-speciaux]
+- [Bâtiments spéciaux][other-buildings-fr-id]
 - [Bâtiments][buildings-fr-id]
 - [bonus et malus][bonuses-and-mali-fr-id]
 - [revenus][income-fr-id]
 
-Poursuivre la lecture : [bâtiments spéciaux][batiments-speciaux].
+Poursuivre la lecture : [bâtiments spéciaux][other-buildings-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Burg/fr&oldid=14498] -->

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: reisen
 ---
 
 [](){ #movement-de-id }
@@ -29,7 +28,7 @@ Sie muss also ihr Gewicht selber tragen.
 Reisende Einheiten können von bewachenden Einheiten in einer Region gestoppt werden (siehe [`BEWACHE`][cmd-guard-de-id]).
 
 Wenn eine Einheit oder ein Schiff zu schwer beladen ist, können sie sich nicht fortbewegen.  
-Dazu wird das Gesamtgewicht der zu transportierenden Einheit samt mitgeführten Waren und Silber mit der Tragekapazität verglichen (siehe [diese Tabelle][waren] für die Gewichte).
+Dazu wird das Gesamtgewicht der zu transportierenden Einheit samt mitgeführten Waren und Silber mit der Tragekapazität verglichen (siehe [diese Tabelle][items-de-id] für die Gewichte).
 
 TODO: Katapulte
 
@@ -106,9 +105,9 @@ So passen z.B. auf drei Wagen sieben Steine, obwohl auf einen Wagen nur ein Stei
 
 ## Siehe auch
 
-- [Schiffe][schiff]
+- [Schiffe][ships-de-id]
 - [Straße][roads-de-id]
 
-Weiterlesen: [Schiffsreise][schiffsreise].
+Weiterlesen: [Schiffsreise][sailing-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Reisen&oldid=16133] -->

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: transport-automatise
 ---
 
 [](){ #transport-automation-fr-id }

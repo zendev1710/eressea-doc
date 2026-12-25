@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: naviguer
 ---
+
+[](){ #sailing-fr-id }
 
 # Naviguer
 
@@ -71,8 +72,8 @@ Les capacités des bateaux sont indiquées dans le tableau ci-dessus et sont tou
 
 Voir aussi :
 
-- [Les objets et leurs poids][objets]
-- [Poids et capactiés des personnes selon leur Peuple][deplacements]
+- [Les objets et leurs poids][items-fr-id]
+- [Poids et capactiés des personnes selon leur Peuple][movement-fr-id]
 
 Il est possible de regrouper plusieurs bateaux en [convoi][convoy-fr-id].  
 Les détails à ce sujet sont décrits dans le chapitre sur les [bateaux][ships-fr-id].  
@@ -84,7 +85,7 @@ Néanmoins, toutes les unités à bord du bateau consomment l'entretien hebdomad
 
 Lorsque le bateau est à terre, toutes les unités à bord peuvent faire quelque chose ; elles vont pour ainsi dire à terre pour travailler.  
 Elles peuvent le faire même si le bateau part au cours du même tour.  
-Mais si la région est gardée par une faction non alliée, en addition aux conséquences habituelles de l'ordre `GUARD`, elles ne peuvent pas non plus [gagner d'argent][argent] avec `WORK`, `ENTERTAIN` ou `SELL`, comme elles pourraient le faire autrement.  
+Mais si la région est gardée par une faction non alliée, en addition aux conséquences habituelles de l'ordre `GUARD`, elles ne peuvent pas non plus [gagner d'argent][money-fr-id] avec `WORK`, `ENTERTAIN` ou `SELL`, comme elles pourraient le faire autrement.  
 
 Si des unités veulent quitter un bateau, elles doivent d'abord le faire avec [`LEAVE`][cmd-leave-fr-id].  
 Si la région n'est pas gardée par une faction non alliée, les unités peuvent se déplacer immédiatement avec `MOVE`, sinon elles ne pourront le faire qu'au tour suivant l'ordre `LEAVE`.  
@@ -142,7 +143,7 @@ Les bateaux voyagent le long des côtes ou en pleine mer.
 
 ## Voir aussi
 
-- [Déplacements][deplacements]
+- [Déplacements][movement-fr-id]
 - [Bateaux][ships-fr-id]
 
 Poursuivre la lecture : [production][production-fr-id].

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: production-optimisee
 ---
 
 [](){ #production-optimisation-fr-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: introduction-fr
 ---
 
 [](){ #introduction-fr-id }
@@ -19,8 +18,8 @@ Les joueurs sont ensuite plongés avec quelques autres dans [le monde d'Eressea]
 
 Eressea est un monde fantastique.  
 
-Des êtres comme les [Elfes][elves-fr-id]{title="Elves"} et les [Nains][dwarves-fr-id]{title="Dwarves"} peuplent le monde, et la [magie][magie] fait partie du quotidien.  
-Même des [dragons][known-dragons-fr-id] ont été aperçus, des [monstres][monstres] imposants, puissants et surtout dangereux, qui nécessitent des centaines de soldats pour les affronter.  
+Des êtres comme les [Elfes][elves-fr-id]{title="Elves"} et les [Nains][dwarves-fr-id]{title="Dwarves"} peuplent le monde, et la [magie][magie-fr-id] fait partie du quotidien.  
+Même des [dragons][known-dragons-fr-id] ont été aperçus, des [monstres][monsters-fr-id] imposants, puissants et surtout dangereux, qui nécessitent des centaines de soldats pour les affronter.  
 On peut aussi y rencontrer des [serpents de mer][sea-serpents-fr-id], des [Ents][ents-fr-id]{title="Ents"} et d'autres créatures étranges.
 
 Eressea est un vaste monde. Des centaines de peuples vivent sur les îles d'Eressea, et la plupart ne se rencontreront probablement jamais, car il peut falloir des années pour combler les distances.  
@@ -28,7 +27,7 @@ Eressea est un vaste monde. Des centaines de peuples vivent sur les îles d'Eres
 Eressea est un monde complexe.  
 
 Diriger un peuple n'est pas tâche facile. Beaucoup d'éléments sont à prendre en compte pour que tout se passe sans accroc, et c'est sans compter l'intervention de vos voisins !  
-Il faut trouver des accords, il se peut qu'il y ait des querelles, pouvant aller jusqu'à la [guerre][guerre].  
+Il faut trouver des accords, il se peut qu'il y ait des querelles, pouvant aller jusqu'à la [guerre][war-fr-id].  
 
 Même si tout se passe bien, gérer sa faction dans Eressea prendra beaucoup de temps.  
 Alors qu'au début, une heure par tour (donc sur une semaine) devrait suffire, cela peut monter à dix heures et plus par tour.  
@@ -47,7 +46,7 @@ Quoi qu'il en soit, vos décisions et vos actions auront un impact sur le monde 
 ![Eressea orders](../assets/images/orders-example.jpg "Eressea orders")
 
 Dans Eressea, vous envoyez un lot d'**ordres** à intervalles réguliers.
-Un lot est composé d'[ordres][ordres] que les unités de votre faction exécuteront du mieux qu'elles pourront.  
+Un lot est composé d'[ordres][orders-fr-id] que les unités de votre faction exécuteront du mieux qu'elles pourront.  
 Il s'agit d'une série d'instructions interprétées et évaluées par le serveur Eressea, programme informatique qui connaît l'état du monde d'Eressea.  
 Le serveur évalue les lots d'ordres de tous les joueurs et détermine ainsi le nouvel état du monde.  
 
@@ -64,7 +63,7 @@ Le rapport complet (fichier d'extension `.zip`) se compose de plusieurs élémen
 - un [rapport informatique][cr-fr-id] (fichier d'extension `.cr`, pour « computer report »), qui présente les mêmes informations, mais sous une forme utilisable par des [programmes][what-you-need-to-consider-when-entering-data-fr-id] adaptés
 - un [modèle d'ordres][move-template-fr-id] (fichier d'extension `.txt`) pouvant servir de modèle pour votre prochain tour de jeu
 
-Le rapport peut aussi contenir un [point hebdomadaire][rapport-hebdomadaire], qui présente différentes statistiques sur l'état général du monde d'Eressea, et enfin, parfois, le [Xontormia Express], la gazette alimentée par les écrits des joueurs.  
+Le rapport peut aussi contenir un [point hebdomadaire][weekly-report-fr-id], qui présente différentes statistiques sur l'état général du monde d'Eressea, et enfin, parfois, le [Xontormia Express], la gazette alimentée par les écrits des joueurs.  
 
 Si, après la date limite, aucun lot d'ordres n'est parvenu au maître de jeu pour une faction donnée, un événement appelé **NMR** (pour `No Move Received`) est associé à la faction.  
 

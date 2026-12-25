@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-comment-with-slashes-fr
 ---
 
 [](){ #cmd-comment-with-slashes-fr-id }

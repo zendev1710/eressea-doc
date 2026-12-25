@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: reserve-de-faction
 ---
 
 [](){ #faction-pool-fr-id }
@@ -23,14 +22,14 @@ Voici quelques objets qui ont été placés dans la réserve de faction jusqu'à
 - [Adamantium][adamantium-fr-id] (au tour 574)
 - [Armure en adamantium][adamantium-plate-fr-id]{title="Adamantium plate"} (au tour 574)
 - [Gâteau d'anniversaire][birthday-cake-fr-id] (au tour 487, Le 20 août 2006, à l'occasion des 10 ans d'Eressea)
-- [Voile Solaire][voile-solaire] (au tour 407, Noël 2004)
+- [Voile Solaire][solar-sail-fr-id] (au tour 407, Noël 2004)
 - [Poussière d'étoile][stardust-fr-id] (au tour 454, Noël 2005)
 - [Sapin de Noël][christmas-tree-fr-id] (au tour 503, Noël 2006)
-- [Coquillage][coquillage] (accueil des personnes qui atteignent le Plateau des Coquillages pour la première fois, le 11 Décembre 2005)
+- [Coquillage][shell-fr-id] (accueil des personnes qui atteignent le Plateau des Coquillages pour la première fois, le 11 Décembre 2005)
 
 !!! note
     Ne pas confondre la réserve de faction avec la [réserve d'objets][items-pool-fr-id] et la [réserve d'argent][the-silver-pool-fr-id], qui contiennent pratiquement tous les objets d'unité ou l'argent d'une faction dans une région.
 
-Poursuivre la lecture : [l'argent][argent].
+Poursuivre la lecture : [l'argent][money-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Parteipool&oldid=14411] -->

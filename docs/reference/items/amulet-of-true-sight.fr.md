@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: amulette-de-vision-decuplee
 ---
 
 [](){ #amulet-of-true-sight-fr-id }

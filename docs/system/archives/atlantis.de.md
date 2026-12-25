@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: atlantis-de
 ---
 
 [](){ #atlantis-de-id }

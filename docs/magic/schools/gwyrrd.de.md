@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: gwyrrdzauber
 ---
+
+[](){ #gwyrrd-spells-de-id }
 
 # Gwyrrdzauber
 
@@ -419,9 +420,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 :   Dieses Ritual beschört einen großen Wasserelementar aus den Tiefen des Ozeans.  
     Der Elementar erzeugt einen gewaltigen Strudel, einen Mahlstrom, welcher alle Schiffe, die ihn passieren, schwer beschädigen kann.  
 
-|                   Komponenten                    | Stufe |  Art   | Rang |              Schiff              | Fern. |
-|:------------------------------------------------:|:-----:|:------:|:----:|:--------------------------------:|:------|
-| 200 aura, 1 [seeschlangenkopf][seeschlangenkopf] |  15   | Normal |  5   | :material-check:{ .success }[^3] |       |
+|                      Komponenten                       |  Stufe  |   Art    |  Rang  |               Schiff               | Fern.   |
+| :----------------------------------------------------: | :-----: | :------: | :----: | :--------------------------------: | :------ |
+| 200 aura, 1 [seeschlangenkopf][sea-serpent-head-de-id] |   15    |  Normal  |   5    |  :material-check:{ .success }[^3]  |         |
 
 `ZAUBERE Mahlstrom`  
 

@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: questions-frequentes
 ---
+
+[](){ #faq-fr-id }
+
 # Questions fréquentes
 
 <!-- TODO: add content -->

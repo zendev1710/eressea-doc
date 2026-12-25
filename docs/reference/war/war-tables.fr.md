@@ -1,13 +1,12 @@
 ---
 # cSpell:locale fr
-alias: tableaux-de-combat
 ---
 
 [](){ #tables-war-fr-id }
 
 # Tableaux de combat
 
-Valeurs agrégées uniquement. Les règles et formules sont dans [Guerre][guerre].
+Valeurs agrégées uniquement. Les règles et formules sont dans [Guerre][war-fr-id].
 
 [](){ #tableau-armes-fr-id }
 
@@ -62,7 +61,7 @@ OB et DB sont les bonus offensif et défensif ; les dégâts à cheval ne s'appl
 
 ## Armures et boucliers
 
-*Variations relatives et multiplicatives. Voir [Guerre][guerre] pour la formule.*
+*Variations relatives et multiplicatives. Voir [Guerre][war-fr-id] pour la formule.*
 
 <div class="sortable" markdown="1">
 
@@ -84,7 +83,7 @@ OB et DB sont les bonus offensif et défensif ; les dégâts à cheval ne s'appl
 
 ## Endurance
 
-*Bonus de PV selon le niveau d'[endurance][skill-endurance-fr-id]{title="Endurance"}. Voir [Guerre][guerre] pour la formule et le calculateur.*
+*Bonus de PV selon le niveau d'[endurance][skill-endurance-fr-id]{title="Endurance"}. Voir [Guerre][war-fr-id] pour la formule et le calculateur.*
 
 <div class="sortable" markdown="1">
 
@@ -125,7 +124,7 @@ OB et DB sont les bonus offensif et défensif ; les dégâts à cheval ne s'appl
 
 ## Peuples et leurs caractéristiques pour le combat
 
-*Voir [Guerre][guerre] pour les règles d'armure naturelle.*
+*Voir [Guerre][war-fr-id] pour les règles d'armure naturelle.*
 
 <div class="sortable" markdown="1">
 

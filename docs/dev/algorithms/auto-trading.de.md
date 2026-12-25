@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: automatisierung-handel
 ---
 
 [](){ #trading-automation-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: ecoles-de-magie
 ---
 
 [](){ #schools-of-magic-fr-id }
@@ -9,10 +8,10 @@ alias: ecoles-de-magie
 
 Il existe cinq Écoles de Magie dans Eressea.  
 
-Chaque faction doit en choisir une lors de son premier apprentissage de la [magie][magie];  
+Chaque faction doit en choisir une lors de son premier apprentissage de la [magie][magie-fr-id];  
 **une fois choisie, l'École de Magie n'est plus modifiable**.  
 
-Avant de choisir votre École de Magie, n'hésitez pas à consulter la [liste des sorts][liste-des-sorts] !  
+Avant de choisir votre École de Magie, n'hésitez pas à consulter la [liste des sorts][list-of-spells-fr-id] !  
 
 Vous trouverez ci-dessous la description des cinq Écoles de Magie et des liens vers leurs sorts.  
 
@@ -28,7 +27,7 @@ Les frontières s'estompent..."
 
 Fragment du Livre des Temps, écrit en Althochelfisch, Âge inconnu, origine inconnue, localisation de l'original inconnue, aucune copie connue, traduction du fragment par Rehlan Staubnix, bibliothécaire au Département des Écritures Ésotériques, Bibliothèque de l'Académie de Xontormia.
 
-En savoir plus : [les sorts Illaun][sorts-illaun].
+En savoir plus : [les sorts Illaun][illaun-spells-fr-id].
 
 [](){ #tybied-fr-id }
 
@@ -49,7 +48,7 @@ Ce qui, hmm, je dois l'admettre, peut aussi être très utile dans, hmm, la prat
 
 D'une conférence aux Novices, Feoral Birnkern, Maître de conférences en Magie Théorique, Académie de Thall.
 
-En savoir plus :  [les sorts Tybied][sorts-tybied].
+En savoir plus :  [les sorts Tybied][tybied-spells-fr-id].
 
 ## Cerddor
 
@@ -70,7 +69,7 @@ Le côté droit de son visage était marqué d'une profonde cicatrice, résultat
 Lui aussi semblait captivé par la voix du barde, et pendant un instant, il sembla à l'elfe que la cicatrice sur le visage du vieil homme s'estompait et qu'une nouvelle vie palpitait à travers sa peau grise.
 </div>
 
-En savoir plus :  [les sorts Cerddor][sorts-cerddor].
+En savoir plus :  [les sorts Cerddor][cerddor-spells-fr-id].
 
 [](){ #gwyrrd-fr-id }
 
@@ -98,7 +97,7 @@ Le mage a crié des mots obscurs dans la forêt.
 Les cœurs de Draiochean et Llyfr battirent plus vite et il lui prit timidement la main alors que quelque chose d'ancien et de grand les attrapa tous les deux et les souleva dans les airs...
 </div>
 
-En savoir plus :  [les sorts Gwyrrd][sorts-gwyrrd].
+En savoir plus :  [les sorts Gwyrrd][gwyrrd-spells-fr-id].
 
 [](){ #draig-fr-id }
 
@@ -119,8 +118,8 @@ Sachez donc que le Draig n'a pas besoin de serviteurs, car le Draig était au d�
 
 Prophétie d'Igjarjuk, l'un des anciens des Wyrms, sur son lit de mort après la bataille de Melvaunt, à Casandra, Maître Voleur du clan Deathhawk.  
 
-En savoir plus :  [les sorts Draig][sorts-draig].
+En savoir plus :  [les sorts Draig][draig-spells-fr-id].
 
-Poursuivre la lecture : [liste des sorts][liste-des-sorts].
+Poursuivre la lecture : [liste des sorts][list-of-spells-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magiegebiete&oldid=16305] -->

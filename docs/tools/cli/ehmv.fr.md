@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: EHMV-fr
 ---
 
 [](){ #ehmv-fr-id }

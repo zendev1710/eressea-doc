@@ -1,16 +1,15 @@
 ---
 # cSpell:locale de
-alias: kurzbeschreibung
 ---
 
 [](){ #list-of-orders-de-id }
 
 # Kurzbeschreibung
 
-Unter `K`/`L` ist vermerkt, ob der [befehl][befehl] ein [kurzer][short-and-long-orders-de-id] oder [langer][short-and-long-orders-de-id] Befehl ist.
+Unter `K`/`L` ist vermerkt, ob der [befehl][orders-de-id] ein [kurzer][short-and-long-orders-de-id] oder [langer][short-and-long-orders-de-id] Befehl ist.
 Eine Einheit kann pro Runde nur einen langen Befehl ausführen, aber beliebig viele kurze.
 
-`PL` bezeichnet einen [pseudolangen Befehl][befehl], der einer Einheit mehrfach gegeben werden kann.
+`PL` bezeichnet einen [pseudolangen Befehl][orders-de-id], der einer Einheit mehrfach gegeben werden kann.
 Allerdings kann kein weiterer anderer langer Befehl ausgeführt werden.
 Näheres dazu ist auf der Seite des jeweiligen Befehls nachzulesen.
 
@@ -169,9 +168,9 @@ Kurzliste der Befehle.
 
 ## Siehe auch
 
-- [Befehle][befehl]
-- [Befehlsreihenfolge][befehlsreihenfolge]
+- [Befehle][orders-de-id]
+- [Befehlsreihenfolge][orders-sequence-de-id]
 
-Weiterlesen: [Der erste Zug][der-erste-zug].
+Weiterlesen: [Der erste Zug][first-round-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Kurzbeschreibung&oldid=16741] -->

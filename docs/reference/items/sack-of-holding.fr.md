@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: sac-sans-fond
 ---
 
 [](){ #sack-of-holding-fr-id }

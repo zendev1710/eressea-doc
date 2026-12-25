@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: cerddor-spells
 ---
+
+[](){ #cerddor-spells-id }
 
 # Cerddor spells
 

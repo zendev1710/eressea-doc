@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: silverbag-de
 ---
 
 [](){ #silverbag-de-id }

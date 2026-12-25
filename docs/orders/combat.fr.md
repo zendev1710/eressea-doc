@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-combat-fr
 ---
 
 [](){ #cmd-combat-fr-id }
@@ -15,7 +14,7 @@ alias: cmd-combat-fr
 **`COMBAT NOT`**  
 **`COMBAT REAR`**  
 
-Cet ordre détermine la réaction d'une unité en cas de bataille (voir aussi la section [Lignes de combat][combat-rows-fr-id] dans le chapitre [Guerre][guerre]).  
+Cet ordre détermine la réaction d'une unité en cas de bataille (voir aussi la section [Lignes de combat][combat-rows-fr-id] dans le chapitre [Guerre][war-fr-id]).  
 
 Ensemble des statuts de combat, de la plus forte exposition au combat à la plus faible.  
 
@@ -112,7 +111,7 @@ Bien entendu, cela ne s'applique que si d'autres unités ne possédant pas ce st
 Votre propre faction est toujours impliquée lorsqu'elle attaque, ou lorsqu'elle-même ou une faction qu'elle aide est attaquée.  
 Plus de détails sur [`HELP`][cmd-help-fr-id] :
 
-- [La guerre][guerre]
+- [La guerre][war-fr-id]
 - [Les alliance][alliances-fr-id]
 
 L'ordre `COMBAT HELP` réactive le statut qui permet à l'unité d'être aidée en cas d'attaque.

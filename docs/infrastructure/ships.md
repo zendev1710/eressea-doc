@@ -1,7 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: ships
-title: Ships
 ---
 
 <!-- markdownlint-disable MD025 -->
@@ -140,7 +138,7 @@ For the rest, a convoy behaves like a single ship.
 For example, the entire convoy drifts together, takes damage as a whole, and command can be transferred.
 
 !!! note
-   **It is not possible** to form a convoy of [**boats**][boat].
+   **It is not possible** to form a convoy of [**boats**][boat-id].
 
 Damaged or incomplete ships can also be transferred, their condition then being reflected proportionally on the convoy.  
 If a ship with 8% damage is handed over to a convoy of 3 ships, the convoy then consists of 4 ships with 2% damage.

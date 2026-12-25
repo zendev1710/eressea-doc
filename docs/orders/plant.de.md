@@ -42,6 +42,6 @@ Es wird aber nicht empfohlen.
 ## Siehe auch
 
 - [ZÜCHTE Pferde][cmd-group-de-id]
-- [Rohstoffe][rohstoffe]
+- [Rohstoffe][resources-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=PFLANZE&oldid=16730] -->

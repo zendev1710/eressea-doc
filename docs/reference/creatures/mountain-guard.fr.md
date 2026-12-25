@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: garde-des-montagnes
 ---
 
 [](){ #mountain-guard-fr-id }

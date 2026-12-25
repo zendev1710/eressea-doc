@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: anneau-dinvisibilite
 ---
 
 [](){ #ring-of-invisibility-fr-id }

@@ -8,13 +8,13 @@
 
 Diverses choses peuvent être produites dans Eressea.  
 
-Il existe des [ressources][resources-fr-id] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][ships-fr-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][roads-fr-id] et des [potions][alchemy-fr-id].  
+Il existe des [ressources][resources-fr-id] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][items-fr-id] : diverses armes et armures, des [bateaux][ships-fr-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][roads-fr-id] et des [potions][alchemy-fr-id].  
 Pour pouvoir produire, il faut posséder les compétences appropriées.  
 
 La plupart des productions s"effectuent avec l'ordre [`MAKE`*`<number>`*` `*`item`*][cmd-make-fr-id], par exemple `MAKE Iron`, `MAKE Sword` ou `MAKE 15 Elvenbow`.  
 
 Selon l'objet, un niveau de compétence différent est requis pour pouvoir le produire.  
-La majorité des [ressources][resources-fr-id] ne nécessitent qu'une connaissance de base des compétences correspondantes (niveau 1), tandis que la plupart des [objets][objets] nécessitent des niveaux de compétence plus élevés.  
+La majorité des [ressources][resources-fr-id] ne nécessitent qu'une connaissance de base des compétences correspondantes (niveau 1), tandis que la plupart des [objets][items-fr-id] nécessitent des niveaux de compétence plus élevés.  
 Pour les objets avec des valeurs de compétence minimales élevées, vous ne pouvez en fabriquer que quelques-uns.
 Dans tous les cas, **par unité et sur un tour**, vous ne pouvez produire qu’un seul type d’objet ou de ressource et travailler sur un seul bâtiment ou bateau.  
 
@@ -74,7 +74,7 @@ Pour faciliter la collecte, il existe une [réserve d'objets][items-pool-fr-id].
 - [Routes][roads-fr-id]
 - [Bateaux][ships-fr-id]
 - [Bâtiments][buildings-fr-id]
-- [Réserve de faction][reserve-de-faction]
+- [Réserve de faction][faction-pool-fr-id]
 
 Poursuivre la lecture : [ressources][resources-fr-id].
 

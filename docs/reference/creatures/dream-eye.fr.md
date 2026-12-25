@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: dream-eye-fr
 ---
 
 [](){ #dreameye-fr-id }

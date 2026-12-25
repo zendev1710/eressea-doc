@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: voile-solaire
 ---
 
 [](){ #solar-sail-fr-id }

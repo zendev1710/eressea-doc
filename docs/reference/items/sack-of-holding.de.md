@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: beutel-des-negativen-gewichts
 ---
 
 [](){ #sack-of-holding-de-id }

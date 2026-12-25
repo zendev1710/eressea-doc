@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: befehle-einschicken
 ---
 
 [](){ #sending-orders-de-id }
@@ -11,7 +10,7 @@ alias: befehle-einschicken
 
 Neben einem eigenen Email-Zugang braucht man nur wenig, um Eressea spielen zu können.
 
-Um die [Befehle][befehl] zu bearbeiten, reicht ein einfacher Texteditor.
+Um die [Befehle][orders-de-id] zu bearbeiten, reicht ein einfacher Texteditor.
 Unter UNIX/Linux z.B. VI oder EMACS, unter Windows tut's auch das Notepad.
 
 Wichtig ist: der Editor sollte nur dort einen Zeilenumbruch machen, wo man auch wirklich einen eingibt.
@@ -44,7 +43,7 @@ Dabei ist zu beachten: Die Züge müssen als normaler Text (text/plain) im Text 
 Alternativ können sie in einer .txt Datei im Anhang versendet werden, dann muss die Mail jedoch ansonsten leer sein (kein Text im Mail-Body).
 Sonst werden die Befehle vom Spielserver nicht erkannt und ignoriert! Es gibt diverse [Hilfsmittel][what-you-need-to-consider-when-entering-data-de-id], die die Eingabe der Züge insbesondere bei größeren Parteien erleichtern.
 Vorsicht bei der Benutzung von Weboberflächen wie bei GMX oder GMail! Diese haben sich in der Vergangenheit immer mal wieder als problematisch erwiesen, da Mails falsch formatiert wurden.
-Benutzer von [Magellan][magellan-de-id] können die [Befehle am bequemsten direkt aus dem Programm verschicken][befehle-von-magellan-verschicken], ohne den Umweg über Mailprogramme oder Webmailer.
+Benutzer von [Magellan][magellan-de-id] können die [Befehle am bequemsten direkt aus dem Programm verschicken][sending-orders-from-magellan-de-id], ohne den Umweg über Mailprogramme oder Webmailer.
 
 Die Befehle müssen immer an die Adresse [eressea-server@kn-bremen.de] mit dem Betreff **ERESSEA 2 BEFEHLE** geschickt werden.
 Werden diese Betreffs nicht gebraucht, werden die Mails vom Spielserver nicht erkannt und ignoriert.
@@ -152,7 +151,7 @@ Man kann erkennen, dass Personen aus Einheit 32 hungern werden: 30 Silber reiche
 Mit dem oben benutzten ECheck-Parameter -z -w4 wird ECheck dies aber bemerken und eine Warnung ausgeben.
 Die Einheit sollte also entweder Geld verdienen (z.B. mit [`UNTERHALTE`][cmd-entertain-de-id], sofern sie das Talent Unterhaltung schon beherrscht, sonst ggf. mit [`ARBEITE`][cmd-work-de-id]) oder eine andere Einheit mit genug Silber sollte in die Region 5,3 ziehen.
 
-Alle [Befehle][befehl] können abgekürzt werden.
+Alle [Befehle][orders-de-id] können abgekürzt werden.
 Der Computer nimmt einfach das erste Wort, welches dem eingegebenen Befehl entspricht.
 
 - NA S kann für den Computer entweder NACH SÜDOSTEN, NACH SÜDWESTEN oder NÄCHSTER S bedeuten, wobei der Computer im letzten Fall alle weiteren Befehle ignoriert!
@@ -182,7 +181,7 @@ Zwischen den Anführungsstrichen werden mehrfache Leerzeichen, Zeilenumbrüche u
 
 Aller Text, der hinter einem Semikolon ('[;][cmd-comment-de-id]') steht, wird als [Kommentar][cmd-comment-de-id] angesehen.
 Kommentare können einem das Verstehen der gemachten Züge beim nächsten Mal sehr erleichtern.
-Schreibt man Kommentare mit dem [Kommentar-Befehl //][cmd-comment-with-slashes-de-id], so wird der Kommentar automatisch in die [Zugvorlage][befehl] der nächsten Runde übernommen.
+Schreibt man Kommentare mit dem [Kommentar-Befehl //][cmd-comment-with-slashes-de-id], so wird der Kommentar automatisch in die [Zugvorlage][orders-de-id] der nächsten Runde übernommen.
 
 Es können mehrere Züge eingeschickt werden.
 Man kann durchaus Befehle nur für einige Einheiten einschicken und somit sich selbst und dem Server Übertragungsvolumen ersparen.
@@ -191,11 +190,11 @@ Als Reihenfolge wird das Datum der Mail (Date:-Header) benutzt.
 
 ## Siehe auch
 
-- [Die Welt][welt]
-- [Der erste Zug][der-erste-zug]
-- [Befehle][befehl]
+- [Die Welt][world-de-id]
+- [Der erste Zug][first-round-de-id]
+- [Befehle][orders-de-id]
 
-Weiterlesen: [Verhaltenskodex][verhaltenskodex].
+Weiterlesen: [Verhaltenskodex][code-of-conduct-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehle\_einschicken&oldid=16786] -->
 

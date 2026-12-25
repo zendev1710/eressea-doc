@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: developpement
 ---
 
 [](){ #development-fr-id }

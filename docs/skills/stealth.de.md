@@ -1,13 +1,12 @@
 ---
 # cSpell:locale de
-alias: tarnung
 ---
 
 [](){ #stealth-de-id }
 
 # Tarnung
 
-Mit dem [Talent][talente] **Tarnung** kann man sich vor anderen Einheiten tarnen.  
+Mit dem [Talent][skills-de-id] **Tarnung** kann man sich vor anderen Einheiten tarnen.  
 [Bewacht][cmd-guard-de-id] eine Einheit allerdings die Region oder befindet sie sich auf einem Schiff oder in einem Gebäude, ist sie immer sichtbar.
 
 ## Gegenmaßnahmen
@@ -77,6 +76,6 @@ Neben diesen passiven Anwendungen von Tarnung kann man natürlich mit gut ausgeb
 - [`BEWACHE`][cmd-guard-de-id]
 - [Einnahmen][stealing-the-dishonest-way-de-id]
 
-Weiterlesen: [Reisen][reisen].
+Weiterlesen: [Reisen][movement-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tarnung&oldid=17029] -->

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: zauberbeschreibungen
 ---
 
 [](){ #description-of-spells-de-id }
@@ -354,7 +353,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 [](){ #create-an-antimagic-crystal-de-id }
 
-### Erschaffe [Antimagiekristall][antimagiekristall]
+### Erschaffe [Antimagiekristall][antimagic-crystal-de-id]
 
 :   Mit Hilfe dieses Zauber entzieht der Magier einem Quarzkristall all seine magischen Energien.  
     Der Kristall wird dann, wenn er zu feinem Staub zermahlen und verteilt wird, die beim Zaubern freigesetzten magischen Energien aufsaugen und die Kraft aller Zauber reduzieren, welche in der betreffenden Woche in der Region gezaubert werden.  
@@ -367,7 +366,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 [](){ #create-iron-golems-de-id }
 
-### Erschaffe [Eisengolems][eisengolem]
+### Erschaffe [Eisengolems][iron-golem-de-id]
 
 :   Je mehr Kraft der Magier investiert, desto mehr Golems können geschaffen werden.  
     Jeder Golem hat jede Runde eine Chance von 15 Prozent zu Staub zu zerfallen.  
@@ -381,7 +380,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 [](){ #create-stone-golems-de-id }
 
-### Erschaffe [Steingolems][steingolem]
+### Erschaffe [Steingolems][stone-golem-de-id]
 
 <div class="lore-dialogue">
 "Man befeuchte einen kluftfreien Block aus feinkristallinen Gestein mit einer Phiole des Lebenswassers bis dieses vollständig vom Gestein aufgesogen wurde.
@@ -400,7 +399,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 [](){ #erschaffe-ein-amulet-of-true-sight-de-id }
 
-### Erschaffe ein [Amulett des wahren Sehens][amulett-des-wahren-sehens]
+### Erschaffe ein [Amulett des wahren Sehens][amulet-of-true-sight-de-id]
 
 :   Der Spruch ermöglicht es einem Magier, ein Amulett des Wahren Sehens zu erschaffen.  
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  
@@ -414,7 +413,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 [](){ #create-a-flaming-sword-de-id }
 
-### Erschaffe ein [Flammenschwert][flammenschwert]
+### Erschaffe ein [Flammenschwert][flaming-sword-de-id]
 
 <div class="lore-dialogue">
 "Und so reibe das Blut eines wilden Kämpfers in den Stahl der Klinge und beginne die Anrufung der Sphären des Chaos.
@@ -429,7 +428,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 [](){ #create-a-visioneye-de-id }
 
-### Erschaffe ein [Traumauge][traumauge]
+### Erschaffe ein [Traumauge][dreameye-de-id]
 
 :   Ein mit diesem Zauber belegtes Drachenauge, welches zum Abendmahle verzehrt wird, erlaubt es dem Benutzer, in die Träume einer anderen Person einzudringen und diese zu lesen.  
     Lange Zeit wurde eine solche Fähigkeit für nutzlos erachtet, bis die ehemalige waldelfische Magistra für Kampfmagie, Liarana Sonnentau von der Akademie Thall, eine besondere Anwendung vorstellte: Feldherren träumen vor großen Kämpfen oft unruhig und verraten im Traum ihre Pläne.  
@@ -457,7 +456,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 [](){ #create-a-bag-of-holding-de-id }
 
-### Erschaffe einen [Beutel des Negativen Gewichts][beutel-des-negativen-gewichts]
+### Erschaffe einen [Beutel des Negativen Gewichts][sack-of-holding-de-id]
 
 :   Dieser Beutel umschließt eine kleine Dimensionsfalte, in der bis zu 200 Gewichtseinheiten transportiert werden können, ohne dass sie auf das Traggewicht angerechnet werden.  
     Pferde und andere Lebewesen sowie besonders sperrige Dinge (Wagen und Katapulte) können nicht in dem Beutel transportiert werden.  
@@ -485,7 +484,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 [](){ #erschaffe-einen-ring-of-power-de-id }
 
-### Erschaffe einen [Ring der Macht][ring-der-macht]
+### Erschaffe einen [Ring der Macht][ring-of-power-de-id]
 
 :   Dieses mächtige Ritual erschafft einen Ring der Macht.  
     Ein Ring der Macht erhöht die Stärke jedes Zaubers, den sein Träger zaubert, als wäre der Magier eine Stufe besser.  
@@ -2060,6 +2059,6 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## Siehe auch
 
-- [Zauberliste E2][zauberliste]
+- [Zauberliste E2][list-of-spells-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Zauberbeschreibungen\_E2&oldid=9278] -->

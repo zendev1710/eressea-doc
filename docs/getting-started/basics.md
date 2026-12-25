@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: basics
 ---
+
+[](){ #basics-id }
 
 # Basics
 
@@ -25,7 +26,7 @@ It could distract from the important information that is easier to see in the no
 
 ## Long and short orders
 
-A unit can only perform one [long order][short-and-long-orders] per week, but can perform any number of short ones.  
+A unit can only perform one [long order][short-and-long-orders-id] per week, but can perform any number of short ones.  
 
 !!! warning "Danger"
     [Combat] can be a long action, even if you haven't attacked yourself.  
@@ -39,7 +40,7 @@ So you should make sure that you are guarding your regions from the first week i
 
 ## Hunger
 
-Avoid [starvation][starvation] at all costs. The effects are catastrophic.  
+Avoid [starvation][starvation-id] at all costs. The effects are catastrophic.  
 Each person needs 10 silver maintenance per week in order not to go hungry  
 
 ## Finance
@@ -61,7 +62,7 @@ When something is used, for example to make an item or to recruit, who uses it a
 
 ## Load capacity
 
-[movement][movement] will fail if the carrier's [load capacity][transport-capacity] is less than the total weight of the people, objects, equipment, etc.
+[movement][movement-id] will fail if the carrier's [load capacity][transport-capacity-id] is less than the total weight of the people, objects, equipment, etc.
 
 Please check the position of the `MOVE` order in the [order sequence][orders-sequence-id].  
 

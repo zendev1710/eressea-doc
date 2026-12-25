@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: envoi-des-ordres
 ---
 
 [](){ #sending-orders-fr-id }
@@ -11,7 +10,7 @@ alias: envoi-des-ordres
 
 En plus de votre propre accès à la messagerie électronique, vous n'avez pas besoin de grand-chose pour jouer à Eressea.  
 
-Pour éditer les [ordres][ordres], un simple éditeur de texte suffit.  
+Pour éditer les [ordres][orders-fr-id], un simple éditeur de texte suffit.  
 Sous UNIX/Linux par ex. VI ou EMACS, sous Windows Notepad fonctionne également.  
 L'important, c'est que l'éditeur n'ajoute des sauts de lignes que là où vous en saisissez.  
 En aucun cas l'éditeur ne doit effectuer de renvoi à la ligne automatique pour des lignes trop longues, sinon les ordres pourraient ne pas être exécutés correctement.  
@@ -162,7 +161,7 @@ Cependant, avec les paramètres ECheck `-z -w4` utilisés ci-dessus, ECheck le r
 L'unité doit gagner de l'argent (par exemple avec [`ENTERTAIN`][cmd-entertain-fr-id] si elle possède déjà la compétence de divertissement, sinon avec [`WORK`][cmd-work-fr-id]).  
 Une autre possibilité est qu'une autre unité avec suffisamment d'argent se déplace vers la région de coordonnées (5, 3).  
 
-Tous les [ordres][ordres] peuvent être abrégés.  
+Tous les [ordres][orders-fr-id] peuvent être abrégés.  
 L'ordinateur prend simplement le premier mot qui correspond à l'ordre saisi :
 
 - `MO S` peut signifier soit `MOVE SOUTHEAST`, soit `MOVE SOUTHWEST`, auquel cas l'ordinateur ignore tous les autres ordres !
@@ -194,7 +193,7 @@ Entre les guillemets, plusieurs espaces, sauts de ligne et tabulations sont touj
 
 Tout texte qui suit un point-virgule (`;`) est considéré comme un [commentaire][cmd-comment-fr-id].  
 Les commentaires peuvent faciliter la compréhension des ordres que vous effectuerez la prochaine fois.  
-Si vous utiliser le [commentaire `//`][cmd-comment-with-slashes-fr-id], le commentaire sera automatiquement inclus dans le [modèle d'ordres][ordres] du tour suivant.  
+Si vous utiliser le [commentaire `//`][cmd-comment-with-slashes-fr-id], le commentaire sera automatiquement inclus dans le [modèle d'ordres][orders-fr-id] du tour suivant.  
 
 Plusieurs ensembles d'ordres peuvent être envoyés.  
 Vous pouvez certainement envoyer des ordres pour quelques unités seulement, et ainsi réduire le volume de transfert de données entre vous-même et le serveur.  
@@ -204,10 +203,10 @@ La date de l'email (Date : en-tête) fait office d'ordre.
 ## Voir aussi
 
 - [Le Monde d'Eressea][world-fr-id]
-- [Premier tour][premier-tour]
-- [Ordres][ordres]
+- [Premier tour][first-round-fr-id]
+- [Ordres][orders-fr-id]
 
-Poursuivre la lecture : [code de conduite][code-de-conduite].
+Poursuivre la lecture : [code de conduite][code-of-conduct-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehle\_einschicken&oldid=16786] -->
 

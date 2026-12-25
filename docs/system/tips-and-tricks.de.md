@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: tipps-und-tricks
 ---
+
+[](){ #tips-and-tricks-de-id }
 
 # Tipps und Tricks
 
@@ -114,12 +115,12 @@ setzen; die leere Einheit übergibt brav das Kommando an die richtige Einheit un
 Manchmal bekommst du die Meldung, dass ein Schiff wegen Überladung nicht ablegen konnte.  
 Beim genaueren Nachsehen stellt sich aber heraus, dass das Schiff gar nicht überladen ist.  
 Dies ist trotzdem meist kein Bug, sondern liegt daran, dass die überschüssige Ladung in Form von Silber aufgegessen wurde.  
-Da NACH vor dem Einheitenunterhalt in der [Befehlsreihenfolge][befehlsreihenfolge] steht, war das Schiff bei der Bewegung noch überladen.  
+Da NACH vor dem Einheitenunterhalt in der [Befehlsreihenfolge][orders-sequence-de-id] steht, war das Schiff bei der Bewegung noch überladen.  
 Manchmal wird der Fehler auch durch Einheiten verursacht, die ARBEITEN.  
 Im Report scheint alles okay, aber die Einheit überlädt das Schiff durch Silber, das sie nach der Bewegungsphase selber wieder aufisst.  
 
 ## Siehe auch
 
-- [Verhaltenskodex][verhaltenskodex]
+- [Verhaltenskodex][code-of-conduct-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tipps\_und\_Tricks&oldid=6990] -->

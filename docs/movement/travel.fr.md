@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: deplacements
 ---
 
 [](){ #movement-fr-id }
@@ -191,7 +190,7 @@ Les unités en déplacement peuvent être stoppées par des unités en garde dan
 Si une unité ou un bateau est trop lourdement chargé, il ne peut pas se déplacer.  
 Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les **silver** qu'elle transporte, est comparé à sa capacité de transport.  
 
-Voir aussi : [poids des marchandises][objets].
+Voir aussi : [poids des marchandises][items-fr-id].
 
 ## Déplacement en mer
 
@@ -207,13 +206,13 @@ Les unités en déplacement peuvent être stoppées par des unités en garde dan
 Si une unité ou un bateau est trop lourdement chargé, il ne peut pas se déplacer.  
 Pour cela, le poids total de l'unité à transporter, y compris les marchandises et les **silver** qu'elle transporte, est comparé à sa capacité de transport.  
 
-Voir aussi : [poids des marchandises][objets].
+Voir aussi : [poids des marchandises][items-fr-id].
 
 ## Voir aussi
 
 - [Bateaux][ships-fr-id]
 - [Routes][roads-fr-id]
 
-Poursuivre la lecture : [naviguer][naviguer].
+Poursuivre la lecture : [naviguer][sailing-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Reisen/fr&oldid=16636] -->

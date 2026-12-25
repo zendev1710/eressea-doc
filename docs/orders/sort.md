@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-sort
 ---
 
 [](){ #cmd-sort-id }
@@ -10,11 +9,11 @@ alias: cmd-sort
 **`SORT`**` BEFORE `*`unit-id`*  
 **`SORT`**` AFTER `*`unit-id`*  
 
-This order modifies the order of your units **in the report** and the [orders evaluation][orders].  
+This order modifies the order of your units **in the report** and the [orders evaluation][orders-id].  
 This allows, for example, the display of *students* (units executing the `LEARN` order) and *teachers* (units executing the `TEACH` order) one below the other.  
 
 !!! info
-    The sorting order of units [has an impact][escaping-death-by-starvation] in case of famine
+    The sorting order of units [has an impact][escaping-death-by-starvation-id] in case of famine
 
 The following limitations apply:
 

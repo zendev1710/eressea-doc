@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-banner-fr
 ---
 
 [](){ #cmd-banner-fr-id }

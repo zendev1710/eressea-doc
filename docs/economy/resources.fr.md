@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: ressources
 ---
 
 [](){ #resources-fr-id }
@@ -119,7 +118,7 @@ Un cheval augmente également la vitesse de déplacement (d'une région supplém
 ## Exploitation des ressources
 
 Lors de l'exploitation des ressources, il est important de considérer que les unités en [garde][cmd-guard-fr-id] empêchent l'exploitation, si les factions en garde n'ont ni [`HELP GUARD`][cmd-help-fr-id] ni [`HELP ALL`][cmd-help-fr-id] avec votre faction, ou donné l'ordre [`CONTACT`][cmd-contact-fr-id] avec l'unité ou la faction qui exploite.  
-Ceci ne s'applique pas si la faction en garde ne voit pas le producteur, par exemple parce qu'il est [dissimulé][discretion].  
+Ceci ne s'applique pas si la faction en garde ne voit pas le producteur, par exemple parce qu'il est [dissimulé][stealth-fr-id].  
 
 [](){ #about-mining-fr-id }
 
@@ -238,11 +237,11 @@ Plus d'information : [liste des plantes][list-of-herbs-fr-id].
 ## Voir aussi
 
 - [Production][production-fr-id]
-- [Objets][objets]
+- [Objets][items-fr-id]
 - [Routes][roads-fr-id]
 - [Bâtiments][buildings-fr-id]
 
-Poursuivre la lecture : [objets][objets].
+Poursuivre la lecture : [objets][items-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Rohstoffe/fr&oldid=16659] -->
 

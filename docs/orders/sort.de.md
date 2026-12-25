@@ -9,7 +9,7 @@
 **`SORTIERE`**` VOR `*`einheit-nr`*  
 **`SORTIERE`**` HINTER `*`einheit-nr`*  
 
-Mit diesem Befehl ändert man die Reihenfolge, in der eigene Einheiten im Report und der [Zugvorlage][befehl] auftauchen. Dies ist nützlich, um z.B. Schüler und Lehrer direkt untereinander stehen zu haben. Folgende Einschränkungen gibt es:
+Mit diesem Befehl ändert man die Reihenfolge, in der eigene Einheiten im Report und der [Zugvorlage][orders-de-id] auftauchen. Dies ist nützlich, um z.B. Schüler und Lehrer direkt untereinander stehen zu haben. Folgende Einschränkungen gibt es:
 
 - *`einheit-nr`* muß eine eigene Einheit sein.
 - Man kann sich nicht in ein Gebäude oder ein Schiff rein- oder raussortieren. Beide Einheiten müssen entweder in demselben Gebäude bzw. demselben Schiff sein, oder beide außerhalb.

@@ -1,8 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: 
-    name: herbs
-    text: herbs
 ---
 
 [](){ #herbs-id }
@@ -129,16 +126,16 @@ Herbs will rot with time.
 
 <div class="sortable" markdown="1">
 
-| Region                 | Herbs                                                                    |
-|------------------------|--------------------------------------------------------------------------|
-| [Desert][desert-id]    | waterfinder, peyote, sand reeker                                         |
-| [Forest][forest]       | flatroot, tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear |
-| [Glacier][glacier-id]  | ice begonia, white hemlock, snowcrystal petal                            |
-| [Highlands][highlands] | windbag, fjord fungus, mandrake                                          |
-| [Mountain][mountain]   | rock weed, gapgrowth, cave lichen                                        |
-| [Plain][plain]         | flatroot, tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear |
-| [Swamp][swamp]         | bugleweed, knotroot, bubblemorel                                         |
-| [Volcano][volcano]     | --                                                                       |
+| Region                    | Herbs                                                                      |
+| ------------------------- | -------------------------------------------------------------------------- |
+| [Desert][desert-id]       | waterfinder, peyote, sand reeker                                           |
+| [Forest][forest-id]       | flatroot, tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear   |
+| [Glacier][glacier-id]     | ice begonia, white hemlock, snowcrystal petal                              |
+| [Highlands][highlands-id] | windbag, fjord fungus, mandrake                                            |
+| [Mountain][mountain-id]   | rock weed, gapgrowth, cave lichen                                          |
+| [Plain][plain-id]         | flatroot, tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear   |
+| [Swamp][swamp-id]         | bugleweed, knotroot, bubblemorel                                           |
+| [Volcano][volcano-id]     | --                                                                         |
 
 </div>
 

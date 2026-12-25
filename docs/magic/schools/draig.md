@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: draig-spells
 ---
+
+[](){ #draig-spells-id }
 
 # Draig spells
 
@@ -193,9 +194,9 @@ With the help of this spell, the mage can transfer his own aura at a ratio of 2:
 :   With this dark ritual, the black mage can cause a rift in the fabric of magic, which will tear all magical power from the region.  
     All magically gifted people in the region will lose much of their aura.
 
-|              Components               | Lvl |  Type  | Rank | Ship | Dist. |
-|:-------------------------------------:|:---:|:------:|:----:|:----:|:-----:|
-| 35 aura, 1 [dragonblood][dragonblood] |  9  | Normal |  3   |      |       |
+|                Components                |  Lvl  |   Type   |  Rank  |  Ship  |  Dist.  |
+| :--------------------------------------: | :---: | :------: | :----: | :----: | :-----: |
+| 35 aura, 1 [dragonblood][dragonblood-id] |   9   |  Normal  |   3    |        |         |
 
 `CAST "Astral Leak"`  
 
@@ -258,14 +259,14 @@ With the help of this spell, the mage can transfer his own aura at a ratio of 2:
 
 ### Dragon Call
 
-:   With this dark ritual, the mage creates a lure that smells irresistible to [dragons][known-dragons].  
+:   With this dark ritual, the mage creates a lure that smells irresistible to [dragons][known-dragons-id].  
     It has not yet been possible to research whether the dragons come from the surrounding area or from the sphere of chaos.  
     Both are said to have already happened.  
     The bait lasts about 6 weeks, but must be placed in kite-friendly terrain.
 
-|             Components              | Lvl |  Type  | Rank | Ship |            Dist.             |
-|:-----------------------------------:|:---:|:------:|:----:|:----:|:----------------------------:|
-| 80 aura, 1 [dragonhead][dragonhead] | 11  | Normal |  5   |      | :material-check:{ .success } |
+|               Components               |  Lvl  |   Type   |  Rank  |  Ship  |             Dist.              |
+| :------------------------------------: | :---: | :------: | :----: | :----: | :----------------------------: |
+| 80 aura, 1 [dragonhead][dragonhead-id] |  11   |  Normal  |   5    |        |  :material-check:{ .success }  |
 
 `CAST [REGION x y] *Dragon Call`  
 

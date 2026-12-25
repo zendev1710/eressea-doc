@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: buildings
 ---
 
 [](){ #buildings-id }
@@ -48,11 +47,11 @@ A unit can build ( skill level x persons / minimum skill) size points per round,
 
 ## See also
 
-- [Castles][castles]
+- [Castles][castles-id]
 - [special buildings][other-buildings-id]
 - [Production][production-id]
-- [expenses][expenses]
+- [expenses][expenses-id]
 
-Continue reading: [castles][castles].
+Continue reading: [castles][castles-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Gebäude/en&oldid=16677] -->

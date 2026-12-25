@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: liste-der-talente
 ---
 
 [](){ #list-of-skills-de-id }
@@ -29,7 +28,7 @@ Mit Ausdauer kann eine Einheit im Kampf mehr Trefferpunkte einstecken (siehe [Ta
 
 Eisen, Laen und Adamantium herstellen. Pro Person und Talentstufe kann ein Eisen produziert werden, für Laen und Adamantium braucht man Bergbau 7 bzw. 8 und ein Bergwerk.
 
-Man beachte, dass die Vorkommen pro Stufe begrenzt sind (siehe [Rohstoffe][rohstoffe]). Man sieht immer nur, wie viel Eisen auf der obersten Schicht liegt. Wenn bis zu einer Tiefe von (Talentstufe Bergbau \*2) kein Eisen vorkommt, sieht man kein eventuelles Eisenvorkommen.
+Man beachte, dass die Vorkommen pro Stufe begrenzt sind (siehe [Rohstoffe][resources-de-id]). Man sieht immer nur, wie viel Eisen auf der obersten Schicht liegt. Wenn bis zu einer Tiefe von (Talentstufe Bergbau \*2) kein Eisen vorkommt, sieht man kein eventuelles Eisenvorkommen.
 
 ## Bogenschießen
 
@@ -86,11 +85,11 @@ Pro Person und Talentstufe vier Pferde (und ein weiteres pro Person) zu Fuß ode
 
 ## Rüstungsbau
 
-Bau von Rüstungen aus Eisen, Laen und Adamantium (siehe [Waren][waren]).
+Bau von Rüstungen aus Eisen, Laen und Adamantium (siehe [Waren][items-de-id]).
 
 ## Schiffbau
 
-Bau und Reparatur von Schiffen aus Holz (siehe [Schiffe][schiff]).
+Bau und Reparatur von Schiffen aus Holz (siehe [Schiffe][ships-de-id]).
 
 ## Segeln
 
@@ -149,7 +148,7 @@ Unterhaltung der Bauern. Falls die Bauern genügend Geld haben, kann pro Person 
 
 ## Waffenbau
 
-Bau von Waffen aus Metallen und Holz (siehe [Waren][waren]).
+Bau von Waffen aus Metallen und Holz (siehe [Waren][items-de-id]).
 
 ## Waffenloser Kampf
 

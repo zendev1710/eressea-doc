@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: money
 ---
 
 [](){ #money-id }
@@ -21,7 +20,7 @@ Silver has a weight: each 100 pieces of silver equal one unit of weight (UW/lbs)
 There is no rounding: even one piece of silver above your carrying limit can overload.
 
 Because persons (of most [races][races-id]) can carry 5.4 UW/lbs, they can carry up to 540 silver with them; when carrying 541 silver a single person is overloaded.  
-A [boat][boat] (50 lbs capacity), for example, can carry one person (10 lbs for most [races][races-id]) with 4000 Silver; even 4001 silver would be too much.
+A [boat][boat-id] (50 lbs capacity), for example, can carry one person (10 lbs for most [races][races-id]) with 4000 Silver; even 4001 silver would be too much.
 
 [](){ #expenses-id }
 
@@ -74,7 +73,7 @@ Undead units do not regenerate.
 
 The sailing skill is only reduced by one level when units are starving.  
 Nevertheless, starvation at sea is a critical situation.  
-On the one hand, nobody can work there except [aquarians][aquarians], so you are dependent on silver from outside.  
+On the one hand, nobody can work there except [aquarians][aquarians-id], so you are dependent on silver from outside.  
 Secondly, due to the reduction in skill, you may not be able to gather enough sailing levels to manoeuvre the ship, causing it to take [damage][ships-id] and drift away.
 
 Hunger is almost fatal if you come into contact with the enemy, e.g. due to theft or poor planning.  
@@ -94,7 +93,7 @@ Peasants also need sustenance, which they normally earn themselves and take from
 - The peasants earn enough silver, but player units collect [taxes][cmd-tax-id] before the peasants can provide for themselves.
 - There are also rumours of special events that can temporarily or permanently reduce the fertility of a region, which means that the peasants can no longer earn their own living.
 
-Starved peasants can later be resurrected as [undead][undead].
+Starved peasants can later be resurrected as [undead][undead-id].
 
 [](){ #income-id }
 
@@ -199,7 +198,7 @@ It does not matter who controls the castle, the owner cannot directly prevent th
 However, they can indirectly prevent trading by simply attacking the trading units with their own armed units.  
 
 The unit that owns the largest castle in the region receives a percentage of the proceeds of all sales by the other factions.
-This revenue share is deducted from the trader's income. If two castles in the region are the same size, no one receives this share. The amount of the "tax rate" can be found in the table in the [Castles][castles] chapter.
+This revenue share is deducted from the trader's income. If two castles in the region are the same size, no one receives this share. The amount of the "tax rate" can be found in the table in the [Castles][castles-id] chapter.
 
 Trade is prevented by guarding only for trading units on ships.
 
@@ -221,7 +220,7 @@ Every type of trade good has a certain base price (see table below). The number 
 
 </div>
 
-The selling price of a luxury item in a region is a multiple of the basic price, and is declared in the report of the region. Each time more than 1% of the peasants has bought a certain good, the selling price drops by the basic price and rises again slowly in the following turns. Each turn, there is a 10% chance for each luxury good that its selling price is increased by its basic price. In regions with a [harbour][harbour], this chance is 20%. If the selling price is already 25 times the base price, it will not increase any further.
+The selling price of a luxury item in a region is a multiple of the basic price, and is declared in the report of the region. Each time more than 1% of the peasants has bought a certain good, the selling price drops by the basic price and rises again slowly in the following turns. Each turn, there is a 10% chance for each luxury good that its selling price is increased by its basic price. In regions with a [harbour][buildings-harbour-id], this chance is 20%. If the selling price is already 25 times the base price, it will not increase any further.
 
 The prices and maximums shown are valid for all factions in the region and not per faction, but per luxury product. Without trade agreements between players, the selling prices of luxury goods can be "messed up" faster than you would like ...
 

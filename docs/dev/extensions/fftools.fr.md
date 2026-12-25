@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: fftools2-fr
 ---
 
 [](){ #fftools-fr-id }

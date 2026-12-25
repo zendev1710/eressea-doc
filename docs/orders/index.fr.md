@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: ordres
 ---
 
 [](){ #orders-fr-id }

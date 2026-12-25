@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: accueil
 ---
+
+[](){ #home-fr-id }
 
 # Accueil
 
@@ -15,13 +16,13 @@ Ce site reprend les règles du jeu décrites dans le wiki, **entièrement tradui
 
 ## Pour débuter
 
-- [Les règles][regles]
+- [Les règles][rules-fr-id]
 - [L'inscription au jeu]
 - [E-Announce] : la mailing list pour les modifications de règles — **IMPORTANT** !
 - [Les outils indispensables pour jouer][what-you-need-to-consider-when-entering-data-fr-id]
-- [Conseils pour les nouveaux joueurs][conseils-pour-debutants]
+- [Conseils pour les nouveaux joueurs][beginner-tips-fr-id]
 - [L'histoire d'Eressea][history-of-eressea-fr-id] : Eressea provient d'[Atlantis][atlantis-fr-id]
-- [Questions fréquentes (FAQ)][questions-frequentes]
+- [Questions fréquentes (FAQ)][faq-fr-id]
 
 ## Liens utiles
 
@@ -31,8 +32,8 @@ Ce site reprend les règles du jeu décrites dans le wiki, **entièrement tradui
 - [Développement][development-fr-id] d'outils et de scripts
 - [Xontormia Express] - La gazette et ses [numéros archivés]
 - Les archives des [annonces] des changements de règles
-- [Les pages des joueurs][joueurs]
-- [Vous jouez trop à Eressea si ...][vous-jouez-trop-a-eressea-si]
+- [Les pages des joueurs][players-fr-id]
+- [Vous jouez trop à Eressea si ...][you-play-too-much-if-fr-id]
 
 ## Les jeux
 
@@ -52,7 +53,7 @@ La campagne de jeu s'est achevée le 11 août 2019, après 517 tours d'évaluati
 Sur E3, vous pouvez consulter la documentation suivante :
 
 - [Aperçu de nos réflexions concernant les peuples]
-- [Ensemble des modifications des règles par rapport au jeu Eressea original][le-troisieme-age]
+- [Ensemble des modifications des règles par rapport au jeu Eressea original][the-third-age-fr-id]
 - [Annonces E3]
 
 #### Deveron (abandonné)
@@ -83,7 +84,7 @@ Un jeu lancé par Solthar en 2017, basé sur les règles d'E3, avec 3 tours par 
 - [Le *Who's Who* d'Eressea (Internet Archive, en allemand)]
 - [Un générateur de casus belli]
 
-Poursuivre la lecture : [les règles][regles].
+Poursuivre la lecture : [les règles][rules-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Hauptseite/fr&oldid=13909] -->
 

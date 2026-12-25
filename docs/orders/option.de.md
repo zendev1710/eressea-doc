@@ -22,7 +22,7 @@ Diese Optionen lassen sich ein- und ausstellen. Sie kontrollieren, wie die Auswe
 
 - `PUNKTE`: Mit dieser Option wird, frühestens ab der 13. Runde, eine Punktzahl ausgegeben, die einen kleinen Vergleich mit anderen Parteien zulässt.
 
-- `ZUGVORLAGE`: Eine separate Datei enthält eine [Vorlage für die Befehle der nächsten Runde][befehl]. Diese kann man hiermit aus- und wieder anstellen. Wer diese nicht benötigt, weil er z.B. zur Zugerstellung ein Tool benutzt, sollte die Zugvorlage abstellen.
+- `ZUGVORLAGE`: Eine separate Datei enthält eine [Vorlage für die Befehle der nächsten Runde][orders-de-id]. Diese kann man hiermit aus- und wieder anstellen. Wer diese nicht benötigt, weil er z.B. zur Zugerstellung ein Tool benutzt, sollte die Zugvorlage abstellen.
 
 - `TALENTVERSCHIEBUNG`: Hiermit kann man eine kleine Anzeige im NR einschalten. Hinter dem Talent ist dann aufgeführt, wenn sich das Talent in der betreffenden Runde verändert hat.
 
@@ -34,7 +34,7 @@ Mit der Auswertung Nummer 559 wurden die Optionen Materialpool und Silberpool al
 
 `SILBERPOOL`: Normalerweise zahlen Einheiten anfallende Ausgaben "aus eigener Tasche". Mit dieser Option kann eingeschaltet werden, dass notwendiges Silber von allen Einheiten der Region gesammelt wird.
 
-`MATERIALPOOL`: ist der [Materialpool][materialpool] eingeschaltet, werden allen benötigten Gegenstände einer Einheit ähnlich wie Silber mit dem [Silberpool][the-silver-pool-de-id] bei Bedarf zusammengesammelt.  
+`MATERIALPOOL`: ist der [Materialpool][items-pool-de-id] eingeschaltet, werden allen benötigten Gegenstände einer Einheit ähnlich wie Silber mit dem [Silberpool][the-silver-pool-de-id] bei Bedarf zusammengesammelt.  
 Einheiten können sich mit dem Befehl [`RESERVIERE`][cmd-reserve-de-id] Gegenstände sichern und so vermeiden, dass andere Einheiten sie von ihnen nehmen und verbrauchen.  
 Diese Option sollte wohlüberlegt benutzt werden, da man schnell unbedacht z.B. alles Holz einer Region verbaut, welches man für andere Zwecke verplant hatte, nur weil man ein `RESERVIERE` vergaß.
 

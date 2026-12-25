@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-sell-fr
 ---
 
 [](){ #cmd-sell-fr-id }
@@ -13,7 +12,7 @@ alias: cmd-sell-fr
 **`SELL`**` ALL `*`produit de luxe`*  
 
 L'unité compétente en [commerce][skill-trade-fr-id]{title="Trade"} peut utiliser cet ordre pour vendre aux paysans les produits de luxe qu'elle possède.  
-Cela n'est possible que si, premièrement, il y a un comptoir commercial ou un [château de plus grande taille][chateaux]{title="Castle"} dans la région à proximité duquel le marché peut avoir lieu, et deuxièmement, s'il existe une demande pour le produit.  
+Cela n'est possible que si, premièrement, il y a un comptoir commercial ou un [château de plus grande taille][castles-fr-id]{title="Castle"} dans la région à proximité duquel le marché peut avoir lieu, et deuxièmement, s'il existe une demande pour le produit.  
 Pour vendre quelque chose, aucun contact avec le seigneur du château n'est nécessaire;  
 Néanmoins, il est bien sûr plus diplomatique de demander au préalable...  
 
@@ -29,7 +28,7 @@ Cela signifie également que les unités qui n'ont pas suffisamment de compéten
 
 Un seul ordre apparaît dans le rapport standard (NR).  
 Mais c'est uniquement pour qu'il n'y ait pas une longue liste d'ordres.  
-Dans le rapport informatique (CR) et le [modèle d'ordres][ordres] tous les ordres `BUY` et `SELL` sont répertoriés.  
+Dans le rapport informatique (CR) et le [modèle d'ordres][orders-fr-id] tous les ordres `BUY` et `SELL` sont répertoriés.  
 
 [^1]: Vous pouvez choisir un niveau de compétence total (acteur) x vente et acheter 10 produits de luxe, mais vous ne pouvez plus donner d'autres ordres longs.
 

@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: troubleshooting
 ---
+
+[](){ #troubleshooting-id }
 
 # Troubleshooting
 
@@ -20,7 +21,7 @@ Even then, it's still a decision that is made by the game masters alone, and is 
 Minor mistakes often affect many factions, so that on the whole it balances itself out.
 
 Every player is asked to make errors they encounter known to the game masters, also and especially if they profit from them.  
-The best way to do this is to file [bug report][bug-report] on [Mantis].
+The best way to do this is to file [bug report][bug-report-id] on [Mantis].
 
 [](){ #bug-report-id }
 

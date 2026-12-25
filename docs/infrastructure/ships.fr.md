@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: bateaux
 ---
 
 [](){ #ships-fr-id }
@@ -195,7 +194,7 @@ GIVE 123 ALL MEN
 
 ## Voir aussi
 
-- [Déplacements][deplacements]
+- [Déplacements][movement-fr-id]
 - [`GIVE`][cmd-give-fr-id]
 
 Poursuivre la lecture : [bâtiments][buildings-fr-id].

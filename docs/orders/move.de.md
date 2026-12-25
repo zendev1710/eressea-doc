@@ -25,7 +25,7 @@ Mit dem Befehl `NACH` bewegt sich die Einheit durch die Welt von Eressea. Die Hi
 
 </div>
 
-Der Befehl hat ein besonderes Verhalten, was [Defaultbefehle][cmd-default-de-id] betrifft, also Befehle, die die Einheit in der Folgewoche in der [Zugvorlage][befehl] bekommt: Der NACH-Befehl wird nicht in die Vorlage übernommen.  
+Der Befehl hat ein besonderes Verhalten, was [Defaultbefehle][cmd-default-de-id] betrifft, also Befehle, die die Einheit in der Folgewoche in der [Zugvorlage][orders-de-id] bekommt: Der NACH-Befehl wird nicht in die Vorlage übernommen.  
 Stattdessen werden die langen Befehle übernommen, die die Einheit in der letzten Woche in der Vorlage hatte.
 
 Vorlage:
@@ -49,7 +49,7 @@ LERNE Reiten
 
 ## Siehe auch
 
-- [Reisen][reisen]
+- [Reisen][movement-de-id]
 - [`ROUTE`][cmd-route-de-id]
 - [`FOLGE`][cmd-follow-de-id]
 - [`DEFAULT`][cmd-default-de-id]

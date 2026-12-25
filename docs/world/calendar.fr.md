@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: calendrier
 ---
+
+[](){ #calendar-fr-id }
 
 # Calendrier
 

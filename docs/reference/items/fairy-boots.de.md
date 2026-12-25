@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: feenstiefel
 ---
 
 [](){ #fairy-boots-de-id }

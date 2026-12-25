@@ -1,7 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-work
-title: "`WORK`"
 ---
 
 <!-- markdownlint-disable MD025 -->
@@ -11,7 +9,7 @@ title: "`WORK`"
 
 **`WORK`**  
 
-The unit works in agriculture and earns between 10 and 15 Silver per person per round (see also [this table][examples-of-potential-income]).
+The unit works in agriculture and earns between 10 and 15 Silver per person per round (see also [this table][examples-of-potential-income-id]).
 
 | Merit Castle | none | Fastening | Tower | Castle | fortress | Citadel |
 |--------------|:----:|:---------:|:-----:|:------:|:--------:|:-------:|

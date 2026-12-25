@@ -1,7 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: magic
-title: Magic
 ---
 
 <!-- markdownlint-disable MD025 -->
@@ -13,7 +11,7 @@ Magic is a mystical and powerful way to change and create things and can weaken 
 
 ## The Study of Magic
 
-Each faction must choose one of the five [Schools of Magic][schools-of-magic-id]: [Illaun][illaun-spells], [Tybied][tybied-spells], [Gwyrrd][gwyrrd-spells], [Cerddor][cerddor-spells] or [Draig][draig-spells].  
+Each faction must choose one of the five [Schools of Magic][schools-of-magic-id]: [Illaun][illaun-spells-id], [Tybied][tybied-spells-id], [Gwyrrd][gwyrrd-spells-id], [Cerddor][cerddor-spells-id] or [Draig][draig-spells-id].  
 
 The faction's magic area is determined by the very first unit that learns magic in the faction.
 This is done using the [`LEARN MAGIC "<magic school>"`][cmd-learn-id].  
@@ -51,7 +49,7 @@ If he already has level 5 in magic skill, he has to pay 1100 Silver per week of 
     In the latter case, however, the learning costs increase to 350 silver!  
     There is no way to know which of the two is true. So it's better to plan a little more generously.  
 
-Learning in an [Academy][academy] costs twice as much.
+Learning in an [Academy][buildings-academy-id] costs twice as much.
 Only mages from the same area of ​​magic as the teacher can be taught.
 So a Draig Mage cannot teach an Illaun Mage.  
 
@@ -146,7 +144,7 @@ Syntax:
     COMBATSPELL [LEVEL n] 'Song of Fear'
 ```
 <!-- TODO check if below is what german text meant -->
-If a mage has cast combat spells, it automatically casts spells as soon as it takes part in combat, either by ordering `ATTACK` himself or by being drawn into battle by an attack on his side (see [The Sides in a Battle][the-sides-in-a-battle]).  
+If a mage has cast combat spells, it automatically casts spells as soon as it takes part in combat, either by ordering `ATTACK` himself or by being drawn into battle by an attack on his side (see [The Sides in a Battle][the-sides-in-a-battle-id]).  
 This can also happen even if he is set to `COMBAT NOT` or `FLEE`, when he is explicitly attacked with the [`ATTACK`][cmd-attack-id] order!
 
 A pre-combat or post-combat spell is cast once before or after the combat begins.
@@ -179,7 +177,7 @@ But there is a catch: the aura costs of the spells increase. The first spell the
 The second costs twice as much, the third four times as much, the fourth as eight times, etc.  
 
 Combat spells are treated separately; they do not increase the cost of normal spells or other combat spells and always only cost the specified aura.  
-[Ranged Spells][ranged-spells] also increase the casting cost.  
+[Ranged Spells][ranged-spells-id] also increase the casting cost.  
 
 ### Caster level
 
@@ -203,7 +201,7 @@ Using a [Ring of Power][ring-of-power-id], [Mage Tower][buildings-mage-tower-id]
 This bonus is added to the specified level.
 
 If the level is omitted, the spell is cast at the maximum possible level, i.e. the unit's skill value (modifications such as racial bonuses or special bonuses such as those for insects in deserts are taken into account).  
-One reason this isn't always desirable is that the level also affects the probability of [blunders][blunder].  
+One reason this isn't always desirable is that the level also affects the probability of [blunders][blunder-id].  
 
 This modification also works on combat spells:
 
@@ -365,7 +363,7 @@ A unit's magic resistance is:
 - plus 5% per magic skill
 - plus 10%*Unicorns per person
 - Possibly bonus or penalty due to [spell][list-of-spells-id] on the unit or region
-- Possibly bonus from [building][stonecircle]
+- Possibly bonus from [building][buildings-stonecircle-id]
 - These values ​​are added together, but the result can never be higher than 90%
 
 For certain direct enchantments, it is additionally influenced by the unit's experience:
@@ -444,7 +442,7 @@ Only through magic can reality be changed in such a way that living beings enter
 Furthermore, you cannot take stones, horses, chariots or catapults into the world of spirits.  
 Only **Elven horses** seem to be able to survive as magical mounts in the astral space.  
 
-In general, everyone should be warned against carelessly crossing into the astral space, as it is inhabited by terrible [beings][braineaters] who cannot be defeated by ordinary weapons and who ruthlessly rob their victims of their will and memory.  
+In general, everyone should be warned against carelessly crossing into the astral space, as it is inhabited by terrible [beings][braineaters-id] who cannot be defeated by ordinary weapons and who ruthlessly rob their victims of their will and memory.  
 Only those who carry powerful magical weapons or are able to hide themselves extremely well from unfriendly eyes will be immune from these horrors of the astral space.  
 The others will have to rely on their allies!  
 

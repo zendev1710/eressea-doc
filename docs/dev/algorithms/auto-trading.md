@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: auto-trading
 ---
 
 [](){ #trading-automation-id }

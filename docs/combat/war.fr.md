@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: guerre
 ---
 
 [](){ #war-fr-id }

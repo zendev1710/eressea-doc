@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: joueurs
 ---
+
+[](){ #players-fr-id }
+
 # Joueurs
 
 Les joueurs créent leurs propres sites Eressea depuis des temps immémoriaux.  

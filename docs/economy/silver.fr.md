@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: argent
 ---
 
 [](){ #money-fr-id }
@@ -209,7 +208,7 @@ En revanche, ils peuvent décider de le "perturber" en attaquant les marchands p
 Le propriétaire du plus grand château de la région reçoit une part des recettes des ventes des autres joueurs.  
 Cette part de recettes est déduite des recettes des marchands.  
 Si deux châteaux sont de même taille, personne ne reçoit cette part.  
-Le montant du "taux d'imposition" est indiqué dans le tableau du chapitre [Châteaux][chateaux]{title="Castle"}.  
+Le montant du "taux d'imposition" est indiqué dans le tableau du chapitre [Châteaux][castles-fr-id]{title="Castle"}.  
 
 Garder empêche de travailler uniquement si les unités se trouvent à l'intérieur d'un bateau (sauf en cas d'utilisation de `HELP`).  
 

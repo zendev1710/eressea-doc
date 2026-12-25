@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-piracy
 ---
 
 [](){ #cmd-piracy-id }
 
 # `PIRACY`
 
-*[long order][short-and-long-orders].*  
+*[long order][short-and-long-orders-id].*  
 
 **`PIRACY`**`[`*`faction-id`*`[`*`faction-id`*`...]]`  
 

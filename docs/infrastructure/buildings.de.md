@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: gebaeude
 ---
 
 [](){ #buildings-de-id }
@@ -14,7 +13,7 @@ Außer Burgen und Monumente brauchen alle Gebäude einen laufenden Unterhalt, de
 
 ## Unterhalt
 
-Diese Unterhaltskosten sind meistens unabhängig von der Größe des Gebäudes und müssen am Anfang der Runde vom Besitzer des Gebäudes bezahlt werden, zwischen dem [GIB][cmd-give-de-id]-Befehl und den langen Befehlen (siehe [Befehlsreihenfolge][befehlsreihenfolge]).  
+Diese Unterhaltskosten sind meistens unabhängig von der Größe des Gebäudes und müssen am Anfang der Runde vom Besitzer des Gebäudes bezahlt werden, zwischen dem [GIB][cmd-give-de-id]-Befehl und den langen Befehlen (siehe [Befehlsreihenfolge][orders-sequence-de-id]).  
 Eine Einheit kann also nicht Steuern eintreiben und dann mit dem eingetriebenen Geld den Unterhalt bezahlen.  
 Ist zu diesem Zeitpunkt kein Geld da, funktioniert das Gebäude nicht.
 
@@ -49,12 +48,12 @@ Gebäude können mit dem Befehl [ZERSTÖRE][cmd-destroy-de-id] wieder abgerissen
 
 ## Siehe auch
 
-- [Burgen][burgen]
+- [Burgen][castles-de-id]
 - [Andere Gebäude][other-buildings-de-id]
 - [Produktion][production-de-id]
 - [Ausgaben][expenses-de-id]
 - [Zerstöre][cmd-destroy-de-id]
 
-Weiterlesen: [Burgen][burgen].
+Weiterlesen: [Burgen][castles-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Gebäude&oldid=16113] -->

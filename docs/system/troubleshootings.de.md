@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: fehlerbehebung
 ---
+
+[](){ #troubleshooting-de-id }
 
 # Fehlerbehebung
 

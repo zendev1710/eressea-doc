@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: guertel-der-trollstaerke
 ---
 
 [](){ #belt-of-troll-strength-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: alchemy
 ---
 
 [](){ #alchemy-id }
@@ -85,8 +84,8 @@ Below you will find the list of potions in ascending order of level.
 
 To prepare this potion, you will need the following herbs:
 
-- [bugleweed][bugleweed]
-- [fjord fungus][fjord-fungus]
+- [bugleweed][herbs-bugleweed-id]
+- [fjord fungus][herbs-fjord-fungus-id]
 
 [](){ #potions-potion-of-truth-id }
 
@@ -99,8 +98,8 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [fjord fungus][fjord-fungus]
-- [flatroot][flatroot]
+- [fjord fungus][herbs-fjord-fungus-id]
+- [flatroot][herbs-flatroot-id]
 
 [](){ #potions-seven-mile-tea-id }
 
@@ -114,8 +113,8 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [cobalt fungus][cobalt-fungus]
-- [windbag][windbag]
+- [cobalt fungus][herbs-cobalt-fungus-id]
+- [windbag][herbs-windbag-id]
 
 [](){ #potions-water-of-life-id }
 
@@ -129,8 +128,8 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [elvendear][elvendear]
-- [knotroot][knotroot]
+- [elvendear][herbs-elvendear-id]
+- [knotroot][herbs-knotroot-id]
 
 ### Level 2
 
@@ -146,9 +145,9 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [gapgrowth][gapgrowth]
-- [mandrake][mandrake]
-- [tangy temerity][tangy-temerity]
+- [gapgrowth][herbs-gapgrowth-id]
+- [mandrake][herbs-mandrake-id]
+- [tangy temerity][herbs-tangy-temerity-id]
 
 [](){ #potions-ointment-id }
 
@@ -162,9 +161,9 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [cobalt fungus][cobalt-fungus]
-- [tangy temerity][tangy-temerity]
-- [white hemlocks][white-hemlocks]
+- [cobalt fungus][herbs-cobalt-fungus-id]
+- [tangy temerity][herbs-tangy-temerity-id]
+- [white hemlocks][herbs-white-hemlocks-id]
 
 [](){ #potions-peasant-blood-id }
 
@@ -178,9 +177,9 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following ingredients:
 
-- [cave lichen][cave-lichen]
-- [cobalt fungus][cobalt-fungus]
-- [fjord fungus][fjord-fungus]
+- [cave lichen][herbs-cave-lichen-id]
+- [cobalt fungus][herbs-cobalt-fungus-id]
+- [fjord fungus][herbs-fjord-fungus-id]
 - peasant
 
 !!! note
@@ -201,10 +200,10 @@ To prepare this potion, you will need the following ingredients:
 
 To prepare this potion, you will need the following herbs:
 
-- [flatroot][flatroot]
-- [mandrake][mandrake]
-- [sand reeker][sand-reeker]
-- [white hemlocks][white-hemlocks]
+- [flatroot][herbs-flatroot-id]
+- [mandrake][herbs-mandrake-id]
+- [sand reeker][herbs-sand-reeker-id]
+- [white hemlocks][herbs-white-hemlocks-id]
 
 [](){ #potions-brain-wax-id }
 
@@ -218,10 +217,10 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [bugleweed][bugleweed]
-- [rock weed][rock-weed]
-- [waterfinder][waterfinder]
-- [windbag][windbag]
+- [bugleweed][herbs-bugleweed-id]
+- [rock weed][herbs-rock-weed-id]
+- [waterfinder][herbs-waterfinder-id]
+- [windbag][herbs-windbag-id]
 
 [](){ #potions-duncebun-id }
 
@@ -235,10 +234,10 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [cave lichen][cave-lichen]
-- [fjord fungus][fjord-fungus]
-- [owlsgaze][owlsgaze]
-- [spider ivy][spider-ivy]
+- [cave lichen][herbs-cave-lichen-id]
+- [fjord fungus][herbs-fjord-fungus-id]
+- [owlsgaze][herbs-owlsgaze-id]
+- [spider ivy][herbs-spider-ivy-id]
 
 !!! note
     You can apply it to a unit with the order `USE "Duncebun"`&nbsp;&lt;`unit−id`&gt;.  
@@ -257,27 +256,27 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [cobalt fungus][cobalt-fungus]
-- [knotroot][knotroot]
+- [cobalt fungus][herbs-cobalt-fungus-id]
+- [knotroot][herbs-knotroot-id]
 - [peyote][peyote-id]
-- [sand reeker][sand-reeker]
+- [sand reeker][herbs-sand-reeker-id]
 
 [](){ #potions-potion-of-nest-warmth-id }
 
 #### Potion of nest warmth
 
-:   Allows [Insects][insects] to recruit men **even in winter**.
+:   Allows [Insects][insects-id] to recruit men **even in winter**.
 
-*Goal:* to allow the recruitment of [Insects][insects] in winter.  
+*Goal:* to allow the recruitment of [Insects][insects-id] in winter.  
 *Level:* **3**.  
 *Target:* **region**.  
 
 To prepare this potion, you will need the following herbs:
 
-- [gapgrowth][gapgrowth]
-- [ice begonia][ice-begonia]
+- [gapgrowth][herbs-gapgrowth-id]
+- [ice begonia][herbs-ice-begonia-id]
 - [peyote][peyote-id]
-- [spider ivy][spider-ivy]
+- [spider ivy][herbs-spider-ivy-id]
 
 ### Level 4
 
@@ -293,12 +292,12 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [bubblemorel][bubblemorel]
-- [Dragonblood][dragonblood]
-- [elvendear][elvendear]
-- [spider ivy][spider-ivy]
-- [waterfinder][waterfinder]
-- [windbag][windbag]
+- [bubblemorel][herbs-bubblemorel-id]
+- [Dragonblood][dragonblood-id]
+- [elvendear][herbs-elvendear-id]
+- [spider ivy][herbs-spider-ivy-id]
+- [waterfinder][herbs-waterfinder-id]
+- [windbag][herbs-windbag-id]
 
 [](){ #potions-healing-potion-id }
 
@@ -312,11 +311,11 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [bugleweed][bugleweed]
-- [elvendear][elvendear]
-- [gapgrowth][gapgrowth]
-- [ice begonia][ice-begonia]
-- [windbag][windbag]
+- [bugleweed][herbs-bugleweed-id]
+- [elvendear][herbs-elvendear-id]
+- [gapgrowth][herbs-gapgrowth-id]
+- [ice begonia][herbs-ice-begonia-id]
+- [windbag][herbs-windbag-id]
 
 [](){ #potions-peasant-love-potion-id }
 
@@ -330,33 +329,33 @@ To prepare this potion, you will need the following herbs:
 
 To prepare this potion, you will need the following herbs:
 
-- [bubblemorel][bubblemorel]
-- [elvendear][elvendear]
-- [mandrake][mandrake]
-- [rock weed][rock-weed]
-- [snowcrystal petal][snowcrystal-petal]
+- [bubblemorel][herbs-bubblemorel-id]
+- [elvendear][herbs-elvendear-id]
+- [mandrake][herbs-mandrake-id]
+- [rock weed][herbs-rock-weed-id]
+- [snowcrystal petal][herbs-snowcrystal-petal-id]
 
 ## Potions - Summary table
 
 <div class="sortable" markdown="1">
 
-| Name                                           | Abbr | Level | Target           |
-|------------------------------------------------|:----:|:-----:|------------------|
-| [Goliath water][goliath-water]                 |  GW  |   1   | Unit             |
-| [Potion of truth][potion-of-truth]             |  PT  |   1   | Region           |
-| [Seven mile tea][seven-mile-tea]               |  SM  |   1   | Unit             |
-| [Water of life][water-of-life]                 |  WL  |   1   | Region           |
-| [Busybeer][busybeer]                           |  BZ  |   2   | Unit             |
-| [Ointment][ointment]                           |  OM  |   2   | Unit             |
-| [Peasant blood][peasant-blood]                 |  PB  |   2   | Unit[^1]         |
-| [Berserkers blood][berserkers-blood]           |  BK  |   3   | Unit             |
-| [Brain wax][brain-wax]                         |  BW  |   3   | Unit             |
-| [Duncebun][duncebun]                           |  DB  |   3   | Foreign unit[^2] |
-| [Horsepower potion][horsepower-potion]         |  HP  |   3   | Region           |
-| [Potion of nest warmth][potion-of-nest-warmth] |  NW  |   3   | Region           |
-| [Elixir of power][elixir-of-power]             |  EP  |   4   | Unit             |
-| [Healing potion][healing-potion]               |  HL  |   4   | Unit             |
-| [Peasant love potion][peasant-love-potion]     |  PL  |   4   | Region           |
+| Name                                                      |  Abbr  |  Level  | Target             |
+| --------------------------------------------------------- | :----: | :-----: | ------------------ |
+| [Goliath water][potions-goliath-water-id]                 |   GW   |    1    | Unit               |
+| [Potion of truth][potions-potion-of-truth-id]             |   PT   |    1    | Region             |
+| [Seven mile tea][potions-seven-mile-tea-id]               |   SM   |    1    | Unit               |
+| [Water of life][potions-water-of-life-id]                 |   WL   |    1    | Region             |
+| [Busybeer][potions-busybeer-id]                           |   BZ   |    2    | Unit               |
+| [Ointment][potions-ointment-id]                           |   OM   |    2    | Unit               |
+| [Peasant blood][potions-peasant-blood-id]                 |   PB   |    2    | Unit[^1]           |
+| [Berserkers blood][potions-berserkers-blood-id]           |   BK   |    3    | Unit               |
+| [Brain wax][potions-brain-wax-id]                         |   BW   |    3    | Unit               |
+| [Duncebun][potions-duncebun-id]                           |   DB   |    3    | Foreign unit[^2]   |
+| [Horsepower potion][potions-horsepower-potion-id]         |   HP   |    3    | Region             |
+| [Potion of nest warmth][potions-potion-of-nest-warmth-id] |   NW   |    3    | Region             |
+| [Elixir of power][potions-elixir-of-power-id]             |   EP   |    4    | Unit               |
+| [Healing potion][potions-healing-potion-id]               |   HL   |    4    | Unit               |
+| [Peasant love potion][potions-peasant-love-potion-id]     |   PL   |    4    | Region             |
 
 </div>
 
@@ -365,29 +364,29 @@ To prepare this potion, you will need the following herbs:
 <div class="sortable" markdown="1">
 
 <!-- TODO: not possible to display this table without horizontal scroll bar !? min column width is too high -->
-| Herb                                   | [SM][seven-mile-tea]{title="Seven mile tea"} | [GW][goliath-water]{title="Goliath water"} | [WL][water-of-life]{title="Water of life"} | [PB][peasant-blood]{title="Peasant blood"} | [BZ][busybeer]{title="Busybeer"} | [OM][ointment]{title="Ointment"} | [BK][berserkers-blood]{title="Berserkers blood"} | [DB][duncebun]{title="Duncebun"} | [BW][brain-wax]{title="Brain wax"} | [HP][horsepower-potion]{title="Horsepower potion"} | [NW][potion-of-nest-warmth]{title="Potion of nest warmth"} | [PL][peasant-love-potion]{title="Peasant love potion"} | [EP][elixir-of-power]{title="Elixir of power"} | [HL][healing-potion]{title="Healing potion"} |
-|----------------------------------------|:--------------------------------------------:|:------------------------------------------:|:------------------------------------------:|:------------------------------------------:|:--------------------------------:|:--------------------------------:|:------------------------------------------------:|:--------------------------------:|:----------------------------------:|:--------------------------------------------------:|:----------------------------------------------------------:|:------------------------------------------------------:|:----------------------------------------------:|:--------------------------------------------:|
-| [bubblemorel][bubblemorel]             |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |                                  |                                    |                                                    |                                                            |                    :material-check:                    |                :material-check:                |                                              |
-| [bugleweed][bugleweed]                 |                                              |              :material-check:              |                                            |                                            |                                  |                                  |                                                  |                                  |          :material-check:          |                                                    |                                                            |                                                        |                                                |               :material-check:               |
-| [cave lichen][cave-lichen]             |                                              |                                            |                                            |              :material-check:              |                                  |                                  |                                                  |         :material-check:         |                                    |                                                    |                                                            |                                                        |                                                |                                              |
-| [cobalt fungus][cobalt-fungus]         |               :material-check:               |                                            |                                            |              :material-check:              |                                  |         :material-check:         |                                                  |                                  |                                    |                  :material-check:                  |                                                            |                                                        |                                                |                                              |
-| [elvendear][elvendear]                 |                                              |                                            |              :material-check:              |                                            |                                  |                                  |                                                  |                                  |                                    |                                                    |                                                            |                    :material-check:                    |                :material-check:                |               :material-check:               |
-| [fjord fungus][fjord-fungus]           |                                              |              :material-check:              |                                            |              :material-check:              |                                  |                                  |                                                  |         :material-check:         |                                    |                                                    |                                                            |                                                        |                                                |                                              |
-| [flatroot][flatroot]                   |                                              |                                            |                                            |                                            |                                  |                                  |                 :material-check:                 |                                  |                                    |                                                    |                                                            |                                                        |                                                |                                              |
-| [gapgrowth][gapgrowth]                 |                                              |                                            |                                            |                                            |         :material-check:         |                                  |                                                  |                                  |                                    |                                                    |                      :material-check:                      |                                                        |                                                |               :material-check:               |
-| [ice begonia][ice-begonia]             |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |                                  |                                    |                                                    |                      :material-check:                      |                                                        |                                                |               :material-check:               |
-| [knotroot][knotroot]                   |                                              |                                            |              :material-check:              |                                            |                                  |                                  |                                                  |                                  |                                    |                  :material-check:                  |                                                            |                                                        |                                                |                                              |
-| [mandrake][mandrake]                   |                                              |                                            |                                            |                                            |         :material-check:         |                                  |                 :material-check:                 |                                  |                                    |                                                    |                                                            |                    :material-check:                    |                                                |                                              |
-| [owlsgaze][owlsgaze]                   |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |         :material-check:         |                                    |                                                    |                                                            |                                                        |                                                |                                              |
-| [peyote][peyote-id]                    |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |                                  |                                    |                  :material-check:                  |                      :material-check:                      |                                                        |                                                |                                              |
-| [rock weed][rock-weed]                 |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |                                  |          :material-check:          |                                                    |                                                            |                    :material-check:                    |                                                |                                              |
-| [sand reeker][sand-reeker]             |                                              |                                            |                                            |                                            |                                  |                                  |                 :material-check:                 |                                  |                                    |                  :material-check:                  |                                                            |                                                        |                                                |                                              |
-| [snowcrystal petal][snowcrystal-petal] |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |                                  |                                    |                                                    |                                                            |                    :material-check:                    |                                                |                                              |
-| [spider ivy][spider-ivy]               |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |         :material-check:         |                                    |                                                    |                      :material-check:                      |                                                        |                :material-check:                |                                              |
-| [tangy temerity][tangy-temerity]       |                                              |                                            |                                            |                                            |         :material-check:         |         :material-check:         |                                                  |                                  |                                    |                                                    |                                                            |                                                        |                                                |                                              |
-| [waterfinder][waterfinder]             |                                              |                                            |                                            |                                            |                                  |                                  |                                                  |                                  |          :material-check:          |                                                    |                                                            |                                                        |                :material-check:                |                                              |
-| [white hemlocks][white-hemlocks]       |                                              |                                            |                                            |                                            |                                  |         :material-check:         |                 :material-check:                 |                                  |                                    |                                                    |                                                            |                                                        |                                                |                                              |
-| [windbag][windbag]                     |               :material-check:               |                                            |                                            |                                            |                                  |                                  |                                                  |                                  |          :material-check:          |                                                    |                                                            |                                                        |                :material-check:                |               :material-check:               |
+| Herb                                            | [SM][potions-seven-mile-tea-id]{title="Seven mile tea"} | [GW][potions-goliath-water-id]{title="Goliath water"} | [WL][potions-water-of-life-id]{title="Water of life"} | [PB][potions-peasant-blood-id]{title="Peasant blood"} | [BZ][potions-busybeer-id]{title="Busybeer"} | [OM][potions-ointment-id]{title="Ointment"} | [BK][potions-berserkers-blood-id]{title="Berserkers blood"} | [DB][potions-duncebun-id]{title="Duncebun"} | [BW][potions-brain-wax-id]{title="Brain wax"} | [HP][potions-horsepower-potion-id]{title="Horsepower potion"} | [NW][potions-potion-of-nest-warmth-id]{title="Potion of nest warmth"} | [PL][potions-peasant-love-potion-id]{title="Peasant love potion"} | [EP][potions-elixir-of-power-id]{title="Elixir of power"} | [HL][potions-healing-potion-id]{title="Healing potion"} |
+| ----------------------------------------------- | :-----------------------------------------------------: | :---------------------------------------------------: | :---------------------------------------------------: | :---------------------------------------------------: | :-----------------------------------------: | :-----------------------------------------: | :---------------------------------------------------------: | :-----------------------------------------: | :-------------------------------------------: | :-----------------------------------------------------------: | :-------------------------------------------------------------------: | :---------------------------------------------------------------: | :-------------------------------------------------------: | :-----------------------------------------------------: |
+| [bubblemorel][herbs-bubblemorel-id]             |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |                                             |                                               |                                                               |                                                                       |                         :material-check:                          |                     :material-check:                      |                                                         |
+| [bugleweed][herbs-bugleweed-id]                 |                                                         |                   :material-check:                    |                                                       |                                                       |                                             |                                             |                                                             |                                             |               :material-check:                |                                                               |                                                                       |                                                                   |                                                           |                    :material-check:                     |
+| [cave lichen][herbs-cave-lichen-id]             |                                                         |                                                       |                                                       |                   :material-check:                    |                                             |                                             |                                                             |              :material-check:               |                                               |                                                               |                                                                       |                                                                   |                                                           |                                                         |
+| [cobalt fungus][herbs-cobalt-fungus-id]         |                    :material-check:                     |                                                       |                                                       |                   :material-check:                    |                                             |              :material-check:               |                                                             |                                             |                                               |                       :material-check:                        |                                                                       |                                                                   |                                                           |                                                         |
+| [elvendear][herbs-elvendear-id]                 |                                                         |                                                       |                   :material-check:                    |                                                       |                                             |                                             |                                                             |                                             |                                               |                                                               |                                                                       |                         :material-check:                          |                     :material-check:                      |                    :material-check:                     |
+| [fjord fungus][herbs-fjord-fungus-id]           |                                                         |                   :material-check:                    |                                                       |                   :material-check:                    |                                             |                                             |                                                             |              :material-check:               |                                               |                                                               |                                                                       |                                                                   |                                                           |                                                         |
+| [flatroot][herbs-flatroot-id]                   |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                      :material-check:                       |                                             |                                               |                                                               |                                                                       |                                                                   |                                                           |                                                         |
+| [gapgrowth][herbs-gapgrowth-id]                 |                                                         |                                                       |                                                       |                                                       |              :material-check:               |                                             |                                                             |                                             |                                               |                                                               |                           :material-check:                            |                                                                   |                                                           |                    :material-check:                     |
+| [ice begonia][herbs-ice-begonia-id]             |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |                                             |                                               |                                                               |                           :material-check:                            |                                                                   |                                                           |                    :material-check:                     |
+| [knotroot][herbs-knotroot-id]                   |                                                         |                                                       |                   :material-check:                    |                                                       |                                             |                                             |                                                             |                                             |                                               |                       :material-check:                        |                                                                       |                                                                   |                                                           |                                                         |
+| [mandrake][herbs-mandrake-id]                   |                                                         |                                                       |                                                       |                                                       |              :material-check:               |                                             |                      :material-check:                       |                                             |                                               |                                                               |                                                                       |                         :material-check:                          |                                                           |                                                         |
+| [owlsgaze][herbs-owlsgaze-id]                   |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |              :material-check:               |                                               |                                                               |                                                                       |                                                                   |                                                           |                                                         |
+| [peyote][peyote-id]                             |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |                                             |                                               |                       :material-check:                        |                           :material-check:                            |                                                                   |                                                           |                                                         |
+| [rock weed][herbs-rock-weed-id]                 |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |                                             |               :material-check:                |                                                               |                                                                       |                         :material-check:                          |                                                           |                                                         |
+| [sand reeker][herbs-sand-reeker-id]             |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                      :material-check:                       |                                             |                                               |                       :material-check:                        |                                                                       |                                                                   |                                                           |                                                         |
+| [snowcrystal petal][herbs-snowcrystal-petal-id] |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |                                             |                                               |                                                               |                                                                       |                         :material-check:                          |                                                           |                                                         |
+| [spider ivy][herbs-spider-ivy-id]               |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |              :material-check:               |                                               |                                                               |                           :material-check:                            |                                                                   |                     :material-check:                      |                                                         |
+| [tangy temerity][herbs-tangy-temerity-id]       |                                                         |                                                       |                                                       |                                                       |              :material-check:               |              :material-check:               |                                                             |                                             |                                               |                                                               |                                                                       |                                                                   |                                                           |                                                         |
+| [waterfinder][herbs-waterfinder-id]             |                                                         |                                                       |                                                       |                                                       |                                             |                                             |                                                             |                                             |               :material-check:                |                                                               |                                                                       |                                                                   |                     :material-check:                      |                                                         |
+| [white hemlocks][herbs-white-hemlocks-id]       |                                                         |                                                       |                                                       |                                                       |                                             |              :material-check:               |                      :material-check:                       |                                             |                                               |                                                               |                                                                       |                                                                   |                                                           |                                                         |
+| [windbag][herbs-windbag-id]                     |                    :material-check:                     |                                                       |                                                       |                                                       |                                             |                                             |                                                             |                                             |               :material-check:                |                                                               |                                                                       |                                                                   |                     :material-check:                      |                    :material-check:                     |
 
 </div>
 

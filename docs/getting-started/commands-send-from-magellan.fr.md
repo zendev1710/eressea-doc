@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: envoi-des-ordres-depuis-magellan
 ---
 
 [](){ #sending-orders-from-magellan-fr-id }

@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: tableaux-potions-et-plantes
 ---
+
+[](){ #tables-potions-and-herbs-fr-id }
 
 # Tableaux : potions et plantes
 

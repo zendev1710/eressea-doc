@@ -39,9 +39,9 @@
 :   These magic runes allow a ship with a capacity of up to 50 weight units to fly for a week and allow the ship to cross land.  
     The enchanted ink's components include a windbag and a snowcrystal petal.
 
-| Sc. | Components                                                              | Lvl |   Type | Rank | Ship                         | Dist. |
-|:---:|-------------------------------------------------------------------------|----:|-------:|:----:|:-----------------------------|:------|
-|  T  | 10 aura, 1 [windbag][windbag], 1 [snowcrystal petal][snowcrystal-petal] |   6 | Normal |  5   | :material-check:{ .success } |       |
+|  Sc.  | Components                                                                                |   Lvl |     Type |  Rank  | Ship                           | Dist.   |
+| :---: | ----------------------------------------------------------------------------------------- | ----: | -------: | :----: | :----------------------------- | :------ |
+|   T   | 10 aura, 1 [windbag][herbs-windbag-id], 1 [snowcrystal petal][herbs-snowcrystal-petal-id] |     6 |   Normal |   5    | :material-check:{ .success }   |         |
 
 `CAST Airship <ship-id>`  
 
@@ -217,9 +217,9 @@
 :   With this dark ritual, the black mage can cause a rift in the fabric of magic, which will tear all magical power from the region.  
     All magically gifted people in the region will lose much of their aura.
 
-| Sc. | Components                            | Lvl |   Type | Rank | Ship | Dist. |
-|:---:|---------------------------------------|----:|-------:|:----:|:-----|:------|
-|  D  | 35 aura, 1 [dragonblood][dragonblood] |   9 | Normal |  3   |      |       |
+|  Sc.  | Components                               |   Lvl |     Type |  Rank  | Ship   | Dist.   |
+| :---: | ---------------------------------------- | ----: | -------: | :----: | :----- | :------ |
+|   D   | 35 aura, 1 [dragonblood][dragonblood-id] |     9 |   Normal |   3    |        |         |
 
 `CAST "Astral Leak"`  
 
@@ -311,9 +311,9 @@
 :   This ritual greatly increases the effect of the potion.  
     Now every branch becomes a mallorn tree where before only one could be grown from a log.
 
-| Sc. | Components                                                            | Lvl |   Type | Rank | Ship | Dist.                        |
-|:---:|-----------------------------------------------------------------------|----:|-------:|:----:|:-----|:-----------------------------|
-|  G  | 6 x T aura, T [mallorn][mallorn-id], 1 [water of life][water-of-life] |   4 | Normal |  5   |      | :material-check:{ .success } |
+|  Sc.  | Components                                                                       |   Lvl |     Type |  Rank  | Ship   | Dist.                          |
+| :---: | -------------------------------------------------------------------------------- | ----: | -------: | :----: | :----- | :----------------------------- |
+|   G   | 6 x T aura, T [mallorn][mallorn-id], 1 [water of life][potions-water-of-life-id] |     4 |   Normal |   5    |        | :material-check:{ .success }   |
 
 `CAST [REGION x y] [LEVEL n] "Bless Mallorn Logs"`  
 
@@ -530,9 +530,9 @@
 And if you have done everything to please them, they will send one of their own to imbue the sword with his power..."
 </div>
 
-| Sc. | Components                                                                           | Lvl |   Type | Rank | Ship                         | Dist. |
-|:---:|--------------------------------------------------------------------------------------|----:|-------:|:----:|:-----------------------------|:------|
-|  D  | 100 aura, 1 [berserkers blood][berserkers-blood], 1 [sword][sword], 1 permanent aura |  12 | Normal |  5   | :material-check:{ .success } |       |
+|  Sc.  | Components                                                                                         |   Lvl |     Type |  Rank  | Ship                           | Dist.   |
+| :---: | -------------------------------------------------------------------------------------------------- | ----: | -------: | :----: | :----------------------------- | :------ |
+|   D   | 100 aura, 1 [berserkers blood][potions-berserkers-blood-id], 1 [sword][sword-id], 1 permanent aura |    12 |   Normal |   5    | :material-check:{ .success }   |         |
 
 `CAST "Create A Flaming Sword"`  
 
@@ -543,9 +543,9 @@ And if you have done everything to please them, they will send one of their own 
 :   The Druid takes some prepared leather, which he cleanses of all unclean spirits in a great ritual of purification, and then binds some small spirits of air and water into the material.  
     He now uses the leather prepared in this way to make a small bag that can better preserve the herbs stored in it.
 
-| Sc. | Components                                                  | Lvl |   Type | Rank | Ship                         | Dist. |
-|:---:|-------------------------------------------------------------|----:|-------:|:----:|:-----------------------------|:------|
-|  G  | 30 aura, 1 permanent aura, 1 [water of life][water-of-life] |   5 | Normal |  5   | :material-check:{ .success } |       |
+|  Sc.  | Components                                                             |   Lvl |     Type |  Rank  | Ship                           | Dist.   |
+| :---: | ---------------------------------------------------------------------- | ----: | -------: | :----: | :----------------------------- | :------ |
+|   G   | 30 aura, 1 permanent aura, 1 [water of life][potions-water-of-life-id] |     5 |   Normal |   5    | :material-check:{ .success }   |         |
 
 `CAST "Create A magical Herb Pouch"`
 
@@ -598,9 +598,9 @@ And if you have done everything to please them, they will send one of their own 
     This can give the user a huge advantage in the upcoming battle.  
     But be careful: interpreting dreams is a difficult matter.
 
-| Sc. | Components                                   | Lvl |   Type | Rank | Ship                         | Dist. |
-|:---:|----------------------------------------------|----:|-------:|:----:|:-----------------------------|:------|
-|  I  | 1 [dragonhead][dragonhead], 5 permanent aura |  14 | Normal |  5   | :material-check:{ .success } |       |
+|  Sc.  | Components                                      |   Lvl |     Type |  Rank  | Ship                           | Dist.   |
+| :---: | ----------------------------------------------- | ----: | -------: | :----: | :----------------------------- | :------ |
+|   I   | 1 [dragonhead][dragonhead-id], 5 permanent aura |    14 |   Normal |   5    | :material-check:{ .success }   |         |
 
 `CAST "Create a Visioneye"`  
 
@@ -620,7 +620,7 @@ And if you have done everything to please them, they will send one of their own 
 
 [](){ #create-an-antimagic-crystal-id }
 
-### Create an [Antimagic Crystal][antimagic-crystal]
+### Create an [Antimagic Crystal][antimagic-crystal-id]
 
 :   With the help of this spell, the mage drains a quartz crystal of all its magical energies.  
     The crystal, when ground into a fine dust and dispersed, will absorb the magical energies released during casting and reduce the power of all spells cast in the region that week.
@@ -633,21 +633,21 @@ And if you have done everything to please them, they will send one of their own 
 
 [](){ #create-iron-golems-id }
 
-### Create [Iron Golems][iron-golem]
+### Create [Iron Golems][iron-golem-id]
 
 :   The more power a mage invests, the more golems can be created before the aura dissipates.  
     Each golem has a 15% chance per week to turn to dust.  
     If you command a golem to `MAKE SWORD/CLAYMORE` or `MAKE SHIELD/CHAINMAIL/PLATEMAIL`, it will work 5 iron ingots and disintegrate afterwards.
 
-| Sc. | Components                                                    | Lvl |   Type | Rank | Ship | Dist. |
-|:---:|---------------------------------------------------------------|----:|-------:|:----:|:-----|:------|
-|  G  | 2 x T aura, T [irons][iron], 1 [water of life][water-of-life] |   2 | Normal |  4   |      |       |
+|  Sc.  | Components                                                                  |   Lvl |     Type |  Rank  | Ship   | Dist.   |
+| :---: | --------------------------------------------------------------------------- | ----: | -------: | :----: | :----- | :------ |
+|   G   | 2 x T aura, T [irons][iron-id], 1 [water of life][potions-water-of-life-id] |     2 |   Normal |   4    |        |         |
 
 `CAST [LEVEL n] "Create Iron Golems"`  
 
 [](){ #create-stone-golems-id }
 
-### Create [Stone Golems][stone-golem]
+### Create [Stone Golems][stone-golem-id]
 
 <div class="lore-dialogue">
 "Moisten a gap-free block of fine crystalline rock with a vial of the water of life until it has been completely absorbed into the rock.
@@ -658,9 +658,9 @@ Then you direct your strength towards the fine aura of life that is forming and 
     Each golem has a 10% chance of turning to dust each round.  
     If you give the golems the `MAKE CASTLE` or `MAKE STREET` orders, 4 stones are placed per golem and the golem dissolves.
 
-| Sc. | Components                                                      | Lvl |   Type | Rank | Ship | Dist. |
-|:---:|-----------------------------------------------------------------|----:|-------:|:----:|:-----|:------|
-|  G  | 2 x T aura, T [stones][stone], 1 [water of life][water-of-life] |   1 | Normal |  4   |      |       |
+|  Sc.  | Components                                                                    |   Lvl |     Type |  Rank  | Ship   | Dist.   |
+| :---: | ----------------------------------------------------------------------------- | ----: | -------: | :----: | :----- | :------ |
+|   G   | 2 x T aura, T [stones][stone-id], 1 [water of life][potions-water-of-life-id] |     1 |   Normal |   4    |        |         |
 
 `CAST [LEVEL n] "Create Stone Golems"`  
 
@@ -734,14 +734,14 @@ Then you direct your strength towards the fine aura of life that is forming and 
 
 ### Dragon Call
 
-:   With this dark ritual, the mage creates a lure that smells irresistible to [Dragons][known-dragons].  
+:   With this dark ritual, the mage creates a lure that smells irresistible to [Dragons][known-dragons-id].  
     It has not yet been possible to research whether the dragons come from the surrounding area or from the sphere of chaos.  
     Both are said to have already happened.  
     The bait lasts about 6 weeks, but must be placed in kite-friendly terrain.
 
-| Sc. | Components                          | Lvl |   Type | Rank | Ship | Dist.                        |
-|:---:|-------------------------------------|----:|-------:|:----:|:-----|:-----------------------------|
-|  D  | 80 aura, 1 [dragonhead][dragonhead] |  11 | Normal |  5   |      | :material-check:{ .success } |
+|  Sc.  | Components                             |   Lvl |     Type |  Rank  | Ship   | Dist.                          |
+| :---: | -------------------------------------- | ----: | -------: | :----: | :----- | :----------------------------- |
+|   D   | 80 aura, 1 [dragonhead][dragonhead-id] |    11 |   Normal |   5    |        | :material-check:{ .success }   |
 
 `CAST [REGION x y] *Dragon Call`  
 
@@ -915,9 +915,9 @@ Then you direct your strength towards the fine aura of life that is forming and 
 
 :   Where previously only a tree could sprout from a stick, every branch now sprouts roots.
 
-| Sc. | Components                                                   | Lvl |   Type | Rank | Ship | Dist.                        |
-|:---:|--------------------------------------------------------------|----:|-------:|:----:|:-----|:-----------------------------|
-|  G  | 4 x T aura, T [wood][wood], 1 [water of life][water-of-life] |   2 | Normal |  5   |      | :material-check:{ .success } |
+|  Sc.  | Components                                                                 |   Lvl |     Type |  Rank  | Ship   | Dist.                          |
+| :---: | -------------------------------------------------------------------------- | ----: | -------: | :----: | :----- | :----------------------------- |
+|   G   | 4 x T aura, T [wood][wood-id], 1 [water of life][potions-water-of-life-id] |     2 |   Normal |   5    |        | :material-check:{ .success }   |
 
 `CAST [REGION x y] [LEVEL n] "Grove of Oak Trees"`  
 
@@ -951,9 +951,9 @@ Then you direct your strength towards the fine aura of life that is forming and 
     And he will almost certainly have forgotten some of his best abilities for a few days, even up to two weeks, of study.  
     One more word of warning: This is very time-consuming, and if you wish to cast other spells in the same week, they will be more difficult for you.
 
-| Sc. | Components                                 | Lvl |   Type | Rank | Ship | Dist. |
-|:---:|--------------------------------------------|----:|-------:|:----:|:-----|:------|
-|  C  | 28 aura, 3 [knotroot][knotroot], 50 silver |   7 | Normal |  5   |      |       |
+|  Sc.  | Components                                          |   Lvl |     Type |  Rank  | Ship   | Dist.   |
+| :---: | --------------------------------------------------- | ----: | -------: | :----: | :----- | :------ |
+|   C   | 28 aura, 3 [knotroot][herbs-knotroot-id], 50 silver |     7 |   Normal |   5    |        |         |
 
 `CAST Hangover <unit-id>`  
 
@@ -1111,9 +1111,9 @@ From "Wanderings" by Firudin the Wise.
 :   This ritual summons a mighty water elemental from the depths of the ocean.  
     The elemental creates an enormous maelstrom which damages any passing ships.
 
-| Sc. | Components                                       | Lvl |   Type | Rank | Ship                             | Dist. |
-|:---:|--------------------------------------------------|----:|-------:|:----:|:---------------------------------|:------|
-|  G  | 200 aura, 1 [sea serpent head][sea-serpent-head] |  15 | Normal |  5   | :material-check:{ .success }[^3] |       |
+|  Sc.  | Components                                          |   Lvl |     Type |  Rank  | Ship                               | Dist.   |
+| :---: | --------------------------------------------------- | ----: | -------: | :----: | :--------------------------------- | :------ |
+|   G   | 200 aura, 1 [sea serpent head][sea-serpent-head-id] |    15 |   Normal |   5    | :material-check:{ .success }[^3]   |         |
 
 `CAST "Maelstrom"`  
 
@@ -1127,9 +1127,9 @@ From "Wanderings" by Firudin the Wise.
     Even swamps and glaciers can be enchanted this way.  
     The more power the mage puts into the spell, the longer the road lasts.
 
-| Sc. | Components                               | Lvl |   Type | Rank | Ship                         | Dist.                        |
-|:---:|------------------------------------------|----:|-------:|:----:|:-----------------------------|:-----------------------------|
-|  G  | T aura, 1 [stone][stone], 1 [wood][wood] |   4 | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
+|  Sc.  | Components                                     |   Lvl |     Type |  Rank  | Ship                           | Dist.                          |
+| :---: | ---------------------------------------------- | ----: | -------: | :----: | :----------------------------- | :----------------------------- |
+|   G   | T aura, 1 [stone][stone-id], 1 [wood][wood-id] |     4 |   Normal |   5    | :material-check:{ .success }   | :material-check:{ .success }   |
 
 `CAST [REGION x y] [LEVEL n] "Magic Path"`  
 
@@ -1221,7 +1221,7 @@ From "Wanderings" by Firudin the Wise.
 
 [](){ #mountain-guardian-id }
 
-### [Mountain Guardian][mountain-guard]
+### [Mountain Guardian][mountain-guard-id]
 
 :   Creates a guardian spirit that prevents iron and metal mining in glaciers and mountains by non-allied factions (`HELP GUARD`) as long as it guards the region.  
     The mountain guardian is bound to the location of the summoning.
@@ -1457,9 +1457,9 @@ From "Wanderings" by Firudin the Wise.
     This forever changes the equilibrium of nature in the region.  
     From this point on only the fierce but strong mallorn trees will grow there.
 
-| Sc. | Components                                                          | Lvl |   Type | Rank | Ship | Dist.                        |
-|:---:|---------------------------------------------------------------------|----:|-------:|:----:|:-----|:-----------------------------|
-|  G  | 250 aura, 10 permanent aura, 1 [pot of toadslime][pot-of-toadslime] |  16 | Normal |  5   |      | :material-check:{ .success } |
+|  Sc.  | Components                                                             |   Lvl |     Type |  Rank  | Ship   | Dist.                          |
+| :---: | ---------------------------------------------------------------------- | ----: | -------: | :----: | :----- | :----------------------------- |
+|   G   | 250 aura, 10 permanent aura, 1 [pot of toadslime][pot-of-toadslime-id] |    16 |   Normal |   5    |        | :material-check:{ .success }   |
 
 `CAST [REGION x y] "Roots of Magic"`  
 

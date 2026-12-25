@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: tutoriels
 ---
+
+[](){ #tutorials-fr-id }
+
 # Tutoriels
 
 <!-- TODO: add useful links on existing Eressea tutorials ->

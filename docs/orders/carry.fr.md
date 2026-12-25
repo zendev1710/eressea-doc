@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-carry-fr
 ---
 
 [](){ #cmd-carry-fr-id }
@@ -42,7 +41,7 @@ Règles restrictives :
 
 ## Voir aussi
 
-- [Déplacements][deplacements]
+- [Déplacements][movement-fr-id]
 - [`MOVE`][cmd-move-fr-id]
 - [`ROUTE`][cmd-route-fr-id]
 

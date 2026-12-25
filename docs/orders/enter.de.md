@@ -9,7 +9,7 @@
 **`BETRETE`**` BURG `*`gebäude-nr`*  
 **`BETRETE`**` SCHIFF `*`schiff-nr`*  
 
-Betritt das angegebene [Gebäude][buildings-de-id] oder [Schiff][schiff].  
+Betritt das angegebene [Gebäude][buildings-de-id] oder [Schiff][ships-de-id].  
 Die Einheit mit dem [Kommando][units-and-buildings-de-id] über das Gebäude oder Schiff muss den Zutritt erlauben.  
 Das tut sie, wenn sie zur eigenen Partei gehört, [`HELFE BEWACHE`][cmd-help-de-id] für die eigene Partei gesetzt hat oder in dieser Runde den [`KONTAKTIERE`][cmd-contact-de-id] Befehl für die Einheit gibt.  
 Anderenfalls wird der Zutritt verweigert.
@@ -17,7 +17,7 @@ Anderenfalls wird der Zutritt verweigert.
 Ein BETRETE impliziert [`VERLASSE`][cmd-leave-de-id], wenn die Einheit sich auf einem Schiff oder in einem Gebäude befindet.
 
 <!-- TODO: exclude E3 from documentation -->
-**[E3A — Das Dritte Zeitalter][das-dritte-zeitalter]**
+**[E3A — Das Dritte Zeitalter][the-third-age-de-id]**
 
 Ein Ausnahme sind Gebäudebesitzer. Diese müssen entweder ein explizites [`VERLASSE`][cmd-leave-de-id] setzen, oder [GIB][cmd-give-de-id] KOMMANDO verwenden.
 

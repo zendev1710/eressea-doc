@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: premier-tour
 ---
+
+[](){ #first-round-fr-id }
 
 # Premier tour
 

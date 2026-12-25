@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: events-fr
 ---
+
+[](){ #events-fr-id }
 
 # Événements
 
@@ -20,7 +21,7 @@ Les paysans migrent pour différentes raisons.
 
 ### Fuite devant les monstres
 
-Les paysans fuient les [monstres][monstres].  
+Les paysans fuient les [monstres][monsters-fr-id].  
 
 Si des monstres [apparaissent][monster-spawning-fr-id] dans une région, ils chassent chaque semaine certains paysans.  
 Le nombre de paysans déplacés dépend du type et du nombre de monstres.  

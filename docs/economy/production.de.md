@@ -7,12 +7,12 @@
 # Produktion
 
 Verschiedene Dinge können in Eressea produziert werden.  
-Es gibt [Rohstoffe][rohstoffe] (z.B. Eisen, Steine, Holz, Pferde) und [Endprodukte][waren] (diverse Waffen und Rüstungen, [Schiffe][schiff] und Wagen, [Gebäude][buildings-de-id] und [Straßen][roads-de-id] und alchemistische [Tränke][potions-de-id]).  
+Es gibt [Rohstoffe][resources-de-id] (z.B. Eisen, Steine, Holz, Pferde) und [Endprodukte][items-de-id] (diverse Waffen und Rüstungen, [Schiffe][ships-de-id] und Wagen, [Gebäude][buildings-de-id] und [Straßen][roads-de-id] und alchemistische [Tränke][potions-de-id]).  
 Um Dinge produzieren zu können, braucht man ein entsprechendes Talent.  
 Die meisten Dinge werden mit dem Befehl [`MACHE`*`Anzahl`*` `*`Gegenstand`*] produziert, zum Beispiel `MACHE Eisen, MACHE Schwert` oder `MACHE 15 Elfenbogen`.
 
 Je nach Gegenstand wird ein verschieden hoher Talentwert benötigt, damit man überhaupt in der Lage ist, diesen herzustellen.  
-die meisten [Rohstoffe][rohstoffe] erfordern nur Grundkenntnisse der entsprechenden Talente (Stufe 1), während die meisten [Gegenstände][waren] höhere Talentstufen erfordern.  
+die meisten [Rohstoffe][resources-de-id] erfordern nur Grundkenntnisse der entsprechenden Talente (Stufe 1), während die meisten [Gegenstände][items-de-id] höhere Talentstufen erfordern.  
 Bei Gegenständen mit hohen Mindesttalentwerten kann man auch nur wenige davon herstellen.  
 In jedem Fall kann man pro Einheit und Runde nur eine Art von Gegenständen oder Rohstoffen herstellen und auch nur an einem Gebäude oder Schiff arbeiten.  
 
@@ -36,17 +36,17 @@ Es ist jedoch nicht möglich, mit einer Einheit mehrere Gebäude oder Schiffe gl
 - **Wichtig:** die Talentstufen zählen nur dann zusammen, wenn die Personen in einer Einheit sind! Die Einheit muss den Mindesttalentwert aber in jedem Fall haben.
 
 Gerade bei größeren Parteien kann das "Zusammensuchen" aller Materialien z.B. für Gebäude lästig sein.  
-Um dies zu vereinfachen, gibt es einen [Materialpool][materialpool], dessen Funktion im betreffenden Abschnitt erklärt ist.
+Um dies zu vereinfachen, gibt es einen [Materialpool][items-pool-de-id], dessen Funktion im betreffenden Abschnitt erklärt ist.
 
 ## Siehe auch
 
-- [Rohstoffe][rohstoffe]
-- [Waren][waren]
+- [Rohstoffe][resources-de-id]
+- [Waren][items-de-id]
 - [Straßen][roads-de-id]
-- [Schiffe][schiff]
+- [Schiffe][ships-de-id]
 - [Gebäude][buildings-de-id]
-- [Parteipool][parteipool]
+- [Parteipool][faction-pool-de-id]
 
-Weiterlesen: [Rohstoffe][rohstoffe].
+Weiterlesen: [Rohstoffe][resources-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Produktion&oldid=16875] -->

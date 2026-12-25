@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: eisengolem
 ---
 
 [](){ #iron-golem-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: terrain-types
 ---
 
 [](){ #terrain-types-id }

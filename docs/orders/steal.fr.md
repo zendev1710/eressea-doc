@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-steal-fr
 ---
 
 [](){ #cmd-steal-fr-id }
@@ -28,7 +27,7 @@ Si la perception des victimes est plus élevée que la dissimulation des auteurs
 
 ## Voir aussi
 
-- [Argent][argent]
+- [Argent][money-fr-id]
 - [Discrétion][stealth-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=STEAL&oldid=16749] -->

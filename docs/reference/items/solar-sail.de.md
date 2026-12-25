@@ -1,15 +1,14 @@
 ---
 # cSpell:locale de
-alias: sonnensegel
 ---
 
 [](){ #solar-sail-de-id }
 
 # Sonnensegel
 
-Das **Sonnensegel** war das Eresseanische[Weihnachtsgeschenke][weihnachten] des Jahres 2004.  
+Das **Sonnensegel** war das Eresseanische[Weihnachtsgeschenke][christmas-de-id] des Jahres 2004.  
 
-Ursprünglich diente es der *einmaligen, extremen* Beschleunigung eines [Schiffes][schiff] (+50 Regionen Reichweite).  
+Ursprünglich diente es der *einmaligen, extremen* Beschleunigung eines [Schiffes][ships-de-id] (+50 Regionen Reichweite).  
 Der Hintergedanke dieses Geschenkes war es, die (friedliche) Kontaktaufnahme zwischen verschiedenen Völkern über eine große Entfernung hinweg zu ermöglichen.  
 Auch "Weltreisende", die per Schiff die Weltenspirale in die eine oder andere Richtung durchquerten, konnten davon profitieren.  
 

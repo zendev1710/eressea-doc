@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: resources
 ---
 
 [](){ #resources-id }
@@ -119,11 +118,11 @@ Skills: forestry, herbalism
 You may capture wild horses as you like with [`MAKE horse`][cmd-make-id] by a unit with the [taming][skill-taming-id] skill.
 Without help, only wild horses reproduce.
 They love space and freedom, which is why some of them migrate to neighbouring regions when there are fewer horses there.
-However, it is possible to breed captured horses in a [stable][stable] with the taming skill and the order [`BREED HORSES`][cmd-grow-id].
+However, it is possible to breed captured horses in a [stable][buildings-stable-id] with the taming skill and the order [`BREED HORSES`][cmd-grow-id].
 
 Player experience (Solthar):
 
-The maximal amount of horses in a region equals the **number of [jobs][world] / 10**.
+The maximal amount of horses in a region equals the **number of [jobs][world-id] / 10**.
 
 In a relatively empty plain they grow at a rate of 4%.
 As they approach the upper limit, growth slows down.  
@@ -135,7 +134,7 @@ At 1000 horses there is no more growth.
 
 Herbs can also be harvested to make potions.  
 There is a maximum of one herb species in each region.  
-See the [list of herbs][list-of-herbs].  
+See the [list of herbs][list-of-herbs-id].  
 
 ## See also
 

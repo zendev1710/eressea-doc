@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-make-fr
 ---
 
 [](){ #cmd-make-fr-id }
@@ -21,7 +20,7 @@ Pour en savoir plus, voir le chapitre [Production][production-fr-id].
 
 ## Objets
 
-Les [objets][objets] et les [matières premières][resources-fr-id] sont créés avec `MAKE [`*`number`*`]`*`item`*` `.  
+Les [objets][items-fr-id] et les [matières premières][resources-fr-id] sont créés avec `MAKE [`*`number`*`]`*`item`*` `.  
 Selon l'objet, une certaine compétence et peut-être aussi certaines matières premières sont nécessaires.  
 Sans préciser la *quantité*, l'unité produira autant d'items que de personnes dans l'unité, de niveaux de compétence et éventuellement de matières premières le permettent.  
 
@@ -124,7 +123,7 @@ Avec les bâtiments ainsi que les bateaux, vous pouvez spécifier avec *niveau* 
 ## Routes
 
 Pour faciliter les déplacements dans une région comportant des routes et des ponts, utilisez l'ordre `MAKE ROAD`*`direction`*.  
-Pour construire des [routes][roads-fr-id], l'unité a besoin de la compétence [construction de routes][skill-roadwork-fr-id]{title="Roadwork"} et des [pierres][objets].  
+Pour construire des [routes][roads-fr-id], l'unité a besoin de la compétence [construction de routes][skill-roadwork-fr-id]{title="Roadwork"} et des [pierres][items-fr-id].  
 Dans les glaciers, il faut au préalable un [tunnel][buildings-tunnel-fr-id], dans les déserts un [caravansérail][buildings-caravanserai-fr-id] et dans les marais un [barrage][buildings-dam-fr-id]{title="Dam"}.  
 Une pierre est utilisée par point de compétence en construction de route.
 Entre 50 et 250 pierres sont nécessaires pour chaque direction souhaitée, selon les [types de terrain][terrain-types-fr-id].  

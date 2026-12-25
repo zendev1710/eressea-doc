@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: contributeurs
 ---
+
+[](){ #contributors-fr-id }
 
 # Contributeurs
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: geschichte-von-eressea
 ---
 
 [](){ #history-of-eressea-de-id }

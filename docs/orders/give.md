@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-give
 ---
 
 [](){ #cmd-give-id }
@@ -100,7 +99,7 @@ Player experience (Solthar):
 
 If you want to hand over people to a unit of another faction, a simple [`HELP GIVE`][cmd-help-id] is not enough!  
 The receiving unit must [`CONTACT`][cmd-contact-id] the transferring unit.  
-In addition, if the receiving unit is a [migrant unit][humans], it must not have any people at the time of transfer.
+In addition, if the receiving unit is a [migrant unit][humans-id], it must not have any people at the time of transfer.
 Ideally it should be an empty TEMP unit.
 Example:
 
@@ -132,9 +131,9 @@ With `GIVE <unit-id> <number> SHIP` the owner of a ship or [convoy][convoy-id] h
 The transferring and receiving units must belong to the same faction; `HELP ALL` or `CONTACT` is not sufficient.  
 If the other unit also owns a ship, a [convoy][convoy-id] is formed.  
 Convoys always consist of ships of the same type.  
-[Boats][boat] cannot form convoys and the ships must be on the same coast.  
+[Boats][boat-id] cannot form convoys and the ships must be on the same coast.  
 
-More information: [convoys][convoy].
+More information: [convoys][convoy-id].
 
 ## See also
 

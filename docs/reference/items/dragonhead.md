@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: dragonhead
 ---
 
 [](){ #dragonhead-id }

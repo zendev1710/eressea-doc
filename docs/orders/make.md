@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-make
 ---
 
 [](){ #cmd-make-id }
@@ -77,7 +76,7 @@ However, the new unit must still have members, otherwise it will be silently del
 It must therefore recruit or be given people.  
 If the new unit is to recruit new members, it must also receive enough money to do so.  
 If it does not receive this, the unit will not be able to recruit anyone and will be silently removed at the end of the week.  
-If the unit receives money but does not recruit any members, it is also disbanded and the money falls to [other units of their own faction][dissolving-units].  
+If the unit receives money but does not recruit any members, it is also disbanded and the money falls to [other units of their own faction][dissolving-units-id].  
 
 ```text
 UNIT 17;    Fighters [15,700$]
@@ -127,7 +126,7 @@ With buildings as well as ships you can specify with *levels* how many size poin
 ## Roads
 
 To make it easier to travel through a region with roads and bridges, use `MAKE ROAD`*`direction`*.  
-To build [roads][roads-id], the unit needs the skill [roadwork][roadwork] and [stones][stone].  
+To build [roads][roads-id], the unit needs the skill [roadwork][skill-roadwork-id] and [stones][stone-id].  
 In glaciers, it needs a [tunnel][buildings-tunnel-id] beforehand, in deserts a [caravanserai][buildings-caravanserai-id] and in swamps a [dam][buildings-dam-id].  
 One stone is used per skill point of road construction.  
 Between 50 and 250 stones are required for each desired direction, depending on the [terrain types][terrain-types-id].  

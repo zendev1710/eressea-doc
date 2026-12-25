@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: tete-de-serpent-de-mer
 ---
 
 [](){ #sea-serpent-head-fr-id }

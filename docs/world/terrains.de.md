@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: gelaendearten
 ---
 
 [](){ #terrain-types-de-id }

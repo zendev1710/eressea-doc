@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: discretion
 ---
 
 [](){ #stealth-fr-id }
@@ -86,6 +85,6 @@ Outre ces utilisations passives de la dissimulation, il est bien sûr possible d
 - [`GUARD`][cmd-guard-fr-id]
 - [revenus][stealing-the-dishonest-way-fr-id]
 
-Poursuivre la lecture : [Déplacements][deplacements].
+Poursuivre la lecture : [Déplacements][movement-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tarnung/fr&oldid=16974] -->

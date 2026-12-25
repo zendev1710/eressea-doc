@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: extended-commands-de
 ---
 
 [](){ #extended-commands-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: zauberliste
 ---
 
 [](){ #list-of-spells-de-id }
@@ -9,7 +8,7 @@ alias: zauberliste
 
 ## Alle Zauber
 
-**Legende:** **C** [Cerddor][cerddorzauber], **D** [Draig][draigzauber], **G** [Gwyrrd][gwyrrdzauber], **I** [Illaun][illaunzauber], **T** [Tybied][tybiedzauber]
+**Legende:** **C** [Cerddor][cerddor-spells-de-id], **D** [Draig][draig-spells-de-id], **G** [Gwyrrd][gwyrrd-spells-de-id], **I** [Illaun][illaun-spells-de-id], **T** [Tybied][tybied-spells-de-id]
 
 <div class="sortable" markdown="1">
 

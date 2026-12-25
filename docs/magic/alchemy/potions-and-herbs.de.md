@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: tabellen-traenke-und-kraeuter
 ---
+
+[](){ #tables-potions-and-herbs-de-id }
 
 # Tabellen: Tränke und Kräuter
 

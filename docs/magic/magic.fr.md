@@ -1,7 +1,5 @@
 ---
 # cSpell:locale fr
-alias: magie
-title: Magie
 ---
 
 <!-- markdownlint-disable MD025 -->
@@ -9,11 +7,11 @@ title: Magie
 
 # Magie
 
-La magie est un moyen mystique et puissant de changer et de créer des choses et peut affaiblir l'ennemi ou renforcer les alliés dans la [guerre][guerre].
+La magie est un moyen mystique et puissant de changer et de créer des choses et peut affaiblir l'ennemi ou renforcer les alliés dans la [guerre][war-fr-id].
 
 ## L'étude de la magie
 
-Chaque faction doit choisir l'une des cinq [écoles de magie][schools-of-magic-fr-id] parmi [Illaun][sorts-illaun], [Tybied][sorts-tybied], [Gwyrrd][sorts-gwyrrd], [Cerddor][sorts-cerddor] ou [Draig][sorts-draig].  
+Chaque faction doit choisir l'une des cinq [écoles de magie][schools-of-magic-fr-id] parmi [Illaun][illaun-spells-fr-id], [Tybied][tybied-spells-fr-id], [Gwyrrd][gwyrrd-spells-fr-id], [Cerddor][cerddor-spells-fr-id] ou [Draig][draig-spells-fr-id].  
 
 L'École de Magie de la faction est déterminée par la toute première unité qui apprend la magie dans la faction.
 Cela se fait à l'aide de l'ordre [`LEARN MAGIC "<école de magie>"`][cmd-learn-fr-id].  
@@ -367,7 +365,7 @@ Conséquences possibles (par ordre décroissant de fréquence) :
 
 - Le sort fonctionne, mais les sorts suivants deviennent beaucoup plus chers
 - Toute aura est perdue, le sort fonctionne ou non
-- Le sort ne fonctionne pas et vous devenez un [crapaud][crapaud] pendant 2 tours ou plus
+- Le sort ne fonctionne pas et vous devenez un [crapaud][toad-fr-id] pendant 2 tours ou plus
 - Le sort ne fonctionne pas et il y a un effet spécial
 
 Les effets spéciaux affectent principalement Gwyrrd (des Ents enragés sont créés) et Draig (des foules de paysans ou d'autres conséquences).
@@ -382,7 +380,7 @@ La résistance à la magie d'une unité s'obtient par l'addition de :
 - La résistance naturelle à la magie des [peuples][races-fr-id]
 - +5 % par niveau de compétence en magie
 - *+10 % x Nombre de licornes* par personne
-- Éventuellement un bonus ou un malus dû au [sort][liste-des-sorts] sur l'unité ou la région
+- Éventuellement un bonus ou un malus dû au [sort][list-of-spells-fr-id] sur l'unité ou la région
 - Éventuellement un bonus de [bâtiment][buildings-stonecircle-fr-id]
 
 Le résultat ne peut jamais être supérieur à 90 %.  
@@ -437,7 +435,7 @@ Les opinions sur ce qu'est réellement ce deuxième plan d'existence varient aus
 Des lois de la nature complètement différentes prévalent dans cet autre monde.  
 Ce fait est peut-être la seule raison pour laquelle l'Astral est resté une application pratique de la magie : celui qui parvient à brouiller la frontière entre l'Astral et la réalité au bon moment en utilisant ses pouvoirs magiques peut obtenir de grands avantages – que ce soit en percevant les choses de l'autre côté sans être vu lui-même, ou en voyageant rapidement sur de grandes distances.
 
-Quiconque pénètre dans l'Astral - cela n'est possible que grâce à certains [sorts][liste-des-sorts] - disparaît complètement du monde réel.  
+Quiconque pénètre dans l'Astral - cela n'est possible que grâce à certains [sorts][list-of-spells-fr-id] - disparaît complètement du monde réel.  
 Comme le monde réel, l’Astral est divisé en régions dont les points cardinaux sont connus.  
 Les unités situées en un point de l'Astral apparaissent dans le rapport et sont jouées comme les autres unités.  
 Vous pouvez ainsi recevoir des ordres comme [`MOVE`][cmd-move-fr-id] et [`ATTACK`][cmd-attack-fr-id] et interagir avec d'autres entités de l'Astral.  
@@ -478,7 +476,7 @@ Les autres devront compter sur leurs alliés !
 
 Dans les premiers jours d'Eressea, les listes exactes de sorts étaient secrètes afin que "nous puissions anticiper si et quels nouveaux sorts on recevrait en atteignant un nouveau niveau".
 Eressea existe maintenant depuis si longtemps que les nouveaux joueurs seraient trop désavantagés par rapport aux joueurs confirmés si les sorts n'étaient pas connus.  
-C'est pourquoi il existe désormais une [liste des sorts][liste-des-sorts] et une [description des sorts][description-des-sorts].
+C'est pourquoi il existe désormais une [liste des sorts][list-of-spells-fr-id] et une [description des sorts][description-of-spells-fr-id].
 
 Poursuivre la lecture : [écoles de magie][schools-of-magic-fr-id].
 

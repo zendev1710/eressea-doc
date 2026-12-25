@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: muschel
 ---
 
 [](){ #shell-de-id }

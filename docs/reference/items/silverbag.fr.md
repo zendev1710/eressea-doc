@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: bourse-d-argent
 ---
 
 [](){ #silverbag-fr-id }

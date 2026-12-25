@@ -1,7 +1,5 @@
 ---
 # cSpell:locale de
-alias: ring-der-unsichtbarkeit
-title: Ring der Unsichtbarkeit
 ---
 
 [](){ #ring-of-invisibility-de-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-hide-fr
 ---
 
 [](){ #cmd-hide-fr-id }

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: seeschlangenkopf
 ---
 
 [](){ #sea-serpent-head-de-id }

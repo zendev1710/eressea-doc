@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: sorts-gwyrrd
 ---
+
+[](){ #gwyrrd-spells-fr-id }
 
 # Sorts Gwyrrd
 
@@ -599,7 +600,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 |                                       Composants                                       | Niv. |  Type  | Rang |                B                 | D |
 |:--------------------------------------------------------------------------------------:|:----:|:------:|:----:|:--------------------------------:|:-:|
-| 200 aura, 1 [tête de serpent de mer][tete-de-serpent-de-mer]{title="Sea Serpent Head"} |  15  | Normal |  5   | :material-check:{ .success }[^3] |   |
+| 200 aura, 1 [tête de serpent de mer][sea-serpent-head-fr-id]{title="Sea Serpent Head"} |  15  | Normal |  5   | :material-check:{ .success }[^3] |   |
 
 `CAST "Maelstrom"`  
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: befehlsreihenfolge
 ---
 
 [](){ #orders-sequence-de-id }
@@ -74,7 +73,7 @@ Die neue Einheit wird zuerst erschaffen, kämpft nicht mehr, erhält 300 Silber,
 
 Gleichrangige Befehle verschiedener Einheiten werden normalerweise in der Reihenfolge abgearbeitet, wie sie im Report erscheinen.  
 Also zum Beispiel erst alle GIB-Befehle der ersten Einheit, dann alle GIB-Befehle der zweiten Einheit, später alle `REKRUTIERE`-Befehle der ersten Einheit, dann der zweiten und so fort.  
-Auch der [Materialpool][materialpool] funktioniert üblicherweise in dieser Reihenfolge: Einheiten, die weiter oben in der Reihenfolge stehen, werden also zuerst "befragt", ob sie einen Gegenstand hergeben können.  
+Auch der [Materialpool][items-pool-de-id] funktioniert üblicherweise in dieser Reihenfolge: Einheiten, die weiter oben in der Reihenfolge stehen, werden also zuerst "befragt", ob sie einen Gegenstand hergeben können.  
 Die Reihenfolge kann sich jedoch durch bestimmte Befehle verändern. Dazu gehören `BETRETE`, `VERLASSE`, `MACHE TEMP`, `GIB KOMMANDO` und `GIB SCHIFF`.  
 Das genaue Verhalten wird nicht garantiert! Deshalb sollte man im Zweifel Befehle so geben, dass die Einheitenreihenfolge dafür keine Rolle spielt.
 
@@ -87,9 +86,9 @@ Es bedeutet nicht, dass Einheiten, die ein Schiff verlassen, noch in derselben R
 
 ## Siehe auch
 
-- [Befehle][befehl]
-- [Kurzbeschreibung][kurzbeschreibung]
+- [Befehle][orders-de-id]
+- [Kurzbeschreibung][list-of-orders-de-id]
 
-Weiterlesen: [Kurzbeschreibung][kurzbeschreibung].
+Weiterlesen: [Kurzbeschreibung][list-of-orders-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehlsreihenfolge/de&oldid=13925] -->

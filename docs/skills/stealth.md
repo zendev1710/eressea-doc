@@ -1,7 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: stealth
-title: Stealth
 ---
 
 <!-- markdownlint-disable MD025 -->
@@ -9,7 +7,7 @@ title: Stealth
 
 # Stealth
 
-The **Stealth** [skill][skills] allows you to camouflage yourself from other units.  
+The **Stealth** [skill][skills-id] allows you to camouflage yourself from other units.  
 However, if a unit [is guarding][cmd-guard-id] the region, or is on a ship or in a building, it is always visible.  
 
 ## Countermeasures
@@ -26,7 +24,7 @@ They can therefore collect taxes, mine resources, destroy roads, and recruit far
 
 ## Increase chance of escape
 
-The standard [escape][fleeing] chance of a unit in combat is 25% (halflings 50%).  
+The standard [escape][fleeing-id] chance of a unit in combat is 25% (halflings 50%).  
 Each level of camouflage increases the unit's escape chance by 5%.  
 A horse increases a person's escape chance by 10% once (so 5 horses do NOT give a person +50%, but only +10%), regardless of whether the unit can ride.  
 The maximum escape chance is 75% (halflings 90%).  
@@ -80,7 +78,7 @@ In addition to these passive applications of camouflage, one can of course use w
 ## See also
 
 - [`GUARD`][cmd-guard-id]
-- [revenue][stealing-the-dishonest-way]
+- [revenue][stealing-the-dishonest-way-id]
 
 Continue reading: [Movement][movement-id].
 

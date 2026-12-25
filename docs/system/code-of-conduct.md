@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: code-of-conduct
 ---
+
+[](){ #code-of-conduct-id }
 
 # Code of Conduct
 
@@ -67,7 +68,7 @@ Please be nice to each other.
 Even your most vicious enemy in the game is actually surely a nice person and does not deserve being spammed with hoax mails, nasty pictures or other things.  
 **Anti-social behaviour will lead to exclusion from the game.**  
 
-Continue reading: [Tips for Beginners][beginner-tips].  
+Continue reading: [Tips for Beginners][beginner-tips-id].  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Hinweise/en&oldid=13383] -->
 

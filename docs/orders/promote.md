@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-promote
 ---
 
 [](){ #cmd-promote-id }
@@ -19,7 +18,7 @@ That's why it's worth promoting units with combat skills to hero status.
     Heroes **do not attack more often** with magic, crossbows or catapults.
 
 If a unit is to be promoted, it requires Silver per person (the faction's total number of people).  
-As usual, missing Silver is taken from the [silver pool][the-silver-pool] when there is enough.  
+As usual, missing Silver is taken from the [silver pool][the-silver-pool-id] when there is enough.  
 
 The maximum number of heroes is limited, but increases with faction size.  
 The formula for this is: log10((faction size-500)÷50)×20.  

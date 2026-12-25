@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: solar-sail
 ---
 
 [](){ #solar-sail-id }
 
 # Solar Sail
 
-The **Solar Sail** was the Eressians' [Christmas Gift][christmas] in 2004.  
+The **Solar Sail** was the Eressians' [Christmas Gift][christmas-id] in 2004.  
 
 Originally, it provided a *unique and extreme* acceleration for a [ship][ships-id] (range of +50 regions).  
 The underlying idea was to facilitate (peaceful) contact between different races over great distances.  

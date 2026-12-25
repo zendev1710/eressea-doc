@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-cast-fr
 ---
 
 [](){ #cmd-cast-fr-id }
@@ -20,7 +19,7 @@ Veuillez noter que les modificateurs `REGION` et `LEVEL` ne s'appliquent pas à 
 !!! note
     Certains sorts ont des paramètres supplémentaires.
 
-L'utilisation des sorts est expliquée plus en détail dans le chapitre [Magie][magie], et peut également être trouvée dans la description du sort elle-même.  
+L'utilisation des sorts est expliquée plus en détail dans le chapitre [Magie][magie-fr-id], et peut également être trouvée dans la description du sort elle-même.  
 Vous obtenez leur description lorsque vous récupérez le sort, et vous pouvez utiliser l'ordre [`SHOW ALL SPELLS`][cmd-show-fr-id] pour l'afficher à nouveau.  
 
 Les **sorts de combat** ne peuvent pas simplement être lancés.  

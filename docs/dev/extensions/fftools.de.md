@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: fftools2
 ---
 
 [](){ #fftools-de-id }

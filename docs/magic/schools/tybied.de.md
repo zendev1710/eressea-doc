@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: tybiedzauber
 ---
+
+[](){ #tybied-spells-de-id }
 
 # Tybiedzauber
 

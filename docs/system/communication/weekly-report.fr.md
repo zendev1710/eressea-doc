@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: rapport-hebdomadaire
 ---
+
+[](){ #weekly-report-fr-id }
+
 # Rapport hebdomadaire
 
 Le rapport hebdomadaire est une synthèse statistique pour Eressea.

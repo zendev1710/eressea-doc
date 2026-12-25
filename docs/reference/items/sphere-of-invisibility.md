@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: sphere-of-invisibility
 ---
 
 [](){ #sphere-of-invisibility-id }

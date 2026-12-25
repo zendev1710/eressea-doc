@@ -1,20 +1,19 @@
 ---
 # cSpell:locale en-GB
-alias: armed
 ---
 
 [](){ #armed-id }
 
 # Armed
 
-A unit is considered armed if it possesses a [combat skill][combat-skills] and at least one weapon of the corresponding type.
+A unit is considered armed if it possesses a [combat skill][combat-skills-id] and at least one weapon of the corresponding type.
 
 !!! note "Important"
     A unit **must be armed** to be able to:
     - [guard][cmd-guard-id] a region
     - [collect taxes][skill-taxation-id]
 
-[Monsters][monsters-id] and other units with the [unarmed combat][unarmed-combat] skill are considered armed even when they are not carrying a weapon.  
+[Monsters][monsters-id] and other units with the [unarmed combat][skill-unarmed-combat-id] skill are considered armed even when they are not carrying a weapon.  
 They are, in fact, armed with teeth and claws (or tentacles...).
 
 <!-- From [https://wiki.eressea.de/index.php?title=Bewaffnet&oldid=6339] -->

@@ -8,7 +8,7 @@
 
 **`BEANSPRUCHE`**` `*`anzahl gegenstand`*  
 
-Beansprucht Gegenstände aus dem [Parteipool][parteipool].
+Beansprucht Gegenstände aus dem [Parteipool][faction-pool-de-id].
 
 Die Gegenstände im Parteipool können von jeder beliebigen Einheit der Partei beansprucht werden, egal, wo diese sich befindet.
 Es können allerdings keine Gegenstände zurück in den Parteipool gelegt werden.

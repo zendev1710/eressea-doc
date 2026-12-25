@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-number-fr
 ---
 
 [](){ #cmd-number-fr-id }

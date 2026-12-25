@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: fairy-boots
 ---
 
 [](){ #fairy-boots-id }

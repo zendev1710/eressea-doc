@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: talente
 ---
 
 [](){ #skills-de-id }
@@ -138,7 +137,7 @@ Sie werden im Kapitel [Produktion][production-de-id] und [Alchemie][alchemy-de-i
 ### Silbertalente
 
 Handel, Steuereintreiben und Unterhaltung werden gebraucht, um Silber erzeugen zu können.  
-Mehr dazu im Kapitel über [Geld][geld].
+Mehr dazu im Kapitel über [Geld][money-de-id].
 
 ### Heimlich & Co
 
@@ -147,8 +146,8 @@ Sie haben ihre eigenen Kapitel.
 
 ### Fortbewegung
 
-Segeln und Reiten werden im Kapitel über [Reisen][reisen] erklärt.  
-Reiten ist zudem auch im [Kampf][kriegstabellen] nützlich.
+Segeln und Reiten werden im Kapitel über [Reisen][movement-de-id] erklärt.  
+Reiten ist zudem auch im [Kampf][tables-war-de-id] nützlich.
 
 [](){ #skill-magie-de-id }
 
@@ -162,6 +161,6 @@ Reiten ist zudem auch im [Kampf][kriegstabellen] nützlich.
 
 Die Waffentalente Armbrustschießen, Bogenschießen, Hiebwaffen, Katapultbedienung, Stangenwaffen und Waffenloser Kampf, sowie die besonderen Talente Ausdauer, Reiten und Taktik sind im [Krieg][war-de-id] besonders relevant, sei es gegen andere Parteien oder Monster.
 
-Weiterlesen: [Liste der Talente][liste-der-talente].
+Weiterlesen: [Liste der Talente][list-of-skills-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Talente&oldid=16985] -->

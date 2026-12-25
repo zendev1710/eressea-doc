@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: quickstart-de
 ---
 
 [](){ #quickstart-de-id }
@@ -8,8 +7,8 @@ alias: quickstart-de
 # Schnellstart
 
 Diese Seite enthält das Wichtigste, um deine ersten Wochen in Eressea zu spielen.  
-Ein vollständiges Beispiel mit einem echten Report und einer Befehlsdatei findest du unter [Der erste Zug][der-erste-zug].  
-Allgemeine Ratschläge stehen in den [Anfängertipps][anfangertipps].
+Ein vollständiges Beispiel mit einem echten Report und einer Befehlsdatei findest du unter [Der erste Zug][first-round-de-id].  
+Allgemeine Ratschläge stehen in den [Anfängertipps][beginner-tips-de-id].
 
 ## 1. Anmelden
 
@@ -40,7 +39,7 @@ EINHEIT vdko
 ```
 
 Eine Einheit kann pro Woche nur **einen langen Befehl** ausführen, aber beliebig viele kurze.  
-Siehe [lange und kurze Befehle][armed-de-id] und die [Befehlsliste][kurzbeschreibung].
+Siehe [lange und kurze Befehle][armed-de-id] und die [Befehlsliste][list-of-orders-de-id].
 
 !!! warning "Achtung"
     Ein [Kampf][war-de-id] kann eine lange Aktion verhindern, auch wenn du selbst niemanden angegriffen hast: Eine Schlacht in einer Region, die du nicht [bewachst][cmd-guard-de-id], blockiert den langen Befehl **aller** angegriffenen Einheiten. Bewache deine Regionen ab der ersten Woche, in der deine Partei angegriffen werden kann.
@@ -59,7 +58,7 @@ Siehe [lange und kurze Befehle][armed-de-id] und die [Befehlsliste][kurzbeschrei
 
 ## Wie geht es weiter?
 
-- [Der erste Zug][der-erste-zug] — ein vollständiges Beispiel mit einem echten Report und einer Befehlsdatei.
-- [Anfängertipps][anfangertipps] — was du in den ersten Wochen tun (und vermeiden) solltest.
-- [Befehlsreihenfolge][befehlsreihenfolge] — die feste Reihenfolge, in der der Server deine Befehle ausführt.
-- [Talente][talente] — wie Lernen und Lehren funktionieren.
+- [Der erste Zug][first-round-de-id] — ein vollständiges Beispiel mit einem echten Report und einer Befehlsdatei.
+- [Anfängertipps][beginner-tips-de-id] — was du in den ersten Wochen tun (und vermeiden) solltest.
+- [Befehlsreihenfolge][orders-sequence-de-id] — die feste Reihenfolge, in der der Server deine Befehle ausführt.
+- [Talente][skills-de-id] — wie Lernen und Lehren funktionieren.

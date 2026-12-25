@@ -15,7 +15,7 @@ Pro Einheit, die angegriffen werden soll, muß ein Befehl gegeben werden.
 
 Einheiten, die nicht vorne (KÄMPFE oder KÄMPFE AGGRESSIV) oder hinten (KÄMPFE HINTEN oder KÄMPFE DEFENSIV) [kämpfen][cmd-combat-de-id], können auch nicht attackieren.
 
-In den ersten Wochen ist deine Partei [immun][welpenschutz] gegen Angriffe.
+In den ersten Wochen ist deine Partei [immun][puppy-protection-de-id] gegen Angriffe.
 
 ## Siehe auch
 

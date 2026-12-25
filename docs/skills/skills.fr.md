@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: competences
 ---
 
 [](){ #skills-fr-id }
@@ -83,7 +82,7 @@ L'unité s2 n'est enseignée qu'à moitié en endurance et n'apprend donc que 50
 
 [La magie][magie-fr-id], [l'alchimie][alchemy-fr-id]{title="Alchemy"}, [l'herboristerie][skill-herbalism-fr-id]{title="Herbalism"}, [l'espionnage][skill-espionage-fr-id]{title="Espionage"} et [la tactique][tactics-fr-id] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
 Apprendre l'espionnage coûte 100 Silver par personne et par tour; 200 Silver par personne et par semaine pour l'alchimie, l'herboristerie et la tactique.  
-Apprendre la magie coûte facilement plusieurs milliers de Silver à des niveaux élevés (voir ce [tableau][magie]).  
+Apprendre la magie coûte facilement plusieurs milliers de Silver à des niveaux élevés (voir ce [tableau][magie-fr-id]).  
 L'unité qui apprend une de ces compétences doit avoir en sa possession cette somme.  
 Le fait que l'unité reçoive ou non un enseignement n'a aucune incidence sur le coût.  
 Si l'unité est dans une [académie][buildings-academy-fr-id]{title="Academy"}, le coût d'apprentissage des compétences payantes est doublé.  
@@ -166,17 +165,17 @@ Plus d'information :
 
 Le [commerce][skill-trade-fr-id]{title="Trade"}, la [taxation][skill-taxation-fr-id]{title="Taxation"}, et le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} permettent de gagner de l'argent (des silver).
 
-Plus d'information : [l'argent][argent].
+Plus d'information : [l'argent][money-fr-id].
 
 ### Dissimulation
 
 [espionnage][skill-espionage-fr-id]{title="Espionage"}, [discrétion][skill-stealth-fr-id]{title="Stealth"} et [perception][skill-perception-fr-id]{title="Perception"} sont centrés sur la dissimulation.
 
-Plus d'information: [la discrétion][discretion].
+Plus d'information: [la discrétion][stealth-fr-id].
 
 ### Compétences de déplacements
 
-La [voile][skill-sailing-fr-id]{title="Sailing"} et l'[équitation][skill-riding-fr-id]{title="Riding"} sont des compétences expliquées dans le chapitre sur les [déplacements][deplacements].  
+La [voile][skill-sailing-fr-id]{title="Sailing"} et l'[équitation][skill-riding-fr-id]{title="Riding"} sont des compétences expliquées dans le chapitre sur les [déplacements][movement-fr-id].  
 
 L'équitation est également abordée dans [les tableaux de combat][tables-war-fr-id].
 
@@ -203,8 +202,8 @@ Les autres compétences essentielles au combat sont :
 - [équitation][skill-riding-fr-id]{title="Riding"}
 - [tactique][tactics-fr-id]{title="Tactics"}
 
-Toutes ces compétences sont particulièrement importantes dans les [batailles][guerre], que ce soit contre d'autres factions ou des [monstres][monstres].
+Toutes ces compétences sont particulièrement importantes dans les [batailles][war-fr-id], que ce soit contre d'autres factions ou des [monstres][monsters-fr-id].
 
-Poursuivre la lecture : [liste des compétences][liste-des-competences].
+Poursuivre la lecture : [liste des compétences][list-of-skills-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Talente/fr&oldid=16177] -->

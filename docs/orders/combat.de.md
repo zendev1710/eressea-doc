@@ -77,6 +77,6 @@ Wird eine solche Einheit attackiert, werden keine anderen Einheiten in den Kampf
 Dies gilt natürlich nur, wenn nicht zusätzlich andere Einheiten ohne einen solchen Status attackiert werden.
 
 Die eigene Partei ist immer dann involviert, wenn sie angreift, oder wenn sie oder eine Partei, der sie hilft, angegriffen wird.
-Weitere Details unter [`HELFE`][cmd-help-de-id] und in den Kapiteln [Kampf][war-de-id] und [Allianz][allianz].
+Weitere Details unter [`HELFE`][cmd-help-de-id] und in den Kapiteln [Kampf][war-de-id] und [Allianz][alliances-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=KÄMPFE&oldid=7216] -->

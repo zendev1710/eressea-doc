@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: depannage
 ---
+
+[](){ #troubleshooting-fr-id }
 
 # Dépannage
 

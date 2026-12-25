@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: bergwaechter
 ---
 
 [](){ #mountain-guard-de-id }

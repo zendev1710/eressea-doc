@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-combat
 ---
 
 [](){ #cmd-combat-id }
@@ -15,7 +14,7 @@ alias: cmd-combat
 **`COMBAT`**`FLEE`  
 **`COMBAT`**`HELP [NOT]`  
 
-This order determines the reaction of a unit in the event of a battle (see also the section [Battle lines][combat-rows] in the chapter [War][war-id]).  
+This order determines the reaction of a unit in the event of a battle (see also the section [Battle lines][combat-rows-id] in the chapter [War][war-id]).  
 
 ## `COMBAT AGGRESSIVE`
 
@@ -49,7 +48,7 @@ The unit attempts to flee when it still has 90% of its hit points.
 
 ## `COMBAT FLEE`
 
-If a unit that is ready to [flee][fleeing] is involved in combat, it will attempt to flee before each round of combat.  
+If a unit that is ready to [flee][fleeing-id] is involved in combat, it will attempt to flee before each round of combat.  
 <!-- TODO: find escape section and combat chapter -->
 For more information about "escape behaviour", see the [Escape] section in the Combat chapter.  
 

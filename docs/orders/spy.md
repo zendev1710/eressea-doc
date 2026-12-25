@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-spy
 ---
 
 [](){ #cmd-spy-id }
 
 # `SPY`
 
-*[long prder][short-and-long-orders].*
+*[long prder][short-and-long-orders-id].*
 
 **`SPY`**` `*`unit-id`*
 

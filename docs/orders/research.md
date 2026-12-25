@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-research
 ---
 
 [](){ #cmd-research-id }
 
 # `RESEARCH`
 
-*[long order][short-and-long-orders].*  
+*[long order][short-and-long-orders-id].*  
 
 **`RESEARCH HERBS`**  
 

@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: draigzauber
 ---
+
+[](){ #draig-spells-de-id }
 
 # Draigzauber
 
@@ -95,7 +96,7 @@ alias: draigzauber
 
 `ZAUBERE [STUFE n] Chaosfluch <Einheit-Nr>`  
 
-### Erschaffe ein [Amulett des wahren Sehens][amulett-des-wahren-sehens]
+### Erschaffe ein [Amulett des wahren Sehens][amulet-of-true-sight-de-id]
 
 :   Der Spruch ermöglicht es einem Magier, ein Amulett des Wahren Sehens zu erschaffen.  
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen [Ring der Unsichtbarkeit][ring-of-invisibility-de-id] geschützt sind, zu sehen.  
@@ -213,7 +214,7 @@ alias: draigzauber
 
 `KAMPFZAUBER [STUFE n] 'Astrales Chaos'`  
 
-### Erschaffe einen [Ring der Macht][ring-der-macht]
+### Erschaffe einen [Ring der Macht][ring-of-power-de-id]
 
 :   Dieses mächtige Ritual erschafft einen Ring der Macht.  
     Ein Ring der Macht erhöht die Stärke jedes Zaubers, den sein Träger zaubert, als wäre der Magier eine Stufe besser.  
@@ -301,7 +302,7 @@ alias: draigzauber
 
 `ZAUBERE [STUFE n] 'Beschwöre Schattenmeister'`  
 
-### Erschaffe ein [Flammenschwert][flammenschwert]
+### Erschaffe ein [Flammenschwert][flaming-sword-de-id]
 
 :   'Und so reibe das Blut eines wilden Kämpfers in den Stahl der Klinge und beginne die Anrufung der Sphären des Chaos.  
     Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der ihren senden, das Schwert mit seiner Macht zu beseelen...'  

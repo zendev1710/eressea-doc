@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: beginner-tips
 ---
 
 [](){ #beginner-tips-id }
@@ -25,7 +24,7 @@ Then there's [ECheck][echeck-id], a program that lets you check your moves for c
 ECheck is automatically run by the server on incoming moves and the result is sent back.
 Use ECheck at home with the -e option to check if your commands are being interpreted as expected.
 ECheck only checks the spelling of the commands and the order of the parameters.
-ECheck doesn't analyse the semantics (i.e., the meaning and logic of the commands), but it can perform various tests regarding silver when the server's [orders template][orders] is used.
+ECheck doesn't analyse the semantics (i.e., the meaning and logic of the commands), but it can perform various tests regarding silver when the server's [orders template][orders-id] is used.
 
 Set yourself several goals you want to achieve.
 One of your first goals should be exploring the surrounding area.
@@ -38,13 +37,13 @@ Create more units and learn some skills that you expect to need in the next thre
 [Entertainment][cmd-entertain-id] is essential for earning money.
 Without sufficient silver, your faction won't be able to grow.
 [Tax collectors][cmd-tax-id] are also a good source of income;
-for this, you need, for example, metals ([mining][about-mining]) or wood ([logging][deep-in-the-forest]) to craft weapons like swords or spears;
-and of course, tax collectors need the appropriate weapon skill ([tax collection][collecting-taxes], [weapon skills][combat-skills]).
+for this, you need, for example, metals ([mining][about-mining-id]) or wood ([logging][deep-in-the-forest-id]) to craft weapons like swords or spears;
+and of course, tax collectors need the appropriate weapon skill ([tax collection][collecting-taxes-id], [weapon skills][combat-skills-id]).
 
 [Perception][skill-perception-id] is a very important skill that is often underestimated by beginners.
-Only tax collectors are able to see camouflaged units and prevent them from [stealing][stealing-the-dishonest-way]! It's therefore worthwhile to recruit and train at least one Perceiver for each of your home regions right from the start.
-It's also advisable to build [castles][castles] early, at least at level 2, and "trading posts" (required skills: [masonry][masonry] and [mining] for the stone and [castles building][buildings-id]) so that [trade][silver-trade-id] can be conducted.
-Of course, training the necessary merchants and transports (usually cavalry) and equipping them with [horses and wagons][horse-and-carriage] is also essential.
+Only tax collectors are able to see camouflaged units and prevent them from [stealing][stealing-the-dishonest-way-id]! It's therefore worthwhile to recruit and train at least one Perceiver for each of your home regions right from the start.
+It's also advisable to build [castles][castles-id] early, at least at level 2, and "trading posts" (required skills: [masonry][skill-masonry-id] and [mining] for the stone and [castles building][buildings-id]) so that [trade][silver-trade-id] can be conducted.
+Of course, training the necessary merchants and transports (usually cavalry) and equipping them with [horses and wagons][horse-and-carriage-id] is also essential.
 Understanding trade isn't easy for beginners, but it's worth the effort.
 
 Units with expensive skills like [Tacticians][tactics-id], [Alchemists][list-of-skills-id], etc., should only be trained later, as their training consumes a great deal of silver (200 silver per turn).
@@ -56,7 +55,7 @@ In other words, a plan for how to protect your faction from attacks once the ini
 
 Write plenty of comments in your orders files so you know what each action was for in the following rounds.
 It's a good idea to group orders by region so you have a few lines of comments for each region.
-A good starting point for your new orders file is the [Round Template][orders] appended to the evaluation for the next round.
+A good starting point for your new orders file is the [Round Template][orders-id] appended to the evaluation for the next round.
 For each unit, you can also note what it produces, for whom it produces it, where it's going, or what kind of trade it's engaged in.
 Here is an example of these comments:
 
@@ -129,10 +128,10 @@ Don't let yourselves get annoyed or be carried away by rash decisions – the pl
 
 ## See also
 
-- [Code of Conduct][code-of-conduct]
-- [Tips and tricks][tips-and-tricks]
+- [Code of Conduct][code-of-conduct-id]
+- [Tips and tricks][tips-and-tricks-id]
 - [The first round][first-round-id]
-- [Basics][basics]
+- [Basics][basics-id]
 
 Continue reading: [Xontormia Express][xontormia-express-id].
 

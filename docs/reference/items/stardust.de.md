@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: sternenstaub
 ---
 
 [](){ #stardust-de-id }

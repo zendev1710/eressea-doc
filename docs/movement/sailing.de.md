@@ -1,11 +1,12 @@
 ---
 # cSpell:locale de
-alias: schiffsreise
 ---
+
+[](){ #sailing-de-id }
 
 # Schiffsreise
 
-Nur mit [Schiffen][schiff] kann man seine Insel verlassen und so z.B. neue Märkte erschließen oder direkten Kontakt zu anderen Parteien aufnehmen.  
+Nur mit [Schiffen][ships-de-id] kann man seine Insel verlassen und so z.B. neue Märkte erschließen oder direkten Kontakt zu anderen Parteien aufnehmen.  
 Mit einem Schiff kann man bis zu 7 Regionen weit segeln, unter Einsatz von Meermenschen oder Magie sogar noch weiter.
 
 Alle Schiffe größer als ein Boot (das schließt Langboote ein) können nur in Ebenen und Wäldern anlegen.  
@@ -69,10 +70,10 @@ Dabei nimmt es ständig [Schaden][damage-to-ships-de-id], so dass es nach kurzer
 Das Gesamtgewicht aller Einheiten auf einem Schiff, einschließlich des Gewichtes von Pferden, Wagen, Leuten und natürlich aller Waren und Silber der Einheiten, muss vom Schiff getragen werden können.  
 Ist dies nicht der Fall, so kann das Schiff nicht segeln. Es wird allerdings auch nicht sofort untergehen, sondern kann ebenfalls abtreiben.  
 Die Kapazitäten der Schiffe werden in der obigen Tabelle aufgeführt und sind immer im Report angezeigt.  
-Die Gewichte der Gegenstände sind im Abschnitt über [Waren][waren] zu finden, die der Personen der verschiedenen Rassen hier bei [Reisen][reisen].
+Die Gewichte der Gegenstände sind im Abschnitt über [Waren][items-de-id] zu finden, die der Personen der verschiedenen Rassen hier bei [Reisen][movement-de-id].
 
 Es ist möglich, mehrere Schiffe zu einem [Konvoi][convoy-de-id] zusammenzufassen.  
-Die Details hierzu sind im Kapitel über [Schiffe][schiff] beschrieben.
+Die Details hierzu sind im Kapitel über [Schiffe][ships-de-id] beschrieben.
 
 Reguläre Personen, die sich auf einem Ozeanfeld befinden, können keine langen Befehle ausführen (Ausnahme sind die Meermenschen) - außer der Besitzereinheit natürlich, die das Schiff mit [NACH][cmd-move-de-id] oder [`ROUTE`][cmd-route-de-id] steuert.  
 Bis zu 100 Meermenschen können in einer Ozean-Region mit dem Befehl [`ARBEITE`][cmd-work-de-id] je 10 Silber verdienen.  
@@ -80,7 +81,7 @@ Trotzdem verbrauchen alle Einheiten auf dem Schiff den wöchentlichen Unterhalt,
 
 Befindet sich das Schiff an Land, können alle Einheiten an Bord etwas tun; sie gehen sozusagen zur Arbeit an Land.  
 Dies können sie auch noch dann, wenn das Schiff in derselben Runde ablegt.  
-Zusätzlich zur normalen Wirkung von Bewachung können sie, wenn die Region von einer nicht-alliierten Partei bewacht wird, jedoch kein [Geld verdienen][geld] auch nicht mit Arbeiten, Unterhalten oder Handeln.
+Zusätzlich zur normalen Wirkung von Bewachung können sie, wenn die Region von einer nicht-alliierten Partei bewacht wird, jedoch kein [Geld verdienen][money-de-id] auch nicht mit Arbeiten, Unterhalten oder Handeln.
 
 Wollen Einheiten ein Schiff verlassen, so müssen sie dies erst mit [`VERLASSE`][cmd-leave-de-id] tun.  
 Sofern die Region nicht von einer nicht-alliierten Partei bewacht wird, können die Einheiten sich dann mit NACH sofort bewegen, ansonsten erst in der kommenden Runde.  
@@ -135,8 +136,8 @@ Dann bekommt es einen Schubs zur Seite und führt danach noch die restlichen Bew
 
 ## Siehe auch
 
-- [Reisen][reisen]
-- [Schiff][schiff]
+- [Reisen][movement-de-id]
+- [Schiff][ships-de-id]
 
 Weiterlesen: [Produktion][production-de-id].
 

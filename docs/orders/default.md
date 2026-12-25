@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-default
 ---
 
 [](){ #cmd-default-id }
@@ -9,7 +8,7 @@ alias: cmd-default
 
 **`DEFAULT "<order>"`**  
 
-`DEFAULT` changes the [order][orders] that a unit normally issues **in the next week**.  
+`DEFAULT` changes the [order][orders-id] that a unit normally issues **in the next week**.  
 
 ## Orders template and default orders
 
@@ -22,7 +21,7 @@ They are also included in the computer report (CR).
 The normal report (NR) always only contains the first long default order.  
 So you can't see all the default orders there.
 
-All [long orders][short-and-long-orders] are normally included in a unit's default orders.
+All [long orders][short-and-long-orders-id] are normally included in a unit's default orders.
 Exceptions are `ATTACK`, `FOLLOW` and `MOVE`.  
 
 In addition, all [`//`][cmd-comment-with-slashes-id] and all orders beginning with `@` are adopted.

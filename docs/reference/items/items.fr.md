@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: objets
 ---
 
 [](){ #items-fr-id }

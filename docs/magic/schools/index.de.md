@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: magiegebiete
 ---
 
 [](){ #schools-of-magic-de-id }
@@ -26,7 +25,7 @@ Die Grenzen verschwimmen..."
 
 Fragment aus dem Buch der Zeiten, abgefasst in Althochelfisch, Alter unbekannt, Herkunft unbekannt, Verbleib des Originals unbekannt, keine Kopien bekannt, Übersetzung des Fragments durch Rehlan Staubnix, Bibliothekar in der Abteilung für esoterische Schriften, Bibliothek der Akademie von Xontormia.  
 
-Hier findet man eine Liste aller [Illaunzauber][illaunzauber].
+Hier findet man eine Liste aller [Illaunzauber][illaun-spells-de-id].
 
 ## Tybied
 
@@ -45,7 +44,7 @@ Was dann, hmm, wie ich zugeben muß, auch in der, hmm, Praxis ganz nützlich sei
 
 Aus einer Vorlesung vor Anfängerstudenten, Feoral Birnkern, Dozent für theoretische Magie, Akademie von Thall.
 
-Hier findet man eine Liste aller [Tybiedzauber][tybiedzauber].
+Hier findet man eine Liste aller [Tybiedzauber][tybied-spells-de-id].
 
 ## Cerddor
 
@@ -66,7 +65,7 @@ Seine rechte Gesichtshälfte verunstaltete eine tiefe Narbe, der Treffer einer K
 Auch er schien von der Stimme des Sängers gefangengenommen, und einen Moment erschien es der Elfe, als würde die Narbe im Gesicht des alten Mannes verblassen und neues Leben durch seine graue Haut pulsieren.
 </div>
 
-Hier findet man eine Liste aller [Cerddorzauber][cerddorzauber].
+Hier findet man eine Liste aller [Cerddorzauber][cerddor-spells-de-id].
 
 ## Gwyrrd
 
@@ -91,7 +90,7 @@ Die Magierin rief arkane Worte, laut hinaus in den Wald.
 Draiocheans und Llyfrs Herzen schlugen schneller, und er ergriff zaghaft ihre Hand, als etwas Uraltes und Großes die beiden packte und in die Luft erhob...
 </div>
 
-Hier findet man eine Liste aller [Gwyrrdzauber][gwyrrdzauber].
+Hier findet man eine Liste aller [Gwyrrdzauber][gwyrrd-spells-de-id].
 
 [](){ #draig-de-id }
 
@@ -112,8 +111,8 @@ Wisse denn, daß das Draig keine Diener braucht, denn das Draig war am Anfang, u
 
 Prophezeiung Igjarjuks, eines der Ältesten der Wyrme, auf seinem Totenlager nach der Schlacht von Melvaunt, zu Casandra, Meisterdiebin des Clans der Todesfalken  
 
-Hier findet man eine Liste aller [Draigzauber][draigzauber].
+Hier findet man eine Liste aller [Draigzauber][draig-spells-de-id].
 
-Weiterlesen: [Zauberliste E2][zauberliste].
+Weiterlesen: [Zauberliste E2][list-of-spells-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Magiegebiete&oldid=16305] -->

@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-carry
 ---
 
 [](){ #cmd-carry-id }
 
 # `CARRY`
 
-*`RIDE` is a [long order][short-and-long-orders].*  
+*`RIDE` is a [long order][short-and-long-orders-id].*  
 *`CARRY` is short, but of course only makes sense if the unit executes a (long) movement order.*  
 
 **`RIDE <unit-id>`**  
@@ -37,8 +36,8 @@ PARTEI 300:
 
 Restrictive rules:
 
-- [Aquarians][aquarians] cannot transport other races when [swimming][swimming], nor can they take horses or chariots with them
-- [Insects][insects] can also be transported by means of `CARRY`, but cannot be brought into or through a glacier
+- [Aquarians][aquarians-id] cannot transport other races when [swimming][swimming-id], nor can they take horses or chariots with them
+- [Insects][insects-id] can also be transported by means of `CARRY`, but cannot be brought into or through a glacier
 
 ## See also
 

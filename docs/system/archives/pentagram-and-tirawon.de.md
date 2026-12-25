@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: pentagramm-und-tirawon
 ---
+
+[](){ #pentagram-and-tirawon-de-id }
 
 # Pentagramm und Tirawon
 

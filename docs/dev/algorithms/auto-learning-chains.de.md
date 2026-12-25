@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: automatisierung-lernketten
 ---
 
 [](){ #automation-of-learning-chains-de-id }

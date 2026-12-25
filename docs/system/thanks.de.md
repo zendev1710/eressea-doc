@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: danksagung
 ---
 
 [](){ #thanks-de-id }

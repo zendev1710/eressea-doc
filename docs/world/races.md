@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: races
 ---
 
 [](){ #races-id }
@@ -22,8 +21,8 @@ Demons are cruel and unpredictable. They devour the local peasants and always su
 **Attention!** Demons are extremely unsuitable for inexperienced Eressea players!
 
 - Volatility: All skills with at least one skill level (before racial malus) have a 25% chance of shifting. The skill can lose up to 3 weeks of learning (40%), or rise up to 3 weeks of learning (60%). No skill can ever fall below level 0.
-- Infernal Hunger: Demons eat peasants every turn. Demons that do not receive food (not enough peasants) lose hit points and are subject to skill reduction according to the normal [starvation rule][starvation].
-- Ethereal Creature: Demons are not [recruited][recruiting] from the peasant population (they aren't deducted from the peasant pool). However, the normal recruitment limits still apply for balance reasons.
+- Infernal Hunger: Demons eat peasants every turn. Demons that do not receive food (not enough peasants) lose hit points and are subject to skill reduction according to the normal [starvation rule][starvation-id].
+- Ethereal Creature: Demons are not [recruited][recruiting-id] from the peasant population (they aren't deducted from the peasant pool). However, the normal recruitment limits still apply for balance reasons.
 - Ethereal Creature: When a demon unit gives away men with [`GIVE 0`][cmd-give-id], these people are not added to the peasant population in the region.
 - Intrinsic Disguise: Demons can [change their appearance][cmd-hide-id] to become that of any other player race.
 - Panic: In close combat, taking a hit from a demon causes panic in the victim. The person receives a modifier of −1 to all combat skills (not the unit).
@@ -35,12 +34,12 @@ Demons are cruel and unpredictable. They devour the local peasants and always su
 
 The magical people of the faery kingdom aren't built for heavy labour, but they have a knack for nature as well as hidden things, and their archers are almost as feared as their mages.
 
-- Green Thumb: Each elf (up to 1/8 of the [region's maximum][world] working population, e.g. 250 in a swamp) increases the chance of a tree (including mallorn trees) to drop a seed in a summer or autumn week. This can make quite a difference depending on the number of elves.
+- Green Thumb: Each elf (up to 1/8 of the [region's maximum][world-id] working population, e.g. 250 in a swamp) increases the chance of a tree (including mallorn trees) to drop a seed in a summer or autumn week. This can make quite a difference depending on the number of elves.
 - Forest Dwellers: In forest regions, elves have a skill bonus of +1 to stealth and perception, and +2 to tactics.
 - Mages: Elf factions can have 1 additional [mages][magic-id], allowing them to have a maximum of 6.
 - Elf mages regenerate aura 25% faster.
 - Expert Archers: Elves cause 1 additional damage point when using bows.
-- Only elves can build [elven bows][weapons-summary-table].
+- Only elves can build [elven bows][weapons-summary-table-id].
 
 [](){ #goblins-id }
 
@@ -60,8 +59,8 @@ Goblins are small and weak on their own; they prefer to rely on cunning or super
 
 Halflings are small fellows with hairy feet. They are good traders and know how to entertain the peasants. They are good builders, but prefer to leave horses and [ships][ships-id] to others. Weaponry is not one of their strengths.
 
-- Halflings who try to [flee][fleeing] in a fight have a basic chance of 50% (all other races 25%). The maximum chance for them is 90% (otherwise 75%, see [`COMBAT FLEE`][cmd-combat-id]).
-- Dragonslayers: Halflings get a +5 bonus on attack and damage when fighting against [Dragons][known-dragons].
+- Halflings who try to [flee][fleeing-id] in a fight have a basic chance of 50% (all other races 25%). The maximum chance for them is 90% (otherwise 75%, see [`COMBAT FLEE`][cmd-combat-id]).
+- Dragonslayers: Halflings get a +5 bonus on attack and damage when fighting against [Dragons][known-dragons-id].
 - Always Hungry : Halflings suffer more damage from starvation than other races (between 8 and 17 hit points (1d10+7)).
 
 [](){ #insects-id }
@@ -73,9 +72,9 @@ Most insect warriors live in organized hives. They hate the cold and prefer the 
 **Attention!** Insects are not very suitable for inexperienced Eressea players!
 
 - Cold Blooded: In deserts and swamps, insects get +1 on all skills they still have at least at 1, in mountains and glaciers they get -1.
-- Summer Creatures: Insects cannot enter glaciers and cannot be recruited there. Insects that nevertheless enter a glacier lose hit points and suffer skill halving according to the normal [starvation][starvation] rule.
-- Hibernation: During the winter months of hearth fire, icewind and snowbane, insects can only recruit in deserts. However, [alchemists][skill-alchemy-id] can [produce][make-potions-id] a [potion of nest warmth][potion-of-nest-warmth] that makes recruitment in other terrains possible.
-- Carapace armour: Insects are protected by their natural armour. This natural armour will be halved if the insects are wearing additional armour. (see this [combat table][races-and-their-characteristics]).
+- Summer Creatures: Insects cannot enter glaciers and cannot be recruited there. Insects that nevertheless enter a glacier lose hit points and suffer skill halving according to the normal [starvation][starvation-id] rule.
+- Hibernation: During the winter months of hearth fire, icewind and snowbane, insects can only recruit in deserts. However, [alchemists][skill-alchemy-id] can [produce][make-potions-id] a [potion of nest warmth][potions-potion-of-nest-warmth-id] that makes recruitment in other terrains possible.
+- Carapace armour: Insects are protected by their natural armour. This natural armour will be halved if the insects are wearing additional armour. (see this [combat table][races-and-their-characteristics-id]).
 - Tacticians: Insects get a bonus on the [tactics][skill-tactics-id] skill when appearing in large numbers. An insect tactician gets (log<sub>10</sub> (amount of fighters in their army)) - 1 to their tactics skill. This can also result in a penalty if there are very few fighters!  
   Mind that fighters in different [groups][cmd-group-id] usually appear in different armies!
 - Nomad Traders: Insects can [trade][silver-trade-id]  in deserts and swamps without needing castles.
@@ -96,8 +95,8 @@ Known for their enhanced senses, the cat people are excellent spies and master g
 
 Aquarians are at home in the water, but they feel uncomfortable in the mountains. They build and drive ships as easily as they were building blocks, while other tasks do not come to them so naturally.
 
-- Expert Sailors: All ships commanded by an Aquarian captain belonging to an Aquarian faction [move][movement] by 1 extra region per week.
-- Sea dwellers: Aquarians can issue [long orders][orders] while on a ship sailing on the ocean. Attention, this has some implicit consequences: for example, aquarians on a ship in an ocean region adjacent to a land region can move to the land region, see [swimming][swimming].
+- Expert Sailors: All ships commanded by an Aquarian captain belonging to an Aquarian faction [move][movement-id] by 1 extra region per week.
+- Sea dwellers: Aquarians can issue [long orders][orders-id] while on a ship sailing on the ocean. Attention, this has some implicit consequences: for example, aquarians on a ship in an ocean region adjacent to a land region can move to the land region, see [swimming][swimming-id].
 - Fishermen: Up to 100 aquarians per ocean region can earn 10 silver each per turn with the [`WORK`][cmd-work-id] order.
 
 [](){ #humans-id }
@@ -106,7 +105,7 @@ Aquarians are at home in the water, but they feel uncomfortable in the mountains
 
 Humans can do a bit of everything. They don't have any really bad skills, but they don't really excel at anything either. They can therefore make up for the weaknesses of their allies, even though they have no specialization.
 
-- Migrants: Human factions are the only ones who are allowed to have people of another race in their ranks, although mixing different races in one unit is not possible. However they cannot recruit these themselves, but must [get them][cmd-give-id] from other factions. There are no migrants with [expensive skills][skills] like magic, alchemy, herbalism, espionage, or tactics.
+- Migrants: Human factions are the only ones who are allowed to have people of another race in their ranks, although mixing different races in one unit is not possible. However they cannot recruit these themselves, but must [get them][cmd-give-id] from other factions. There are no migrants with [expensive skills][skills-id] like magic, alchemy, herbalism, espionage, or tactics.
 
 The number of migrants is calculated as the following:
 
@@ -153,7 +152,7 @@ These walking boulders are among the strongest creatures of Eressea. They love t
 
 - Heavy Weights: Trolls are strong and they can lift up to 10.8 lbs, but they also weigh 20 lbs, twice as much as other races.
 - Foot Soldiers: While technically trolls can ride, there is no troll cavalry, and thus no bonus for riding in combat (This has no effect on the transport of goods and the movement speed of mounted trolls).
-- Quarrying: Only 75% of the stones [quarried][about-mining] by trolls are subtracted from the amount of stones available in a region. This effect is cumulative with a [quarry][buildings-quarry-id].
+- Quarrying: Only 75% of the stones [quarried][about-mining-id] by trolls are subtracted from the amount of stones available in a region. This effect is cumulative with a [quarry][buildings-quarry-id].
 - The enemy's cavalry only gets a +1 bonus against trolls instead of the normal +2.
 - Horsepower: Trolls are the only race able to use carts without horses. Four trolls can pull a cart, making them less dependent on horses, but they can only move one region (without a road). This is explained with the [`RIDE`][cmd-ride-id] order.
 - Unarmed Combat: Unarmed trolls cause 2−6 points of damage.
@@ -165,7 +164,7 @@ These walking boulders are among the strongest creatures of Eressea. They love t
 
 Their homes are the mountains, their weapons are famous, and their fortresses are known for their strength. However, they treat magic and horses with equal scepticism, and their sailing skills are among the worst in the world.
 
-- Efficient Miners: Dwarves are efficient miners. Fore every 5 iron mined by them, only 3 are subtracted in a region, or only 60%. This effect can be combined with that of a mine, dramatically increasing the output of a mountain (see [mine][buildings-mine-id] and [mining][about-mining]).
+- Efficient Miners: Dwarves are efficient miners. Fore every 5 iron mined by them, only 3 are subtracted in a region, or only 60%. This effect can be combined with that of a mine, dramatically increasing the output of a mountain (see [mine][buildings-mine-id] and [mining][about-mining-id]).
 - Mountain Dwellers: In mountains, glaciers and ice bergs, dwarves get +1 to their [tactics][skill-tactics-id] skill.
 - Dwarves [mages][magic-id] regenerate aura 50% slower.
 

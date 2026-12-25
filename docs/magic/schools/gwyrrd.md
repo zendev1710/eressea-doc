@@ -1,13 +1,14 @@
 ---
 # cSpell:locale en-GB
-alias: gwyrrd-spells
 ---
+
+[](){ #gwyrrd-spells-id }
 
 # Gwyrrd spells
 
 ## Level 1
 
-### Create [Stone Golems][stone-golem]
+### Create [Stone Golems][stone-golem-id]
 
 <div class="lore-dialogue">
 "Moisten a gap-free block of fine crystalline rock with a vial of the water of life until it has been completely absorbed into the rock.
@@ -18,9 +19,9 @@ Then you direct your strength towards the fine aura of life that is forming and 
     Each golem has a 10 percent chance of turning to dust each round.  
     If you give the golems the `MAKE CASTLE` or `MAKE STREET` orders, 4 stones are placed per golem and the golem dissolves.
 
-|                           Components                            | Lvl |  Type  | Rank | Ship | Dist. |
-|:---------------------------------------------------------------:|:---:|:------:|:----:|:----:|:-----:|
-| 2 x T aura, T [stones][stone], 1 [water of life][water-of-life] |  1  | Normal |  4   |      |       |
+|                                  Components                                   |  Lvl  |   Type   |  Rank  |  Ship  |  Dist.  |
+| :---------------------------------------------------------------------------: | :---: | :------: | :----: | :----: | :-----: |
+| 2 x T aura, T [stones][stone-id], 1 [water of life][potions-water-of-life-id] |   1   |  Normal  |   4    |        |         |
 
 `CAST [LEVEL n] "Create Stone Golems"`  
 
@@ -50,15 +51,15 @@ Then you direct your strength towards the fine aura of life that is forming and 
 
 ## Level 2
 
-### Create [Iron Golems][iron-golem]
+### Create [Iron Golems][iron-golem-id]
 
 :   The more power the mage invests, the more golems can be created.  
     Each golem has a 15 percent chance of turning to dust each round.  
     If you give the golems the order `MAKE  SWORD/CLAYMORE` or `MAKE Shield/CHAIN​​​MAIL/PLATEMAIL`, 4 iron bars are installed per golem and the golem dissolves.
 
-|                          Components                           | Lvl |  Type  | Rank | Ship | Dist. |
-|:-------------------------------------------------------------:|:---:|:------:|:----:|:----:|:-----:|
-| 2 x T aura, T [irons][iron], 1 [water of life][water-of-life] |  2  | Normal |  4   |      |       |
+|                                 Components                                  |  Lvl  |   Type   |  Rank  |  Ship  |  Dist.  |
+| :-------------------------------------------------------------------------: | :---: | :------: | :----: | :----: | :-----: |
+| 2 x T aura, T [irons][iron-id], 1 [water of life][potions-water-of-life-id] |   2   |  Normal  |   4    |        |         |
 
 `CAST [LEVEL n] "Create Iron Golems"`  
 
@@ -66,15 +67,15 @@ Then you direct your strength towards the fine aura of life that is forming and 
 
 :   Where previously only a tree could sprout from a stick, every branch now sprouts roots.
 
-|                          Components                          | Lvl |  Type  | Rank | Ship |            Dist.             |
-|:------------------------------------------------------------:|:---:|:------:|:----:|:----:|:----------------------------:|
-| 4 x T aura, T [wood][wood], 1 [water of life][water-of-life] |  2  | Normal |  5   |      | :material-check:{ .success } |
+|                                 Components                                 |  Lvl  |   Type   |  Rank  |  Ship  |             Dist.              |
+| :------------------------------------------------------------------------: | :---: | :------: | :----: | :----: | :----------------------------: |
+| 4 x T aura, T [wood][wood-id], 1 [water of life][potions-water-of-life-id] |   2   |  Normal  |   5    |        |  :material-check:{ .success }  |
 
 `CAST [REGION x y] [LEVEL n] "Grove of Oak Trees"`  
 
 ## Level 3
 
-### [Mountain Guardian][mountain-guard]
+### [Mountain Guardian][mountain-guard-id]
 
 :   Creates a guardian spirit that prevents iron and metal mining in glaciers and mountains by non-allied factions (`HELP GUARD`) as long as it guards the region.  
     The mountain guardian is bound to the location of the summoning.
@@ -134,9 +135,9 @@ Then you direct your strength towards the fine aura of life that is forming and 
     Even swamps and glaciers can be enchanted this way.  
     The more power the mage puts into the spell, the longer the road lasts.
 
-|                Components                | Lvl |  Type  | Rank |             Ship             |            Dist.             |
-|:----------------------------------------:|:---:|:------:|:----:|:----------------------------:|:----------------------------:|
-| T aura, 1 [stone][stone], 1 [wood][wood] |  4  | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
+|                   Components                   |  Lvl  |   Type   |  Rank  |              Ship              |             Dist.              |
+| :--------------------------------------------: | :---: | :------: | :----: | :----------------------------: | :----------------------------: |
+| T aura, 1 [stone][stone-id], 1 [wood][wood-id] |   4   |  Normal  |   5    |  :material-check:{ .success }  |  :material-check:{ .success }  |
 
 `CAST [REGION x y] [LEVEL n] "Magic Path"`  
 
@@ -145,9 +146,9 @@ Then you direct your strength towards the fine aura of life that is forming and 
 :   This ritual greatly increases the effect of the potion.  
     Now every branch becomes a mallorn tree where before only one could be grown from a log.
 
-|                              Components                               | Lvl |  Type  | Rank | Ship |            Dist.             |
-|:---------------------------------------------------------------------:|:---:|:------:|:----:|:----:|:----------------------------:|
-| 6 x T aura, T [mallorn][mallorn-id], 1 [water of life][water-of-life] |  4  | Normal |  5   |      | :material-check:{ .success } |
+|                                    Components                                    |  Lvl  |   Type   |  Rank  |  Ship  |             Dist.              |
+| :------------------------------------------------------------------------------: | :---: | :------: | :----: | :----: | :----------------------------: |
+| 6 x T aura, T [mallorn][mallorn-id], 1 [water of life][potions-water-of-life-id] |   4   |  Normal  |   5    |        |  :material-check:{ .success }  |
 
 `CAST [REGION x y] [LEVEL n] "Bless Mallorn Logs"`  
 
@@ -190,9 +191,9 @@ Then you direct your strength towards the fine aura of life that is forming and 
 :   The Druid takes some prepared leather, which he cleanses of all unclean spirits in a great ritual of purification, and then binds some small spirits of air and water into the material.  
     He now uses the leather prepared in this way to make a small bag that can better preserve the herbs stored in it.
 
-|                         Components                          | Lvl |  Type  | Rank |             Ship             | Dist. |
-|:-----------------------------------------------------------:|:---:|:------:|:----:|:----------------------------:|:-----:|
-| 30 aura, 1 permanent aura, 1 [water of life][water-of-life] |  5  | Normal |  5   | :material-check:{ .success } |       |
+|                               Components                               |  Lvl  |   Type   |  Rank  |              Ship              |  Dist.  |
+| :--------------------------------------------------------------------: | :---: | :------: | :----: | :----------------------------: | :-----: |
+| 30 aura, 1 permanent aura, 1 [water of life][potions-water-of-life-id] |   5   |  Normal  |   5    |  :material-check:{ .success }  |         |
 
 `CAST "Create A magical Herb Pouch"`
 
@@ -449,9 +450,9 @@ This earthquake will damage all buildings in the region.
 :   This ritual summons a mighty water elemental from the depths of the ocean.  
     The elemental creates an enormous maelstrom which damages any passing ships.
 
-|                    Components                    | Lvl |  Type  | Rank |               Ship               | Dist. |
-|:------------------------------------------------:|:---:|:------:|:----:|:--------------------------------:|:-----:|
-| 200 aura, 1 [sea serpent head][sea-serpent-head] | 15  | Normal |  5   | :material-check:{ .success }[^3] |       |
+|                     Components                      |  Lvl  |   Type   |  Rank  |                Ship                |  Dist.  |
+| :-------------------------------------------------: | :---: | :------: | :----: | :--------------------------------: | :-----: |
+| 200 aura, 1 [sea serpent head][sea-serpent-head-id] |  15   |  Normal  |   5    |  :material-check:{ .success }[^3]  |         |
 
 `CAST "Maelstrom"`  
 
@@ -463,9 +464,9 @@ This earthquake will damage all buildings in the region.
     This forever changes the equilibrium of nature in the region.  
     From this point on only the fierce but strong mallorn trees will grow there.
 
-|                             Components                              | Lvl |  Type  | Rank | Ship |            Dist.             |
-|:-------------------------------------------------------------------:|:---:|:------:|:----:|:----:|:----------------------------:|
-| 250 aura, 10 permanent aura, 1 [pot of toadslime][pot-of-toadslime] | 16  | Normal |  5   |      | :material-check:{ .success } |
+|                               Components                               |  Lvl  |   Type   |  Rank  |  Ship  |             Dist.              |
+| :--------------------------------------------------------------------: | :---: | :------: | :----: | :----: | :----------------------------: |
+| 250 aura, 10 permanent aura, 1 [pot of toadslime][pot-of-toadslime-id] |  16   |  Normal  |   5    |        |  :material-check:{ .success }  |
 
 `CAST [REGION x y] "Roots of Magic"`  
 

@@ -1,7 +1,9 @@
 ---
 # cSpell:locale de
-alias: weihnachten
 ---
+
+[](){ #christmas-de-id }
+
 # Weihnachten
 
 ## Der Weihnachtsgnom

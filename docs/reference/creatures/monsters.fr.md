@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: monstres
 ---
 
 [](){ #monsters-fr-id }
@@ -151,7 +150,7 @@ Dans le monde normal, on ne les rencontre que lorsqu'ils ont été éjectés de 
 
 Les Morts-Vivants constituent la plus grande partie des monstres.  
 
-Ils apparaissent là où les paysans meurent (de [famine][starvation-fr-id] et de maladie, ou victimes de [dragons][known-dragons-fr-id]), ou là où les guerriers tombent au cours d'une [bataille][guerre].  
+Ils apparaissent là où les paysans meurent (de [famine][starvation-fr-id] et de maladie, ou victimes de [dragons][known-dragons-fr-id]), ou là où les guerriers tombent au cours d'une [bataille][war-fr-id].  
 Les Morts-Vivants peuvent acquérir diverses [compétences][skills-fr-id], ce qui les rend plus dangereux.  
 
 Ils peuvent également muter, ce qui les rend nettement plus forts.  
@@ -160,7 +159,7 @@ Au combat, ils possèdent diverses attaques et immunités spéciales.
 Ils peuvent attaquer à mains nues (et sont toujours considérés comme [armés][armed-fr-id]), mais ils peuvent également porter des armes.  
 
 !!! note "Note"
-    Certains [mages][magie] sont capables de contrôler les Morts-Vivants.  
+    Certains [mages][magie-fr-id] sont capables de contrôler les Morts-Vivants.  
 
 À ce jour, sept types de Morts-Vivants sont connus.  
 

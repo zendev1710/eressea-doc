@@ -1,7 +1,9 @@
 ---
 # cSpell:locale fr
-alias: nr-format-fr
 ---
+
+[](){ #nr-format-fr-id }
+
 # Format NR
 
 ## Voir aussi

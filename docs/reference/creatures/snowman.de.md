@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: schneemann
 ---
 
 [](){ #snowman-de-id }

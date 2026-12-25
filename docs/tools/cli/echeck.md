@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: echeck
 ---
 
 [](){ #echeck-id }
@@ -79,7 +78,7 @@ Usage: ./echeck [options] <orders file>
 
 ## See also
 
-- [Send in orders][sending-orders]
+- [Send in orders][sending-orders-id]
 
 ## External links and downloads
 

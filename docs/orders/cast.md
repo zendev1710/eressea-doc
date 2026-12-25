@@ -1,20 +1,19 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-cast
 ---
 
 [](){ #cmd-cast-id }
 
 # `CAST`
 
-*[Short order][short-and-long-orders][^1].*  
+*[Short order][short-and-long-orders-id][^1].*  
 
 **`CAST`**` [REGION `*`x`*` `*`y`*`] [LEVEL`*`nr`*`] "`*`Spell`*`" [`*`parameter`*`] ...`
 
 With this order, a mage unit will attempt to cast the named spell.  
 
 Please note that the REGION and LEVEL modifiers do not apply to every spell.
-REGION can only be used with [ranged spells][ranged-spells], and LEVEL only makes sense with variable [cost][components] spells.
+REGION can only be used with [ranged spells][ranged-spells-id], and LEVEL only makes sense with variable [cost][components-id] spells.
 
 !!! note
     Some spells have additional parameters.

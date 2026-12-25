@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: routes
 ---
 
 
@@ -24,7 +23,7 @@ Pour construire des routes, il faut un niveau minimum de 1 en [construction de r
 et on peut augmenter la route d'une pierre par niveau en construction de routes (et par personne dans l'unité).  
 
 Le tableau suivant indique combien de pierres sont nécessaires par direction.  
-De plus, certaines régions sont tellement inhospitalières qu'il faut au préalable construire un [bâtiment][batiments-speciaux].  
+De plus, certaines régions sont tellement inhospitalières qu'il faut au préalable construire un [bâtiment][other-buildings-fr-id].  
 Celui-ci doit fonctionner au moment de la construction, c'est-à-dire qu'il doit être terminé et que son entretien doit être payé.  
 La route terminée fonctionne même sans que l'entretien soit payé.  
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-follow-fr
 ---
 
 [](){ #cmd-follow-fr-id }
@@ -53,7 +52,7 @@ Seul le premier est toujours exécuté.
 
 ## Voir aussi
 
-- [Déplacements][deplacements]
+- [Déplacements][movement-fr-id]
 - [`MOVE`][cmd-move-fr-id]
 - [`ROUTE`][cmd-route-fr-id]
 - [`RIDE`][cmd-ride-fr-id]

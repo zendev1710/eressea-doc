@@ -1,7 +1,9 @@
 ---
 # cSpell:locale de
-alias: zugvorlage
 ---
+
+[](){ #move-template-de-id }
+
 # Zugvorlage
 
 <!-- TODO: TO BE WRITTEN -->

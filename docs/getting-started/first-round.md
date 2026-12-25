@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: first-round
 ---
 
 [](){ #first-round-id }
@@ -249,7 +248,7 @@ NEXT
 
 - Another one [Eressea Tutorial] (currently only in German)
 
-Continue reading: [puppy protection][puppy-protection].
+Continue reading: [puppy protection][puppy-protection-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Der\_erste\_Zug&oldid=7430] -->
 

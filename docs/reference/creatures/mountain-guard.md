@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: mountain-guard
 ---
 
 [](){ #mountain-guard-id }

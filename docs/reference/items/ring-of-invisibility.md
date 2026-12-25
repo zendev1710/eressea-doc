@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: ring-of-invisibility
 ---
 
 [](){ #ring-of-invisibility-id }

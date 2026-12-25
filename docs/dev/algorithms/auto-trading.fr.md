@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: commerce-automatise
 ---
 
 [](){ #trading-automation-fr-id }

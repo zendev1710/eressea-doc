@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: ereignisse
 ---
+
+[](){ #events-de-id }
 
 # Ereignisse
 
@@ -16,7 +17,7 @@ alias: ereignisse
 Bauern sind in der Lage von Region zu Region zu wandern.  
 Sie tun das aus unterschiedlichen Gründen, die sich in der Geschichte Eressea immer mal änderten:
 
-- Bauern fliehen vor [Monstern][monster]. Tauchen Monster in einer Region auf, so vertreiben diese jede Woche einige Bauern. Die Anzahl der vertriebenen Bauern hängt von Art und Anzahl der Monster ab. Auch von Spielern beschworene Monster können Bauern vertreiben.
+- Bauern fliehen vor [Monstern][monsters-de-id]. Tauchen Monster in einer Region auf, so vertreiben diese jede Woche einige Bauern. Die Anzahl der vertriebenen Bauern hängt von Art und Anzahl der Monster ab. Auch von Spielern beschworene Monster können Bauern vertreiben.
 - Bauern wandern aus wegen Überbevölkerung. Gibt es in einer Region mehr Bauern als [Arbeitsplätze][cmd-work-de-id], so wandert ein Teil der Arbeitslosen in die Nachbarregionen aus. Dieses Feature war in der Vergangenheit nicht immer aktiv, scheint es zur Zeit aber zu sein.
 - Bauern wandern aus wegen Armut. Bauern wanderten in der Vergangenheit ab, wenn es in einer Region zu wenig Regionssilber gab, oder wenn zu viele [Steuern eingetrieben][collecting-taxes-de-id] wurden. Dieses Feature ist (vermutlich) zur Zeit nicht aktiv.
 

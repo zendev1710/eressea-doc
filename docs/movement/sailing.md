@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: sailing
 ---
 
 [](){ #sailing-id }
@@ -11,8 +10,8 @@ You can leave your island only with [ships][ships-id] and, for example, open up 
 With a ship it is possible to move up to 7 regions, even more than 7 regions with the help of aquarians or with magic.
 
 All ships larger than a boat (including longboats) can only dock in plains and forests.  
-All other types of region (e.g. mountains, highlands, swamps, etc.) require an [Harbour][harbour] for ships to dock.  
-If a ship tries to dock in an unsuitable region, it suffers [damages][damage-to-ships].  
+All other types of region (e.g. mountains, highlands, swamps, etc.) require an [Harbour][buildings-harbour-id] for ships to dock.  
+If a ship tries to dock in an unsuitable region, it suffers [damages][damage-to-ships-id].  
 However, ships can set sail from anywhere, so you can build ships in any coastal region and launch them.
 
 Ships cannot pass directly from one coast to a neighbouring coastal region without first sailing on an ocean region.  
@@ -40,14 +39,14 @@ Ships piloted by a unit of aquarians from an aquarian faction (migrant aquarians
 
 <div class="sortable" markdown="1">
 
-| Type                        | Range | Capacity | Captain / Crew | Shipcraft lvl | Qty of wood |
-|-----------------------------|:-----:|---------:|---------------:|:-------------:|------------:|
-| [Boat][boat]                |   2   |       50 |        1 /   2 |       1       |           5 |
-| [Longboat][longboat-id]     |   3   |      500 |        1 /  10 |       1       |          50 |
-| [Dragonship][dragonship-id] | 5[^1] |     1000 |        2 /  50 |       2       |         100 |
-| [Caravel][caravel-id]       |   5   |     3000 |        3 /  30 |       3       |         250 |
-| [Trireme][trireme-id]       |   7   |     2000 |        4 / 120 |       4       |         200 |
-| [Galleon][galleon-id]       |   5   |    20000 |    5 / 250[^2] |       5       |        2000 |
+| Type                          |  Range  |   Capacity |   Captain / Crew |  Shipcraft lvl  |   Qty of wood |
+| ----------------------------- | :-----: | ---------: | ---------------: | :-------------: | ------------: |
+| [Boat][boat-id]               |    2    |         50 |          1 /   2 |        1        |             5 |
+| [Longboat][longboat-id]       |    3    |        500 |          1 /  10 |        1        |            50 |
+| [Dragonship][dragonship-id]   |  5[^1]  |       1000 |          2 /  50 |        2        |           100 |
+| [Caravel][caravel-id]         |    5    |       3000 |          3 /  30 |        3        |           250 |
+| [Trireme][trireme-id]         |    7    |       2000 |          4 / 120 |        4        |           200 |
+| [Galleon][galleon-id]         |    5    |      20000 |      5 / 250[^2] |        5        |          2000 |
 
 </div>
 
@@ -62,7 +61,7 @@ Dragonship Range.
 
 If a ship does not have a sufficient crew, it cannot set sail.  
 If this happens at sea (for example due to combat or units starving for lack of money), it drifts until it reaches a coastal region.  
-It then suffers [damages][damage-to-ships] every turn, so that it quickly sinks.
+It then suffers [damages][damage-to-ships-id] every turn, so that it quickly sinks.
 
 The total weight of all units on a ship, including the weight of horses, carts, persons and of course all goods and silver of the units, must be able to be transported by the ship.  
 If this is not the case, or is no longer the case, the ship cannot sail.  
@@ -72,7 +71,7 @@ Ships capacities are shown in the table above and are always displayed in the re
 See also :
 
 - [Items and their weights][items-id]
-- [Weights and Capacities of persons according to their race][travel-by-land-or-by-sea]
+- [Weights and Capacities of persons according to their race][travel-by-land-or-by-sea-id]
 
 It is possible to group together several ships in a [convoy][convoy-id].  
 Details are described in the chapter on [ships][ships-id].
@@ -94,7 +93,7 @@ This also applies to [`RIDE`][cmd-ride-id] and [`CARRY`][cmd-carry-id].
 
 ## Swimming
 
-[Aquarians][aquarians] in a ship can swim from an ocean region onto a directly adjacent land region (with the `MOVE` order), but the reverse is not true.  
+[Aquarians][aquarians-id] in a ship can swim from an ocean region onto a directly adjacent land region (with the `MOVE` order), but the reverse is not true.  
 Aquarians can not swim from a land region onto any ocean region.  
 This works only if the unit isn’t overloaded.  
 Swimming aquarians can carry items, but not horses.  
@@ -120,7 +119,7 @@ If the damage exceeds 100%, the ship will sink with all units on board.
 
 The following events will damage a ship :
 
-- The ship was involved in a fight : 0%-20% damage (see [Battle on ship][combat-on-and-with-ships])
+- The ship was involved in a fight : 0%-20% damage (see [Battle on ship][combat-on-and-with-ships-id])
 - The ship was harmed by a spell, up to 90% damage.
 - A tidal wave damages the ship, 50% damage.
 - if the ship hits reefs, it suffers 10% damage (hitting reefs: attempting to dock in an unsuitable region)
@@ -141,7 +140,7 @@ Ships travel over coasts (ocean hexes with at least one adjacent land hex) or ov
 
 ## See also
 
-- [Movement][movement]
+- [Movement][movement-id]
 - [Ships][ships-id]
 
 Continue reading: [production][production-id].

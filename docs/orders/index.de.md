@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: befehl
 ---
 
 [](){ #orders-de-id }
@@ -111,7 +110,7 @@ Die langen Befehle sind:
 - [ZERSTÖRE][cmd-destroy-de-id],
 - [`ZUECHTE`][cmd-grow-de-id]
 
-Alle anderen Befehle sind kurze Befehle ([Kurzbeschreibung][kurzbeschreibung] aller Befehle).  
+Alle anderen Befehle sind kurze Befehle ([Kurzbeschreibung][list-of-orders-de-id] aller Befehle).  
 
 Du kannst beliebig viele kurze Befehle pro Einheit eingeben.  
 Eine Einheit kann in der Regel nur einen langen Befehl haben.  
@@ -172,10 +171,10 @@ Das birgt natürlich das Risiko, dass du Fehler übersiehst, mit denen du nicht 
 
 ## Siehe auch
 
-- [Befehlsreihenfolge][befehlsreihenfolge]
-- [Kurzbeschreibung][kurzbeschreibung]
+- [Befehlsreihenfolge][orders-sequence-de-id]
+- [Kurzbeschreibung][list-of-orders-de-id]
 - [`DEFAULT`][cmd-default-de-id]
 
-Weiterlesen: [Befehlsreihenfolge][befehlsreihenfolge].
+Weiterlesen: [Befehlsreihenfolge][orders-sequence-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Befehl&oldid=16787] -->

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-default-fr
 ---
 
 [](){ #cmd-default-fr-id }
@@ -9,7 +8,7 @@ alias: cmd-default-fr
 
 **`DEFAULT`**`"`*`order`*`"`  
 
-L'ordre `DEFAULT` définit [l'ordre][ordres] par défaut qu'une unité exécutera **le tour suivant**.  
+L'ordre `DEFAULT` définit [l'ordre][orders-fr-id] par défaut qu'une unité exécutera **le tour suivant**.  
 
 ## Modèle d'ordres et ordres par défaut
 
@@ -200,7 +199,7 @@ Les langages de script tels que [Vorlage][vorlage-fr-id], [`Extended Commands`][
 
 ## Voir aussi
 
-- [Ordres][ordres]
+- [Ordres][orders-fr-id]
 - [Envoi des ordres][sending-orders-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=DEFAULT&oldid=16788] -->

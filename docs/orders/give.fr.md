@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-give-fr
 ---
 
 [](){ #cmd-give-fr-id }
@@ -146,6 +145,6 @@ Plus d'information : [les convois][convoy-fr-id].
 - [`RESERVE`][cmd-reserve-fr-id]
 - [La réserve d'objets][items-pool-fr-id]
 - [Les bateaux][ships-fr-id]
-- [Les bâtiments][batiments]
+- [Les bâtiments][buildings-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=GIVE/fr&oldid=15993] -->

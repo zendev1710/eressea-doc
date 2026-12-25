@@ -1,7 +1,9 @@
 ---
 # cSpell:locale de
-alias: wochenbericht
 ---
+
+[](){ #weekly-report-de-id }
+
 # Wochenbericht
 
 Der Wochenbericht ist eine kleine Statistik für Eressea.  

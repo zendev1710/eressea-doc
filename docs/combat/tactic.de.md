@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: taktik
 ---
 
 [](){ #tactics-de-id }

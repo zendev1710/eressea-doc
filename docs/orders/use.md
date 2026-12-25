@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-use
 ---
 
 [](){ #cmd-use-id }
@@ -11,7 +10,7 @@ alias: cmd-use
 **`USE`**`[`*`<amount>`*`] "`*`<Item>`*`" [...]`  
 
 Use the indicated alchemical potion.  
-The unit number may only be specified for [duncebun][duncebun].  
+The unit number may only be specified for [duncebun][potions-duncebun-id].  
 Without specifying an amount, only one potion is used.  
 You can use a potion multiple times to extend the effects to more than 10 people or to increase the number of weeks the effect lasts.  
 For **duncebun**, the **duration** is limited to **10 weeks** per person.

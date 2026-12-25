@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: christmas
 ---
 
 [](){ #christmas-id }
@@ -28,6 +27,6 @@ Here is a small overview of the Christmas presents of the last few years:
 - 2002 -- Round 314 --a snowball or a [snowman][snowman-id]
 - 2004 -- Round 407 --a [solar sail][solar-sail-id]
 - 2005 -- Round 454 --a vial of [stardust][stardust-id]
-- 2006 -- Round 504 --a wonderfully decorated [christmas tree][christmas-tree]
+- 2006 -- Round 504 --a wonderfully decorated [christmas tree][christmas-tree-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Weihnachten&oldid=4853] -->

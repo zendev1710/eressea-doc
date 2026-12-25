@@ -71,7 +71,7 @@ Learning espionage costs 100 silver per person per week.
 
 ## Forestry
 
-Felling trees to make wood or mallorn (see [resources][deep-in-the-forest]).
+Felling trees to make wood or mallorn (see [resources][deep-in-the-forest-id]).
 
 [](){ #skill-herbalism-id }
 
@@ -133,13 +133,13 @@ With a polearm (spear, mallorn spear, lance, mallorn lance, halberd): fight. Wit
 
 Produce stones and catapult ammunition (with at least level 3). One stone can be made per person and skill level.
 
-Note that deposits are limited by level (see [resources][about-mining]). You can only see the number of stones in the top layer. If there are no stones in the layer (skill level \* 2), you can't see anything.
+Note that deposits are limited by level (see [resources][about-mining-id]). You can only see the number of stones in the top layer. If there are no stones in the layer (skill level \* 2), you can't see anything.
 
 [](){ #skill-riding-id }
 
 ## Riding
 
-With a [horse][horse-and-carriage]: Starting from riding 1 faster movement; starting from riding 2 you may get the cavalry bonus in combat. Walk with (4 x riding level) + 1 horses or ride with (2 x riding level) horses.
+With a [horse][horse-and-carriage-id]: Starting from riding 1 faster movement; starting from riding 2 you may get the cavalry bonus in combat. Walk with (4 x riding level) + 1 horses or ride with (2 x riding level) horses.
 
 [](){ #skill-roadwork-id }
 
@@ -171,16 +171,16 @@ The unit is always cloaked and only visible to units with the same or greater pe
 
 ## [Tactics][tactics-id]
 
-In combat, the side with the best tactician has extra attacks (see [mustering][to-arms]). Learning costs 200 silver per person.
+In combat, the side with the best tactician has extra attacks (see [mustering][to-arms-id]). Learning costs 200 silver per person.
 
 [](){ #skill-taming-id }
 
 ## Taming
 
-This skill is required to get [horses][horse-and-carriage]. It can be used in two ways:
+This skill is required to get [horses][horse-and-carriage-id]. It can be used in two ways:
 
 - With [`MAKE SEEDS`][cmd-make-id]`[`*`amount`*`] horse` a unit captures horses present in the region, at a rate of one horse per person and per level of taming skill.
-- With [`GROW HORSES`][cmd-grow-id] you can reproduce horses from existing horses, but you must be in a [stable][stable].
+- With [`GROW HORSES`][cmd-grow-id] you can reproduce horses from existing horses, but you must be in a [stable][buildings-stable-id].
 
 [](){ #skill-taxation-id }
 

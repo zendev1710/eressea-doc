@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: schiff
 ---
 
 [](){ #ships-de-id }
@@ -159,7 +158,7 @@ GIB 123 ALLES PERSONEN
 
 ## Siehe auch
 
-- [Schiffsreise][reisen]
+- [Schiffsreise][movement-de-id]
 - [GIB][cmd-give-de-id]
 
 Weiterlesen: [Gebäude][buildings-de-id].

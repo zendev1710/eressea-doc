@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: optimierung-wegfindung
 ---
 
 [](){ #pathfinding-optimisation-de-id }

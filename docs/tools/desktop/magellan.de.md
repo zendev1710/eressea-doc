@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: magellan-de
 ---
 
 [](){ #magellan-de-id }
@@ -30,7 +29,7 @@ Magellan ist ein vollständiger Client für Eressea. Man kann damit seine Karte 
 Bugreports und Featurerequests zu Magellan bitte bitte auf unserem [Bugtracker] melden.
 
 Magellan bietet die Möglichkeit, Befehle direkt aus dem Programm zu verschicken.  
-Was dazu gemacht werden muss, abhängig vom Provider, erklärt [Befehle von Magellan verschicken][befehle-von-magellan-verschicken].
+Was dazu gemacht werden muss, abhängig vom Provider, erklärt [Befehle von Magellan verschicken][sending-orders-from-magellan-de-id].
 
 Eine ältere Version von Magellan ("Magellan 1") wird nicht mehr weiterentwickelt.  
 Es hat zwar einen stabilen Zustand erreicht, aber neuere Entwicklungen des Servers sind dort nicht berücksichtigt.  

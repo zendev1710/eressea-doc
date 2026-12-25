@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: antimagic-crystal
 ---
 
 [](){ #antimagic-crystal-id }

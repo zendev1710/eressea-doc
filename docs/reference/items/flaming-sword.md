@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: flaming-sword
 ---
 
 [](){ #flaming-sword-id }

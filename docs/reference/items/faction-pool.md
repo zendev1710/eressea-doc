@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: faction-pool
 ---
 
 [](){ #faction-pool-id }
@@ -21,15 +20,15 @@ However, this information is often vague and you usually have to explore the eff
 Some items that have been placed in the faction pool so far:
 
 - [adamantium][adamantium-id] (on Round 574)
-- [Adamantium plate][adamantium-plate] (on Round 574)
-- [Birthday Cake][birthday-cake] (on Round 487, 20. August 2006, 10 years of Eressea)
-- [Solar Sail][solar-sail] (on Round 407, Christmas 2004)
-- [Stardust][stardust] (on Round 454, Christmas 2005)
-- [Christmas Tree][christmas-tree] (on Round 503, Christmas 2006)
-- [Shell][shell] (receive colonies that reach the mussel plateau for the first time, 11. December 2005)
+- [Adamantium plate][adamantium-plate-id] (on Round 574)
+- [Birthday Cake][birthday-cake-id] (on Round 487, 20. August 2006, 10 years of Eressea)
+- [Solar Sail][solar-sail-id] (on Round 407, Christmas 2004)
+- [Stardust][stardust-id] (on Round 454, Christmas 2005)
+- [Christmas Tree][christmas-tree-id] (on Round 503, Christmas 2006)
+- [Shell][shell-id] (receive colonies that reach the mussel plateau for the first time, 11. December 2005)
 
 !!! note
-    The faction pool should not be confused with the [items pool][items-pool-id] and the [silver pool][the-silver-pool], which virtually contain all of the unit items or silver of a faction in a region.
+    The faction pool should not be confused with the [items pool][items-pool-id] and the [silver pool][the-silver-pool-id], which virtually contain all of the unit items or silver of a faction in a region.
 
 Continue reading: [money][money-id].
 

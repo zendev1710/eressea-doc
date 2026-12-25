@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: production
 ---
 
 [](){ #production-id }
@@ -42,7 +41,7 @@ Lets the unit produce 10 shields, assuming :
 
 `MAKE 3 Boat`  
 
-Does not allow the unit to build three separate [boats][boat].  
+Does not allow the unit to build three separate [boats][boat-id].  
 but it defines only the appropriate amount of wood for the ship mentioned (here 3 out of 5 for one boat)
 
 ## Example 3
@@ -56,7 +55,7 @@ For example, she can use it to create :
 
 ## Example 4
 
-With a [smithy][smithy], people could halve their iron consumption for swords, shields, etc.
+With a [smithy][buildings-smithy-id], people could halve their iron consumption for swords, shields, etc.
 for example they could produce 10 shields from 5 iron.
 
 They also have a **+1 skill bonus** on the weaponsmithing and armoursmithing skills

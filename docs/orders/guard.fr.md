@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-guard-fr
 ---
 
 [](){ #cmd-guard-fr-id }
@@ -69,7 +68,7 @@ La probabilité que l'unité soit stoppée décroît avec :
 ## Particularités
 
 !!! note
-    Les [Monstre][monstres] (ii) sont généralement considérés comme armés en raison de leurs griffes, dents et autres extrémités, même si elles ne portent pas d'arme visible.  
+    Les [Monstre][monsters-fr-id] (ii) sont généralement considérés comme armés en raison de leurs griffes, dents et autres extrémités, même si elles ne portent pas d'arme visible.  
     Cela s'applique également aux monstres invoqués par magie par les joueurs
 
 Au cours des [premieres tours][puppy-protection-fr-id], une faction ne peut pas encore assurer la garde.

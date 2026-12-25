@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-ride
 ---
 
 [](){ #cmd-ride-id }
 
 # `RIDE`
 
-*`RIDE` is a [long order][short-and-long-orders].  
+*`RIDE` is a [long order][short-and-long-orders-id].  
 *`CARRY` is a short one, but of course only makes sense if the unit executes a (long) movement order.*  
 
 **`RIDE`**` `*`unit-id`*  
@@ -35,8 +34,8 @@ Partei 300:
         CONTACT 311
 ```
 
-- [Aquarians][aquarians] cannot transport other races when [swimming][swimming], nor can they take horses or carts with them
-- [Insects][insects] can also be transported using `CARRY`, but cannot be brought into or through a glacier
+- [Aquarians][aquarians-id] cannot transport other races when [swimming][swimming-id], nor can they take horses or carts with them
+- [Insects][insects-id] can also be transported using `CARRY`, but cannot be brought into or through a glacier
 
 ## See also
 

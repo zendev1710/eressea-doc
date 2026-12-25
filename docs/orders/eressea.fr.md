@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-eressea-fr
 ---
 
 [](){ #cmd-eressea-fr-id }

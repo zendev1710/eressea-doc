@@ -14,7 +14,7 @@ Dies funktioniert allerdings nicht immer: ist die Einheit Kapitän eines Schiffs
 Kapitäne müssen ihr Schiff zuerst `VERLASSEN`, alle anderen Segler können sich aber mit `NACH` über Land bewegen und verlassen das Schiff dabei automatisch.
 
 <!-- TODO: exclude E3 from documentation -->
-**[E3A — Das Dritte Zeitalter][das-dritte-zeitalter]**
+**[E3A — Das Dritte Zeitalter][the-third-age-de-id]**
 
 Gebäudebesitzer müssen ebenfalls das Gebäude `VERLASSEN` oder das Kommando abgeben, um sich zu Bewegen oder ein anderes Gebäude oder Schiff zu betreten.
 

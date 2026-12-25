@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: war-tables
 ---
 
 [](){ #tables-war-id }
@@ -51,11 +50,11 @@ Aggregate combat values only. Rules and formulas are in [War][war-id].
 - [Goblins][goblins-id] do not have the -2 penalty to defence when unarmed
 - [Trolls][trolls-id] deal more damage unarmed but cannot fight on horseback
 - [Orcs][orcs-id] fight with their best Melee skill at -3
-- [Cats][cats] receive their usual bonus, so they have -1 to Defence when unarmed
+- [Cats][cats-id] receive their usual bonus, so they have -1 to Defence when unarmed
 - Some races (generally only monsters and familiars) can learn the *Unarmed combat* skill and then have no penalty when fighting without a weapon
 
 *Legend:* `d` = dice (`1d11+1` = 2 to 12 damage). `⌀` is the average damage.  
-`OB`/`DB` are the offensive/defensive bonuses. Damage on horseback only applies with the [horse bonus][bonuses-and-mali].
+`OB`/`DB` are the offensive/defensive bonuses. Damage on horseback only applies with the [horse bonus][bonuses-and-mali-id].
 
 [](){ #table-endurance-id }
 

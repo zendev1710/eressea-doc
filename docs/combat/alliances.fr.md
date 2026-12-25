@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: alliances-fr
 ---
 
 [](){ #alliances-fr-id }
@@ -29,7 +28,7 @@ Cela équivaut à un [`CONTACT`][cmd-contact-fr-id] permanent pour [`GIVE`][cmd-
 
 ## `HELP COMBAT`
 
-Vos propres unités prêtes au combat (à l'exception de celles ayant `COMBAT FLEE` ou `COMBAT NOT`) [rejoindront un combat][guerre] si la faction alliée est attaquée.  
+Vos propres unités prêtes au combat (à l'exception de celles ayant `COMBAT FLEE` ou `COMBAT NOT`) [rejoindront un combat][war-fr-id] si la faction alliée est attaquée.  
 
 ## `HELP SILVER`
 
@@ -40,7 +39,7 @@ La faction bénéficiaire n'a pas besoin de faire de don pour ce type de transfe
 ## `HELP GUARD`
 
 Lève toutes les restrictions de [`GUARD`][cmd-guard-fr-id] et étend certaines fonctions utiles à la faction ciblée.  
-Normalement, les factions de garde empêchent les autres factions de [lever des impôts][argent], de [recruter][recruiting-fr-id] ou de [produire][resources-fr-id] des ressources limitées;  
+Normalement, les factions de garde empêchent les autres factions de [lever des impôts][money-fr-id], de [recruter][recruiting-fr-id] ou de [produire][resources-fr-id] des ressources limitées;  
 Il arrive aussi que certaines unités soient empêchées de [traverser][cmd-guard-fr-id] votre région.  
 Si ce statut d'aide est activé, les unités des autres factions sont autorisées à faire tout cela ; elles peuvent donc voyager, exploiter des ressources ou recruter librement.  
 

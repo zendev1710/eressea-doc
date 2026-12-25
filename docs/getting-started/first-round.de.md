@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: der-erste-zug
 ---
+
+[](){ #first-round-de-id }
 
 # Der erste Zug
 
@@ -238,7 +239,7 @@ NÄCHSTER
 
 - Ein weiteres [Eressea-Tutorium]
 
-Weiterlesen: [Welpenschutz][welpenschutz].
+Weiterlesen: [Welpenschutz][puppy-protection-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Der\_erste\_Zug&oldid=7430] -->
 

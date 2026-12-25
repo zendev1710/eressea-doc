@@ -1,7 +1,8 @@
 ---
 # cSpell:locale en-GB
-alias: illaun-spells
 ---
+
+[](){ #illaun-spells-id }
 
 # Illaun spells
 
@@ -313,13 +314,13 @@ alias: illaun-spells
     This can give the user a huge advantage in the upcoming battle.  
     But be careful: interpreting dreams is a difficult matter.
 
-| Sc. | Components                                   | Lvl |   Type | Rank | Ship                         | Dist. |
-|:---:|----------------------------------------------|----:|-------:|:----:|:-----------------------------|:------|
-|  I  | 1 [dragonhead][dragonhead], 5 permanent aura |  14 | Normal |  5   | :material-check:{ .success } |       |
+|  Sc.  | Components                                      |   Lvl |     Type |  Rank  | Ship                           | Dist.   |
+| :---: | ----------------------------------------------- | ----: | -------: | :----: | :----------------------------- | :------ |
+|   I   | 1 [dragonhead][dragonhead-id], 5 permanent aura |    14 |   Normal |   5    | :material-check:{ .success }   |         |
 
-|                  Composants                   | Niv. |  Type  | Rang |              B               | D |
-|:---------------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-:|
-| 1 [dragonhead][dragonhead], 5 aura permanents |  14  | Normal |  5   | :material-check:{ .success } |   |
+|                    Composants                    |  Niv.  |   Type   |  Rang  |               B                |  D  |
+| :----------------------------------------------: | :----: | :------: | :----: | :----------------------------: | :-: |
+| 1 [dragonhead][dragonhead-id], 5 aura permanents |   14   |  Normal  |   5    |  :material-check:{ .success }  |     |
 
 `CAST "Create a Visioneye"`  
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-quit-fr
 ---
 
 [](){ #cmd-quit-fr-id }
@@ -19,7 +18,7 @@ Seuls ceux qui ont reçu un [`HELP SILVER`][cmd-help-fr-id] sont considérés co
 La faction qui reçoit doit avoir passé l'ordre `HELP GIVE` sur la faction mourante.  
 Les objets vont à la première unité de la faction dans la région.  
 S'il n'y a pas d'unité amie dans une région, tous les objets vont aux paysans.  
-Les membres de la faction sont toujours remis aux paysans (des exceptions s'appliquent aux [Orcs][orcs-fr-id], [Démons][demons-fr-id] et [Monstres][monstres]).  
+Les membres de la faction sont toujours remis aux paysans (des exceptions s'appliquent aux [Orcs][orcs-fr-id], [Démons][demons-fr-id] et [Monstres][monsters-fr-id]).  
 
 **`QUIT`**` "<mot de passe>" FACTION `*`faction-id`*  
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-pay-not
 ---
 
 [](){ #cmd-pay-not-id }

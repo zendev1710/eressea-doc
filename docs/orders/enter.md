@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-enter
 ---
 
 [](){ #cmd-enter-id }
@@ -12,7 +11,7 @@ alias: cmd-enter
 
 Enter the specified [building][buildings-id] or [ship][ships-id].  
 
-The unit [in command][units-and-buildings] of the building or ship must allow entry.
+The unit [in command][units-and-buildings-id] of the building or ship must allow entry.
 She does this if she belongs to her own faction, has set [`HELP GUARD`][cmd-help-id] for her own faction or gives the [`CONTACT`][cmd-contact-id] order for the unit this round.
 Otherwise access will be denied.
 

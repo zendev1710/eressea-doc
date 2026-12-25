@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: poussiere-d-etoiles
 ---
 
 [](){ #stardust-fr-id }

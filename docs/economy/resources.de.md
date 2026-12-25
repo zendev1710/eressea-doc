@@ -1,15 +1,14 @@
 ---
 # cSpell:locale de
-alias: rohstoffe
 ---
 
 [](){ #resources-de-id }
 
 # Natürliche Ressourcen
 
-Rohstoffe können ohne weitere Zutaten gewonnen direkt aus den Vorräten der [Region][welt] gewonnen werden.
+Rohstoffe können ohne weitere Zutaten gewonnen direkt aus den Vorräten der [Region][world-de-id] gewonnen werden.
 Die Vorkommen sind jedoch begrenzt und regenerieren sich nur langsam oder gar nicht.
-Das benötigte Talent geht aus der Tabelle im Abschnitt [Waren][waren] hervor.
+Das benötigte Talent geht aus der Tabelle im Abschnitt [Waren][items-de-id] hervor.
 
 ## Rohstoffe
 
@@ -117,11 +116,11 @@ Zur Zuordnung siehe die [Kräuterliste][list-of-herbs-de-id].
 ## Siehe auch
 
 - [Produktion][production-de-id]
-- [Waren][waren]
+- [Waren][items-de-id]
 - [Straßen][roads-de-id]
 - [Gebäude][buildings-de-id]
 
-Weiterlesen: [Waren][waren].
+Weiterlesen: [Waren][items-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Rohstoffe&oldid=16865] -->
 

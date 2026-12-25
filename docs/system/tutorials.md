@@ -1,7 +1,9 @@
 ---
 # cSpell:locale en-GB
-alias: tutorials
 ---
+
+[](){ #tutorials-id }
+
 # Tutorials
 
 <!-- TODO: add useful links on existing Eressea tutorials ->

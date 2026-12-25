@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: noel
 ---
 
 [](){ #christmas-fr-id }
@@ -24,9 +23,9 @@ Parfois, il apporte même des cadeaux, laissant planer le doute sur ce qu'il con
 Voici un petit aperçu des cadeaux de Noël de ces dernières années :
 
 - 1999 -- Pomme, biscuit, noix ou noyau d'amande
-- 2001 -- Un [gui][gui]
-- 2002 -- Tour 314 -- une boule de neige ou un [bonhomme de neige][bonhomme-de-neige]
-- 2004 -- Tour 407 -- une [Voile Solaire][voile-solaire]
+- 2001 -- Un [gui][mistletoe-fr-id]
+- 2002 -- Tour 314 -- une boule de neige ou un [bonhomme de neige][snowman-fr-id]
+- 2004 -- Tour 407 -- une [Voile Solaire][solar-sail-fr-id]
 - 2005 -- Tour 454 -- un flacon de [Poussière d'étoiles][stardust-fr-id]
 - 2006 -- Tour 504 -- un [sapin de Noël][christmas-tree-fr-id] merveilleusement décoré
 

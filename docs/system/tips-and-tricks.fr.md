@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: trucs-et-astuces
 ---
+
+[](){ #tips-and-tricks-fr-id }
 
 # Trucs et astuces
 
@@ -134,6 +135,6 @@ Tout semble normal dans le rapport, mais l'unité surcharge le bateau en argent,
 
 ## Voir aussi
 
-- [Code de conduite][code-de-conduite]
+- [Code de conduite][code-of-conduct-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Tipps\_und\_Tricks&oldid=6990] -->

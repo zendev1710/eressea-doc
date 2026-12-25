@@ -1,7 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias:
-    - war
 ---
 
 [](){ #war-id }
@@ -34,10 +32,10 @@ These are, listed in order of priority:
 1. The unit ready to fight attacks another unit.
    In this case, it takes part in the combat in any case.
 2. The unit is attacked by another unit.
-   Then it joins the [combat rows][combat-rows] according to its combat status.
+   Then it joins the [combat rows][combat-rows-id] according to its combat status.
 3. A unit whose faction is being attacked.
    The unit then takes part in the combat if it has not set `COMBAT NOT` or `COMBAT FLEE`.
-   In the latter case, it does not [flee][fleeing] as it is not directly threatened.
+   In the latter case, it does not [flee][fleeing-id] as it is not directly threatened.
 4. A unit from an allied faction (that is, a faction to which `HELP COMBAT` has been set) is attacked by someone.
    The unit then takes part in the combat, unless it has set `COMBAT NOT` or `COMBAT FLEE`.
    Again, a unit with `COMBAT FLEE` will not run away, as it is not exposed to a direct threat.
@@ -109,7 +107,7 @@ A battle lasts five combat rounds plus a possible tactics round.
 In each combat round, the combatants strike in a random order.
 
 Note that persons taking part in a battle (the persons listed in the battle report, i.e. attacked or attacking) cannot execute other long orders.  
-The exceptions are [combat at sea][combat-on-and-with-ships] and combat in regions which, *at the start of combat*, are guarded by at least one unit of its own faction or a unit which has [`HELP GUARD`][cmd-help-id] towards the combatant's faction.  
+The exceptions are [combat at sea][combat-on-and-with-ships-id] and combat in regions which, *at the start of combat*, are guarded by at least one unit of its own faction or a unit which has [`HELP GUARD`][cmd-help-id] towards the combatant's faction.  
 In this case, other long orders are possible.
 
 [](){ #combat-rows-id }
@@ -128,7 +126,7 @@ For more information on combat status, see [`COMBAT`][cmd-combat-id].
 
 Only the first two combat rows actively take part in the battle, i.e. they can strike, shoot and be hit.  
 Units that are not combat ready and are directly attacked only really take part in the battle when one of the front rows is overrun.  
-Fleeing units naturally try to escape (see [fleeing][fleeing]).
+Fleeing units naturally try to escape (see [fleeing][fleeing-id]).
 
 Units fighting in the 2nd row can only be attacked directly in close combat when they reach the 1st row (this can happen, for example, when the 1st row is overrun, see below).  
 Against opposing ranged attacks, they defend with their best combat skill.
@@ -153,14 +151,14 @@ Now, the units arm themselves.
 Each person in a unit equips themselves with a melee weapon, a ranged weapon and armour, according to their skills.  
 They choose the weapons that give them the highest Attack and Parry scores.  
 Mages who have chosen a combat spell use it to attack.  
-However, for defence, they will need a weapon (and an appropriate combat skill), otherwise they will be considered [unarmed][bonuses-and-mali].
+However, for defence, they will need a weapon (and an appropriate combat skill), otherwise they will be considered [unarmed][bonuses-and-mali-id].
 
 !!! warning "Beware"
     Unused weapons or armour are not automatically redistributed to unarmed or unequipped units.
 
 During combat, you no longer change weapons, unless it is possible to take a better weapon from someone in the same unit who has already died (the surviving combatants each use the best weapon sets available).
 
-A ranged combatant who suddenly finds himself in the front row must, if attacked, grab a melee weapon (if the have one and if they have the corresponding skill at least at level 1), otherwise they defend themselves [unarmed][bonuses-and-mali].
+A ranged combatant who suddenly finds himself in the front row must, if attacked, grab a melee weapon (if the have one and if they have the corresponding skill at least at level 1), otherwise they defend themselves [unarmed][bonuses-and-mali-id].
 
 **Example:**
 
@@ -211,7 +209,7 @@ In each battle, armies face each other person by person, regardless of their num
 The procedure is as follows:
 
 - The attacker's attack and the defender's parry are (initially) as high as their weapon skill level.
-- Add bonuses and penalties: Add any [bonuses and penalties][bonuses-and-mali] to the attacker's attack and the defender's parry.
+- Add bonuses and penalties: Add any [bonuses and penalties][bonuses-and-mali-id] to the attacker's attack and the defender's parry.
 - If the attacker is a ranged fighter, the opponent's modified parry value is halved.
 - The basic hit probability (BT) of an attacker is 30%.
 - Subtract values from each other: For every point difference between the attacker's attack and the defender's parry, the BT is now increased or decreased by 5%.
@@ -222,7 +220,7 @@ The procedure is as follows:
 Each person attacks once per combat round (except [Heroes][cmd-promote-id] and some monsters).
 
 When a fighter manages to hit his opponent, he inflicts damage.  
-Different weapons inflict different amounts of damage (damage points, see [Weapon characteristics][weapons-summary-table]).  
+Different weapons inflict different amounts of damage (damage points, see [Weapon characteristics][weapons-summary-table-id]).  
 It's also worthwhile having high levels of skill in weapon mastery: if you have more skill levels than your opponent, the damage inflicted by a hit increases by one point for every two skill levels difference.  
 Only skill levels are considered, and the bonuses provided by horses, castles, etc. do not count.  
 This applies to both ranged and close combat.  
@@ -231,7 +229,7 @@ In addition, there is a certain chance, depending on the level difference, of re
 If a person has received more damage than he can "take", he dies (see [races-and-their-characteristics] the different hits taken during the fight are added together).
 
 When a fighter wears armour, it can absorb some (or all) of the damage points.  
-However, armour makes the fighter less mobile and **increases** the chance of being hit, while a shield **reduces** it (see [this armour table][armour-summary-table]).  
+However, armour makes the fighter less mobile and **increases** the chance of being hit, while a shield **reduces** it (see [this armour table][armour-summary-table-id]).  
 Against crossbows, armour is only half effective (rounded down).
 
 Only one suit of armour (and one shield) can be used at a time; several suits do not stack.  
@@ -302,8 +300,8 @@ Against ranged weapons, those being attacked only defend with half their skill l
 Units in the front row defend with their full skill level if the ranged combatant is also in the front row.
 
 !!! warning "Attention"
-    If a ranged fighter gets into the front line (e.g. because it has been [overrun][combat-rows]), they must defend themselves with a melee weapon.  
-    If they do not have this or cannot use it (i.e. their corresponding skill is less than 1), they defend themselves [unarmed][bonuses-and-mali]!
+    If a ranged fighter gets into the front line (e.g. because it has been [overrun][combat-rows-id]), they must defend themselves with a melee weapon.  
+    If they do not have this or cannot use it (i.e. their corresponding skill is less than 1), they defend themselves [unarmed][bonuses-and-mali-id]!
 
 Catapults require ammunition.  
 This can be produced from stones using [`MAKE ammunition`][cmd-make-id] by a mason with quarrying skill 3 and it weighs 10 weight units.  
@@ -378,7 +376,7 @@ See also [combat tables][tables-war-id].
 
 #### Weapon modifiers
 
-:   For this purpose, [weapon modifiers][weapons-summary-table] also count as bonuses and penalties.  
+:   For this purpose, [weapon modifiers][weapons-summary-table-id] also count as bonuses and penalties.  
     A halberd unit thus has +2 to its parry (in addition to any other bonuses or penalties).  
     If it is not riding and fights against a rider, its parry value is increased by +1 at this moment.  
 
@@ -483,7 +481,7 @@ The [tactics round][tactics-id] and the first round are not counted, so the maxi
 More damage can occur if sea serpents are involved in the battle.  
 These monsters, like some familiars, have an attack that can cause structural damage to ships every combat round.  
 
-If the ship is undermanned or empty after the battle, it drifts without control in the ocean and takes further [damage][damage-to-ships].
+If the ship is undermanned or empty after the battle, it drifts without control in the ocean and takes further [damage][damage-to-ships-id].
 
 If you want to land in a region [guarded][cmd-guard-id] by another faction, you must first [`LEAVE`][cmd-leave-id] the ship and can attack or move only in the following round.  
 This gives your enemies some time to prepare.

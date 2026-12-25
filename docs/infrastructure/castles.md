@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: castles
 ---
 
 [](){ #castles-id }
@@ -8,9 +7,9 @@ alias: castles
 # Castles
 
 Castles increase the peasants' income, enable trade luxury goods and, finally, offer their occupants protection in the event of an attack.  
-They also reduce the likelihood of [plague][plague].
+They also reduce the likelihood of [plague][plague-id].
 
-Castles are built from stone using the [`MAKE CASTLE`][cmd-make-id] order and the [masonry][masonry] skill.  
+Castles are built from stone using the [`MAKE CASTLE`][cmd-make-id] order and the [masonry][skill-masonry-id] skill.  
 The size at which a castle enters a new category is shown in the table below:
 
 | Size |     1      |     2     |      10       |  50   |    250     |   1250   |  6250+  |
@@ -34,7 +33,7 @@ To the north of the temple, the city of Xontormia stretches along the Whyren, wh
 ```
 
 Units in a castle are protected by its walls, namely one person is protected per size unit of the castle.  
-Only the protected persons benefit from the bonus that a castle gives its occupants in the event of a raid (for more information, see the [War][war-id] chapter, in particular the list of [bonuses and penalties][bonuses-and-mali]).  
+Only the protected persons benefit from the bonus that a castle gives its occupants in the event of a raid (for more information, see the [War][war-id] chapter, in particular the list of [bonuses and penalties][bonuses-and-mali-id]).  
 Each size unit of the castle requires a stone.  
 
 A larger castle improves the population's income: all workers and peasants receive a bonus when they work, which depends on the size of the largest castle in a region (see also the [summary table][castles-summary-table-id]), and the owner of the largest castle receives a share of the profit when other players sell trade goods.  
@@ -111,8 +110,8 @@ Building castles: building material, required Masonry skill level, wage bonus (i
 
 - [Other Buildings][other-buildings-id]
 - [Buildings][buildings-id]
-- [Bonuses and penalties][bonuses-and-mali]
-- [Income][income]
+- [Bonuses and penalties][bonuses-and-mali-id]
+- [Income][income-id]
 
 Continue reading: [other Buildings][other-buildings-id].
 

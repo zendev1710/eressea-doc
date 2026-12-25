@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: iron-golem
 ---
 
 [](){ #iron-golem-id }

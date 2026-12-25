@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: tactique
 ---
 
 [](){ #tactics-fr-id }

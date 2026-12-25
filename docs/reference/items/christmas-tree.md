@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: christmas-tree
 ---
 
 [](){ #christmas-tree-id }

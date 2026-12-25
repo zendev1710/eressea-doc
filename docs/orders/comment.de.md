@@ -10,7 +10,7 @@ Das Semikolon `;` dient in Eressea-Befehlen der Markierung (temporärer) Komment
 
 Einige dieser Kommentare werden "automatisch" eingefügt.  
 
-Die Standard-[Zugvorlage][befehl] enthält zum Beispiel immer die Namen von Regionen und Einheiten, die Anzahl der Personen und deren Silbervorrat als Kommentar.  
+Die Standard-[Zugvorlage][orders-de-id] enthält zum Beispiel immer die Namen von Regionen und Einheiten, die Anzahl der Personen und deren Silbervorrat als Kommentar.  
 Außerdem werden Kommentare auch genutzt, um dem Programm [Echeck][echeck-de-id] bestimmte Informationen mitzuteilen, wie etwa den Lohn in einer Region.
 
 ```text

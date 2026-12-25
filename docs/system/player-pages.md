@@ -1,7 +1,9 @@
 ---
 # cSpell:locale en-GB
-alias: players
 ---
+
+[](){ #players-id }
+
 # Players
 
 Players have been making their own Eressea sites since time immemorial.

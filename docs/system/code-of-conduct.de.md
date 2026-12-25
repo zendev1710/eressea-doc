@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: verhaltenskodex
 ---
+
+[](){ #code-of-conduct-de-id }
 
 # Verhaltenskodex
 

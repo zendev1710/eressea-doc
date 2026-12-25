@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: crapaud
 ---
 
 [](){ #toad-fr-id }

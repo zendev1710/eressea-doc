@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cristal-dantimagie
 ---
 
 [](){ #antimagic-crystal-fr-id }

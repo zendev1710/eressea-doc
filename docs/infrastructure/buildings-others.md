@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: other-buildings
 ---
 
 [](){ #other-buildings-id }
@@ -16,7 +15,7 @@ These buildings require a minimum level in Masonry skill, which is indicated in 
 
 Here is a summarized table, more detailed explanations follow below.
 
-Building; see also table on [building castles][castles]  
+Building; see also table on [building castles][castles-id]  
 
 The capacity refers only to the persons who can benefit from the building.  
 
@@ -111,7 +110,7 @@ The capacity refers only to the persons who can benefit from the building.
 | Maximum size            | 25                                         |
 | Capacity                | persons according to size, unlimited ships |
 
-- Allows ships larger than a [boat][boat] to land in regions which are not plains or forests.
+- Allows ships larger than a [boat][boat-id] to land in regions which are not plains or forests.
 - A region with a harbour can be used as a "canal region", i.e., a ship in the harbour can sail away in any direction with an ocean.
 - In both cases, the prerequisite is that the harbour owner is a member of the same faction or has [`HELP GUARD`][cmd-help-id] set to the captain's faction.
 - The owner of the harbour receives 10% of all the silver earned through trade, in addition to the possible income through castles.
@@ -253,7 +252,7 @@ The capacity refers only to the persons who can benefit from the building.
 
 **Example:**
 
-With [water of life][water-of-life] you can create wood with a sawmill.
+With [water of life][potions-water-of-life-id] you can create wood with a sawmill.
 With [USE 1 "water of life"][cmd-use-id] you can create 10 saplings using 10 wood.
 You can then immediately cut them with a sawmill, producing 20 wood.
 
@@ -331,4 +330,4 @@ You can then immediately cut them with a sawmill, producing 20 wood.
 - [Castles][castles-id]
 - [Production][production-id]
 
-Continue reading: [faction pool][faction-pool].
+Continue reading: [faction pool][faction-pool-id].

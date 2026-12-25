@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: ring-of-power
 ---
 
 [](){ #ring-of-power-id }

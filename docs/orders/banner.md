@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-banner
 ---
 
 [](){ #cmd-banner-id }
@@ -11,7 +10,7 @@ alias: cmd-banner
 
 This allows you to set a description that will appear in the address list of [`OPTION`][cmd-option-id] `ADDRESS`.  
 It can contain the player's name or an alternative email address for fellow players.  
-It is also noted here if a [vacation replacement][cheating] plays.  
+It is also noted here if a [vacation replacement][cheating-id] plays.  
 
 **Example**:
 

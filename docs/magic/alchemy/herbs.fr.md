@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: plantes
 ---
 
 [](){ #herbs-fr-id }
@@ -16,7 +15,7 @@ si l'on ne fait pas attention, on peut très bien cueillir toutes les plantes d'
 Dans ce cas, seule la plante qui y poussait à l'origine pourra être replantée. En cas de doute, il faut essayer de savoir quelle plante a déjà poussé dans la région.
 
 Les plantes sont surtout utilisées en [alchimie][alchemy-fr-id]{title="Alchemy"}.  
-Certains [sorts][magie] ont également besoin de plantes comme composants.  
+Certains [sorts][magie-fr-id] ont également besoin de plantes comme composants.  
 
 Avec [`RESEARCH HERBS`][cmd-research-fr-id] vous pouvez savoir approximativement combien de plantes poussent dans la région;  
 cela nécessite un niveau d'herboristerie de 7 ou plus.  
@@ -269,6 +268,6 @@ Cette plante pousse uniquement sur les [glaciers][glacier-fr-id]{title="Glacier"
 
 </div>
 
-Poursuivre la lecture : [ordres][ordres].
+Poursuivre la lecture : [ordres][orders-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Kräuter/fr&oldid=13444] -->

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: quickstart-fr
 ---
 
 [](){ #quickstart-fr-id }
@@ -8,8 +7,8 @@ alias: quickstart-fr
 # Démarrage rapide
 
 Cette page présente le minimum nécessaire pour jouer vos premières semaines à Eressea.  
-Pour un exemple guidé complet, avec un véritable rapport et un fichier d'ordres, consultez [Le premier tour][premier-tour].  
-Pour des conseils généraux, voir [Conseils aux débutants][conseils-pour-debutants].
+Pour un exemple guidé complet, avec un véritable rapport et un fichier d'ordres, consultez [Le premier tour][first-round-fr-id].  
+Pour des conseils généraux, voir [Conseils aux débutants][beginner-tips-fr-id].
 
 ## 1. S'inscrire
 
@@ -43,7 +42,7 @@ Une unité ne peut effectuer qu'**un seul ordre long** par semaine, mais peut do
 Voir les [ordres longs et courts][armed-fr-id] et le [tableau récapitulatif des ordres][list-of-orders-fr-id].
 
 !!! warning "Attention"
-    Le [combat][guerre] peut constituer une action longue, même si vous n'avez pas attaqué vous-même : une bataille dans une région que vous ne [gardez][cmd-guard-fr-id] bloque l'ordre long de **toutes** les unités attaquées. Gardez vos régions dès la première semaine où votre faction peut être attaquée.
+    Le [combat][war-fr-id] peut constituer une action longue, même si vous n'avez pas attaqué vous-même : une bataille dans une région que vous ne [gardez][cmd-guard-fr-id] bloque l'ordre long de **toutes** les unités attaquées. Gardez vos régions dès la première semaine où votre faction peut être attaquée.
 
 ## 4. Survivre
 
@@ -59,7 +58,7 @@ Voir les [ordres longs et courts][armed-fr-id] et le [tableau récapitulatif des
 
 ## Pour continuer
 
-- [Le premier tour][premier-tour] — un exemple complet avec un véritable rapport et un fichier d'ordres.
-- [Conseils aux débutants][conseils-pour-debutants] — que faire (et éviter) pendant les premières semaines.
+- [Le premier tour][first-round-fr-id] — un exemple complet avec un véritable rapport et un fichier d'ordres.
+- [Conseils aux débutants][beginner-tips-fr-id] — que faire (et éviter) pendant les premières semaines.
 - [Séquence des ordres][orders-sequence-fr-id] — l'ordre fixe dans lequel le serveur évalue vos ordres.
 - [Compétences][skills-fr-id] — comment fonctionnent l'apprentissage et l'enseignement.

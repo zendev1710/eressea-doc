@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: world
 ---
 
 [](){ #world-id }
@@ -75,21 +74,21 @@ This means that you can turn a forest into a plain by felling trees or, converse
 
 <div class="sortable" markdown="1">
 
-| Terrain                | max. workers | min. workers [^1] | Stones for road | Herbs                                                                     |
-|------------------------|-------------:|------------------:|----------------:|---------------------------------------------------------------------------|
-| [Glacier][glacier-id]  |          100 |                10 |             250 | ice begonia, white hemlock, snowcrystal petal                             |
-| [Desert][desert-id]    |          500 |                50 |             100 | waterfinder, peyote, sand reeker                                          |
-| [Volcano][volcano]     |          500 |                50 |             250 | --                                                                        |
-| [Mountain][mountain]   |         1000 |               100 |             250 | rock weed, gapgrowth, cave lichen                                         |
-| [Swamp][swamp]         |         2000 |               200 |              75 | bugleweed, knotroot, bubblemorel                                          |
-| [Highlands][highlands] |         4000 |               200 |             100 | windbag, fjord fungus, mandrake                                           |
-| [Forest][forest]       |        10000 |               200 |              50 | flatroot , tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear |
-| [Plain][plain]         |        10000 |               200 |              50 | flatroot , tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear |
+| Terrain                   |   max. workers |   min. workers [^1] |   Stones for road | Herbs                                                                       |
+| ------------------------- | -------------: | ------------------: | ----------------: | --------------------------------------------------------------------------- |
+| [Glacier][glacier-id]     |            100 |                  10 |               250 | ice begonia, white hemlock, snowcrystal petal                               |
+| [Desert][desert-id]       |            500 |                  50 |               100 | waterfinder, peyote, sand reeker                                            |
+| [Volcano][volcano-id]     |            500 |                  50 |               250 | --                                                                          |
+| [Mountain][mountain-id]   |           1000 |                 100 |               250 | rock weed, gapgrowth, cave lichen                                           |
+| [Swamp][swamp-id]         |           2000 |                 200 |                75 | bugleweed, knotroot, bubblemorel                                            |
+| [Highlands][highlands-id] |           4000 |                 200 |               100 | windbag, fjord fungus, mandrake                                             |
+| [Forest][forest-id]       |          10000 |                 200 |                50 | flatroot , tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear   |
+| [Plain][plain-id]         |          10000 |                 200 |                50 | flatroot , tangy temerity, owlsgaze, spider ivy, cobalt fungus, elvendear   |
 
 </div>
 
 If the number of available jobs is exceeded, it becomes very difficult for peasants to earn the required weekly wage - peasants also need 10 silver every round to survive, which they earn through [work][cmd-work-id].  
-Larger [castles][castles] give a small bonus to the silver earned through work in the region, so that the working peasants may be able to provide for some other peasants in the region, but the risk of peasants dying, for example due to a plague, increases enormously if the number of available jobs is small.  
+Larger [castles][castles-id] give a small bonus to the silver earned through work in the region, so that the working peasants may be able to provide for some other peasants in the region, but the risk of peasants dying, for example due to a plague, increases enormously if the number of available jobs is small.  
 Furthermore, no more player units can work in this region if all workplaces are occupied.  
 
 The terrain type also determines which [herbs][herbs-id] can grow in the region.  
@@ -153,7 +152,7 @@ This means that there are currently 306 vacant jobs in the region.
 
 There are 36 wild horses living in the region.  
 Horses have no influence on the number of jobs available.  
-With the skill [taming][skill-taming-id] you can capture the horses and use them for [transport][horse-and-carriage] of goods, for example, or equip fighters with them, who can then receive the [horse bonus][bonuses-and-mali] in battle if they have at least riding 2.  
+With the skill [taming][skill-taming-id] you can capture the horses and use them for [transport][horse-and-carriage-id] of goods, for example, or equip fighters with them, who can then receive the [horse bonus][bonuses-and-mali-id] in battle if they have at least riding 2.  
 
 There are also stones in Vîpot, which does not apply to every desert, but it does occur from time to time.  
 There are currently 22 stones at quarrying level 3.  
@@ -163,11 +162,11 @@ However, to actually extract stones, the unit must have quarrying level 3.
 In principle, you can build [roads][roads-id] in any land region to increase your travelling speed over land.  
 For the Vîpot desert, you need 100 stones to build a road in one of the 6 cardinal directions (W, NW, NE, E, SE, SW).  
 In addition, there must also be a developed road in the neighbouring region in the direction of Vîpot so that there is a closed road connection.  
-However, since Vîpot is a desert, you also need a fully developed [caravanserai][caravanserai].  
+However, since Vîpot is a desert, you also need a fully developed [caravanserai][buildings-caravanserai-id].  
 A desert is therefore not necessarily the first choice for building a road network, but can be a worthwhile investment depending on the geography of the island.  
 
 The line also contains the current level of regional silver.  
-This amount is important to be able to estimate how the peasants are being supplied and how much silver player units can earn here through entertainment or tax collection [income][income].  
+This amount is important to be able to estimate how the peasants are being supplied and how much silver player units can earn here through entertainment or tax collection [income][income-id].  
 
 ## The Regions of Eressea
 
@@ -177,7 +176,7 @@ Selen pointed to the open page.
 Rahel looked at the text intently before she began.
 </div>
 
-The report lists all regions in which you have a unit, through which you have travelled, or ocean regions that you have seen from a [lighthouse][lighthouse]:
+The report lists all regions in which you have a unit, through which you have travelled, or ocean regions that you have seen from a [lighthouse][buildings-lighthouse-id]:
 
 `Tetos (−1,0), plain, 1042 peasants, 73/5 trees, 10953 silver, 132 horses. To the northwest lies the the forest of Faldorn (−2,1), to the northeast the plain of Litforuvys (−1,1), to the east the plain of Tumyvesfod (0,0), to the southeast the swamps of Titymovut (0,−1), to the southwest the plain of Livedfir (−1,−1) an to the west the mountains of Nipevan (−2,0).`
 
@@ -272,9 +271,9 @@ Although the influence of the seasons is generally not particularly pronounced, 
 
 Here is a brief overview:
 
-- Peoples of the [insect][insects] race can hardly recruit in winter
-- Storms at [sea][movement] are [much more common][storm-frequency-id] in autumn
-- The individual phases of [forest growth][deep-in-the-forest] are linked to seasonal cycle
+- Peoples of the [insect][insects-id] race can hardly recruit in winter
+- Storms at [sea][movement-id] are [much more common][storm-frequency-id] in autumn
+- The individual phases of [forest growth][deep-in-the-forest-id] are linked to seasonal cycle
 - In winter the growth of the [herbs][herbs-id] comes to a standstill
 
 ## See also

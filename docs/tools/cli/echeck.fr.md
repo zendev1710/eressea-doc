@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: echeck-fr
 ---
 
 [](){ #echeck-fr-id }

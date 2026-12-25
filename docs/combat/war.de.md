@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: krieg
 ---
 
 [](){ #war-de-id }
@@ -276,7 +275,7 @@ Verschiedene Faktoren können die Chance, jemanden zu treffen (Attacke) oder ein
 Alle Boni und Mali wirken sich direkt auf das Talent aus und werden vor einer eventuellen Talent-Halbierung durch Fernkämpfer angerechnet.  
 Die Schadenspunkte, die eine Person austeilt, werden durch die Boni und Mali nicht verändert, hier zählen die unmodifizierten Talentwerte.  
 
-Siehe verkürzt auch [diese Tabelle][kriegstabellen].
+Siehe verkürzt auch [diese Tabelle][tables-war-de-id].
 
 [](){ #unarmed-persons-de-id }
 
@@ -419,7 +418,7 @@ Dies geschieht zu Beginn der Runde, womit alle Effekte von [`BEWACHE`][cmd-guard
 
 ## Kampf auf und von Schiffen
 
-Seeschlachten werden wie Schlachten zu Land ausgefochten: Die [Schiffe][schiff] entern sich gegenseitig und die Einheiten fallen übereinander her.
+Seeschlachten werden wie Schlachten zu Land ausgefochten: Die [Schiffe][ships-de-id] entern sich gegenseitig und die Einheiten fallen übereinander her.
 Nach der Schlacht ist es den Einheiten möglich, weitere lange Befehle auszuführen.
 
 Ist ein Schiff in eine Schlacht verwickelt, so bekommt es pro Kampfrunde 5&nbsp;% Schaden, wenn mindestens eine Person Schaden erleidet, die auf dem Schiff ist oder zu Beginn der Runde auf dem Schiff war.
@@ -465,15 +464,15 @@ Nach der Schlacht werden die Toten gezählt, und alles brauchbare Material von a
 Einheiten, die im Kampf verletzt wurden, bleiben verletzt.
 Dies wird im Report mit angezeigt.
 Im Laufe der Zeit erholen sich die verletzten Einheiten wieder.
-Dabei regenerieren Einheiten normalerweise 5&nbsp;% (einige [rassen][talentmodifikatoren] mehr) ihrer maximalen Trefferpunkte pro Runde, mindestens aber je einen Punkt pro Person in der Einheit.
+Dabei regenerieren Einheiten normalerweise 5&nbsp;% (einige [rassen][skills-modifiers-de-id] mehr) ihrer maximalen Trefferpunkte pro Runde, mindestens aber je einen Punkt pro Person in der Einheit.
 Untote Einheiten regenerieren nicht.
 
-Wenn die Region, in der gekämpft wurde, *bei Kampfbeginn* von einer eigenen Einheit oder von einer Einheit, die zur eigenen Partei ein [`HELFE BEWACHE`][cmd-help-de-id] gesetzt hat, [bewacht][allianz] wurde, können alle Einheiten, die am Kampf teilnehmen (die also im Kampfreport auftauchen), noch einen langen Befehl ausführen.
+Wenn die Region, in der gekämpft wurde, *bei Kampfbeginn* von einer eigenen Einheit oder von einer Einheit, die zur eigenen Partei ein [`HELFE BEWACHE`][cmd-help-de-id] gesetzt hat, [bewacht][alliances-de-id] wurde, können alle Einheiten, die am Kampf teilnehmen (die also im Kampfreport auftauchen), noch einen langen Befehl ausführen.
 Das funktioniert selbst, wenn feindliche Truppen die Region ebenfalls bewachen.
 Es funktioniert auch, wenn man selbst angegriffen hat (also die `ATTACKIERE`-Befehle selbst gesetzt wurden).
 Hat man zu Beginn des Kampfes keine eigenen oder verbündeten Einheiten, die die Region `BEWACHEN`, können die am Kampf teilnehmenden Einheiten nach dem Kampf keine langen Befehle mehr ausführen.
 
-Der `BEWACHE`-Befehl wird [erst nach][befehlsreihenfolge]{title="Befehlsreihenfolge"} `ATTACKIERE` abgearbeitet, deshalb zählt eine Region, die in derselben Runde erstmals bewacht wird, nicht: Die Bewachung muss bereits zu Beginn des Kampfes aktiv gewesen sein.
+Der `BEWACHE`-Befehl wird [erst nach][orders-sequence-de-id]{title="Befehlsreihenfolge"} `ATTACKIERE` abgearbeitet, deshalb zählt eine Region, die in derselben Runde erstmals bewacht wird, nicht: Die Bewachung muss bereits zu Beginn des Kampfes aktiv gewesen sein.
 Die Bewachung endet außerdem, sobald die bewachende Einheit sich bewegt.
 
 Die einzigen Ausnahmen bilden Einheiten mit dem Kampfstatus [`KÄMPFE FLIEHE`][cmd-combat-de-id], Einheiten, aus denen während des Kampfes mindestens eine Person geflohen ist, und Einheiten auf See.  
@@ -486,6 +485,6 @@ Nach Kämpfen auf See kann man stets noch lange Befehle ausführen.
 - [Taktik][tactics-de-id]
 - [Kriegstabellen][tables-war-de-id]
 
-Weiterlesen: [allianz][allianz].
+Weiterlesen: [allianz][alliances-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Krieg&oldid=16610] -->

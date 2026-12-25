@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-route
 ---
 
 [](){ #cmd-route-id }
 
 # `ROUTE`
 
-*[long order][short-and-long-orders].*  
+*[long order][short-and-long-orders-id].*  
 
 **`ROUTE`**` `*`direction`*`[`*`direction`*`...]`  
 

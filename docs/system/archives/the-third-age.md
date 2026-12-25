@@ -1,7 +1,9 @@
 ---
 # cSpell:locale en-GB
-alias: the-third-age
 ---
+
+[](){ #the-third-age-id }
+
 # The Third Age
 
 <!-- TODO add documentation coming from german HTML documentation -->

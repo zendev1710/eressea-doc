@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: sorts-cerddor
 ---
+
+[](){ #cerddor-spells-fr-id }
 
 # Sorts Cerddor
 

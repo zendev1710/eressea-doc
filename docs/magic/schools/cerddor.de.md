@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: cerddorzauber
 ---
+
+[](){ #cerddor-spells-de-id }
 
 # Cerddorzauber
 
@@ -166,7 +167,7 @@ alias: cerddorzauber
 
 ## Stufe 6
 
-### Erschaffe ein [Amulett des wahren Sehens][amulett-des-wahren-sehens]
+### Erschaffe ein [Amulett des wahren Sehens][amulet-of-true-sight-de-id]
 
 :   Der Spruch ermöglicht es einem Magier, ein Amulett des Wahren Sehens zu erschaffen.  
     Das Amulett erlaubt es dem Träger, alle Einheiten, die durch einen Ring der Unsichtbarkeit geschützt sind, zu sehen.  

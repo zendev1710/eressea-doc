@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-language
 ---
 
 [](){ #cmd-language-id }

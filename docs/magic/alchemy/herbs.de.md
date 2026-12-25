@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: kraeuter
 ---
 
 [](){ #herbs-de-id }
@@ -137,6 +136,6 @@ Liste der Kräuter und ihrer Verbreitung inkl. engl. Bezeichnung
 
 </div>
 
-Weiterlesen: [Befehle][befehl].
+Weiterlesen: [Befehle][orders-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Kräuter&oldid=16100] -->

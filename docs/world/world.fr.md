@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: le-monde-d-eressea
 ---
 
 [](){ #world-fr-id }
@@ -53,7 +52,7 @@ Et sur ces mots, Selen ouvrit un grand livre lourd qui avait été posé sur la 
 Nous recueillons ces rapports car ils nous aident beaucoup à prendre des décisions."
 </div>
 
-Dans le monde d'Eressea, il existe plusieurs [types de terrains][types-de-terrain] (montagne, plaine, forêt, glacier, haut-plateau, marais, désert et volcan) avec des caractéristiques différentes.  
+Dans le monde d'Eressea, il existe plusieurs [types de terrains][terrain-types-fr-id] (montagne, plaine, forêt, glacier, haut-plateau, marais, désert et volcan) avec des caractéristiques différentes.  
 
 Un explorateur qui ne craint pas les vastes océans peut découvrir d'autres types de régions exotiques au cours de ses voyages d'exploration. Un exemple est le "mur de feu", qui représente un obstacle insurmontable. En règle générale, les murs de feu délimitent les mondes d'Eressea. Cela permet d'éviter que des factions d'âges très différents ne s'affrontent facilement.  
 
@@ -88,8 +87,8 @@ Ainsi, il est possible de transformer une forêt en plaine en coupant du bois ou
 </div>
 
 Si le nombre d'emplois disponibles est dépassé, il devient très difficile pour les paysans de gagner le salaire hebdomadaire nécessaire.  
-Les paysans ont également besoin [d'argent][argent] (10 **silver** chaque semaine) pour survivre, qu'ils gagnent grâce au [travail][silver-work-fr-id].  
-Les plus grands [châteaux][chateaux]{title="Castle"} donnent un petit bonus de salaire dans la région, de sorte que les paysans qui travaillent peuvent éventuellement subvenir aux besoins de quelques autres paysans de la région, mais le risque que des paysans meurent, par exemple à cause d'une peste, augmente énormément si le nombre d'emplois disponibles est faible.  
+Les paysans ont également besoin [d'argent][money-fr-id] (10 **silver** chaque semaine) pour survivre, qu'ils gagnent grâce au [travail][silver-work-fr-id].  
+Les plus grands [châteaux][castles-fr-id]{title="Castle"} donnent un petit bonus de salaire dans la région, de sorte que les paysans qui travaillent peuvent éventuellement subvenir aux besoins de quelques autres paysans de la région, mais le risque que des paysans meurent, par exemple à cause d'une peste, augmente énormément si le nombre d'emplois disponibles est faible.  
 De plus, si tous les emplois sont occupés, aucune unité de joueur ne peut plus travailler dans la région.  
 
 Le type de terrain détermine également quelles [plantes][herbs-fr-id] peuvent pousser dans la région.  
@@ -102,7 +101,7 @@ En général, les herbes ne poussent pas dans les volcans.
 
 Dans chaque région, il est possible de construire des [routes][roads-fr-id].  
 Les coûts varient en fonction du terrain.  
-De plus, la construction de routes dans les glaciers, les marais et les déserts n'est possible que si des [bâtiments spéciaux][batiments-speciaux] s'y trouvent.  
+De plus, la construction de routes dans les glaciers, les marais et les déserts n'est possible que si des [bâtiments spéciaux][other-buildings-fr-id] s'y trouvent.  
 
 De plus, le type de terrain détermine quelles [ressources][resources-fr-id] peuvent être trouvées dans la région et avec quelle chance.  
 Ainsi, dans les montagnes et les glaciers où aucune ressource n'a encore été extraite, on trouve toujours du fer et des pierres dès le niveau d'extraction 1.  
@@ -269,22 +268,22 @@ Dans le monde d'Eressea, l'année est divisée en [neuf mois][months-fr-id] de t
 
 Chaque tour du jeu correspond à une semaine dans le monde.  
 Pendant ce temps, on peut faire beaucoup de choses.  
-Mais il y a certaines choses auxquelles il faut consacrer presque toute la semaine (pour en savoir plus, voir : [ordres][ordres]).  
+Mais il y a certaines choses auxquelles il faut consacrer presque toute la semaine (pour en savoir plus, voir : [ordres][orders-fr-id]).  
 
 Même si l'influence des saisons n'est généralement pas très marquée, certains domaines ou événements sont tout de même influencés de manière significative.  
 
 En voici un bref aperçu :
 
 - Les peuples d'[Insectes][insects-fr-id] recrutent difficilement en hiver
-- Les tempêtes en [mer][deplacements] sont plus [fréquentes][storm-frequency-fr-id] en automne
+- Les tempêtes en [mer][movement-fr-id] sont plus [fréquentes][storm-frequency-fr-id] en automne
 - Les différentes phases de [croissance des forêts][deep-in-the-forest-fr-id] sont liées à des saisons particulières
 - En hiver, la croissance des [plantes][herbs-fr-id] s'arrête
 
-Plus d'information : [le calendrier dans Eressea][calendrier].
+Plus d'information : [le calendrier dans Eressea][calendar-fr-id].
 
 ## Voir aussi
 
-- [L'argent][argent]
+- [L'argent][money-fr-id]
 - [`RECRUIT`][cmd-recruit-fr-id]
 - [`ENTERTAIN`][cmd-entertain-fr-id]
 

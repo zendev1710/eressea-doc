@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: history-of-eressea
 ---
 
 [](){ #history-of-eressea-id }
@@ -191,7 +190,7 @@ The vast majority includes races and combat rules.
   - Cats get an RdU
   - Goblins get a starting unit that is 10 and not just one person, as well as an RdU
   - Insects receive nine nest warming potions, enough to recruit for a winter
-  - Aquarians get a [boat][boat] and 30 days of learning how to sail
+  - Aquarians get a [boat][boat-id] and 30 days of learning how to sail
   - Humans get a fortification (at that time it only consisted of 2 stones)
   - Halflings get a chariot, two horses, five luxury goods of each type and T1 riding
   - Trolls get 10 stones and Perception T3
@@ -220,7 +219,7 @@ The vast majority includes races and combat rules.
 - The command `GROW HERBS` is introduced, alternatively the command also works `GROW FLOWERS`
 - The university is renamed the academy
 - The calendar is changed. Instead of months, calculations are now made in weeks. A year consists of 9 months with 3 weeks each.
-  The [months][months] are: Icewind, Snowbane, Flowerrain, Mild Winds, Sunfire, Harvest Moon, Impenetrable Fog, Storm Moon and Hearth Fire.
+  The [months][months-id] are: Icewind, Snowbane, Flowerrain, Mild Winds, Sunfire, Harvest Moon, Impenetrable Fog, Storm Moon and Hearth Fire.
   Winter (important for insect recruitment) includes hearth fires, ice winds and snow bans.
   In the months of snow bans, foggy days and storm moon, the storms at sea are particularly violent.
   The impact of storms is changed: a ship caught in a storm now faces greater problems than before.

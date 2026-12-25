@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: movement
 ---
 
 [](){ #movement-id }
@@ -23,19 +22,19 @@ For alle modes the orders [`MOVE`][cmd-move-id] or [`ROUTE`][cmd-promote-id] are
 
 <div class="sortable" markdown="1">
 
-| Race                  | Transport capacity |
-|-----------------------|-------------------:|
-| [Goblin][goblins-id]  |            **4.4** |
-| [Aquarian][aquarians] |                5.4 |
-| [Cat][cats]           |                5.4 |
-| [Demon][demons-id]    |                5.4 |
-| [Dwarf][dwarves]      |                5.4 |
-| [Elf][elves]          |                5.4 |
-| [Halfling][halflings] |                5.4 |
-| [Human][humans]       |                5.4 |
-| [Insect][insects]     |                5.4 |
-| [Orc][orcs-id]        |                5.4 |
-| [Troll][trolls-id]    |           **10.8** |
+| Race                     |   Transport capacity |
+| ------------------------ | -------------------: |
+| [Goblin][goblins-id]     |              **4.4** |
+| [Aquarian][aquarians-id] |                  5.4 |
+| [Cat][cats-id]           |                  5.4 |
+| [Demon][demons-id]       |                  5.4 |
+| [Dwarf][dwarves-id]      |                  5.4 |
+| [Elf][elves-id]          |                  5.4 |
+| [Halfling][halflings-id] |                  5.4 |
+| [Human][humans-id]       |                  5.4 |
+| [Insect][insects-id]     |                  5.4 |
+| [Orc][orcs-id]           |                  5.4 |
+| [Troll][trolls-id]       |             **10.8** |
 
 </div>
 
@@ -70,19 +69,19 @@ A unit can increase its transport capacity through [horses and carts].
 
 <div class="sortable" markdown="1">
 
-| Race                  | Weight |
-|-----------------------|-------:|
-| [Goblin][goblins-id]  |      6 |
-| [Aquarian][aquarians] |     10 |
-| [Cat][cats]           |     10 |
-| [Demon][demons-id]    |     10 |
-| [Dwarf][dwarves]      |     10 |
-| [Elf][elves]          |     10 |
-| [Halfling][halflings] |     10 |
-| [Human][humans]       |     10 |
-| [Insect][insects]     |     10 |
-| [Orc][orcs-id]        |     10 |
-| [Troll][trolls-id]    |     20 |
+| Race                     |   Weight |
+| ------------------------ | -------: |
+| [Goblin][goblins-id]     |        6 |
+| [Aquarian][aquarians-id] |       10 |
+| [Cat][cats-id]           |       10 |
+| [Demon][demons-id]       |       10 |
+| [Dwarf][dwarves-id]      |       10 |
+| [Elf][elves-id]          |       10 |
+| [Halfling][halflings-id] |       10 |
+| [Human][humans-id]       |       10 |
+| [Insect][insects-id]     |       10 |
+| [Orc][orcs-id]           |       10 |
+| [Troll][trolls-id]       |       20 |
 
 </div>
 
@@ -90,6 +89,8 @@ The weight of the most common items is listed in the [summary table of items].
 
 !!! note "Note"
     [Potions][potions-id], [herbs][herbs-id], and most magical items (rings, amulets, etc.) weigh nothing.
+
+[](){ #travel-by-land-or-by-sea-id }
 
 ## Travel: By land or by sea
 

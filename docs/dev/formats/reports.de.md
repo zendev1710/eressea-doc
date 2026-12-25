@@ -1,7 +1,8 @@
 ---
 # cSpell:locale de
-alias: reports-de
 ---
+
+[](){ #reports-de-id }
 
 # Reports
 

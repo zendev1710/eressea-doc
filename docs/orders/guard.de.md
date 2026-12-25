@@ -9,10 +9,10 @@
 **`BEWACHE`**`[NICHT]`  
 
 Einheiten können ihre Region bewachen.  
-Dazu muss die Einheit mit mindestens einer [Waffe][weapons-summary-table-de-id] [bewaffnet][bewaffnet] sein und das passende Waffentalent haben.  
+Dazu muss die Einheit mit mindestens einer [Waffe][weapons-summary-table-de-id] [bewaffnet][armed-de-id] sein und das passende Waffentalent haben.  
 Ozeanregionen können nicht bewacht werden.
 
-Wenn eine Partei eine Region bewacht, gelten für Einheiten, die mit ihr nicht [alliiert][allianz] sind ([`HELFE BEWACHE`][cmd-help-de-id] oder [`KONTAKTIERE`][cmd-contact-de-id]), folgende Einschränkungen:
+Wenn eine Partei eine Region bewacht, gelten für Einheiten, die mit ihr nicht [alliiert][alliances-de-id] sind ([`HELFE BEWACHE`][cmd-help-de-id] oder [`KONTAKTIERE`][cmd-contact-de-id]), folgende Einschränkungen:
 
 - Sie können in dieser Region keine Steuern mehr eintreiben, Rohstoffe abbauen, [handel][silver-trade-de-id] oder Bauern rekrutieren.
 - Sie werden auf der Durchreise mit einer gewissen Wahrscheinlichkeit gestoppt.
@@ -40,15 +40,15 @@ Wenn eine Einheit durch eine Region reist, die von mindestens einer nicht verbü
 Sie wird vergrößert durch die Anzahl der feindlichen Bewacher, den Regionstyp (es wird schwerer in Sümpfen, Gletschern, Bergen und Vulkanen), das Wahrnehmungstalent der feindlichen Bewacher, Amulette des Wahren Sehens, sowie die Größe der Burg des Regionsbesitzers, falls dieser nicht verbündet ist.  
 Sie wird verringert durch die Anzahl der verbündeten Bewacher und das Tarnungstalent der Einheit, sowie [Ring der Unsichtbarkeit][ring-of-invisibility-de-id].
 
-Hinweis: [Monster][monster] Einheiten der Partei (ii) gelten durch ihre Klauen, Zähne, Krallen und sonstige Extremitäten prinzipiell als bewaffnet, auch wenn sie keine sichtbare Waffe tragen.  
+Hinweis: [Monster][monsters-de-id] Einheiten der Partei (ii) gelten durch ihre Klauen, Zähne, Krallen und sonstige Extremitäten prinzipiell als bewaffnet, auch wenn sie keine sichtbare Waffe tragen.  
 Dies gilt auch für von Spielern magisch beschworene Monster.
 
-In den [ersten Wochen][welpenschutz] kann deine Partei noch nicht bewachen.
+In den [ersten Wochen][puppy-protection-de-id] kann deine Partei noch nicht bewachen.
 
 ## Siehe auch
 
 - [`HELFE BEWACHE`][cmd-help-de-id]
-- [Allianz][allianz]
+- [Allianz][alliances-de-id]
 - [`KONTAKTIERE`][cmd-contact-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=BEWACHE&oldid=16839] -->

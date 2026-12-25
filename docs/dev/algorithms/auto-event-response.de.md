@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: automatisierung-ereignissreaktion
 ---
 
 [](){ #event-response-automation-de-id }

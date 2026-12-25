@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: geburtstagstorte
 ---
 
 [](){ #birthday-cake-de-id }

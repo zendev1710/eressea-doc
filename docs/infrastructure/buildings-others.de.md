@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: andere-gebaeude
 ---
 
 [](){ #other-buildings-de-id }
@@ -12,7 +11,7 @@ Für diese Gebäude ist ein Mindesttalentwert in Burgenbau erforderlich, der in 
 
 Hier zunächst eine zusammenfassende Tabelle, nähere Erklärungen folgen darunter.
 
-Gebäude; siehe auch Tabelle [Burgenbau][burgen].
+Gebäude; siehe auch Tabelle [Burgenbau][castles-de-id].
 
 Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitieren können.
 
@@ -337,7 +336,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 ## Siehe auch
 
 - [Gebäude][buildings-de-id]
-- [Burgen][burgen]
+- [Burgen][castles-de-id]
 - [Produktion][production-de-id]
 
-Weiterlesen: [Parteipool][parteipool].
+Weiterlesen: [Parteipool][faction-pool-de-id].

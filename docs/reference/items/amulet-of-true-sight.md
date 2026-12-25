@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: amulet-of-true-sight
 ---
 
 [](){ #amulet-of-true-sight-id }

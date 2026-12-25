@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-promote-fr
 ---
 
 [](){ #cmd-promote-fr-id }
@@ -11,7 +10,7 @@ alias: cmd-promote-fr
 
 Promeut une unité de votre propre peuple de faction au statut de **Héros**.  
 
-Les héros sont particulièrement forts en [combat][guerre].  
+Les héros sont particulièrement forts en [combat][war-fr-id].  
 **Ils attaquent 5 fois à chaque round de combat**.  
 C'est pourquoi il vaut la peine de promouvoir les unités dotées de compétences de combat au statut de héros.  
 

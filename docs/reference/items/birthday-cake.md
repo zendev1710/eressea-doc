@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: birthday-cake
 ---
 
 [](){ #birthday-cake-id }

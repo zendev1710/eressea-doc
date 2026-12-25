@@ -26,6 +26,6 @@ Es ist so hoch, wie die überschüssigen Einnahmen der Bauern.
 
 ## Siehe auch
 
-- [Geld][geld]
+- [Geld][money-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=UNTERHALTE&oldid=16748] -->

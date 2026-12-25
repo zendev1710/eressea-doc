@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: magie-de
 ---
 
 [](){ #magie-de-id }
@@ -11,7 +10,7 @@ Magie ist ein mystischer und machtvoller Weg, Dinge zu verändern, zu erschaffen
 
 ## Das Studium der Magie
 
-Jede Partei muss sich für eines der fünf [magiegebiete][schools-of-magic-de-id] entscheiden: [Illaun][illaunzauber], [Tybied][tybiedzauber], [Gwyrrd][gwyrrdzauber], [Cerddor][cerddorzauber] oder [Draig][draigzauber].
+Jede Partei muss sich für eines der fünf [magiegebiete][schools-of-magic-de-id] entscheiden: [Illaun][illaun-spells-de-id], [Tybied][tybied-spells-de-id], [Gwyrrd][gwyrrd-spells-de-id], [Cerddor][cerddor-spells-de-id] oder [Draig][draig-spells-de-id].
 Das Magiegebiet der Partei wird durch die allererste Einheit bestimmt, die in der Partei Magie lernt.
 Dies geschieht mit Hilfe des Befehls [LERNE MAGIE "Magiegebiet"][cmd-learn-de-id].
 In Folge heißt der Befehl nur noch [LERNE MAGIE][cmd-learn-de-id] und alle Magier einer [Partei][factions-de-id] erlernen dann automatisch das von der Partei gewählte Magiegebiet.
@@ -111,7 +110,7 @@ Syntax:
 Es gibt Normale Zauber, Präkampfzauber, Kampfzauber und Postkampfzauber.
 
 Normale Zauber werden mit dem Befehl [`ZAUBERE`][cmd-cast-de-id] gezaubert.
-Ihre Wirkung entfaltet sich entweder sofort (siehe [Befehlsreihenfolge][befehlsreihenfolge]) oder manchmal auch erst zu einem späteren Zeitpunkt zum Beispiel zum Anfang der folgenden Runde.
+Ihre Wirkung entfaltet sich entweder sofort (siehe [Befehlsreihenfolge][orders-sequence-de-id]) oder manchmal auch erst zu einem späteren Zeitpunkt zum Beispiel zum Anfang der folgenden Runde.
 
 Die drei Arten von Kampfzaubern können niemals mit ZAUBERE gezaubert werden.
 Stattdessen werden sie gezaubert, wenn die Einheit aktiv in einen Kampf verwickelt wird.
@@ -193,7 +192,7 @@ Bei diesen variablen Zaubern kann eine Stufe angeben werden, auf der der Zauber 
 Diese muss gleich oder niedriger sein als das Magietalent der Einheit, sie kann aber über oder unter der normalen Stufe des Zaubers liegen.  
 So kann man den Zauber auf einer niedrigeren Stufe als sein eigenes Talent zaubern.
 
-Durch einen ,[Ring der Macht][ring-der-macht] [magierturm][mage-tower-de-id] oder [gesegneten Steinkreis][buildings-stonecircle-de-id] kann die Stärke zusätzlich um je einen Punkt erhöht werden.  
+Durch einen ,[Ring der Macht][ring-of-power-de-id] [magierturm][mage-tower-de-id] oder [gesegneten Steinkreis][buildings-stonecircle-de-id] kann die Stärke zusätzlich um je einen Punkt erhöht werden.  
 Dieser Bonus wird zur angegebenen Stufe addiert.
 
 Wird die Stufe weggelassen, wird der Zauber auf der maximal möglichen Stufe, also dem Talentwert der Einheit gezaubert (Modifikationen wie Rassenboni oder Sonderboni wie der für Insekten in Wüsten eingerechnet).  
@@ -341,7 +340,7 @@ Die Magieresistenz einer Einheit ist:
 - die natürliche Magieresistenz der [Rassen][races-de-id]
 - plus 5&nbsp;% pro Magietalent
 - plus 10&nbsp;% \* Einhörner pro Person
-- evtl. Bonus oder Abzug durch [Zauber][zauberliste] auf der Einheit oder der Region
+- evtl. Bonus oder Abzug durch [Zauber][list-of-spells-de-id] auf der Einheit oder der Region
 - evtl. Bonus durch [Gebäude][buildings-stonecircle-de-id]
 - Diese Werte werden addiert, das Ergebnis kann aber nie höher als 90&nbsp;% sein.
 
@@ -356,7 +355,7 @@ Gegen magischen Schaden wirken sonst nur magischer Schutz und die natürliche R�
 Auch "unbelebte Materie", also Regionen, Schiffe, Gebäude usw. haben bisweilen eine Magieresistenz.  
 Auch sie kann durch bestimmte Zauber verstärkt werden.
 
-**Beispiele:** Die Basischance ist 0&nbsp;% für Menschen, 10&nbsp;% für [Elfen][talentmodifikatoren], für [Goblins][talentmodifikatoren] ist sie nur -5&nbsp;%.
+**Beispiele:** Die Basischance ist 0&nbsp;% für Menschen, 10&nbsp;% für [Elfen][skills-modifiers-de-id], für [Goblins][skills-modifiers-de-id] ist sie nur -5&nbsp;%.
 
 Eine Einheit mit Bergbau 10 hat eine 50&nbsp;%-ige Chance, einem Zauber wie [Chaosfluch][chaos-curse-de-id] gezaubert von einer Einheit mit Magie 10 zu widerstehen.  
 Ist das Magietalent 12, sinkt die Chance auf 40&nbsp;%.  
@@ -374,7 +373,7 @@ Außerdem wird die Wahrscheinlichkeit eines Zauberpatzers deutlich verringert.
 ## Vertraute
 
 Erfahrenen Magiern wird irgendwann auf ihren Wanderungen ein ungewöhnliches Exemplar einer Gattung begegnen, welches sich ihnen anschließen wird.  
-Welcher Gattung dieses Wesen angehört, hängt vor allem von Magiegebiet und Rasse ab. Mehr Details zu diesen Vertrauten kann man im Kapitel über [Vertraute][vertraute] finden.
+Welcher Gattung dieses Wesen angehört, hängt vor allem von Magiegebiet und Rasse ab. Mehr Details zu diesen Vertrauten kann man im Kapitel über [Vertraute][familiars-de-id] finden.
 
 [](){ #the-astral-space-de-id }
 
@@ -387,7 +386,7 @@ So unterschiedlich wie die Meinungen, worum es sich dabei eigentlich handelt, si
 In dieser anderen Welt herrschen auch völlig andere Naturgesetze.  
 Diese Tatsache mag der einzige Grund sein, dass der Astralraum überhaupt noch ein praktischer Anwendungsbereich der Magie geblieben ist: Wer es schafft, den Übergang zwischen Astralraum und Wirklichkeit durch seine magischen Kräfte zum richtigen Zeitpunkt verwischen zu lassen, kann daraus große Vorteile erlangen - sei es durch die Wahrnehmung von Dingen auf der jeweils anderen Seite, ohne selbst dabei gesehen zu werden, oder durch die schnelle Reise über große Entfernungen.
 
-Wer den Astralraum betritt – dies ist nur durch bestimmte [Zauber][zauberliste] möglich –, verschwindet vollständig aus der realen Welt.  
+Wer den Astralraum betritt – dies ist nur durch bestimmte [Zauber][list-of-spells-de-id] möglich –, verschwindet vollständig aus der realen Welt.  
 Der Astralraum ist wie die reale Welt in Regionen mit den bekannten Himmelsrichtungen unterteilt.  
 Einheiten, die sich an einem Punkt im Astralraum befinden, tauchen wie andere Einheiten im Report auf und werden auch wie diese gespielt.  
 Sie können also Befehle wie [NACH][cmd-move-de-id] und [`ATTACKIERE`][cmd-attack-de-id] erhalten und mit anderen Einheiten in der astralen Welt interagieren.  
@@ -426,7 +425,7 @@ Nur wer mächtige magische Waffen oder Verbündete mit sich führt oder sich vor
 
 Zu den Anfangszeiten von Eressea waren die genauen Spruchlisten geheim, um "das gespannte Zittern haben zu können, ob und welche neuen Sprüche man beim Erreichen einer neuen Stufe erhält".  
 Inzwischen läuft Eressea aber so lange, dass es einen zu großen Nachteil für neue Spieler gegenüber Veteranen bedeuten würde, wenn die Sprüche nicht bekannt wären.  
-Deshalb gibt es nun eine [Liste aller Zauber][zauberliste] und [Zauberbeschreibungen][zauberbeschreibungen].
+Deshalb gibt es nun eine [Liste aller Zauber][list-of-spells-de-id] und [Zauberbeschreibungen][description-of-spells-de-id].
 
 Weiterlesen: [magiegebiete][schools-of-magic-de-id].
 

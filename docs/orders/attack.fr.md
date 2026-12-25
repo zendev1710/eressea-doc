@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-attack-fr
 ---
 
 [](){ #cmd-attack-fr-id }
@@ -20,7 +19,7 @@ Au cours des premiers tours, une faction est [immunisée][puppy-protection-fr-id
 
 ## Voir aussi
 
-- [La guerre][guerre]
+- [La guerre][war-fr-id]
 - Ordre [`COMBAT`][cmd-combat-fr-id]
 
 [^1]: `ATTACK` est un [ordre pseudo-long][short-and-long-orders-fr-id] : c'est un ordre court dans le sens où plusieurs ordres  `ATTACK` peuvent être donnés;

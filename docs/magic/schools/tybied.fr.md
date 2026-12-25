@@ -1,7 +1,8 @@
 ---
 # cSpell:locale fr
-alias: sorts-tybied
 ---
+
+[](){ #tybied-spells-fr-id }
 
 # Sorts Tybied
 

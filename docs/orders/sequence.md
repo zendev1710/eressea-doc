@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: orders-sequence
 ---
 
 [](){ #orders-sequence-id }
@@ -55,7 +54,7 @@ Eressea's orders are evaluated in a fixed sequence. Orders with the same number 
 44. [`SORT`][cmd-sort-id]
 45. [`NUMBER`][cmd-number-id]
 
-[^1]: Orders marked like this are divided "fairly"; see [notes][notes] below.
+[^1]: Orders marked like this are divided "fairly"; see [notes][notes-id] below.
 
 However, the orders do not necessarily have to be entered in this order.  
 It is perfectly permissible to enter the following:

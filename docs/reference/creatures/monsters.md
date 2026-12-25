@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: monsters
 ---
 
 [](){ #monsters-id }
@@ -12,10 +11,10 @@ The faction of monsters is currently the only non-player character (NPC) faction
 It had the faction ID 0, but since around round 572 it has had the ID (ii). Why actually (ii)? If you convert ii from Base36 to the decimal system, you get 666.  
 
 There are many different monster races with different characteristics and abilities.  
-The most common are the various [Undead][known-undead] as well as [Dragons][known-dragons] and their followers.  
+The most common are the various [Undead][known-undead-id] as well as [Dragons][known-dragons-id] and their followers.  
 
 Some monster types are rather rare, if not unique.
-Others, such as the [braineaters][braineaters], are (almost) only found in certain areas.  
+Others, such as the [braineaters][braineaters-id], are (almost) only found in certain areas.  
 
 In certain circumstances, players can also own monster units (e.g. skeletons).
 
@@ -23,7 +22,7 @@ In certain circumstances, players can also own monster units (e.g. skeletons).
 
 ## Braineaters
 
-Braineaters populate the [Astral Space][the-astral-space].  
+Braineaters populate the [Astral Space][the-astral-space-id].  
 They attack hidden from the mists and their attacks can make units forget some of the skills they have learned.  
 In the normal world they are only encountered when they have been thrown from their spheres by powerful spells.  
 
@@ -35,7 +34,7 @@ Ents are powerful tree creatures.
 Sometimes it's good to just avoid them because they often calm down after a while.  
 
 !!! info "Information"
-    Ents are summoned by [Gwyrrd][gwyrrd] druids.  
+    Ents are summoned by [Gwyrrd][gwyrrd-id] druids.  
     They also sometimes arise when their spells go wrong.  
 
 [](){ #igjarjuk-id }
@@ -45,7 +44,7 @@ Sometimes it's good to just avoid them because they often calm down after a whil
 *Id (igjr).*
 
 Igjarjuk is (or was?) an Ice Dragon, also called the **Great Wyrm**.  
-After its death, it evolved into an Undead Wyrm, a monster that intervened in the battle between [Pentagram and Tirawon][pentagram-and-tirawon] (and died a second time in the process).  
+After its death, it evolved into an Undead Wyrm, a monster that intervened in the battle between [Pentagram and Tirawon][pentagram-and-tirawon-id] (and died a second time in the process).  
 According to rumours, Igjarjuk was last seen in the 13th World.  
 
 Perhaps he has seven lives?  
@@ -59,7 +58,7 @@ They hatch from eggs as young dragons, later develop into dragons and further in
 There are rumours that dragons can also reach Eressea from the Sphere of Chaos.  
 
 Dragons are particularly unpleasant because they drive away and eat farmers.  
-Often the farmers killed in this way later return as [Undead][known-undead].  
+Often the farmers killed in this way later return as [Undead][known-undead-id].  
 
 Dragons can learn different skills and thus become more dangerous.
 
@@ -109,7 +108,7 @@ However, ships should let them go in peace
 
 Undead make up the largest part of the monsters.  
 
-They spawn where peasants die (from [famine][starvation] and disease, or as victims of [Dragons][known-dragons]), or where warriors fall in [battle][war-id].  
+They spawn where peasants die (from [famine][starvation-id] and disease, or as victims of [Dragons][known-dragons-id]), or where warriors fall in [battle][war-id].  
 Undead can learn various [skills][skills-id], making them more dangerous.  
 
 They can also mutate, which makes them significantly stronger.  
@@ -128,7 +127,7 @@ Until now, seven types of Undead are known.
 
 ### Ghouls
 
-Ghouls mutate into [Ghosts][ghosts].
+Ghouls mutate into [Ghosts][ghosts-id].
 
 [](){ #juju-zombies-id }
 
@@ -136,7 +135,7 @@ Ghouls mutate into [Ghosts][ghosts].
 
 ### Skeletons
 
-Skeletons mutate into [Skeleton Lords][skeleton-lords].
+Skeletons mutate into [Skeleton Lords][skeleton-lords-id].
 
 [](){ #skeleton-lords-id }
 
@@ -166,7 +165,7 @@ Successful attacks cause **panic** in enemies, which **reduces** their attack or
 In combat, a Shadow Demon triggers **3** attacks: one magical attack, one unarmed attack (2d3), one magical attack.
 
 !!! info "Information"
-    Shadow Demons can be summoned by [Draig][draig] mages.  
+    Shadow Demons can be summoned by [Draig][draig-id] mages.  
 
 ### Shadow Masters
 
@@ -180,7 +179,7 @@ In combat, a Shadow Master triggers **4** attacks: one magical attack, one unarm
 Shadow Master's victims can even get the equivalent of a week's worth of learning one of their skills per hit.  
 
 !!! info "Information"
-    Shadow Masters can be summoned by [Draig][draig] mages.  
+    Shadow Masters can be summoned by [Draig][draig-id] mages.  
 
 ## See also
 

@@ -1,6 +1,5 @@
 ---
 # cSpell:locale de
-alias: optimierung-transport
 ---
 
 [](){ #transport-optimisation-de-id }

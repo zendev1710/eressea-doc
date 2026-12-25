@@ -1,13 +1,12 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-teach
 ---
 
 [](){ #cmd-teach-id }
 
 # `TEACH`
 
-*[long order][short-and-long-orders].*
+*[long order][short-and-long-orders-id].*
 
 **`TEACH`**` `*`unit-id`*`[`*`unit-id`*`]...`  
 

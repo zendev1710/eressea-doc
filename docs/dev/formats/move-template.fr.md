@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: modele-d-ordres
 ---
 
 [](){ #move-template-fr-id }

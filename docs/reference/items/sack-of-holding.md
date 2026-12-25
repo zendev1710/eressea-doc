@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: sack-of-holding
 ---
 
 [](){ #sack-of-holding-id }

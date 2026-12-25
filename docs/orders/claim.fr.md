@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: cmd-claim-fr
 ---
 
 [](){ #cmd-claim-fr-id }
@@ -9,7 +8,7 @@ alias: cmd-claim-fr
 
 **`CLAIM`**` `*`Qté <objet>`*
 
-Réclame des objets de la [réserve de faction][reserve-de-faction].  
+Réclame des objets de la [réserve de faction][faction-pool-fr-id].  
 
 Les objets de la réserve de faction peuvent être réclamés par n'importe quelle unité de faction, quel que soit l'endroit où elle se trouve.  
 

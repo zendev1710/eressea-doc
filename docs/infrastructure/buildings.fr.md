@@ -1,6 +1,5 @@
 ---
 # cSpell:locale fr
-alias: batiments
 ---
 
 [](){ #buildings-fr-id }
@@ -13,7 +12,7 @@ Il existe différents types de bâtiments dans Eressea qui offrent de multiples 
 
 ## Maintenance
 
-À l'exception des [châteaux][chateaux]{title="Castles"} et des [monuments][buildings-monument-fr-id]{title="Monuments"}, tous les bâtiments ont un coût de maintenance récurrent pour assurer leur fonctionnement.  
+À l'exception des [châteaux][castles-fr-id]{title="Castles"} et des [monuments][buildings-monument-fr-id]{title="Monuments"}, tous les bâtiments ont un coût de maintenance récurrent pour assurer leur fonctionnement.  
 
 Ces coûts de maintenance sont généralement indépendants de la taille du bâtiment et doivent être acquittés au début du tour par le propriétaire du bâtiment, entre l'ordre [`GIVE`][cmd-give-fr-id] et les ordres longs (voir [Séquence des ordres][orders-sequence-fr-id]).  
 Une unité ne peut donc pas collecter des impôts puis ensuite s'acquitter des coûts de maintenance d'un bâtiment dont il est propriétaire avec l'argent ainsi collecté.  
@@ -53,11 +52,11 @@ Vous pouvez donc facilement construire une tour en un tour avec une unité suffi
 
 ## Voir aussi
 
-- [Châteaux][chateaux]{title="Castle"}
-- [Bâtiments spéciaux][batiments-speciaux]
+- [Châteaux][castles-fr-id]{title="Castle"}
+- [Bâtiments spéciaux][other-buildings-fr-id]
 - [Production][production-fr-id]
 - [Dépenses][expenses-fr-id]
 
-Poursuivre la lecture : [les châteaux][chateaux]{title="Castle"}.
+Poursuivre la lecture : [les châteaux][castles-fr-id]{title="Castle"}.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Gebäude/fr&oldid=16680] -->

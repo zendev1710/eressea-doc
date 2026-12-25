@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: stone-golem
 ---
 
 [](){ #stone-golem-id }

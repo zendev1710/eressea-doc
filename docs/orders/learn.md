@@ -1,29 +1,28 @@
 ---
 # cSpell:locale en-GB
-alias: cmd-learn
 ---
 
 [](){ #cmd-learn-id }
 
 # `LEARN`
 
-*[long order][short-and-long-orders].*
+*[long order][short-and-long-orders-id].*
 
 **`LEARN`**` `*`skill`*  
 **`LEARN`**`Magie "`*`Magic School`*`"`  
 
-With this order, the unit spends one turn [learning][learn-skills] the specified [skill][skills] (see also: [list of skills][list-of-skills-id]).
+With this order, the unit spends one turn [learning][learn-skills-id] the specified [skill][skills-id] (see also: [list of skills][list-of-skills-id]).
 On average, advancing to a new skill level through pure learning takes approximately a number of weeks corresponding to the targeted skill level, without taking modifications due to race or terrain into account.
 To go from level 2 to 3 takes about 3 weeks. Typically, a skill rating of 2 is twice as effective as a skill rating of 1, a skill rating of 3 is three times as effective, and so on.
 
-The order `LEARN Magic "Magic School"` determines the [magic school][schools-of-magic] for a faction that does not already have one.
+The order `LEARN Magic "Magic School"` determines the [magic school][schools-of-magic-id] for a faction that does not already have one.
 
-With `LEARN`*`Taktik`*`200` you can tell tools like  [ECheck][echeck-id] how high the [learning costs][skills] are (here 200 silver).
+With `LEARN`*`Taktik`*`200` you can tell tools like  [ECheck][echeck-id] how high the [learning costs][skills-id] are (here 200 silver).
 However, this is not evaluated by the server.
 
 ## See also
 
-- [Learning][learn-skills]
+- [Learning][learn-skills-id]
 - By using [teachers][cmd-teach-id] you can halve the required learning times
 - Through the [`LEARN-AUTO`][cmd-learn-auto-id] order, the server attempts to automate learning and teaching in a region within a faction. A mixture of `TEACH` and `LEARN AUTO` however, is not possible
 

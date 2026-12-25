@@ -1,6 +1,5 @@
 ---
 # cSpell:locale en-GB
-alias: skills-modifiers
 ---
 
 [](){ #skills-modifiers-id }
@@ -12,7 +11,7 @@ These are summarised in this table.
 In the report, these modifiers are already taken into account, which means that the effective level is always displayed.
 
 <div class="sortable" markdown="1">
-| Skill          | [dwarves][dwarves] | [orcs][orcs-id] | [elves][elves] | [cats][cats] | [demons][demons-id] | [halflings][halflings] | [humans][humans] | [goblins][goblins] | [insects][insects] | [trolls][trolls-id] | [aqua.][aquarians] |
+| Skill          | [dwarves][dwarves-id] | [orcs][orcs-id] | [elves][elves-id] | [cats][cats-id] | [demons][demons-id] | [halflings][halflings-id] | [humans][humans-id] | [goblins][goblins-id] | [insects][insects-id] | [trolls][trolls-id] | [aqua.][aquarians-id] |
 |----------------|-------------------:|----------------:|---------------:|-------------:|--------------------:|-----------------------:|-----------------:|-------------------:|-------------------:|--------------------:|-------------------:|
 | recruitment    |                110 |              70 |            130 |           90 |                 150 |                     80 |               75 |                 40 |                 80 |                  90 |                 80 |
 | hit points     |                 24 |              24 |             18 |           20 |                  50 |                     18 |               20 |                 16 |                 24 |                  30 |                 20 |

@@ -94,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#guard" class="md-skip">
+        <a href="#cspelllocale-en-gb" class="md-skip">
           Skip to content
         </a>
       
@@ -3837,24 +3837,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    GUARD
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -3871,36 +3853,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#see-also" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        See also
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -6997,7 +6949,7 @@
   <span class="md-ellipsis">
     
   
-    History of Eressea
+    Eressea story
   
 
     
@@ -7025,7 +6977,7 @@
   <span class="md-ellipsis">
     
   
-    The Third Age
+    The third age
   
 
     
@@ -7081,7 +7033,7 @@
   <span class="md-ellipsis">
     
   
-    Pentagram and Tirawon
+    Pentagram and tirawon
   
 
     
@@ -7759,7 +7711,7 @@
   <span class="md-ellipsis">
     
   
-    NR Format
+    Nr
   
 
     
@@ -7872,25 +7824,6 @@
     
   
   
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#see-also" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        See also
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
 </nav>
                   </div>
                 </div>
@@ -7975,33 +7908,36 @@
   
 
 
+<hr />
+<h1 id="cspelllocale-en-gb">cSpell:locale en-GB<a class="headerlink" href="#cspelllocale-en-gb" title="Permanent link">&para;</a></h1>
+<hr />
 <p><a href="" id="cmd-guard-id"></a></p>
 <h1 id="guard"><code>GUARD</code><a class="headerlink" href="#guard" title="Permanent link">&para;</a></h1>
 <p><strong><code>GUARD</code></strong><code>[NOT]</code></p>
 <p>Units can guard their region.
-To do so, the unit must be <a href="../../combat/armed/">combat/armed.md</a> with at least one <a class="autorefs autorefs-internal" href="../../reference/war/war-tables/#weapons-summary-table">weapon</a> and possess the appropriate weapon skill.</p>
+To do so, the unit must be <a class="autorefs autorefs-internal" href="../../combat/armed/#armed">armed</a> with at least one <a class="autorefs autorefs-internal" href="../../reference/war/war-tables/#weapons-summary-table">weapon</a> and possess the appropriate weapon skill.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Ocean regions cannot be guarded.</p>
 </div>
-<p>When a faction is guarding a region, units that are not allied with it are subject to <a class="autorefs autorefs-internal" href="../../combat/alliances/#alliances">alliances</a> (<a href="../help/"><code>HELP GUARD</code></a> or <a href="../contact/"><code>CONTACT</code></a>), with the following restrictions:</p>
+<p>When a faction is guarding a region, units that are not allied with it are subject to <a class="autorefs autorefs-internal" href="../../combat/alliances/#alliances">alliances</a> (<a class="autorefs autorefs-internal" href="../help/#help"><code>HELP GUARD</code></a> or <a class="autorefs autorefs-internal" href="../contact/#contact"><code>CONTACT</code></a>), with the following restrictions:</p>
 <ol>
 <li>You can no longer collect taxes, mine raw materials, <a class="autorefs autorefs-internal" href="../../economy/silver/#trade">trade</a> or recruit farmers in this region</li>
 <li>There is a certain probability that you will be stopped in transit</li>
-<li>If you are on a ship, you cannot <a href="../work/"><code>WORK</code></a>, <a href="../entertain/"><code>ENTERTAIN</code></a>, <a href="../attack/"><code>ATTACK</code></a> or move overland immediately.
-   In order to be able to carry out the actions the following week, you must first <a href="../leave/"><code>LEAVE</code></a> the ship</li>
+<li>If you are on a ship, you cannot <a class="autorefs autorefs-internal" href="../work/#work"><code>WORK</code></a>, <a class="autorefs autorefs-internal" href="../entertain/#entertain"><code>ENTERTAIN</code></a>, <a class="autorefs autorefs-internal" href="../attack/#attack"><code>ATTACK</code></a> or move overland immediately.
+   In order to be able to carry out the actions the following week, you must first <a class="autorefs autorefs-internal" href="../leave/#leave"><code>LEAVE</code></a> the ship</li>
 </ol>
 <p>If the unit is not seen, for example because it has a higher Stealth skill than the guarding faction's best Perception skill in the region, the first two restrictions do not apply.</p>
 <p>However, it is very possible to <a class="autorefs autorefs-internal" href="../../economy/silver/#entertainment">entertain</a> on land in a guarded region, even if the guard has not set <code>HELP GUARD</code>.<br />
 This is not possible if the entertainer unit is on board a ship.  </p>
 <p>If several factions give the <code>GUARD</code> order at the same time or one after the other, they all guard the region.<br />
 For factions with <strong>everyone</strong> guarding, factions are allied, and the above restrictions do not apply.  </p>
-<p>Factions with <strong>at least one</strong> allied guard can still execute long orders despite fighting, possibly with the exceptions above (see [the-end]).</p>
+<p>Factions with <strong>at least one</strong> allied guard can still execute long orders despite fighting, possibly with the exceptions above (see <a class="autorefs autorefs-internal" href="../../combat/war/#the-end">the-end</a>).</p>
 <p>In the round in which the <code>GUARD</code> order has been given, all of these restrictions do not apply yet, because the guarding unit first has to find out where foreign units could collect silver, etc.<br />
 The guarding unit immediately becomes visible to all other units in the region, regardless of how high its stealth skill is.</p>
 <p>With <code>GUARD NOT</code> the guard status of a unit is dissolved.<br />
 This also happens when the unit is moving.<br />
-Units with the combat status <a href="../combat/">COMBAT FLEE</a> cannot guard, and units from which all survivors flee during combat also stop guarding.  </p>
+Units with the combat status <a class="autorefs autorefs-internal" href="../combat/#combat">COMBAT FLEE</a> cannot guard, and units from which all survivors flee during combat also stop guarding.  </p>
 <p>When a unit travels through a region guarded by at least one non-allied faction, the chance of being stopped depends on several factors.</p>
 <p>It is increased by :</p>
 <ul>
@@ -8026,8 +7962,8 @@ This also applies to monsters magically summoned by players.</p>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a class="autorefs autorefs-internal" href="../../combat/alliances/#alliances">Alliances</a></li>
-<li><a href="../help/"><code>HELP GUARD</code></a></li>
-<li><a href="../contact/"><code>CONTACT</code></a></li>
+<li><a class="autorefs autorefs-internal" href="../help/#help"><code>HELP GUARD</code></a></li>
+<li><a class="autorefs autorefs-internal" href="../contact/#contact"><code>CONTACT</code></a></li>
 </ul>
 <!-- From [https://wiki.eressea.de/index.php?title=GUARD&oldid=16839] -->
 
@@ -8036,9 +7972,6 @@ This also applies to monsters magically summoned by players.</p>
 
 
 
-
-  
-  
 
 
 

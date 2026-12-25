@@ -94,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#contact" class="md-skip">
+        <a href="#cspelllocale-en-gb" class="md-skip">
           Skip to content
         </a>
       
@@ -3445,24 +3445,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    CONTACT
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -3479,36 +3461,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#differences-to-help" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Differences to HELP
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -6997,7 +6949,7 @@
   <span class="md-ellipsis">
     
   
-    History of Eressea
+    Eressea story
   
 
     
@@ -7025,7 +6977,7 @@
   <span class="md-ellipsis">
     
   
-    The Third Age
+    The third age
   
 
     
@@ -7081,7 +7033,7 @@
   <span class="md-ellipsis">
     
   
-    Pentagram and Tirawon
+    Pentagram and tirawon
   
 
     
@@ -7759,7 +7711,7 @@
   <span class="md-ellipsis">
     
   
-    NR Format
+    Nr
   
 
     
@@ -7872,25 +7824,6 @@
     
   
   
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#differences-to-help" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Differences to HELP
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
 </nav>
                   </div>
                 </div>
@@ -7975,6 +7908,9 @@
   
 
 
+<hr />
+<h1 id="cspelllocale-en-gb">cSpell:locale en-GB<a class="headerlink" href="#cspelllocale-en-gb" title="Permanent link">&para;</a></h1>
+<hr />
 <p><a href="" id="cmd-contact-id"></a></p>
 <h1 id="contact"><code>CONTACT</code><a class="headerlink" href="#contact" title="Permanent link">&para;</a></h1>
 <p><strong><code>CONTACT</code></strong><code>UNIT</code><em><code>unit-id</code></em><br />
@@ -7982,7 +7918,7 @@
 <strong><code>CONTACT</code></strong><code></code><em><code>unit-id</code></em>  </p>
 <p>You are normally not allowed to give anything to units of foreign factions unless you are allied with that faction.  </p>
 <p>To allow this to a limited extent, there is the <code>CONTACT</code> order.<br />
-In this round -and only in this round- the commanding unit behaves towards the named unit as if it were allied with it (see also under <a href="../help/"><code>HELP</code></a>), i.e. it accepts items, silver and people from it.<br />
+In this round -and only in this round- the commanding unit behaves towards the named unit as if it were allied with it (see also under <a class="autorefs autorefs-internal" href="../help/#help"><code>HELP</code></a>), i.e. it accepts items, silver and people from it.<br />
 Non-allied factions can also enter castles and ships, recruit people and extract resources in this way.  </p>
 <p><code>CONTACT UNIT</code> allows this to be done by a single unit, while <code>CONTACT FACTION</code> allows all units of the faction in question in a region.<br />
 The <code>CONTACT unit-id</code> order is allowed for historical reasons, but should be passed <code>CONTACT UNIT unit-id</code> be replaced.</p>
@@ -8003,10 +7939,10 @@ For this, unit x would have to receive the <code>CONTACT FACTION ff</code> order
 <p>Unit x and unit y of one faction guard the region.
 In order for unit a to recruit, x and y must both <code>CONTACT UNIT a</code> or <code>CONTACT PARTEI ff</code> orders.  </p>
 <h2 id="differences-to-help">Differences to <code>HELP</code><a class="headerlink" href="#differences-to-help" title="Permanent link">&para;</a></h2>
-<p><code>CONTACT</code> has a similar function to <a href="../help/"><code>HELP GIVE + HELP GUARD</code></a>, but it's not 100% the same :</p>
+<p><code>CONTACT</code> has a similar function to <a class="autorefs autorefs-internal" href="../help/#help"><code>HELP GIVE + HELP GUARD</code></a>, but it's not 100% the same :</p>
 <!-- TODO: compare the second item in enumeration with the original wiki documentation -->
 <ul>
-<li><code>CONTACT</code> is required for some things that <code>HELP GIVE</code> or <code>HELP GUARD</code> does not cover, such as <a href="../give/"><code>GIVE MEN</code></a> and some spells</li>
+<li><code>CONTACT</code> is required for some things that <code>HELP GIVE</code> or <code>HELP GUARD</code> does not cover, such as <a class="autorefs autorefs-internal" href="../give/#give"><code>GIVE MEN</code></a> and some spells</li>
 <li><code>HELP</code> closes <code>HELP SILVER, HELP COMBAT</code> and <code>HELP PARTEITARNUNG</code> A</li>
 <li><code>CONTACT</code> applies only to the current round and only to the unit issuing the order</li>
 <li><code>HELP</code>is permanent and applies to all units of my faction or group (and all units of the other targeted faction)</li>
@@ -8018,9 +7954,6 @@ In order for unit a to recruit, x and y must both <code>CONTACT UNIT a</code> or
 
 
 
-
-  
-  
 
 
 

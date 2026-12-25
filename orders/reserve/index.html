@@ -94,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#reserve" class="md-skip">
+        <a href="#cspelllocale-en-gb" class="md-skip">
           Skip to content
         </a>
       
@@ -4565,24 +4565,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    RESERVE
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -4599,58 +4581,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#sources-of-error" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sources of error
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Examples
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#see-also" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        See also
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -7019,7 +6949,7 @@
   <span class="md-ellipsis">
     
   
-    History of Eressea
+    Eressea story
   
 
     
@@ -7047,7 +6977,7 @@
   <span class="md-ellipsis">
     
   
-    The Third Age
+    The third age
   
 
     
@@ -7103,7 +7033,7 @@
   <span class="md-ellipsis">
     
   
-    Pentagram and Tirawon
+    Pentagram and tirawon
   
 
     
@@ -7781,7 +7711,7 @@
   <span class="md-ellipsis">
     
   
-    NR Format
+    Nr
   
 
     
@@ -7894,47 +7824,6 @@
     
   
   
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#sources-of-error" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Sources of error
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#examples" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Examples
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#see-also" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        See also
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
 </nav>
                   </div>
                 </div>
@@ -8019,13 +7908,16 @@
   
 
 
+<hr />
+<h1 id="cspelllocale-en-gb">cSpell:locale en-GB<a class="headerlink" href="#cspelllocale-en-gb" title="Permanent link">&para;</a></h1>
+<hr />
 <p><a href="" id="cmd-reserve-id"></a></p>
 <h1 id="reserve"><code>RESERVE</code><a class="headerlink" href="#reserve" title="Permanent link">&para;</a></h1>
 <p><strong><code>RESERVE</code></strong><code></code><em><code>number</code></em><code></code><em><code>Item</code></em><br />
 <strong><code>RESERVE</code></strong><code>ALL</code><em><code>Item</code></em><br />
 <strong><code>RESERVE</code></strong><code>EACH</code><em><code>number</code></em><code></code><em><code>Item</code></em>  </p>
 <p>This allows a unit to take and “save” items or silver from other units in the region.<br />
-It should be noted that the unit takes its goods from any unit (usually from top to bottom according to the order in the NR), unless this unit has reserved this item (see <a href="../../economy/items-pool/">Items pool</a>!).  </p>
+It should be noted that the unit takes its goods from any unit (usually from top to bottom according to the order in the NR), unless this unit has reserved this item (see <a class="autorefs autorefs-internal" href="../../economy/items-pool/#items-pool">items pool</a>!).  </p>
 <p>With <code>RESERVE ALL``</code><em><code>Item</code></em>, a unit reserves everything it owns from the specified item.  </p>
 <p>With <code>RESERVE EACH``</code><em><code>number</code></em><code></code><em><code>Item</code></em>, <em><code>number</code></em> items <strong>per person</strong> are reserved.  </p>
 <div class="highlight"><pre><span></span><code>RESERVE EACH 100 Silver
@@ -8033,9 +7925,9 @@ It should be noted that the unit takes its goods from any unit (usually from top
 <p>reserved for a unit with 10 people i.e. 1000 Silver.  </p>
 <h2 id="sources-of-error">Sources of error<a class="headerlink" href="#sources-of-error" title="Permanent link">&para;</a></h2>
 <ul>
-<li><code>TEMP</code> unit cannot reserve! Silver like items must be given to them using <a href="../give/"><code>GIVE</code></a></li>
-<li><code>RESERVE</code> occurs before <a href="../give/"><code>GIVE</code></a> and <a href="../recruit/"><code>RECRUIT</code></a> in the <a href="../sequence/">orders/sequence.md</a>. So related <code>EACH</code> apply on the number of people <strong>before</strong> handover and recruitment</li>
-<li>If a faction's units reserve more of an item than is available in the region (in the material pool) as a whole, the outcome is difficult to predict. For further details see <a href="../../economy/items-pool/">Items pool</a></li>
+<li><code>TEMP</code> unit cannot reserve! Silver like items must be given to them using <a class="autorefs autorefs-internal" href="../give/#give"><code>GIVE</code></a></li>
+<li><code>RESERVE</code> occurs before <a class="autorefs autorefs-internal" href="../give/#give"><code>GIVE</code></a> and <a class="autorefs autorefs-internal" href="../recruit/#recruit"><code>RECRUIT</code></a> in the <a class="autorefs autorefs-internal" href="../sequence/#orders-sequence">Orders sequence</a>. So related <code>EACH</code> apply on the number of people <strong>before</strong> handover and recruitment</li>
+<li>If a faction's units reserve more of an item than is available in the region (in the material pool) as a whole, the outcome is difficult to predict. For further details see <a class="autorefs autorefs-internal" href="../../economy/items-pool/#items-pool">items pool</a></li>
 <li>If the same item is reserved by a unit several times, only the last entry is valid</li>
 </ul>
 <h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
@@ -8053,8 +7945,8 @@ RESERVE 50 Silver
 <p>The unit will reserve a sword and 50 silver.  </p>
 <h2 id="see-also">See also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="../../economy/items-pool/">Items pool</a></li>
-<li><a href="../give/"><code>GIVE</code></a></li>
+<li><a class="autorefs autorefs-internal" href="../../economy/items-pool/#items-pool">Items pool</a></li>
+<li><a class="autorefs autorefs-internal" href="../give/#give"><code>GIVE</code></a></li>
 </ul>
 <!-- From [https://wiki.eressea.de/index.php?title=RESERVE&oldid=14809] -->
 
@@ -8063,9 +7955,6 @@ RESERVE 50 Silver
 
 
 
-
-  
-  
 
 
 

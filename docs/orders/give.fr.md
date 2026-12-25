@@ -145,7 +145,7 @@ Plus d'information : [les convois][convoi].
 
 - [`RESERVE`][cmd-reserve-fr-id]
 - [La réserve d'objets][items-pool-fr-id]
-- [Les bateaux][bateaux-id]
+- [Les bateaux][ships-fr-id]
 - [Les bâtiments][batiments]
 
 <!-- From [https://wiki.eressea.de/index.php?title=GIVE/fr&oldid=15993] -->

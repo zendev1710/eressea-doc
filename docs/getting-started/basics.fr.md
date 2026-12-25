@@ -44,7 +44,7 @@ Chaque personne a besoin de 10 silver par tour pour ne pas avoir faim.
 
 ## Les finances
 
-Le [divertissement][skill-divertissement-id]{title="Entertainment"} et la [collecte d'impôts][skill-taxation-fr-id]{title="Taxation"} s'apprennent plus rapidement que le commerce, ne [travaillez][cmd-work-fr-id]{title="WORK"} **qu'en cas d'urgence** pour éviter la famine.  
+Le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} et la [collecte d'impôts][skill-taxation-fr-id]{title="Taxation"} s'apprennent plus rapidement que le commerce, ne [travaillez][cmd-work-fr-id]{title="WORK"} **qu'en cas d'urgence** pour éviter la famine.  
 
 ## Mage
 
@@ -73,7 +73,7 @@ Les unités qui ont de l'argent ou qui reçoivent de l'argent utilisent toujours
 
 <!-- TODO: add orders example otherwise it"s unclear  -->
 Par exemple, vous créez une nouvelle unité, recrutez un [Chat][chats]{"title=Cat"} (coûte 90 silver).  
-Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr-id]{title="LEARN"} le [divertissement][skill-divertissement-id]{title="Entertainment"} le tour suivant (coûtera 10 silver de plus d'entretien).  
+Vous le laissez courir dans la région voisine (10 silver d'entretien) afin de lui permettre d'y [apprendre][cmd-learn-fr-id]{title="LEARN"} le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} le tour suivant (coûtera 10 silver de plus d'entretien).  
 
 Dans cette situation, il ne suffit pas de lui donner 20 silver pour le temps de trajet et le tour d'apprentissage.  
 Il faudra en fait lui donner en plus 90 silver pour votre propre recrutement, sinon, l'unité arrivera [affamée][starvation-fr-id] dans la région voisine.  

@@ -64,7 +64,7 @@ Pro Schicht gib es gerade mal ein Adamantium, so es überhaupt Adamantium in der
 ## Abbau von Rohstoffen
 
 Beim Abbau aller Rohstoffe ist zu beachten, dass bewachende Einheiten den Abbau verhindern, wenn die bewachende Partei weder ` `[`HELFE BEWACHE`][cmd-help-de-id] oder [`HELFE ALLES`][cmd-help-de-id] zur eigenen Partei gesetzt hat oder die abbauende Einheit oder Partei [kontaktiert].
-Dies gilt nicht, wenn die bewachende Einheit die Produzenten nicht sieht, beispielsweise weil diese [getarnt][tarnung-id] sind.
+Dies gilt nicht, wenn die bewachende Einheit die Produzenten nicht sieht, beispielsweise weil diese [getarnt][stealth-de-id] sind.
 
 ### Vom Bergbau
 
@@ -80,7 +80,7 @@ Im allgemeinen werden die abbaubaren Rohstoffmengen mit steigender Schwierigkeit
 Die Entwicklung der Vegetation Eresseas wird von den Jahreszeiten bestimmt.
 Sobald im Frühjahr die ersten Sonnenstrahlen auf den Waldboden treffen, treiben die im Boden verborgenen Samen aus und die Schösslinge des letzten Jahres wachsen zu ausgewachsenen Bäumen heran.
 Bei zu wenig Sonnenlicht (keine freien Arbeitsplätze) schlummern die Samen weiterhin im Boden.
-In den Sommer- und Herbstmonaten werfen die ausgewachsenen Bäume ihre Samen herab, welche mit [`Samen`][cmd-make-de-id] bzw. `MACHE Mallornsamen` von [Kräuterkundlern][skill-krauterkunde-id] mit einem Talent von 3 bzw. 4 oder mehr eingesammelt und mit [`PFLANZE`][cmd-plant-de-id]`Samen/Mallornsamen` anderswo eingepflanzt werden können (Mindesttalent von 6 bzw. 7).
+In den Sommer- und Herbstmonaten werfen die ausgewachsenen Bäume ihre Samen herab, welche mit [`Samen`][cmd-make-de-id] bzw. `MACHE Mallornsamen` von [Kräuterkundlern][skill-herbalism-de-id] mit einem Talent von 3 bzw. 4 oder mehr eingesammelt und mit [`PFLANZE`][cmd-plant-de-id]`Samen/Mallornsamen` anderswo eingepflanzt werden können (Mindesttalent von 6 bzw. 7).
 
 Wird Holz oder Mallorn gefällt, schrumpft der Wald und erholt sich nur sehr langsam.
 Solange noch genug Holz vorhanden ist, kann es in beliebigen Mengen gefällt werden.

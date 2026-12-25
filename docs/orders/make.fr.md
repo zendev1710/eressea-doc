@@ -104,11 +104,11 @@ Les châteaux et bien d’autres bâtiments peuvent être agrandis autant que vo
 Afin de construire des châteaux, l'unité doit avoir des compétences en maçonnerie et en pierres;
 d'autres bâtiments nécessitent généralement également du bois, du fer et de l'argent en diverses quantités.
 
-[](){ #make-bateaux-id }
+[](){ #make-ships-fr-id }
 
 ## Bateaux
 
-Avec `MAKE`*`type bateau`* une unité commence à construire un nouveau [bateau][bateaux-id].  
+Avec `MAKE`*`type bateau`* une unité commence à construire un nouveau [bateau][ships-fr-id].  
 Cela nécessite une compétence en matière de construction navale, et du bois.
 On peut continuer à construire avec `MAKE [`*`niveau`*`] SHIP`*`ID bateau`*.
 Les bateaux ne peuvent pas être agrandis comme les châteaux : le type est déterminé au début de la construction.  
@@ -119,7 +119,7 @@ Avec les bâtiments ainsi que les bateaux, vous pouvez spécifier avec *niveau* 
 - première semaine : `MAKE longboat`. Un nouveau bateau est construit et reçoit l'identifiant 76 de la part du serveur.
 - deuxième semaine : `MAKE SHIP 76`. Poursuit la construction d'une [chaloupe][longboat-fr-id]{title="Longboat"} d'identifiant 76.
 
-[](){ #make-routes-id }
+[](){ #make-roads-fr-id }
 
 ## Routes
 

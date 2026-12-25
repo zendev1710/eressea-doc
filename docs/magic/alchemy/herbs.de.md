@@ -8,7 +8,7 @@ alias: kraeuter
 # Kräuter
 
 **Kräuter** werden mit dem Befehl [MACHE KRÄUTER][cmd-make-de-id] gemacht.
-Je nach Talentwert in [Kräuterkunde][skill-krauterkunde-id] findet man mehr oder weniger Kräuter der Region, in der man sich befindet, wobei jede Region nur ein Kraut hat.
+Je nach Talentwert in [Kräuterkunde][skill-herbalism-de-id] findet man mehr oder weniger Kräuter der Region, in der man sich befindet, wobei jede Region nur ein Kraut hat.
 Kräuter wachsen ähnlich wie Bäume nach; wenn man nicht aufpasst, kann man durchaus alle Kräuter einer Region pflücken und muss dann mittels [ZÜCHTE KRÄUTER][cmd-group-de-id] zuerst wieder welche anpflanzen.
 Selbst dann kann nur das ursprünglich dort wachsende Kraut wieder angepflanzt werden.
 Im Zweifelsfall muss man ausprobieren, welches Kraut jemals hier gewachsen ist.

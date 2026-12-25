@@ -90,7 +90,7 @@ Größere [Burgen][castles-de-id] geben zwar einen kleinen Bonus auf den Silberv
 Des Weiteren können auch keine Spieler-Einheiten in dieser Region mehr arbeiten, sollten alle Arbeitsplätze belegt sein.  
 
 Die Geländeart legt außerdem fest, welche [Kräuter][herbs-de-id] in der Region wachsen können.  
-Ein Alchemist wird aus unterschiedlichen Zutaten hilfreiche [Tränke][tranke-id] brauen können.  
+Ein Alchemist wird aus unterschiedlichen Zutaten hilfreiche [Tränke][potions-de-id] brauen können.  
 Manche Kräuter gedeihen nur in Wüsten, andere brauchen das sumpfige Klima eines Moors, so gibt es für jedes Terrain Kräuter, die nur dort wachsen können.  
 Das dort wachsende Kraut kann allerdings nicht verändert werden.  
 Selbst wenn alle Kräuter aus der Region gezupft wurden, kann nur das ursprünglich dort wachsende Kraut wieder [angepflanzt] werden.  

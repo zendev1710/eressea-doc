@@ -9,7 +9,7 @@ alias: zauberbeschreibungen
 
 ## A
 
-[](){ #astrale-schw-chezone-id }
+[](){ #antimagic-de-id }
 
 ### Astrale Schwächezone
 
@@ -23,7 +23,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE [REGION x y] [STUFE n] "Astrale Schwächezone"`  
 
-[](){ #astraler-ausgang-id }
+[](){ #astral-exit-de-id }
 
 ### Astraler Ausgang
 
@@ -37,7 +37,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE [STUFE n] "Astraler Ausgang" <x> <y> <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #astraler-riss-id }
+[](){ #astral-leak-de-id }
 
 ### Astraler Riss
 
@@ -50,7 +50,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE "Astraler Riss"`  
 
-[](){ #astraler-ruf-id }
+[](){ #astral-call-de-id }
 
 ### Astraler Ruf
 
@@ -64,7 +64,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE [STUFE n] "Astraler Ruf" <x> <y> <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #astraler-weg-id }
+[](){ #astral-path-de-id }
 
 ### Astraler Weg
 
@@ -78,7 +78,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE [STUFE n] 'Astraler Weg' <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #astrales-chaos-id }
+[](){ #astral-chaos-de-id }
 
 ### Astrales Chaos
 
@@ -90,7 +90,7 @@ alias: zauberbeschreibungen
 
 `KAMPFZAUBER [STUFE n] 'Astrales Chaos'`  
 
-[](){ #astralschutzgeister-id }
+[](){ #astral-guardian-spirits-de-id }
 
 ### Astralschutzgeister
 
@@ -103,7 +103,7 @@ alias: zauberbeschreibungen
 
 `KAMPFZAUBER [STUFE n] Astralschutzgeister`  
 
-[](){ #aufruhr-beschwichtigen-id }
+[](){ #calm-riot-de-id }
 
 ### Aufruhr beschwichtigen
 
@@ -116,7 +116,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE [REGION x y] 'Aufruhr beschwichtigen'`  
 
-[](){ #aufruhr-verursachen-id }
+[](){ #riot-de-id }
 
 ### Aufruhr verursachen
 
@@ -130,7 +130,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE [REGION x y] 'Aufruhr verursachen'`  
 
-[](){ #auratransfer-id }
+[](){ #transfer-aura-de-id }
 
 ### Auratransfer
 
@@ -142,7 +142,7 @@ alias: zauberbeschreibungen
 
 `ZAUBERE Auratransfer <Einheit-Nr> <Aura>`  
 
-[](){ #aushorchen-id }
+[](){ #sound-out-de-id }
 
 ### Aushorchen
 
@@ -158,7 +158,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 ## B
 
-[](){ #bannlied-id }
+[](){ #countersong-de-id }
 
 ### Bannlied
 
@@ -171,7 +171,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `KAMPFZAUBER [STUFE n] Bannlied`  
 
-[](){ #belebtes-gestein-id }
+[](){ #living-rock-de-id }
 
 ### Belebtes Gestein
 
@@ -186,7 +186,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE [STUFE n] 'Belebtes Gestein' <Gebäude-Nr> <Richtung>`  
 
-[](){ #spell-bergwachter-id }
+[](){ #mountain-guardian-de-id }
 
 ### [Bergwächter][mountain-guard-de-id]
 
@@ -199,7 +199,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE [REGION x y] [STUFE n] Bergwächter`  
 
-[](){ #beschleunigung-id }
+[](){ #acceleration-de-id }
 
 ### Beschleunigung
 
@@ -211,7 +211,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `KAMPFZAUBER [STUFE n] Beschleunigung`  
 
-[](){ #beschw-re-schattend-monen-id }
+[](){ #summon-shadowdemons-de-id }
 
 ### Beschwöre Schattendämonen
 
@@ -226,7 +226,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE [STUFE n] 'Beschwöre Schattendämonen'`  
 
-[](){ #beschw-re-schattenmeister-id }
+[](){ #summon-shadowmasters-de-id }
 
 ### Beschwöre Schattenmeister
 
@@ -241,7 +241,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE [STUFE n] 'Beschwöre Schattenmeister'`  
 
-[](){ #beute-bewahren-id }
+[](){ #save-spoils-de-id }
 
 ### Beute Bewahren
 
@@ -254,7 +254,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `KAMPFZAUBER [STUFE n] 'Beute Bewahren'`  
 
-[](){ #blick-des-basilisken-id }
+[](){ #gaze-of-the-basilisk-de-id }
 
 ### Blick des Basilisken
 
@@ -267,7 +267,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `KAMPFZAUBER [STUFE n] 'Blick des Basilisken'`  
 
-[](){ #blick-in-die-realit-t-id }
+[](){ #gaze-upon-reality-de-id }
 
 ### Blick in die Realität
 
@@ -279,7 +279,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE 'Blick in die Realität'`  
 
-[](){ #blutrausch-id }
+[](){ #blood-frenzy-de-id }
 
 ### Blutrausch
 
@@ -294,7 +294,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 ## C
 
-[](){ #chaosfluch-id }
+[](){ #chaos-curse-de-id }
 
 ### Chaosfluch
 
@@ -307,7 +307,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE [STUFE n] Chaosfluch <Einheit-Nr>`  
 
-[](){ #chaossog-id }
+[](){ #chaos-gate-de-id }
 
 ### Chaossog
 
@@ -322,7 +322,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 ## D
 
-[](){ #drachenruf-id }
+[](){ #dragon-call-de-id }
 
 ### Drachenruf
 
@@ -339,7 +339,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 ## E
 
-[](){ #erdelementar-id }
+[](){ #summon-earth-elemental-de-id }
 
 ### Erdelementar
 
@@ -352,7 +352,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE [REGION x y] Erdelementar`  
 
-[](){ #erschaffe-antimagiekristall-id }
+[](){ #create-an-antimagic-crystal-de-id }
 
 ### Erschaffe [Antimagiekristall][antimagiekristall]
 
@@ -365,7 +365,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE 'Erschaffe Antimagiekristall'`  
 
-[](){ #erschaffe-eisengolems-id }
+[](){ #create-iron-golems-de-id }
 
 ### Erschaffe [Eisengolems][eisengolem]
 
@@ -379,7 +379,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 `ZAUBERE [STUFE n] 'Erschaffe Eisengolems'`  
 
-[](){ #erschaffe-steingolems-id }
+[](){ #create-stone-golems-de-id }
 
 ### Erschaffe [Steingolems][steingolem]
 
@@ -412,7 +412,7 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 `ZAUBERE 'Erschaffe ein Amulett des wahren Sehens'`  
 
-[](){ #erschaffe-ein-flammenschwert-id }
+[](){ #create-a-flaming-sword-de-id }
 
 ### Erschaffe ein [Flammenschwert][flammenschwert]
 
@@ -427,7 +427,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe ein Flammenschwert'`  
 
-[](){ #erschaffe-ein-traumauge-id }
+[](){ #create-a-visioneye-de-id }
 
 ### Erschaffe ein [Traumauge][traumauge]
 
@@ -442,7 +442,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe ein Traumauge'`  
 
-[](){ #erschaffe-eine-sph-re-der-unsichtbarkeit-id }
+[](){ #create-a-sphere-of-invisibility-de-id }
 
 ### Erschaffe eine [Sphäre der Unsichtbarkeit][sphere-of-invisibility-de-id]
 
@@ -455,7 +455,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe eine Sphäre der Unsichtbarkeit'`  
 
-[](){ #erschaffe-einen-beutel-des-negativen-gewichts-id }
+[](){ #create-a-bag-of-holding-de-id }
 
 ### Erschaffe einen [Beutel des Negativen Gewichts][beutel-des-negativen-gewichts]
 
@@ -470,7 +470,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe einen Beutel des Negativen Gewichts'`  
 
-[](){ #erschaffe-einen-g-rtel-der-trollst-rke-id }
+[](){ #create-a-belt-of-troll-strength-de-id }
 
 ### Erschaffe einen [Gürtel der Trollstärke][belt-of-troll-strength-de-id]
 
@@ -496,7 +496,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe einen Ring der Macht'`  
 
-[](){ #erschaffe-einen-ring-der-unsichtbarkeit-id }
+[](){ #create-a-ring-of-invisibility-de-id }
 
 ### Erschaffe einen [Ring der Unsichtbarkeit][ring-of-invisibility-de-id]
 
@@ -510,7 +510,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe einen Ring der Unsichtbarkeit'`  
 
-[](){ #erschaffe-einen-magischen-kr-uterbeutel-id }
+[](){ #create-a-magical-herb-pouch-de-id }
 
 ### Erschaffe einen [magischen Kräuterbeutel][magical-herb-pouch-de-id]
 
@@ -523,7 +523,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Erschaffe einen magischen Kräuterbeutel'`  
 
-[](){ #erwecke-ents-id }
+[](){ #awakening-of-the-ents-de-id }
 
 ### Erwecke [Ents][ents-de-id]
 
@@ -538,7 +538,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 ## F
 
-[](){ #feuerball-id }
+[](){ #fireball-de-id }
 
 ### Feuerball
 
@@ -551,7 +551,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `KAMPFZAUBER [STUFE n] Feuerball`  
 
-[](){ #feuerteufel-id }
+[](){ #fire-fiend-de-id }
 
 ### Feuerteufel
 
@@ -564,7 +564,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] Feuerteufel`  
 
-[](){ #feuerwand-id }
+[](){ #firewall-de-id }
 
 ### Feuerwand
 
@@ -577,7 +577,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [STUFE n] Feuerwand <Richtung>`  
 
-[](){ #firuns-fell-id }
+[](){ #firuns-coat-de-id }
 
 ### Firuns Fell
 
@@ -592,7 +592,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [STUFE n] 'Firuns Fell' <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #fluch-brechen-id }
+[](){ #negate-curse-de-id }
 
 ### Fluch brechen
 
@@ -604,7 +604,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] [STUFE n] 'Fluch brechen' ( REGION | EINHEIT <Einheit-Nr> | SCHIFF <Schiff-Nr> | BURG <Gebäude-Nr> ) <Zauber-ID>`  
 
-[](){ #fluch-der-pestilenz-id }
+[](){ #curse-of-pestilence-de-id }
 
 ### Fluch der Pestilenz
 
@@ -616,7 +616,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] 'Fluch der Pestilenz'`  
 
-[](){ #friedenslied-id }
+[](){ #appeasing-song-de-id }
 
 ### Friedenslied
 
@@ -632,7 +632,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 ## G
 
-[](){ #gabe-des-chaos-id }
+[](){ #chaos-gift-de-id }
 
 ### Gabe des Chaos
 
@@ -645,7 +645,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Gabe des Chaos'`  
 
-[](){ #gaukeleien-id }
+[](){ #jugglery-de-id }
 
 ### Gaukeleien
 
@@ -658,7 +658,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [STUFE n] Gaukeleien`  
 
-[](){ #geister-bannen-id }
+[](){ #banish-spirits-de-id }
 
 ### Geister bannen
 
@@ -672,7 +672,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] [STUFE n] 'Geister bannen' ( REGION | EINHEIT <Einheit-Nr> [<Einheit-Nr> ...] | SCHIFF <Schiff-Nr> [<Schiff-Nr> ...] | BURG <Gebäude-Nr> [<Gebäude-Nr> ...] )`  
 
-[](){ #gesang-der-angst-id }
+[](){ #song-of-fear-de-id }
 
 ### Gesang der Angst
 
@@ -685,7 +685,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `KAMPFZAUBER [STUFE n] 'Gesang der Angst'`  
 
-[](){ #gesang-der-friedfertigkeit-id }
+[](){ #song-of-peace-de-id }
 
 ### Gesang der Friedfertigkeit
 
@@ -699,7 +699,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [STUFE n] 'Gesang der Friedfertigkeit'`  
 
-[](){ #gesang-der-furcht-id }
+[](){ #song-of-terror-de-id }
 
 ### Gesang der Furcht
 
@@ -713,7 +713,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `KAMPFZAUBER [STUFE n] 'Gesang der Furcht'`  
 
-[](){ #gesang-der-melancholie-id }
+[](){ #song-of-melancholy-de-id }
 
 ### Gesang der Melancholie
 
@@ -726,7 +726,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] 'Gesang der Melancholie'`  
 
-[](){ #gesang-der-versklavung-id }
+[](){ #song-of-slavery-de-id }
 
 ### Gesang der Versklavung
 
@@ -739,7 +739,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Gesang der Versklavung' <Einheit-Nr>`  
 
-[](){ #gesang-der-verwirrung-id }
+[](){ #song-of-confusion-de-id }
 
 ### Gesang der Verwirrung
 
@@ -753,7 +753,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `KAMPFZAUBER [STUFE n] 'Gesang der Verwirrung'`  
 
-[](){ #gesang-des-auratransfers-id }
+[](){ #hymn-of-aura-sharing-de-id }
 
 ### Gesang des Auratransfers
 
@@ -765,7 +765,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Gesang des Auratransfers' <Einheit-Nr> <Aura>`  
 
-[](){ #gesang-des-lebens-analysieren-id }
+[](){ #analyze-song-of-life-de-id }
 
 ### Gesang des Lebens analysieren
 
@@ -781,7 +781,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Gesang des Lebens analysieren' <Einheit-Nr>`  
 
-[](){ #gesang-des-werbens-id }
+[](){ #song-of-courting-de-id }
 
 ### Gesang des Werbens
 
@@ -794,7 +794,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [STUFE n] 'Gesang des Werbens'`  
 
-[](){ #gesang-des-schwachen-geistes-id }
+[](){ #song-of-the-aging-spirit-de-id }
 
 ### Gesang des schwachen Geistes
 
@@ -807,7 +807,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] [STUFE n] 'Gesang des schwachen Geistes'`  
 
-[](){ #gesang-des-wachen-geistes-id }
+[](){ #song-of-the-youthful-spirit-de-id }
 
 ### Gesang des wachen Geistes
 
@@ -821,7 +821,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] [STUFE n] 'Gesang des wachen Geistes'`  
 
-[](){ #gestaltwandlung-id }
+[](){ #shapeshift-de-id }
 
 ### Gestaltwandlung
 
@@ -834,7 +834,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [STUFE n] Gestaltwandlung <Einheit-Nr> <Rasse>`  
 
-[](){ #grauen-der-schlacht-id }
+[](){ #unspeakable-horrors-de-id }
 
 ### Grauen der Schlacht
 
@@ -849,7 +849,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 ## H
 
-[](){ #hagel-id }
+[](){ #hail-de-id }
 
 ### Hagel
 
@@ -862,7 +862,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `KAMPFZAUBER [STUFE n] Hagel`  
 
-[](){ #hainzauber-id }
+[](){ #grove-of-oak-trees-de-id }
 
 ### Hainzauber
 
@@ -874,7 +874,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] [STUFE n] Hainzauber`  
 
-[](){ #heiliger-boden-id }
+[](){ #sacred-ground-de-id }
 
 ### Heiliger Boden
 
@@ -887,7 +887,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE 'Heiliger Boden'`  
 
-[](){ #heilung-id }
+[](){ #heal-de-id }
 
 ### Heilung
 
@@ -900,7 +900,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `KAMPFZAUBER [STUFE n] Heilung`  
 
-[](){ #heimstein-id }
+[](){ #homestone-de-id }
 
 ### Heimstein
 
@@ -913,7 +913,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE Heimstein`  
 
-[](){ #heldengesang-id }
+[](){ #epic-heroes-de-id }
 
 ### Heldengesang
 
@@ -927,7 +927,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `KAMPFZAUBER [STUFE n] Heldengesang`  
 
-[](){ #hitzeelementar-id }
+[](){ #summon-fire-elemental-de-id }
 
 ### Hitzeelementar
 
@@ -942,7 +942,7 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 `ZAUBERE [REGION x y] Hitzeelementar`  
 
-[](){ #hohe-kunst-der-berzeugung-id }
+[](){ #high-art-of-persuasion-de-id }
 
 ### Hohe Kunst der Überzeugung
 
@@ -961,7 +961,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Hohe Kunst der Überzeugung'`  
 
-[](){ #hohes-lied-der-gaukelei-id }
+[](){ #song-of-generosity-de-id }
 
 ### Hohes Lied der Gaukelei
 
@@ -976,7 +976,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## K
 
-[](){ #kleine-fl-che-id }
+[](){ #minor-curses-de-id }
 
 ### Kleine Flüche
 
@@ -991,7 +991,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Kleine Flüche'`  
 
-[](){ #kleines-blutopfer-id }
+[](){ #lesser-sacrifice-de-id }
 
 ### Kleines Blutopfer
 
@@ -1006,7 +1006,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Kleines Blutopfer'`  
 
-[](){ #kriegsgesang-id }
+[](){ #song-of-war-de-id }
 
 ### Kriegsgesang
 
@@ -1023,7 +1023,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## L
 
-[](){ #lebenslied-festigen-id }
+[](){ #silence-dissonance-de-id }
 
 ### Lebenslied festigen
 
@@ -1036,7 +1036,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] 'Lebenslied festigen' ( REGION | EINHEIT <Einheit-Nr> [<Einheit-Nr> ...] | SCHIFF <Schiff-Nr> [<Schiff-Nr> ...] | BURG <Gebäude-Nr> [<Gebäude-Nr> ...] )`  
 
-[](){ #lied-der-heilung-id }
+[](){ #song-of-healing-de-id }
 
 ### Lied der Heilung
 
@@ -1050,7 +1050,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] 'Lied der Heilung'`  
 
-[](){ #lied-der-verf-hrung-id }
+[](){ #song-of-seduction-de-id }
 
 ### Lied der Verführung
 
@@ -1063,7 +1063,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Lied der Verführung' <Einheit-Nr>`  
 
-[](){ #lied-des-ortes-analysieren-id }
+[](){ #analysis-de-id }
 
 ### Lied des Ortes analysieren
 
@@ -1076,7 +1076,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Lied des Ortes analysieren' ( REGION | SCHIFF <Schiff-Nr> [<Schiff-Nr> ...] | BURG <Gebäude-Nr> [<Gebäude-Nr> ...] )`  
 
-[](){ #luftschiff-id }
+[](){ #airship-de-id }
 
 ### Luftschiff
 
@@ -1092,7 +1092,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## M
 
-[](){ #macht-bertragung-id }
+[](){ #transfer-power-de-id }
 
 ### Machtübertragung
 
@@ -1104,7 +1104,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE Machtübertragung <Einheit-Nr> <Aura>`  
 
-[](){ #magie-analysieren-id }
+[](){ #analyze-magic-de-id }
 
 ### Magie analysieren
 
@@ -1118,7 +1118,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Magie analysieren' ( REGION | EINHEIT <Einheit-Nr> [<Einheit-Nr> ...] | SCHIFF <Schiff-Nr> [<Schiff-Nr> ...] | BURG <Gebäude-Nr> [<Gebäude-Nr> ...] )`  
 
-[](){ #magiefresser-id }
+[](){ #destroy-magic-de-id }
 
 ### Magiefresser
 
@@ -1130,7 +1130,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] Magiefresser ( REGION | EINHEIT <Einheit-Nr> [<Einheit-Nr> ...] | SCHIFF <Schiff-Nr> [<Schiff-Nr> ...] | BURG <Gebäude-Nr> [<Gebäude-Nr> ...] )`  
 
-[](){ #magischer-pfad-id }
+[](){ #magic-path-de-id }
 
 ### Magischer Pfad
 
@@ -1146,7 +1146,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] 'Magischer Pfad'`  
 
-[](){ #mahlstrom-id }
+[](){ #maelstrom-de-id }
 
 ### Mahlstrom
 
@@ -1159,7 +1159,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE Mahlstrom`  
 
-[](){ #mauern-der-ewigkeit-id }
+[](){ #eternal-walls-de-id }
 
 ### Mauern der Ewigkeit
 
@@ -1172,7 +1172,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Mauern der Ewigkeit' <Gebäude-Nr>`  
 
-[](){ #meditation-id }
+[](){ #meditate-de-id }
 
 ### Meditation
 
@@ -1184,7 +1184,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE Meditation <Einheit-Nr> <Aura>`  
 
-[](){ #miriams-flinke-finger-id }
+[](){ #quick-fingers-de-id }
 
 ### Miriams flinke Finger
 
@@ -1200,7 +1200,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Miriams flinke Finger'`  
 
-[](){ #mob-aufwiegeln-id }
+[](){ #mob-rule-de-id }
 
 ### Mob aufwiegeln
 
@@ -1215,7 +1215,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Mob aufwiegeln'`  
 
-[](){ #monster-friedlich-stimmen-id }
+[](){ #calm-monster-de-id }
 
 ### Monster friedlich stimmen
 
@@ -1229,7 +1229,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Monster friedlich stimmen' <Einheit-Nr>`  
 
-[](){ #m-chte-des-todes-id }
+[](){ #animate-dead-de-id }
 
 ### Mächte des Todes
 
@@ -1244,7 +1244,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## O
 
-[](){ #opfere-kraft-id }
+[](){ #sacrifice-strength-de-id }
 
 ### Opfere Kraft
 
@@ -1259,7 +1259,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## P
 
-[](){ #pentagramm-id }
+[](){ #pentagram-de-id }
 
 ### Pentagramm
 
@@ -1273,7 +1273,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] Pentagramm ( REGION | EINHEIT <Einheit-Nr> [<Einheit-Nr> ...] | SCHIFF <Schiff-Nr> [<Schiff-Nr> ...] | BURG <Gebäude-Nr> [<Gebäude-Nr> ...] )`  
 
-[](){ #plappermaul-id }
+[](){ #blabbermouth-de-id }
 
 ### Plappermaul
 
@@ -1288,7 +1288,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## R
 
-[](){ #regentanz-id }
+[](){ #rain-dance-de-id }
 
 ### Regentanz
 
@@ -1301,7 +1301,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] Regentanz`  
 
-[](){ #rindenhaut-id }
+[](){ #barkskin-de-id }
 
 ### Rindenhaut
 
@@ -1314,7 +1314,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Rindenhaut`  
 
-[](){ #ritual-der-aufnahme-id }
+[](){ #rite-of-acceptance-de-id }
 
 ### Ritual der Aufnahme
 
@@ -1332,7 +1332,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Ritual der Aufnahme' <Einheit-Nr>`  
 
-[](){ #rosthauch-id }
+[](){ #winds-of-rust-de-id }
 
 ### Rosthauch
 
@@ -1345,7 +1345,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Rosthauch`  
 
-[](){ #rostregen-id }
+[](){ #rain-of-rust-de-id }
 
 ### Rostregen
 
@@ -1362,7 +1362,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] Rostregen <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #ruf-der-realit-t-id }
+[](){ #call-of-reality-de-id }
 
 ### Ruf der Realität
 
@@ -1375,7 +1375,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Ruf der Realität' <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #runen-des-schutzes-id }
+[](){ #protective-runes-de-id }
 
 ### Runen des Schutzes
 
@@ -1390,7 +1390,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Runen des Schutzes' ( SCHIFF <Schiff-Nr> | BURG <Gebäude-Nr> )`  
 
-[](){ #r-stschild-id }
+[](){ #shield-shine-de-id }
 
 ### Rüstschild
 
@@ -1405,7 +1405,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## S
 
-[](){ #schaler-wein-id }
+[](){ #hangover-de-id }
 
 ### Schaler Wein
 
@@ -1426,7 +1426,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Schaler Wein' <Einheit-Nr>`  
 
-[](){ #schattenritter-id }
+[](){ #shadow-knights-de-id }
 
 ### Schattenritter
 
@@ -1439,7 +1439,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Schattenritter`  
 
-[](){ #schild-des-fisches-id }
+[](){ #shield-of-the-fish-de-id }
 
 ### Schild des Fisches
 
@@ -1454,7 +1454,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] 'Schild des Fisches'`  
 
-[](){ #schlaf-id }
+[](){ #sleep-de-id }
 
 ### Schlaf
 
@@ -1467,7 +1467,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Schlaf`  
 
-[](){ #schlechte-tr-ume-id }
+[](){ #bad-dreams-de-id }
 
 ### Schlechte Träume
 
@@ -1479,7 +1479,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] 'Schlechte Träume'`  
 
-[](){ #schlechter-schlaf-id }
+[](){ #insomnia-de-id }
 
 ### Schlechter Schlaf
 
@@ -1492,7 +1492,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] 'Schlechter Schlaf'`  
 
-[](){ #schleieraura-id }
+[](){ #concealing-aura-de-id }
 
 ### Schleieraura
 
@@ -1504,7 +1504,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Schleieraura <Einheit-Nr>`  
 
-[](){ #schockwelle-id }
+[](){ #shockwave-de-id }
 
 ### Schockwelle
 
@@ -1517,7 +1517,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Schockwelle`  
 
-[](){ #schutz-vor-magie-id }
+[](){ #protection-from-magic-de-id }
 
 ### Schutz vor Magie
 
@@ -1530,7 +1530,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] 'Schutz vor Magie'`  
 
-[](){ #schutzzauber-id }
+[](){ #resist-magic-de-id }
 
 ### Schutzzauber
 
@@ -1544,7 +1544,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Schutzzauber <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #schwere-glieder-id }
+[](){ #tiredness-de-id }
 
 ### Schwere Glieder
 
@@ -1557,7 +1557,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] 'Schwere Glieder'`  
 
-[](){ #sch-ne-tr-ume-id }
+[](){ #pleasant-dreams-de-id }
 
 ### Schöne Träume
 
@@ -1569,7 +1569,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] 'Schöne Träume'`  
 
-[](){ #seelenfrieden-id }
+[](){ #eternal-rest-de-id }
 
 ### Seelenfrieden
 
@@ -1583,7 +1583,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Seelenfrieden`  
 
-[](){ #segen-der-erde-id }
+[](){ #blessed-harvest-de-id }
 
 ### Segen der Erde
 
@@ -1596,7 +1596,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] 'Segen der Erde'`  
 
-[](){ #segne-mallornstecken-id }
+[](){ #bless-mallorn-logs-de-id }
 
 ### Segne Mallornstecken
 
@@ -1609,7 +1609,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] 'Segne Mallornstecken'`  
 
-[](){ #segne-steinkreis-id }
+[](){ #bless-stone-circle-de-id }
 
 ### Segne Steinkreis
 
@@ -1623,7 +1623,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Segne Steinkreis' <Gebäude-Nr>`  
 
-[](){ #sog-des-lebens-id }
+[](){ #ties-of-life-de-id }
 
 ### Sog des Lebens
 
@@ -1635,7 +1635,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Sog des Lebens' <x> <y> <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #starkes-tor-und-feste-mauer-id }
+[](){ #strong-wall-and-sturdy-gate-de-id }
 
 ### Starkes Tor und feste Mauer
 
@@ -1648,7 +1648,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] 'Starkes Tor und feste Mauer'`  
 
-[](){ #stehle-aura-id }
+[](){ #steal-aura-de-id }
 
 ### Stehle Aura
 
@@ -1660,7 +1660,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] 'Stehle Aura' <Einheit-Nr>`  
 
-[](){ #sturmelementar-id }
+[](){ #summon-storm-elemental-de-id }
 
 ### Sturmelementar
 
@@ -1675,7 +1675,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Sturmelementar <Schiff-Nr> [<Schiff-Nr> ...]`  
 
-[](){ #st-re-astrale-integrit-t-id }
+[](){ #astral-disruption-de-id }
 
 ### Störe Astrale Integrität
 
@@ -1689,7 +1689,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Störe Astrale Integrität'`  
 
-[](){ #s-e-tr-ume-id }
+[](){ #sweet-dreams-de-id }
 
 ### Süße Träume
 
@@ -1705,7 +1705,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## T
 
-[](){ #tod-des-geistes-id }
+[](){ #mental-death-de-id }
 
 ### Tod des Geistes
 
@@ -1719,7 +1719,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] 'Tod des Geistes'`  
 
-[](){ #todeswolke-id }
+[](){ #death-cloud-de-id }
 
 ### Todeswolke
 
@@ -1732,7 +1732,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] Todeswolke`  
 
-[](){ #tor-in-die-ebene-der-hitze-id }
+[](){ #great-drought-de-id }
 
 ### Tor in die Ebene der Hitze
 
@@ -1747,7 +1747,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] 'Tor in die Ebene der Hitze'`  
 
-[](){ #traum-der-magie-id }
+[](){ #dream-of-magic-de-id }
 
 ### Traum der Magie
 
@@ -1759,7 +1759,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Traum der Magie' <Einheit-Nr> <Aura>`  
 
-[](){ #traumbilder-analysieren-id }
+[](){ #analyse-dreams-de-id }
 
 ### Traumbilder analysieren
 
@@ -1773,7 +1773,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Traumbilder analysieren' <Einheit-Nr>`  
 
-[](){ #traumbilder-entwirren-id }
+[](){ #remove-dreams-de-id }
 
 ### Traumbilder entwirren
 
@@ -1785,7 +1785,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] [STUFE n] 'Traumbilder entwirren' ( REGION | EINHEIT <Einheit-Nr> [<Einheit-Nr> ...] | SCHIFF <Schiff-Nr> [<Schiff-Nr> ...] | BURG <Gebäude-Nr> [<Gebäude-Nr> ...] )`  
 
-[](){ #traumdeuten-id }
+[](){ #mind-probe-de-id }
 
 ### Traumdeuten
 
@@ -1798,7 +1798,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE Traumdeuten <Einheit-Nr>`  
 
-[](){ #traumlesen-id }
+[](){ #read-dreams-de-id }
 
 ### Traumlesen
 
@@ -1810,7 +1810,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [REGION x y] Traumlesen <Einheit-Nr>`  
 
-[](){ #traumschl-chen-id }
+[](){ #castle-of-illusion-de-id }
 
 ### Traumschlößchen
 
@@ -1824,7 +1824,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE Traumschlößchen <Gebäudetyp>`  
 
-[](){ #traumsenden-id }
+[](){ #dream-de-id }
 
 ### Traumsenden
 
@@ -1838,7 +1838,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## U
 
-[](){ #unheilige-kraft-id }
+[](){ #unholy-strength-de-id }
 
 ### Unheilige Kraft
 
@@ -1851,7 +1851,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Unheilige Kraft' <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #untote-helden-id }
+[](){ #undead-heroes-de-id }
 
 ### Untote Helden
 
@@ -1866,7 +1866,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## V
 
-[](){ #vertrauten-rufen-id }
+[](){ #summon-familiar-de-id }
 
 ### Vertrauten rufen
 
@@ -1878,7 +1878,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE 'Vertrauten rufen'`  
 
-[](){ #verw-nschung-id }
+[](){ #hex-de-id }
 
 ### Verwünschung
 
@@ -1890,7 +1890,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Verwünschung <Einheit-Nr>`  
 
-[](){ #viehheilung-id }
+[](){ #cattle-healing-de-id }
 
 ### Viehheilung
 
@@ -1907,7 +1907,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## W
 
-[](){ #wahnsinn-des-krieges-id }
+[](){ #madness-of-war-de-id }
 
 ### Wahnsinn des Krieges
 
@@ -1920,7 +1920,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] 'Wahnsinn des Krieges'`  
 
-[](){ #wahrsagen-id }
+[](){ #divination-de-id }
 
 ### Wahrsagen
 
@@ -1934,7 +1934,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Wahrsagen`  
 
-[](){ #wasserelementar-id }
+[](){ #summon-water-elemental-de-id }
 
 ### Wasserelementar
 
@@ -1947,7 +1947,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Wasserelementar <Schiff-Nr>`  
 
-[](){ #weg-der-b-ume-id }
+[](){ #path-of-trees-de-id }
 
 ### Weg der Bäume
 
@@ -1961,7 +1961,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] 'Weg der Bäume' <Einheit-Nr> [<Einheit-Nr> ...]`  
 
-[](){ #wiederbelebung-id }
+[](){ #resurrection-de-id }
 
 ### Wiederbelebung
 
@@ -1975,7 +1975,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Wiederbelebung`  
 
-[](){ #windschild-id }
+[](){ #air-shield-de-id }
 
 ### Windschild
 
@@ -1987,7 +1987,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Windschild`  
 
-[](){ #wirbelwind-id }
+[](){ #whirlwind-de-id }
 
 ### Wirbelwind
 
@@ -2000,7 +2000,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Wirbelwind`  
 
-[](){ #wolfsgeheul-id }
+[](){ #timber-wolves-de-id }
 
 ### Wolfsgeheul
 
@@ -2013,7 +2013,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `KAMPFZAUBER [STUFE n] Wolfsgeheul`  
 
-[](){ #wunderdoktor-id }
+[](){ #miracle-doctor-de-id }
 
 ### Wunderdoktor
 
@@ -2030,7 +2030,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 `ZAUBERE [STUFE n] Wunderdoktor`  
 
-[](){ #wurzeln-der-magie-id }
+[](){ #roots-of-magic-de-id }
 
 ### Wurzeln der Magie
 
@@ -2045,7 +2045,7 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 
 ## Z
 
-[](){ #zeitdehnung-id }
+[](){ #double-time-de-id }
 
 ### Zeitdehnung
 

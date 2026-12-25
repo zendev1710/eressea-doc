@@ -3,6 +3,8 @@
 alias: schiff
 ---
 
+[](){ #ships-de-id }
+
 # Schiff
 
 Schiffe werden dem Befehl [**`MACHE`**&#91;*`stufen`*&#93;*`Schiffstyp`*][cmd-make-de-id] gebaut.  
@@ -93,7 +95,7 @@ Drachenschiffgeschwindigkeit
 |------------|---|---|----|----|:---:|
 | Reichweite | 5 | 6 | 7  | 8  |  9  |
 
-[](){ #konvoi-id }
+[](){ #convoy-de-id }
 
 ## Konvoi
 

@@ -328,7 +328,9 @@ All bonuses and penalties have a direct effect on the skill and are taken into a
 The damage points that a person deals are not changed by the bonuses and penalties; the unmodified skill values count here.  
 See also [combat tables][tables-war-id].
 
-Unarmed persons
+[](){ #unarmed-persons-id }
+
+#### Unarmed persons
 
 :   People who do not have a weapon skill that matches their weapon are also considered unarmed.  
     Unarmed persons fight with a skill of -2.  
@@ -338,7 +340,9 @@ Unarmed persons
     The skill with which orcs enter unarmed combat is determined by the level of their best melee skill -3.  
     Some races (generally only familiars) can learn the unarmed combat skill and then have no penalty when fighting without a weapon.  
 
-Castle bonus
+[](){ #castle-bonus-id }
+
+#### Castle bonus
 
 :   People in castles are additionally protected.  
     Castle occupants receive a parry bonus depending on the size of the castle if they belong to the defending side and the castle is large enough to accommodate them.  
@@ -346,7 +350,9 @@ Castle bonus
     If the castle occupants attack themselves, they no longer receive the castle bonus for parrying.  
     The castle bonus also applies against ranged fighters!  
 
-Horse bonus
+[](){ #horse-bonus-id }
+
+#### Horse bonus
 
 :   In plains, deserts, and highlands, melee fighters can use a horse in the front row on open ground.  
     To ride a horse into battle, you need a riding skill of at least 2.  
@@ -354,15 +360,21 @@ Horse bonus
     People who are inside a castle, benefit from the castle bonus, and are attacked do not receive a horse bonus.  
     Trolls cannot use horses in combat!  
 
-Lance bonus
+[](){ #lance-bonus-id }
+
+#### Lance bonus
 
 :   Mounted spear and lance users get an additional bonus of +1 to attacks.
 
-Pike bonus
+[](){ #pike-bonus-id }
+
+#### Pike bonus
 
 :   spear and halberd users not using a horse get a +1 parry bonus against troops on horses.
 
-Weapon modifiers
+[](){ #weapon-modifiers-id }
+
+#### Weapon modifiers
 
 :   For this purpose, [weapon modifiers][weapons-summary-table] also count as bonuses and penalties.  
     A halberd unit thus has +2 to its parry (in addition to any other bonuses or penalties).  

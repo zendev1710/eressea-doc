@@ -8,7 +8,7 @@
 
 Diverses choses peuvent être produites dans Eressea.  
 
-Il existe des [ressources][resources-fr-id] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][bateaux-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][roads-fr-id] et des [potions][alchemy-fr-id].  
+Il existe des [ressources][resources-fr-id] (par exemple le fer, les pierres, le bois, les chevaux) et des [produits finis][objets] : diverses armes et armures, des [bateaux][ships-fr-id], des chariots, des [bâtiments][buildings-fr-id], des [routes][roads-fr-id] et des [potions][alchemy-fr-id].  
 Pour pouvoir produire, il faut posséder les compétences appropriées.  
 
 La plupart des productions s"effectuent avec l'ordre [`MAKE`*`<number>`*` `*`item`*][cmd-make-fr-id], par exemple `MAKE Iron`, `MAKE Sword` ou `MAKE 15 Elvenbow`.  
@@ -72,7 +72,7 @@ Pour faciliter la collecte, il existe une [réserve d'objets][items-pool-fr-id].
 - [Ressources][resources-fr-id]
 - [Goods][items-id]
 - [Routes][roads-fr-id]
-- [Bateaux][bateaux-id]
+- [Bateaux][ships-fr-id]
 - [Bâtiments][buildings-fr-id]
 - [Réserve de faction][reserve-de-faction]
 

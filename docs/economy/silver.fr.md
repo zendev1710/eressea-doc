@@ -70,10 +70,10 @@ Au fil du temps, les unités blessées se rétablissent.
 Les unités régénèrent normalement 5 % de leurs points de vie maximum par tour (certains peuples davantage), avec un minimum d'un point par personne dans l'unité.  
 Les unités de Morts-vivants ne se régénèrent pas  
 
-La compétence de [voile][skill-voile-id]{title="Sailing"} n'est réduite que d'un niveau lorsque les unités sont affamées.  
+La compétence de [voile][skill-sailing-fr-id]{title="Sailing"} n'est réduite que d'un niveau lorsque les unités sont affamées.  
 Néanmoins, la famine en mer est une situation critique.  
 D'une part, personne d'autre que les [aquariens][aquariens]{title="Aquarians"} ne peut y travailler, on dépend donc d'un apport extérieur de silver.  
-D'autre part, il peut arriver qu'en raison de la réduction de compétence, on n'ait plus assez de niveaux de [voile][skill-voile-id]{title="Sailing"} pour manœuvrer le [bateau][bateaux-id], ce qui fait que ce dernier subit des dommages et dérive.  
+D'autre part, il peut arriver qu'en raison de la réduction de compétence, on n'ait plus assez de niveaux de [voile][skill-sailing-fr-id]{title="Sailing"} pour manœuvrer le [bateau][ships-fr-id], ce qui fait que ce dernier subit des dommages et dérive.  
 
 La faim est presque mortelle au contact de l'ennemi, par exemple en cas de vol ou d'erreur de planification.  
 Les unités perdent des points de vie et se battent beaucoup moins bien ensuite lors d'un éventuel combat.  
@@ -123,12 +123,12 @@ C'est pour cela qu'il est judicieux de construire un château, car cela permet d
 
 Garder empêche la collecte des taxes (sauf en cas d'utilisation de `HELP`).  
 
-[](){ #silver-divertissement-id }
+[](){ #silver-entertainment-fr-id }
 
 ### Divertissement
 
 L'argent qui reste aux paysans après les impôts est ajouté aux réserves de la région (la réserve de silver des paysans).  
-Sur cette réserve, 5 % peuvent être gagnés par le [divertissement][skill-divertissement-id]{title="Entertainment"}.  
+Sur cette réserve, 5 % peuvent être gagnés par le [divertissement][skill-entertainment-fr-id]{title="Entertainment"}.  
 Les statistiques de la région indiquent également ce montant.  
 Chaque personne peut gagner jusqu'à 20 Silver par tour et niveau de compétence en divertissement avec l'ordre [divertir][cmd-entertain-fr-id], si les paysans ont suffisamment d'argent à disposition.  
 
@@ -138,12 +138,12 @@ Chaque personne peut gagner jusqu'à 20 Silver par tour et niveau de compétence
 
 <div class="sortable" markdown="1">
 
-| Région | Arbres |  Paysans   | Max. travailleurs | Salaire | Revenu      |  Entretien  |     Surplus | [Divertissement][skill-divertissement-id]{title="Entertainment"} |
-|--------|:------:|:----------:|:-----------------:|:-------:|-------------|:-----------:|------------:|-----------------------------------------------------------------:|
-| Plaine |  200   | 3&nbsp;742 |    8&nbsp;400     |   11    | 41&nbsp;162 | 37&nbsp;420 |  3&nbsp;742 |                                                              187 |
-| Plaine |  200   | 3&nbsp;742 |    8&nbsp;400     |   14    | 52&nbsp;388 | 37&nbsp;420 | 14&nbsp;968 |                                                              748 |
-| Forêt  |  818   | 3&nbsp;742 |    3&nbsp;456     |   11    | 38&nbsp;016 | 37&nbsp;420 |         596 |                                                               29 |
-| Forêt  |  818   | 3&nbsp;742 |    3&nbsp;456     |   12    | 41&nbsp;472 | 37&nbsp;420 |  4&nbsp;052 |                                                              202 |
+| Région | Arbres |  Paysans   | Max. travailleurs | Salaire | Revenu      |  Entretien  |     Surplus | [Divertissement][skill-entertainment-fr-id]{title="Entertainment"} |
+|--------|:------:|:----------:|:-----------------:|:-------:|-------------|:-----------:|------------:|-------------------------------------------------------------------:|
+| Plaine |  200   | 3&nbsp;742 |    8&nbsp;400     |   11    | 41&nbsp;162 | 37&nbsp;420 |  3&nbsp;742 |                                                                187 |
+| Plaine |  200   | 3&nbsp;742 |    8&nbsp;400     |   14    | 52&nbsp;388 | 37&nbsp;420 | 14&nbsp;968 |                                                                748 |
+| Forêt  |  818   | 3&nbsp;742 |    3&nbsp;456     |   11    | 38&nbsp;016 | 37&nbsp;420 |         596 |                                                                 29 |
+| Forêt  |  818   | 3&nbsp;742 |    3&nbsp;456     |   12    | 41&nbsp;472 | 37&nbsp;420 |  4&nbsp;052 |                                                                202 |
 
 </div>
 
@@ -164,9 +164,9 @@ Garder empêche le divertissement uniquement pour les unités se trouvant à l'i
 Outre les moyens honnêtes de gagner de l'argent, il existe une variante malhonnête : le vol.  
 Les unités qui se sont dissimulées peuvent essayer de voler des Silver à d'autres unités avec l'ordre [`STEAL`][cmd-steal-fr-id].  
 
-Si la compétence de [discrétion][skill-discretion-id]{title="Stealth"} du voleur est supérieure à la [perception][skill-perception-fr-id]{title="Perception"}de la meilleure unité de la faction volée dans la région, il vole 50 silver par point de différence de compétences.  
+Si la compétence de [discrétion][skill-stealth-fr-id]{title="Stealth"} du voleur est supérieure à la [perception][skill-perception-fr-id]{title="Perception"}de la meilleure unité de la faction volée dans la région, il vole 50 silver par point de différence de compétences.  
 
-Plus d'information : [le camouflage et le vol][discretion-id].  
+Plus d'information : [le camouflage et le vol][stealth-fr-id].  
 
 ## Le commerce
 
@@ -322,7 +322,7 @@ Si la région est gardée par une faction étrangère, aucune de nos propres uni
 Le travail, le divertissement et le commerce sont toutefois possibles, à moins que l'unité ne se trouve sur un bateau.
 
 Si toutes les factions qui gardent ont paramétré [`HELP GUARD`][cmd-help-fr-id] ou [`HELP ALL`][cmd-help-fr-id] avec notre faction ou un ordre [`CONTACT`][cmd-contact-fr-id] avec notre unité ou notre faction, alors la garde n'a pas d'effet.  
-Cela s'applique également si notre unité n'est pas vue en raison d'un niveau de [discrétion][skill-discretion-id]{title="Stealth"} suffisamment bon.  
+Cela s'applique également si notre unité n'est pas vue en raison d'un niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"} suffisamment bon.  
 Pour une unité `TEMP` (particulièrement pertinente lors du recrutement), l'unité "mère" compte, c'est à dire l'unité qui donne l'ordre `MAKE TEMP`.
 
 ## Voir aussi
@@ -331,7 +331,7 @@ Pour une unité `TEMP` (particulièrement pertinente lors du recrutement), l'uni
 - [`RESERVE`][cmd-reserve-fr-id]
 - [`RECRUIT`][cmd-recruit-fr-id]
 - [La réserve d'objets][items-pool-fr-id]
-- [Discrétion][discretion-id]
+- [Discrétion][stealth-fr-id]
 - [`GUARD`][cmd-guard-fr-id]
 
 Poursuivre la lecture : [la réserve d'objets][items-pool-fr-id].

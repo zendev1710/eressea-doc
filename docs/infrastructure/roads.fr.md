@@ -53,6 +53,6 @@ Ensuite, une unité peut voyager à pied de (0,0) à (1,1) en un tour avec `MOVE
 | [Plaine][plain-fr-id]{title="Plain"}              |      50 | -                                                                   |
 | [Volcan][volcano-fr-id]{title="Volcano"}          |     250 | -                                                                   |
 
-Poursuivre la lecture : [bateaux][bateaux-id].
+Poursuivre la lecture : [bateaux][ships-fr-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Straße/fr&oldid=15940] -->

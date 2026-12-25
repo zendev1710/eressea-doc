@@ -11,7 +11,7 @@ alias: geld
     In Eressea ist die Grundeinheit des Währungssystems **Silber**.
 
 Geld regiert die Welt - das ist auch in Eressea der Fall.  
-Es gibt verschiedene Möglichkeiten, an Geld heranzukommen: [Arbeiten][cmd-work-de-id], [Unterhalten][cmd-entertain-de-id], [Steuern eintreiben][skill-steuereintreiben-id] oder [handel][handel] treiben.
+Es gibt verschiedene Möglichkeiten, an Geld heranzukommen: [Arbeiten][cmd-work-de-id], [Unterhalten][cmd-entertain-de-id], [Steuern eintreiben][skill-taxation-de-id] oder [handel][handel] treiben.
 
 Während Arbeiten eher eine Notlösung ist, kann mit Unterhaltung und dem Eintreiben von Steuern schon recht viel Geld verdient werden.  
 Der Handel kann in Eressea, Regionen mit entsprechenden Luxusgütern vorausgesetzt, besonders am Anfang die größte Einnahmequelle sein.
@@ -62,7 +62,7 @@ Das Talent Segeln wird bei hungernden Einheiten nur um eine Stufe reduziert. Den
 
 Nahezu tödlich ist Hunger bei Feindkontakt, hervorgerufen z.B. durch Diebstahl oder wegen Fehlplanung. Einheiten verlieren Trefferpunkte und kämpfen in einem eventuell folgenden Kampf deutlich schwächer. Sollten sie so einen Kampf trotzdem überleben, besteht noch die Gefahr, dass sie weiter hungern, weil sie wegen des Kampfes nicht arbeiten konnten (siehe [Kampfende][das-ende]).
 
-Beherrscht sie das [Ausdauertalent][skill-ausdauer-id] auf hohem Niveau, so kann es nach dem Hungern zu dem seltsamen Effekt kommen, dass eine Einheit laut Bericht "sehr stark" ist (d.h. sie hat mehr Trefferpunkte als sie normalerweise haben dürfte).
+Beherrscht sie das [Ausdauertalent][skill-endurance-de-id] auf hohem Niveau, so kann es nach dem Hungern zu dem seltsamen Effekt kommen, dass eine Einheit laut Bericht "sehr stark" ist (d.h. sie hat mehr Trefferpunkte als sie normalerweise haben dürfte).
 
 ### Hunger bei Bauern
 
@@ -91,6 +91,7 @@ Wie viel sie verdienen können (meist 1 Silber weniger als Bauern), ist zum eine
 
 Arbeiten wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
+<!-- bad anchor -->
 [](){ #silver-steuereintreiben-id }
 
 ### Steuereintreiben
@@ -137,11 +138,11 @@ Unterhalten wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 ### Diebstahl: der unehrliche Weg
 
 Neben den ehrlichen Wegen, Geld zu verdienen (und auch auszugeben) gibt es die unehrliche Variante: Diebstahl.  
-Einheiten, die sich getarnt haben, können versuchen, mit dem Befehl [Tarnung][tarnung-id] bei anderen Einheiten Silber zu stehlen.
+Einheiten, die sich getarnt haben, können versuchen, mit dem Befehl [Tarnung][stealth-de-id] bei anderen Einheiten Silber zu stehlen.
 
-Ist das [Tarnungstalent][skill-tarnung-id] der klauenden Einheit höher als die [Wahrnehmung][tarnung-id] der besten Einheit der bestohlenen Partei in der Region, so klaut sie pro Talentstufe Unterschied 50 Silber.
+Ist das [Tarnungstalent][skill-stealth-de-id] der klauenden Einheit höher als die [Wahrnehmung][stealth-de-id] der besten Einheit der bestohlenen Partei in der Region, so klaut sie pro Talentstufe Unterschied 50 Silber.
 
-Es lohnt sich, zu diesem Thema auch das Kapitel über [Tarnung][tarnung-id] durchzulesen.
+Es lohnt sich, zu diesem Thema auch das Kapitel über [Tarnung][stealth-de-id] durchzulesen.
 
 ## Handel
 
@@ -268,7 +269,7 @@ Für eine TEMP-Einheit (besonders relevant beim Rekrutieren) zählt die "Mutter"
 - [`RESERVIERE`][cmd-reserve-de-id]
 - [`REKRUTIERE`][cmd-recruit-de-id]
 - [Materialpool][materialpool]
-- [Tarnung][skill-tarnung-id]
+- [Tarnung][skill-stealth-de-id]
 - [`BEWACHE`][cmd-guard-de-id]
 
 Weiterlesen: [Materialpool][materialpool].

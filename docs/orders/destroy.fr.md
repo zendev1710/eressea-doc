@@ -12,7 +12,7 @@ alias: cmd-destroy-fr
 **`DESTROY`**`[`*`niveau`*`]`  
 **`DESTROY`**`[`*`niveau`*`] STREET`*`direction`*  
 
-Une unité commandant un [bateau][bateaux-id] ou un [bâtiment][buildings-fr-id] peut réduire sa taille ou le détruire à tout moment en utilisant cet ordre.  
+Une unité commandant un [bateau][ships-fr-id] ou un [bâtiment][buildings-fr-id] peut réduire sa taille ou le détruire à tout moment en utilisant cet ordre.  
 Elle n'a besoin d'aucune compétence pour cela.  
 
 Pour les **bâtiments**, le paramètre *niveau* indique le **nombre de points de taille** duquel le bâtiment doit être réduit.  

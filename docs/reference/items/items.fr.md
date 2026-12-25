@@ -20,6 +20,7 @@ Le total des niveaux de compétence est toujours divisé par le niveau de compé
 Cela vaut également pour les matières premières !  
 Ainsi, un [tailleur de pierres T4][extraction-de-pierres]{title="Quarrying"} dans une région avec "20 fer/4" peut extraire 4 fer par tour (et pas seulement 1 fer).  
 
+<!-- bad anchor -->
 [](){ #production-d-armes-id }
 
 ## Fabrication d'armes
@@ -50,6 +51,7 @@ La compétence de [fabrication d'armes][fabrication-darmes]{title="Weaponsmithin
 
 </div>
 
+<!-- bad anchor -->
 [](){ #production-d-armures-id }
 
 ## Production d'armures
@@ -71,6 +73,7 @@ La compétence de [fabrication d'armures][fabrication-darmures]{title="Armoursmi
 
 </div>
 
+<!-- bad anchor -->
 [](){ #commerce-des-biens-de-luxe-id }
 
 ## Commerce des biens de luxe
@@ -94,6 +97,7 @@ Aucune ressource n'est nécessaire pour cela.
 
 </div>
 
+<!-- bad anchor -->
 [](){ #production-des-matieres-premieres-id }
 
 ## Production des matières premières
@@ -127,6 +131,7 @@ Aucune ressource n'est nécessaire pour cela.
 
     Dans Eressea, la frappe de la monnaie n'est pas gérée : les silver (pièces d'argent) ne peuvent pas être produits par des artisans ou des ateliers.
 
+<!-- bad anchor -->
 [](){ #production-des-objets-synthese-id }
 
 ## Production des objets - Synthèse

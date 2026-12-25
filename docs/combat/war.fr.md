@@ -16,23 +16,24 @@ C'est pourquoi il faut toujours chercher des amis et des alliés, car "les amis 
 L'ordre [`ATTACK`][cmd-attack-fr-id] permet de lancer l'attaque contre l'adversaire.  
 Les ordres `ATTACK` sont exécutés dans un ordre aléatoire.  
 Lors d'une attaque, les unités de tous les camps se rassemblent dans la région et se battent entre elles individuellement (personne par personne).  
-Une bataille dure au maximum six tours : cinq tours de combat réguliers et éventuellement encore le tour 0 (zéro), le [tour de tactique][tour-du-tacticien].  
+Une bataille dure au maximum six tours : cinq tours de combat réguliers et éventuellement encore le tour 0 (zéro), le [tour de tactique][tactician-round-fr-id].  
 
 Le camp attaquant est constitué de toutes les unités qui ont donné des ordres `ATTACK` contre une ou plusieurs unités des défenseurs.  
 
-Le camp des défenseurs est composé des unités qui ont été attaquées, sur qui l'adversaire a donc donné l'ordre `ATTACK`*`unité-id`*, et de toutes les unités de la faction agressée qui sont prêtes à combattre (donc celles en [`COMBAT`][cmd-combat-fr-id], [`COMBAT AGGRESSIVE`][cmd-combat-fr-id], [`COMBAT REAR`][cmd-combat-fr-id] ou [`COMBAT DEFENSIVE`][cmd-combat-fr-id]).  
-De plus, toutes les unités prêtes au combat des factions alliées aux factions attaquées, c'est-à-dire celles qui ont mis [`HELP COMBAT`][cmd-help-fr-id] avec la faction attaquée, apportent leur aide.
+Le camp des défenseurs est composé des unités qui ont été attaquées, sur qui l'adversaire a donc donné l'ordre `ATTACK`*`unité-id`*,
+et de toutes les unités de la faction agressée qui sont prêtes à combattre (donc celles en [`COMBAT`][cmd-combat-fr-id], [`COMBAT AGGRESSIVE`][cmd-combat-fr-id], [`COMBAT REAR`][cmd-combat-fr-id] ou [`COMBAT DEFENSIVE`][cmd-combat-fr-id]).  
+De plus, toutes les unités prêtes au combat des factions alliées aux factions attaquées, c'est-à-dire celles qui ont mis [`HELP COMBAT`][cmd-help-fr-id] avec la faction attaquée, apportent leur aide.  
 
 Il y a donc différentes raisons pour lesquelles une unité participe au combat.  
 Celles-ci sont classées par ordre de priorité :
 
 1. L'unité prête à combattre attaque une autre unité. Dans ce cas, elle participe au combat dans tous les cas.
-2. L'unité est attaquée par une autre unité. Elle rejoint alors les [Lignes de combat][lignes-de-combat] en fonction de son statut de combat.
+2. L'unité est attaquée par une autre unité. Elle rejoint alors les [Lignes de combat][combat-rows-fr-id] en fonction de son statut de combat.
 3. Une unité dont la faction est attaquée. L'unité participe alors au combat si elle n'a pas mis `COMBAT NOT` ou `COMBAT FLEE`.
-   Dans ce dernier cas, elle n'a pas l'idée de [fuir][la-fuite] puisqu'elle n'est pas directement menacée.
+   Dans ce dernier cas, elle n'a pas l'idée de [fuir][fleeing-fr-id] puisqu'elle n'est pas directement menacée.
 4. Une unité d'une faction alliée (donc une faction à laquelle on a mis `HELP COMBAT`) est attaquée par quelqu'un.
    L'unité participe alors au combat, à moins qu'elle n'ait mis `COMBAT NOT` ou `COMBAT FLEE`.
-   Encore une fois, une unité avec `COMBAT FLEE` ne [s'enfuira][la-fuite] pas, car elle n'est pas exposée à une menace directe.
+   Encore une fois, une unité avec `COMBAT FLEE` ne [s'enfuira][fleeing-fr-id] pas, car elle n'est pas exposée à une menace directe.
 
 Les alliés n'aident donc automatiquement que les défenseurs et ***seulement si le défenseur n'a pas lui-même attaqué**.  
 Les unités attaquées se défendent avec toutes les unités de la faction, à moins que celles-ci ne se tiennent explicitement à l'écart du combat.  
@@ -111,17 +112,17 @@ Dans ce cas, d'autres ordres longs sont possibles.
 
 Durant la bataille, il y a quatre lignes de combat.  
 Celles-ci ne sont composées que des unités qui participent réellement au combat (voir ci-dessus).  
-Pour plus d'informations sur les statuts de combat, voir [`COMBAT`][cmd-combat-fr-id][`COMBAT`].
+Pour plus d'informations sur les statuts de combat, voir [`COMBAT`][cmd-combat-fr-id].
 
 1. ligne: Ici se trouvent toutes les unités qui ont mis [`COMBAT`][cmd-combat-fr-id] ou [`COMBAT AGGRESSIVE`][cmd-combat-fr-id].
 2. ligne : Ici se trouvent toutes les unités qui ont mis [`COMBAT REAR`][cmd-combat-fr-id] ou [`COMBAT DEFENSIVE`][cmd-combat-fr-id].
 3. ligne : Ici se trouvent toutes les unités qui ont mis [`COMBAT NOT`][cmd-combat-fr-id].
 4. ligne : C'est ici que se trouvent toutes les unités qui cherchent simplement à s'échapper.
-   Donc celles qui ont mis [`COMBAT FLEE`][cmd-combat-fr-id] et celles qui ont perdu un nombre approprié de Points de Vie (voir aussi [la fuite][la-fuite]).
+   Donc celles qui ont mis [`COMBAT FLEE`][cmd-combat-fr-id] et celles qui ont perdu un nombre approprié de Points de Vie (voir aussi [la fuite][fleeing-fr-id]).
 
 Seules les deux premières lignes de combat participent activement au combat, c'est-à-dire qu'elles peuvent frapper, tirer et être touchées.  
 Les unités qui ne sont pas combattantes et qui sont directement attaquées ne participent au combat que si la première ligne est débordée.  
-Les unités en fuite tentent naturellement de [s'échapper][la-fuite].  
+Les unités en fuite tentent naturellement de [s'échapper][fleeing-fr-id].  
 
 Les unités qui combattent en 2eme ligne ne peuvent être attaquées directement au corps à corps que lorsqu'elles arrivent en première ligne (cela peut arriver par exemple lorsque la 1re ligne est débordée, voir ci-dessous).  
 Contre les attaques à distance adverses, elles se défendent avec leur meilleure compétence de combat.
@@ -146,13 +147,13 @@ Maintenant, les unités s'arment.
 Chaque personne d'une unité s'équipe en fonction de ses compétences d'une arme de corps à corps, d'une arme à distance et d'une armure.  
 Elle privilégie les armes qui lui permettent d'obtenir le plus haut score en Attaque et Parade.  
 Les mages qui ont choisi un sort de combat l'utilisent pour attaquer.  
-Cependant, pour la défense, ils auront besoin d'une arme (et d'une compétence de combat appropriée), sinon ils seront considérés comme [non armés][bonus-et-malus].  
+Cependant, pour la défense, ils auront besoin d'une arme (et d'une compétence de combat appropriée), sinon ils seront considérés comme [non armés][bonuses-and-mali-fr-id].  
 
 **Attention:** les armes ou armures non utilisées ne sont pas automatiquement redistribuées aux unités non armées ou non équipées.
 
 Pendant le combat, on ne change plus d'arme, sauf s'il est possible de prendre une meilleure arme à une personne de la même unité qui est déjà morte (les combattants survivants utilisent chacun les meilleurs sets d'armes disponibles).
 
-Un combattant à distance qui soudain se retrouve en première ligne doit s'il est attaqué se saisir d'une arme de corps à corps (s'il en possède une et s'il a la compétence correspondante au moins au niveau 1), sinon il se défend [sans arme][war-combat-a-mains-nues-id].
+Un combattant à distance qui soudain se retrouve en première ligne doit s'il est attaqué se saisir d'une arme de corps à corps (s'il en possède une et s'il a la compétence correspondante au moins au niveau 1), sinon il se défend [sans arme][unarmed-persons-fr-id].
 
 **Exemple :**
 
@@ -164,8 +165,8 @@ Une unité de 10 personnes avec 10 épées et 10 haches de guerre se battra avec
 
 ## Tour du tacticien
 
-Avant la bataille, le meilleur [Tacticien][tactique] de toutes les unités participantes est désigné.  
-Un tacticien qui se bat en première ligne reçoit un bonus de +1 à son niveau de compétence [Tactique][tactique].  
+Avant la bataille, le meilleur [Tacticien][tactics-fr-id] de toutes les unités participantes est désigné.  
+Un tacticien qui se bat en première ligne reçoit un bonus de +1 à son niveau de compétence [Tactique][tactics-fr-id].  
 S'il se trouve en 3e ou 4e ligne, son niveau est réduit de 1.  
 Afin de laisser une part de "forme du jour" et de chance, chaque tacticien reçoit également un bonus aléatoire qui commence à 0 et qui, en théorie pure, peut devenir très important, la probabilité étant de plus en plus faible à mesure que le bonus augmente.  
 
@@ -203,7 +204,7 @@ Pour plus d'informations, voir [`PROMOTE`][cmd-promote-fr-id].
 Dans chaque bataille, les armées s'affrontent personne par personne, quel que soit leur nombre.La procédure est la suivante :
 
 - L'attaque de l'attaquant et la parade du défenseur sont (au départ) aussi élevées que leur niveau de compétence en armes.
-- Ajouter des bonus/malus : A l'attaque de l'attaquant et à la parade du défenseur, on ajoute les éventuels [bonus et malus][bonus-et-malus].
+- Ajouter des bonus/malus : A l'attaque de l'attaquant et à la parade du défenseur, on ajoute les éventuels [bonus et malus][bonuses-and-mali-fr-id].
 - Si l'attaquant est un combattant à distance, la valeur de parade de son adversaire ainsi modifiée est divisée par deux.
 - Les probabilités de base de toucher (BT) d'un attaquant sont de 30 %.
 - Soustraire les valeurs les unes des autres : Pour chaque point de différence entre l'attaque de l'attaquant et la parade du défenseur, le BT est maintenant augmenté ou diminué de 5 %.
@@ -242,7 +243,7 @@ où `v` est la valeur lue dans le tableau (`+15` ou `−15`).
 
 Certaines créatures ou armes peuvent également infliger des dégâts magiques.  
 Une armure normale est inefficace contre les dégâts magiques.  
-Seule compte la [résistance à la magie][war-table-resistance-a-la-magie-id], qui peut être augmentée par certains équipements et sorts (voir plus bas).
+Seule compte la [résistance à la magie][war-tables-magic-resistance-fr-id], qui peut être augmentée par certains équipements et sorts (voir plus bas).
 
 La compétence d'[endurance][skill-endurance-fr-id]{title="Endurance"} permet d'endurcir son corps et de supporter plus de points de dégats avant de mourir (voir [ce tableau][table-endurance-fr-id]). Le bonus de PV est :
 
@@ -260,7 +261,7 @@ La compétence d'[endurance][skill-endurance-fr-id]{title="Endurance"} permet d'
         <p style="margin-top: 1em;">Bonus : <strong id="war-tables-compute-endurance-result">---</strong></p>
     </div>
 
-[](){ #war-table-resistance-a-la-magie-id }
+[](){ #war-tables-magic-resistance-fr-id }
 
 ### Résistance à la magie
 
@@ -293,8 +294,8 @@ Les catapultes tirent toujours au premier tour (cela peut être le tour tactique
 Contre les armes à distance, les personnes attaquées ne se défendent qu'avec la moitié de leur niveau de compétence.  
 Cependant les unités en première ligne se défendent avec leur niveau de compétence si le combattant à distance se trouve également en première ligne.
 
-*Attention !'* Si un combattant à distance se retrouve au premier rang (par exemple, parce qu'il a été [débordé][lignes-de-combat]), il doit se défendre avec une arme de mêlée.  
-S'il n'en possède pas ou ne peut pas l'utiliser (c'est-à-dire si la compétence correspondante est inférieure à 1), il se défend [à mains nues][bonus-et-malus] !
+*Attention !'* Si un combattant à distance se retrouve au premier rang (par exemple, parce qu'il a été [débordé][combat-rows-fr-id]), il doit se défendre avec une arme de mêlée.  
+S'il n'en possède pas ou ne peut pas l'utiliser (c'est-à-dire si la compétence correspondante est inférieure à 1), il se défend [à mains nues][bonuses-and-mali-fr-id] !
 
 Les catapultes nécessitent des munitions.  
 Celles-ci peuvent être fabriquées à partir de pierres avec l'ordre [`MAKE ammunition`][cmd-make-fr-id], passé par des maçons T3 en [extraction de pierres][extraction-de-pierres]{title="Quarrying"}.  
@@ -322,9 +323,9 @@ Tous les bonus et malus ont un effet direct sur la compétence et sont pris en c
 Les points de dégâts qu'une personne inflige ne sont pas modifiés par les bonus et les pénalités;  
 les valeurs de compétence non modifiées comptent ici.
 
-Voir aussi : [tables de combat][bonus-et-malus].
+Voir aussi : [tables de combat][bonuses-and-mali-fr-id]. <!-- TODO replace -->
 
-[](){ #war-combat-a-mains-nues-id }
+[](){ #unarmed-persons-fr-id }
 
 #### Combat à mains nues
 
@@ -332,9 +333,14 @@ Voir aussi : [tables de combat][bonus-et-malus].
     Les personnes désarmées combattent avec un score de -2.  
     Les combattants à distance qui entrent en combat au corps à corps et ne peuvent accéder à une arme de corps à corps (et à la compétence correspondante) se défendent avec un score de -2.  
     Ils peuvent toujours attaquer avec leur arme à distance.  
+
     Les gobelins se défendent avec +/-0.  
+
     La compétence avec laquelle les orcs engagent le combat au corps à corps est déterminée par le niveau de leur meilleure compétence de corps à corps -3.  
+
     Certains peuples (généralement les familiers) peuvent apprendre le combat au corps à corps et ne subissent alors aucune pénalité lorsqu'ils combattent au corps à corps.  
+
+[](){ #castle-bonus-fr-id }
 
 #### Bonus de château
 
@@ -344,6 +350,8 @@ Voir aussi : [tables de combat][bonus-et-malus].
     Si les occupants du château s'attaquent eux-mêmes, ils ne bénéficient d'aucun bonus de parade.  
     Le bonus du château s'applique également aux combattants à distance !  
 
+[](){ #horse-bonus-fr-id }
+
 #### Bonus de cavalerie
 
 :   Dans les [plaines][plain-fr-id]{title="Plain"}, les [désert][desert-fr-id]{title="Desert"} et les [haut-plateaux][highlands-fr-id]{title="Highland"}, les combattants en première ligne en terrain découvert peuvent utiliser un cheval.  
@@ -352,13 +360,19 @@ Voir aussi : [tables de combat][bonus-et-malus].
     Les cavaliers à l'intérieur d'un château, et bénéficiant du bonus du château, n'ont pas le bonus cavalerie si ils sont attaqués.  
     Les trolls ne peuvent pas utiliser de chevaux au combat.  
 
+[](){ #lance-bonus-fr-id }
+
 #### Bonus de lance
 
 :   Les porteurs de lance et de javelot montés reçoivent un bonus additionnel de +1 en attaque.  
 
+[](){ #pike-bonus-fr-id }
+
 #### Bonus de piquiers
 
 :   Les porteurs de javelot et de hallebarde qui n'utilisent pas de cheval reçoivent un bonus de +1 à la parade contre les troupes montées.  
+
+[](){ #weapon-modifiers-fr-id }
 
 #### Modificateurs d'armes
 
@@ -483,12 +497,12 @@ Cela se produit au début du tour, ce qui signifie que tous les effets de [`GUAR
 
 ## Combats à bord et depuis les bateaux
 
-Les batailles navales se déroulent comme des batailles terrestres : les [bateaux][bateaux-id] s'abordent et les unités s'affrontent.  
+Les batailles navales se déroulent comme des batailles terrestres : les [bateaux][ships-fr-id] s'abordent et les unités s'affrontent.  
 Après la bataille, il est possible pour les unités d'exécuter d'autres ordres longs.
 
 Si un bateau est impliqué dans une bataille, il subit 5 % de dégâts par round de bataille si au moins une personne qui se trouve sur le bateau ou qui s'y trouvait au début du tour subit des dégâts.  
 Il ne sert donc à rien de quitter le bateau avant le début de la bataille.  
-Le [tour de tactique][tour-du-tacticien] et le premier tour ne sont pas pris en compte, les dégâts maximum possibles sont donc de 20 %.  
+Le [tour de tactique][tactician-round-fr-id] et le premier tour ne sont pas pris en compte, les dégâts maximum possibles sont donc de 20 %.  
 
 Des dégâts supplémentaires peuvent survenir si des serpents de mer sont impliqués dans la bataille.  
 Ces monstres, comme certains familiers, ont une attaque qui peut causer des dégâts structurels aux bateaux à chaque round de combat.
@@ -555,7 +569,7 @@ Après une bataille en mer, vous pouvez toujours exécuter des ordres longs.
 
 ## Voir aussi
 
-- [Tactique][tactique]
+- [Tactique][tactics-fr-id]
 - [Tableaux de combat][tables-war-fr-id]
 
 Poursuivre la lecture : [alliances][alliances-fr-id].

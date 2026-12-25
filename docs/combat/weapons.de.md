@@ -104,7 +104,7 @@ Ein Flammenschwert zaubert pro Kampfrunde zusätzlich einen kleinen Feuerball.
 
 ### Laenschwert
 
-Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-table-magieresistenz-id] um **30&nbsp;%**.
+Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tables-magic-resistance-de-id] um **30&nbsp;%**.
 
 *Kampfeigenschaften: Laenschwert.*
 
@@ -224,7 +224,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tabl
 
 ### Mallornlanze
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-tables-magic-resistance-de-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornlanze.*
 
@@ -242,7 +242,7 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 
 ### Mallornspeer
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-tables-magic-resistance-de-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornspeer.*
 
@@ -352,7 +352,7 @@ Dieser Bogen kann nur von Elfen hergestellt werden.
 
 ### Mallornarmbrust
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-tables-magic-resistance-de-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornarmbrust.*
 
@@ -370,7 +370,7 @@ Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresis
 
 ### Mallornbogen
 
-Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-table-magieresistenz-id] um **15&nbsp;%**.
+Wie alle **Mallornwaffen** erhöht sie die [Magieresistenz][war-tables-magic-resistance-de-id] um **15&nbsp;%**.
 
 *Kampfeigenschaften: Mallornbogen.*
 

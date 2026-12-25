@@ -45,7 +45,7 @@ Diese Rüstung bietet den **besten** Schutz.
 
 ### Laenkettenhemd
 
-Wie alle **Laenwaffen und -rüstungen** erhöht es die [Magieresistenz][war-table-magieresistenz-id] um **30&nbsp;%**.
+Wie alle **Laenwaffen und -rüstungen** erhöht es die [Magieresistenz][war-tables-magic-resistance-de-id] um **30&nbsp;%**.
 
 *Eigenschaften eines Laenkettenhemds im Kampf.*
 
@@ -87,7 +87,7 @@ Wie alle **Laenwaffen und -rüstungen** erhöht es die [Magieresistenz][war-tabl
 
 ### Laenschild
 
-Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-table-magieresistenz-id] um **30&nbsp;%**.
+Wie alle **Laenwaffen und -rüstungen** erhöht er die [Magieresistenz][war-tables-magic-resistance-de-id] um **30&nbsp;%**.
 
 *Eigenschaften eines Laenschildes im Kampf.*
 

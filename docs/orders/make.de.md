@@ -33,7 +33,7 @@ Details dazu findest du im [Alchemie-Kapitel][alchemy-de-id].
 
 ### Kräuter
 
-Kräuter werden mit dem Befehl `MACHE KRÄUTER` von Einheiten mit dem Talent [Kräuterkunde][skill-krauterkunde-id] hergestellt.
+Kräuter werden mit dem Befehl `MACHE KRÄUTER` von Einheiten mit dem Talent [Kräuterkunde][skill-herbalism-de-id] hergestellt.
 Details dazu im Kapitel über [Kräuter][herbs-de-id].
 
 ## Einheiten

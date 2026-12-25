@@ -3,6 +3,7 @@
 alias: anfangertipps
 ---
 
+<!-- bad anchor -->
 [](){ #anfangertipps-id }
 
 # Anfängertipps
@@ -41,7 +42,7 @@ Auch [Steuereintreiber][silver-steuereintreiben-id] sind eine gute Einnahmequell
 hierfür braucht man z.B. Metalle ([vom-bergbau]) oder Holz ([Holzfällen][tief-im-wald]), um Waffen wie Schwerter oder Speere zu bauen;
 und natürlich brauchen die Steuereintreiber ein entsprechendes Waffentalent ([Steuereintreiben][silver-steuereintreiben-id], [Waffentalente][kampftalente]).
 
-[Wahrnehmung][tarnung-id] ist ein sehr wichtiges Talent, das von Anfängern häufig unterschätzt wird.
+[Wahrnehmung][stealth-de-id] ist ein sehr wichtiges Talent, das von Anfängern häufig unterschätzt wird.
 Nur Wahrnehmer sind in der Lage, getarnte Einheiten zu sehen und diese an einem [Diebstahl][diebstahl-der-unehrliche-weg] zu hindern! Es lohnt sich also, gleich zu Anfang zumindest für die Heimatregion(en) je einen Wahrnehmer zu rekrutieren und durchlernen zu lassen.
 Ratsam ist auch das frühe Bauen von [Burgen][burgen], zumindest auf Stufe 2, "Handelsposten", (benötigte Talente: [Steinbau][vom-bergbau] für die Steine und [Burgenbau][buildings-de-id] zum Bau der Burg), damit [Handel][handel] getrieben werden kann.
 Natürlich die Ausbildung der nötigen Händler und Transporteure (in der Regel Reiter) sowie deren Ausstattung ([Pferde und ggf. Wägen][pferd-und-wagen]).

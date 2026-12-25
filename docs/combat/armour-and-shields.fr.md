@@ -74,7 +74,7 @@ Cette armure offre la **meilleure** protection.
 *Laen chainmail (EN), Laenkettenhemd (DE)*.
 <!-- cspell:enable -->
 
-Comme pour toutes les **armes et armures en laen**, la [résistance à la magie][war-table-resistance-a-la-magie-id] est augmentée de **30 %**.
+Comme pour toutes les **armes et armures en laen**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **30 %**.
 
 *Caractéristiques d'une cotte de mailles en laen au combat.*
 
@@ -119,7 +119,7 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 *Laen shield (EN), Laenschild (DE)*.
 <!-- cspell:enable -->
 
-Comme pour toutes les **armes et armures en laen**, la [résistance à la magie][war-table-resistance-a-la-magie-id] est augmentée de **30 %**.
+Comme pour toutes les **armes et armures en laen**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **30 %**.
 
 *Caractéristiques d'un bouclier en laen au combat.*
 

@@ -49,7 +49,7 @@ Il est également conseillé de construire des [châteaux][chateaux]{title="Cast
 Bien sûr, il est également indispensable de former les marchands et les transports nécessaires (généralement de la cavalerie) et de les équiper [de chevaux et de chariots][horse-and-carriage-fr-id].  
 Comprendre le commerce n'est pas chose aisée pour les débutants, mais l'effort en vaut la peine.  
 
-Les unités aux compétences coûteuses, comme [les Tacticiens][tactique], [les Alchimistes][liste-des-competences], etc., ne devraient être entraînées que plus tard, car leur entraînement consomme beaucoup d'argent (200 silver par tour).  
+Les unités aux compétences coûteuses, comme [les Tacticiens][tactics-fr-id], [les Alchimistes][liste-des-competences], etc., ne devraient être entraînées que plus tard, car leur entraînement consomme beaucoup d'argent (200 silver par tour).  
 Entraîner des [Mages][magie] coûte encore plus cher, mais un mage maîtrisant des sorts de combat peut apporter un avantage considérable en combat.  
 De plus, les mages de toutes les écoles de magie peuvent lancer un sort pour gagner de l'argent très tôt dans le jeu, ce qui rend un investissement initial rentable (surtout pour les peuples bénéficiant d'un bonus de +1 en Magie).  
 

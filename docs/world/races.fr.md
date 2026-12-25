@@ -69,21 +69,21 @@ Ils dévorent les paysans des environs et surprennent toujours par l'acquisition
 
 *Compétences de combat.*
 
-| [Magie][magie]{title="Magie"} | [Discrétion][skill-discretion-id]{title="Stealth"} | [Espionnage][skill-espionnage-id]{title="Espionage"} | [Perception][skill-perception-fr-id]{title="Perception"} | [Arme d'hast][combat-a-larme-dhast]{title="Polearm"} | [Endurance][skill-endurance-fr-id]{title="Endurance"} | [Mêlée][skill-melee-fr-id]{title="Melee"} | [Tactique][tactique]{title="Tactics"} | [Tir arbalète][tir-a-larbalete]{title="Crossbow"} | [Tir arc][tir-a-larc]{title="Bow"} | [Tir catapulte][tir-a-la-catapulte]{title="Catapult"} |
-|:-----------------------------:|:--------------------------------------------------:|:----------------------------------------------------:|:--------------------------------------------------------:|:----------------------------------------------------:|:-----------------------------------------------------:|:-----------------------------------------:|:-------------------------------------:|:-------------------------------------------------:|:----------------------------------:|:-----------------------------------------------------:|
-|              +1               |                         +1                         |                          0                           |                            +1                            |                          0                           |                           0                           |                     0                     |                   0                   |                         0                         |                 +2                 |                          -2                           |
+| [Magie][magie]{title="Magie"} | [Discrétion][skill-stealth-fr-id]{title="Stealth"} | [Espionnage][skill-espionage-fr-id]{title="Espionage"} | [Perception][skill-perception-fr-id]{title="Perception"} | [Arme d'hast][combat-a-larme-dhast]{title="Polearm"} | [Endurance][skill-endurance-fr-id]{title="Endurance"} | [Mêlée][skill-melee-fr-id]{title="Melee"} | [Tactique][tactics-fr-id]{title="Tactics"} | [Tir arbalète][tir-a-larbalete]{title="Crossbow"} | [Tir arc][tir-a-larc]{title="Bow"} | [Tir catapulte][tir-a-la-catapulte]{title="Catapult"} |
+|:-----------------------------:|:--------------------------------------------------:|:------------------------------------------------------:|:--------------------------------------------------------:|:----------------------------------------------------:|:-----------------------------------------------------:|:-----------------------------------------:|:------------------------------------------:|:-------------------------------------------------:|:----------------------------------:|:-----------------------------------------------------:|
+|              +1               |                         +1                         |                           0                            |                            +1                            |                          0                           |                           0                           |                     0                     |                     0                      |                         0                         |                 +2                 |                          -2                           |
 
 *Compétences de production.*
 
-| [Apprivoisement][apprivoisement]{title="Taming"} | [Construction routes][construction-de-routes]{title="Roadwork"} | [Construction navale][skill-construction-navale-id]{title="Shipcraft"} | [Extraction pierres][extraction-de-pierres]{title="Quarrying"} | [Extraction minière][extraction-miniere]{title="Mining"} | [Fab. armes][fabrication-darmes]{title="Weaponsmithing"} | [Fab. armures][fabrication-darmures]{title="Armoursmithing"} | [Fab. chariots][fabrication-de-chariots]{title="Cartmaking"} | [Maçonnerie][maconnerie]{title="Masonry"} | [Sylviculture][sylviculture]{title="Forestry"} |
-|:------------------------------------------------:|:---------------------------------------------------------------:|:----------------------------------------------------------------------:|:--------------------------------------------------------------:|:--------------------------------------------------------:|:--------------------------------------------------------:|:------------------------------------------------------------:|:------------------------------------------------------------:|:-----------------------------------------:|:----------------------------------------------:|
-|                        +1                        |                               -1                                |                                   -1                                   |                               -1                               |                            -2                            |                            0                             |                              -1                              |                              0                               |                    -1                     |                       0                        |
+| [Apprivoisement][apprivoisement]{title="Taming"} | [Construction routes][construction-de-routes]{title="Roadwork"} | [Construction navale][skill-shipcraft-fr-id]{title="Shipcraft"} | [Extraction pierres][extraction-de-pierres]{title="Quarrying"} | [Extraction minière][extraction-miniere]{title="Mining"} | [Fab. armes][fabrication-darmes]{title="Weaponsmithing"} | [Fab. armures][fabrication-darmures]{title="Armoursmithing"} | [Fab. chariots][fabrication-de-chariots]{title="Cartmaking"} | [Maçonnerie][maconnerie]{title="Masonry"} | [Sylviculture][sylviculture]{title="Forestry"} |
+|:------------------------------------------------:|:---------------------------------------------------------------:|:---------------------------------------------------------------:|:--------------------------------------------------------------:|:--------------------------------------------------------:|:--------------------------------------------------------:|:------------------------------------------------------------:|:------------------------------------------------------------:|:-----------------------------------------:|:----------------------------------------------:|
+|                        +1                        |                               -1                                |                               -1                                |                               -1                               |                            -2                            |                            0                             |                              -1                              |                              0                               |                    -1                     |                       0                        |
 
 *Autres compétences.*
 
-| [Équitation][equitation]{title="Riding"} | [Voile][voile]{title="Sailing"} | [Commerce][commerce]{title="Trade"} | [Divertissement][skill-divertissement-id]{title="Entertainment"} | [Taxation][skill-taxation-fr-id]{title="Taxation"} | [Alchimie][skill-alchemy-fr-id]{title="Alchemy"} | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} |
-|:----------------------------------------:|:-------------------------------:|:-----------------------------------:|:----------------------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------------:|:---------------------------------------------------------:|
-|                    0                     |               -1                |                  0                  |                                0                                 |                         0                          |                        -1                        |                            +2                             |
+| [Équitation][equitation]{title="Riding"} | [Voile][voile]{title="Sailing"} | [Commerce][commerce]{title="Trade"} | [Divertissement][skill-entertainment-fr-id]{title="Entertainment"} | [Taxation][skill-taxation-fr-id]{title="Taxation"} | [Alchimie][skill-alchemy-fr-id]{title="Alchemy"} | [Herboristerie][skill-herbalism-fr-id]{title="Herbalism"} |
+|:----------------------------------------:|:-------------------------------:|:-----------------------------------:|:------------------------------------------------------------------:|:--------------------------------------------------:|:------------------------------------------------:|:---------------------------------------------------------:|
+|                    0                     |               -1                |                  0                  |                                 0                                  |                         0                          |                        -1                        |                            +2                             |
 
 | Poids  | Capacité |
 |:------:|:--------:|
@@ -93,7 +93,7 @@ Le peuple magique du Royaume des Fées n'est pas fait pour le travail pénible, 
 
 - Chaque elfe (jusqu'à 1/8 du [nombre maximal de travailleurs][geographie] de la région, par exemple 250 dans un marais) augmente les chances qu'un arbre (y compris les mallorn) sème une graine au cours d'une semaine d'été ou d'automne.
   Cela peut faire une grande différence en fonction du nombre d'elfes sur la région.
-- Dans les forêts, les Elfes ont un bonus de compétence de +1 en [discrétion][skill-discretion-id]{title="Stealth"} et [perception][skill-perception-fr-id]{title="Perception"}, et +2 en [tactique][tactique]{title="Tactics"}.
+- Dans les forêts, les Elfes ont un bonus de compétence de +1 en [discrétion][skill-stealth-fr-id]{title="Stealth"} et [perception][skill-perception-fr-id]{title="Perception"}, et +2 en [tactique][tactics-fr-id]{title="Tactics"}.
 - Les elfes peuvent avoir 6 [mages][magie] (au lieu de 5).
 - Les mages elfes régénèrent leur aura beaucoup plus rapidement.
 - Les elfes font 1 point de dégâts supplémentaire avec les arcs.
@@ -117,7 +117,7 @@ Les gobelins sont petits et faibles lorsqu'ils sont seuls ; ils préfèrent com
 
 - Lorsque leur nombre est dix fois supérieur à celui de l'adversaire, les gobelins bénéficient d'un bonus de +1 à l'attaque.
 - Les gobelins ne pèsent que 6 lbs, mais leur capacité de transport (4,4 lbs) est également moindre.
-- Un gobelin au moins T4 en [discrétion][skill-discretion-id]{title="Stealth"} [dérobera][cmd-steal-fr-id] toujours au moins 50 Silver, même s'il est détecté.
+- Un gobelin au moins T4 en [discrétion][skill-stealth-fr-id]{title="Stealth"} [dérobera][cmd-steal-fr-id] toujours au moins 50 Silver, même s'il est détecté.
 - Les gobelins non armés ont un bonus de +2 à leur défense.
 - Les gobelins blessés se régénèrent à hauteur de 10 % de leurs points de vie.
 
@@ -135,9 +135,9 @@ Les gobelins sont petits et faibles lorsqu'ils sont seuls ; ils préfèrent com
 |:------:|:--------:|
 | 10 lbs | 5,4 lbs  |
 
-Les halfelins sont de petits compagnons aux pieds poilus. Ils sont de bons commerçants et savent divertir les paysans. Ce sont de bons bâtisseurs, mais ils préfèrent laisser les chevaux et les [bateaux][bateaux-id] aux autres. Le maniement des armes n'est pas leur point fort.
+Les halfelins sont de petits compagnons aux pieds poilus. Ils sont de bons commerçants et savent divertir les paysans. Ce sont de bons bâtisseurs, mais ils préfèrent laisser les chevaux et les [bateaux][ships-fr-id] aux autres. Le maniement des armes n'est pas leur point fort.
 
-- Les halfelins qui essaient de [fuir][la-fuite] un combat, ont une chance de base de 50 % (25 % pour les autres peuples). Leur chance maximale est de 90 % (75 % pour les autres, voir [`COMBAT FLEE`][cmd-combat-fr-id]).
+- Les halfelins qui essaient de [fuir][fleeing-fr-id] un combat, ont une chance de base de 50 % (25 % pour les autres peuples). Leur chance maximale est de 90 % (75 % pour les autres, voir [`COMBAT FLEE`][cmd-combat-fr-id]).
 - Les halfelins ont un bonus de +5 en attaque et dégâts lorsqu'ils affrontent des [dragons][dragons-connus].
 - Les halfelins sont bien plus sensibles que les autres à la famine. Ils perdent entre 8 and 17 points de vie (1d10+7).
 
@@ -176,7 +176,7 @@ Il est cependant possible grâce à l'[alchimie][alchemy-fr-id]{title="Alchemy"}
 Les insectes sont automatiquement protégés par leur armure naturelle de chitine.  
 Cette [armure naturelle][peuples-et-leurs-caracteristiques-pour-le-combat] sera réduite de moitié si les insectes portent une armure additionnelle.  
 
-Les insectes obtiennent un bonus de [tactique][tactique] lorsqu'ils sont en nombre.  
+Les insectes obtiennent un bonus de [tactique][tactics-fr-id] lorsqu'ils sont en nombre.  
 Un tacticien insecte obtient (log<sub>10</sub> (nombre de combattants dans son groupe))-1 en tactique.  
 Cela peut également entraîner un malus s'il y a très peu de combattants ! Attention, les unités dans différents [groupes][cmd-group-fr-id] sont gérées dans des armées différentes !  
 
@@ -337,7 +337,7 @@ En revanche, ils sont tout aussi sceptiques à l'égard de la magie que des chev
 
 - Le fer extrait par les nains n'est déduit qu'à 60 % de la "réserve de la région".  
   Cet effet est cumulatif avec une [mine][buildings-mine-fr-id]{title="Mine"} (voir également : [les ressources minières][ressources-minieres]).
-- Dans les montagnes et les glaciers, les nains obtiennent un bonus de +1 en [tactique][tactique]{title="Tactics"}.
+- Dans les montagnes et les glaciers, les nains obtiennent un bonus de +1 en [tactique][tactics-fr-id]{title="Tactics"}.
 - Les [mages][magie] nains régénèrent leur aura beaucoup plus lentement que les autres.
 
 Poursuivre la lecture : [Modificateurs de compétences][skills-modifiers-fr-id].

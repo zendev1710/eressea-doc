@@ -9,7 +9,7 @@ alias: description-des-sorts
 
 ## A
 
-[](){ #acc-l-ration-id }
+[](){ #acceleration-fr-id }
 
 ### Accélération
 
@@ -25,7 +25,7 @@ alias: description-des-sorts
 
 `COMBATSPELL [LEVEL n] Acceleration`  
 
-[](){ #affaiblissement-id }
+[](){ #tiredness-fr-id }
 
 ### Affaiblissement
 
@@ -42,7 +42,7 @@ alias: description-des-sorts
 
 `COMBATSPELL [LEVEL n] Tiredness`  
 
-[](){ #analyse-de-la-magie-id }
+[](){ #analyze-magic-fr-id }
 
 ### Analyse de la Magie
 
@@ -60,7 +60,7 @@ alias: description-des-sorts
 
 `CAST [LEVEL n] "Analyze Magic" ( REGION | UNIT <unit-id> [<unit-id> ...] | SHIP <ship-id> [<ship-id> ...] | CASTLE <building-id> [<building-id> ...] )`  
 
-[](){ #analyse-des-r-ves-id }
+[](){ #analyse-dreams-fr-id }
 
 ### Analyse des rêves
 
@@ -78,7 +78,7 @@ alias: description-des-sorts
 
 `CAST "Analyse Dreams" <unit-id>`  
 
-[](){ #analyse-du-chant-de-la-vie-id }
+[](){ #analyze-song-of-life-fr-id }
 
 ### Analyse du chant de la Vie
 
@@ -98,7 +98,7 @@ alias: description-des-sorts
 
 `CAST "Analyze Song of Life" <unit-id>`  
 
-[](){ #analyses-id }
+[](){ #analysis-fr-id }
 
 ### Analyses
 
@@ -115,7 +115,7 @@ alias: description-des-sorts
 
 `CAST [LEVEL n] "Analysis" ( REGION | SHIP <ship-id> [<ship-id> ...] | CASTLE <building-id> [<building-id> ...] )`  
 
-[](){ #antimagie-id }
+[](){ #antimagic-fr-id }
 
 ### Antimagie
 
@@ -133,7 +133,7 @@ alias: description-des-sorts
 
 `CAST [REGION x y] [LEVEL n] "Antimagic"`  
 
-[](){ #apaisement-des-meutes-id }
+[](){ #calm-riot-fr-id }
 
 ### Apaisement des émeutes
 
@@ -150,7 +150,7 @@ alias: description-des-sorts
 
 `CAST [REGION x y] "Calm Riot"`  
 
-[](){ #apercu-sur-la-realite-id }
+[](){ #gaze-upon-reality-fr-id }
 
 ### Aperçu sur la réalité
 
@@ -166,7 +166,7 @@ alias: description-des-sorts
 
 `CAST "Gaze Upon Reality"`  
 
-[](){ #art-subtil-de-la-persuasion-id }
+[](){ #high-art-of-persuasion-fr-id }
 
 ### Art subtil de la persuasion
 
@@ -191,7 +191,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 ## B
 
-[](){ #bannissement-des-esprits-id }
+[](){ #banish-spirits-fr-id }
 
 ### Bannissement des Esprits
 
@@ -208,7 +208,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [REGION x y] [LEVEL n] "Banish Spirits" ( REGION | UNIT <unit-id> [<unit-id> ...] | SHIP <ship-id> [<ship-id> ...] | CASTLE <building-id> [<building-id> ...] )`  
 
-[](){ #b-ton-de-mallorn-id }
+[](){ #bless-mallorn-logs-fr-id }
 
 ### Bâton de Mallorn
 
@@ -225,7 +225,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [REGION x y] [LEVEL n] "Bless Mallorn Logs"`  
 
-[](){ #b-n-diction-de-la-terre-id }
+[](){ #blessed-harvest-fr-id }
 
 ### Bénédiction de la terre
 
@@ -242,7 +242,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [REGION x y] [LEVEL n] "Blessed Harvest"`  
 
-[](){ #b-n-diction-du-cercle-de-pierres-id }
+[](){ #bless-stone-circle-fr-id }
 
 ### Bénédiction du Cercle de Pierres
 
@@ -260,7 +260,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST "Bless Stone Circle" <building-id>`  
 
-[](){ #bouclier-a-rien-id }
+[](){ #air-shield-fr-id }
 
 ### Bouclier aérien
 
@@ -277,7 +277,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Air Shield"`  
 
-[](){ #bouclier-d-armure-id }
+[](){ #shield-shine-fr-id }
 
 ### Bouclier d'armure
 
@@ -294,7 +294,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Shield Shine"`  
 
-[](){ #bouclier-du-poisson-id }
+[](){ #shield-of-the-fish-fr-id }
 
 ### Bouclier du poisson
 
@@ -313,7 +313,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Shield of the Fish"`  
 
-[](){ #boule-de-feu-id }
+[](){ #fireball-fr-id }
 
 ### Boule de feu
 
@@ -329,7 +329,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] Fireball`  
 
-[](){ #brise-mal-diction-id }
+[](){ #negate-curse-fr-id }
 
 ### Brise‑malédiction
 
@@ -347,7 +347,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 ## C
 
-[](){ #changement-de-forme-id }
+[](){ #shapeshift-fr-id }
 
 ### Changement de forme
 
@@ -364,7 +364,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [LEVEL n] Shapeshift <unit-id> <peuple>`  
 
-[](){ #chant-apaisant-id }
+[](){ #appeasing-song-fr-id }
 
 ### Chant apaisant
 
@@ -382,7 +382,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Appeasing Song"`  
 
-[](){ #chant-d-effroi-id }
+[](){ #song-of-fear-fr-id }
 
 ### Chant d'effroi
 
@@ -399,7 +399,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Song of Fear"`  
 
-[](){ #chant-de-confusion-id }
+[](){ #song-of-confusion-fr-id }
 
 ### Chant de confusion
 
@@ -417,7 +417,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Song of Confusion"`  
 
-[](){ #chant-de-contre-id }
+[](){ #countersong-fr-id }
 
 ### Chant de contre
 
@@ -434,7 +434,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] Countersong`  
 
-[](){ #chant-de-cour-id }
+[](){ #song-of-courting-fr-id }
 
 ### Chant de cour
 
@@ -452,7 +452,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [LEVEL n] "Song of Courting"`  
 
-[](){ #chant-de-generosite-id }
+[](){ #song-of-generosity-fr-id }
 
 ### Chant de générosité
 
@@ -469,7 +469,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [REGION x y] [LEVEL n] "Song of Generosity"`  
 
-[](){ #chant-de-gu-rison-id }
+[](){ #song-of-healing-fr-id }
 
 ### Chant de guérison
 
@@ -487,7 +487,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Song of Healing"`  
 
-[](){ #chant-de-guerre-id }
+[](){ #song-of-war-fr-id }
 
 ### Chant de guerre
 
@@ -506,7 +506,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Song of War"`  
 
-[](){ #chant-de-l-esprit-de-jouvence-id }
+[](){ #song-of-the-youthful-spirit-fr-id }
 
 ### Chant de l'esprit de jouvence
 
@@ -524,7 +524,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [REGION x y] [LEVEL n] "Song of the Youthful Spirit"`  
 
-[](){ #chant-de-l-esprit-vieillissant-id }
+[](){ #song-of-the-aging-spirit-fr-id }
 
 ### Chant de l'esprit vieillissant
 
@@ -541,7 +541,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [REGION x y] [LEVEL n] "Song of the Aging Spirit"`  
 
-[](){ #chant-de-m-lancolie-id }
+[](){ #song-of-melancholy-fr-id }
 
 ### Chant de mélancolie
 
@@ -558,7 +558,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [REGION x y] "Song of Melancholy"`  
 
-[](){ #chant-de-paix-id }
+[](){ #song-of-peace-fr-id }
 
 ### Chant de paix
 
@@ -576,7 +576,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST [LEVEL n] "Song of Peace"`  
 
-[](){ #chant-de-s-duction-id }
+[](){ #song-of-seduction-fr-id }
 
 ### Chant de séduction
 
@@ -593,7 +593,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST "Song of Seduction" <unit-id>`  
 
-[](){ #chant-de-servitude-id }
+[](){ #song-of-slavery-fr-id }
 
 ### Chant de servitude
 
@@ -610,7 +610,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `CAST "Song of Slavery" <unit-id>`  
 
-[](){ #chant-de-terreur-id }
+[](){ #song-of-terror-fr-id }
 
 ### Chant de terreur
 
@@ -628,7 +628,7 @@ Extrait de « Errants » de Firudin le Sage.
 
 `COMBATSPELL [LEVEL n] "Song of Terror"`  
 
-[](){ #chant-des-h-ros-id }
+[](){ #epic-heroes-fr-id }
 
 ### Chant des héros
 
@@ -645,7 +645,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 `COMBATSPELL [LEVEL n] "Epic Heroes"`  
 
-[](){ #chaos-de-l-astral-id }
+[](){ #astral-chaos-fr-id }
 
 ### Chaos de l'Astral
 
@@ -661,7 +661,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 `COMBATSPELL [LEVEL n] "Astral Chaos"`  
 
-[](){ #ch-teau-d-illusion-id }
+[](){ #castle-of-illusion-fr-id }
 
 ### Château d'Illusion
 
@@ -679,7 +679,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 `CAST "Castle of Illusion" <building-type>`  
 
-[](){ #chevaliers-de-l-ombre-id }
+[](){ #shadow-knights-fr-id }
 
 ### Chevaliers de l'Ombre
 
@@ -696,7 +696,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 `COMBATSPELL [LEVEL n] "Shadow Knights"`  
 
-[](){ #creer-des-golems-de-fer-id }
+[](){ #create-iron-golems-fr-id }
 
 ### Créer des [Golems de Fer][golem-de-fer]
 
@@ -714,7 +714,7 @@ Un guerrier aussi solide ne fuira pas même dans des situations difficiles et so
 
 `CAST [LEVEL n] "Create Iron Golems"`  
 
-[](){ #creer-des-golems-de-pierre-id }
+[](){ #create-stone-golems-fr-id }
 
 ### Créer des [Golems de pierre][golem-de-pierre]
 
@@ -737,7 +737,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST [LEVEL n] "Create Stone Golems"`  
 
-[](){ #creer-un-anneau-d-invisibilite-id }
+[](){ #create-a-ring-of-invisibility-fr-id }
 
 ### Créer un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}
 
@@ -755,7 +755,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create A Ring of Invisibility"`  
 
-[](){ #creer-un-ring-of-power-fr-id }
+[](){ #create-a-ring-of-power-fr-id }
 
 ### Créer un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"}
 
@@ -772,7 +772,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create A Ring of Power"`  
 
-[](){ #creer-un-cristal-d-antimagie-id }
+[](){ #create-an-antimagic-crystal-fr-id }
 
 ### Créer un [Cristal d'Antimagie][antimagic-crystal-fr-id]{title="Antimagic Crystal"}
 
@@ -789,7 +789,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create An Antimagic Crystal"`  
 
-[](){ #creer-un-dreameye-id }
+[](){ #create-a-visioneye-fr-id }
 
 ### Créer un [DreamEye][dreameye]{title="DreamEye"}
 
@@ -809,7 +809,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create a Visioneye"`  
 
-[](){ #creer-un-sac-a-herbes-magique-id }
+[](){ #create-a-magical-herb-pouch-fr-id }
 
 ### Créer un [sac à herbes magique][magical-herb-pouch-fr-id]
 
@@ -826,7 +826,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create A magical Herb Pouch"`
 
-[](){ #creer-un-sac-sans-fond-id }
+[](){ #create-a-bag-of-holding-fr-id }
 
 ### Créer un [sac sans fond][sack-of-holding-fr-id]
 
@@ -854,7 +854,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 :   Le sort permet à un mage de créer une [amulette de vision décuplée][amulet-of-true-sight-fr-id]{title="Amulet of True Sight"}.
     L'amulette permet au porteur de voir toutes les unités protégées par un [anneau d'Invisibilité][ring-of-invisibility-fr-id]{title="Ring of Invisibility"}.  
-    Cependant, les unités qui utilisent leur compétence de [discrétion][skill-discretion-id]{title="Stealth"} pour se cacher ne sont toujours pas détectées.
+    Cependant, les unités qui utilisent leur compétence de [discrétion][skill-stealth-fr-id]{title="Stealth"} pour se cacher ne sont toujours pas détectées.
 
 |  Éc.   |               Composants                | Niv. |  Type  | Rang |            Bateau            | Dist. |
 |:------:|:---------------------------------------:|:----:|:------:|:----:|:----------------------------:|:-----:|
@@ -879,7 +879,7 @@ Ensuite, vous dirigez votre force vers la fine aura de vie qui se forme et forme
 
 `CAST "Create A Belt of Troll Strength"`  
 
-[](){ #creer-une-epee-de-flammes-id }
+[](){ #create-a-flaming-sword-fr-id }
 
 ### Créer une [Épée de Flammes][flaming-sword-fr-id]
 
@@ -898,7 +898,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST "Create A Flaming Sword"`  
 
-[](){ #creer-une-sphere-d-invisibilit-id }
+[](){ #create-a-sphere-of-invisibility-fr-id }
 
 ### Créer une [Sphère d'Invisibilité][sphere-of-invisibility-fr-id]{title="Sphere of Invisibility"}
 
@@ -917,7 +917,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## D
 
-[](){ #danse-de-la-pluie-id }
+[](){ #rain-dance-fr-id }
 
 ### Danse de la pluie
 
@@ -934,12 +934,12 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] [LEVEL n] Rain Dance`  
 
-[](){ #de-beaux-r-ves-id }
+[](){ #pleasant-dreams-fr-id }
 
 ### De beaux rêves
 
 <!-- cspell:disable -->
-*(EN), Schöne Träume (DE)*.
+*Read Dreams (EN), Schöne Träume (DE)*.
 <!-- cspell:enable -->
 
 :   Ce sort permet au Dreamweaver d'affecter le sommeil de toutes les unités alliées de la région, leur donnant un bonus dans toutes les compétences pendant un certain temps.
@@ -950,7 +950,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Schöne Träume"`  
 
-[](){ #de-doux-r-ves-id }
+[](){ #sweet-dreams-fr-id }
 
 ### De doux rêves
 
@@ -968,7 +968,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Sweet Dreams" <unit-id> [<unit-id> ...]`  
 
-[](){ #d-livrance-des-r-ves-id }
+[](){ #remove-dreams-fr-id }
 
 ### Délivrance des rêves
 
@@ -984,7 +984,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] [LEVEL n] "Remove Dreams" ( REGION | UNIT <unit-id> [<unit-id> ...] | SHIP <ship-id> [<ship-id> ...] | CASTLE <building-id> [<building-id> ...] )`  
 
-[](){ #d-voreur-de-magie-id }
+[](){ #destroy-magic-fr-id }
 
 ### Dévoreur de magie
 
@@ -1000,7 +1000,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] [LEVEL n] "Destroy Magic" ( REGION | UNIT <unit-id> [<unit-id> ...] | SHIP <ship-id> [<ship-id> ...] | CASTLE <building-id> [<building-id> ...] )`  
 
-[](){ #diable-de-feu-id }
+[](){ #fire-fiend-fr-id }
 
 ### Diable de feu
 
@@ -1017,7 +1017,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Fire Fiend"`  
 
-[](){ #dirigeable-id }
+[](){ #airship-fr-id }
 
 ### Dirigeable
 
@@ -1035,7 +1035,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST Airship <ship-id>`  
 
-[](){ #dissimulation-d-aura-id }
+[](){ #concealing-aura-fr-id }
 
 ### Dissimulation d'aura
 
@@ -1051,7 +1051,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Concealing Aura" <unit-id>`  
 
-[](){ #dissonance-du-silence-id }
+[](){ #silence-dissonance-fr-id }
 
 ### Dissonance du silence
 
@@ -1068,7 +1068,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] [LEVEL n] "Silence Dissonance" ( REGION | UNIT <unit-id> [<unit-id> ...] | SHIP <ship-id> [<ship-id> ...] | CASTLE <building-id> [<building-id> ...] )`  
 
-[](){ #divination-id }
+[](){ #divination-fr-id }
 
 ### Divination
 
@@ -1086,7 +1086,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] Divination`  
 
-[](){ #docteur-miracle-id }
+[](){ #miracle-doctor-fr-id }
 
 ### Docteur Miracle
 
@@ -1105,7 +1105,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Miracle Doctor"`  
 
-[](){ #doigts-de-f-e-id }
+[](){ #quick-fingers-fr-id }
 
 ### Doigts de fée
 
@@ -1125,7 +1125,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST "Quick Fingers"`  
 
-[](){ #don-du-chaos-id }
+[](){ #chaos-gift-fr-id }
 
 ### Don du Chaos
 
@@ -1144,7 +1144,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## E
 
-[](){ #coute-clandestine-id }
+[](){ #sound-out-fr-id }
 
 ### Écoute clandestine
 
@@ -1162,7 +1162,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST "Sound out" <unit-id> <x> <y>`  
 
-[](){ #meutes-id }
+[](){ #riot-fr-id }
 
 ### Émeutes
 
@@ -1180,7 +1180,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Riot"`  
 
-[](){ #endormissement-id }
+[](){ #sleep-fr-id }
 
 ### Endormissement
 
@@ -1197,7 +1197,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] Sleep`  
 
-[](){ #esprits-du-gardien-de-l-astral-id }
+[](){ #astral-guardian-spirits-fr-id }
 
 ### Esprits du Gardien de l'Astral
 
@@ -1214,7 +1214,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] "Astral Guardian Spirits"`  
 
-[](){ #tirement-du-temps-id }
+[](){ #double-time-fr-id }
 
 ### Étirement du temps
 
@@ -1231,7 +1231,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Double Time" <unit-id> [<unit-id> ...]`  
 
-[](){ #veil-des-ents-id }
+[](){ #awakening-of-the-ents-fr-id }
 
 ### Éveil des [Ents][ents-fr-id]
 
@@ -1250,7 +1250,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## F
 
-[](){ #folie-de-la-guerre-id }
+[](){ #madness-of-war-fr-id }
 
 ### Folie de la guerre
 
@@ -1267,7 +1267,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] "Madness of War"`  
 
-[](){ #force-impie-id }
+[](){ #unholy-strength-fr-id }
 
 ### Force impie
 
@@ -1284,7 +1284,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Unholy Strength" <unit-id> [<unit-id> ...]`  
 
-[](){ #fuite-de-l-astral-id }
+[](){ #astral-leak-fr-id }
 
 ### Fuite de l'Astral
 
@@ -1303,7 +1303,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## G
 
-[](){ #gardien-de-la-montagne-id }
+[](){ #mountain-guardian-fr-id }
 
 ### Gardien de la Montagne
 
@@ -1320,7 +1320,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] [LEVEL n] Mountain Guardian`  
 
-[](){ #grande-s-cheresse-id }
+[](){ #great-drought-fr-id }
 
 ### Grande sécheresse
 
@@ -1339,7 +1339,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Great Drought"`  
 
-[](){ #gr-le-id }
+[](){ #hail-fr-id }
 
 ### Grêle
 
@@ -1356,7 +1356,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] Hail`  
 
-[](){ #gu-rison-du-b-tail-id }
+[](){ #cattle-healing-fr-id }
 
 ### Guérison du bétail
 
@@ -1375,7 +1375,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Cattle Healing"`  
 
-[](){ #gu-rison-id }
+[](){ #heal-fr-id }
 
 ### Guérison
 
@@ -1392,7 +1392,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] Heal`  
 
-[](){ #gueule-de-bois-id }
+[](){ #hangover-fr-id }
 
 ### Gueule de bois
 
@@ -1421,7 +1421,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## H
 
-[](){ #h-ros-morts-vivants-id }
+[](){ #undead-heroes-fr-id }
 
 ### Héros morts‑vivants
 
@@ -1438,7 +1438,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] "Undead Heroes"`  
 
-[](){ #horreurs-indicibles-id }
+[](){ #unspeakable-horrors-fr-id }
 
 ### Horreurs indicibles
 
@@ -1455,7 +1455,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] "Unspeakable Horrors"`  
 
-[](){ #hurlement-des-loups-id }
+[](){ #timber-wolves-fr-id }
 
 ### Hurlement des Loups
 
@@ -1472,7 +1472,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] "Timber Wolves"`  
 
-[](){ #hymne-du-partage-d-aura-id }
+[](){ #hymn-of-aura-sharing-fr-id }
 
 ### Hymne du partage d'aura
 
@@ -1490,7 +1490,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## I
 
-[](){ #impr-cation-id }
+[](){ #hex-fr-id }
 
 ### Imprécation
 
@@ -1506,7 +1506,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] Hex <unit-id>`  
 
-[](){ #insomnie-id }
+[](){ #insomnia-fr-id }
 
 ### Insomnie
 
@@ -1523,7 +1523,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] Insomnia`  
 
-[](){ #intrusion-mentale-id }
+[](){ #mind-probe-fr-id }
 
 ### Intrusion mentale
 
@@ -1540,7 +1540,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST "Mind Probe" <unit-id>`  
 
-[](){ #invocation-de-l-astral-id }
+[](){ #astral-call-fr-id }
 
 ### Invocation de l'Astral
 
@@ -1558,7 +1558,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Astral Call" <x> <y> <unit-id> [<unit-id> ...]`  
 
-[](){ #invocation-d-un-l-mentaire-d-eau-id }
+[](){ #summon-water-elemental-fr-id }
 
 ### Invocation d'un Élémentaire d'Eau
 
@@ -1575,7 +1575,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Summon Water Elemental" <ship-id>`  
 
-[](){ #invocation-d-un-l-mentaire-de-feu-id }
+[](){ #summon-fire-elemental-fr-id }
 
 ### Invocation d'un Élémentaire de Feu
 
@@ -1593,7 +1593,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] Summon Fire Elemental`  
 
-[](){ #invocation-d-un-l-mentaire-de-terre-id }
+[](){ #summon-earth-elemental-fr-id }
 
 ### Invocation d'un Élémentaire de Terre
 
@@ -1610,7 +1610,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Summon Earth Elemental"`  
 
-[](){ #invocation-de-la-realite-id }
+[](){ #call-of-reality-fr-id }
 
 ### Invocation de la Réalité
 
@@ -1627,7 +1627,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Call of Reality" <unit-id> [<unit-id> ...]`  
 
-[](){ #invocation-des-d-mons-de-l-ombre-id }
+[](){ #summon-shadowdemons-fr-id }
 
 ### Invocation des Démons de l'Ombre
 
@@ -1646,7 +1646,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Summon Shadowdemons"`  
 
-[](){ #invocation-des-l-mentaires-des-temp-tes-id }
+[](){ #summon-storm-elemental-fr-id }
 
 ### Invocation des Élémentaires des Tempêtes
 
@@ -1665,7 +1665,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Summon Storm Elemental" <ship-id> [<ship-id> ...]`  
 
-[](){ #invocation-des-ma-tres-de-l-ombre-id }
+[](){ #summon-shadowmasters-fr-id }
 
 ### Invocation des Maîtres de l'Ombre
 
@@ -1684,7 +1684,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Summon Shadowmasters"`  
 
-[](){ #invocation-du-dragon-id }
+[](){ #dragon-call-fr-id }
 
 ### Invocation du dragon
 
@@ -1703,7 +1703,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Dragon Call"`  
 
-[](){ #invocation-du-familier-id }
+[](){ #summon-familiar-fr-id }
 
 ### Invocation du familier
 
@@ -1721,7 +1721,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## J
 
-[](){ #jonglerie-id }
+[](){ #jugglery-fr-id }
 
 ### Jonglerie
 
@@ -1741,7 +1741,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## L
 
-[](){ #le-manteau-de-firun-id }
+[](){ #firuns-coat-fr-id }
 
 ### Le manteau de Firun
 
@@ -1761,7 +1761,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Firun's Coat" <unit-id> [<unit-id> ...]`  
 
-[](){ #lecture-des-r-ves-id }
+[](){ #read-dreams-fr-id }
 
 ### Lecture des rêves
 
@@ -1777,7 +1777,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Read Dreams" <unit-id>`  
 
-[](){ #liens-de-vie-id }
+[](){ #ties-of-life-fr-id }
 
 ### Liens de Vie
 
@@ -1812,7 +1812,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST "Maelstrom"`  
 
-[](){ #magie-du-bosquet-de-ch-ne-id }
+[](){ #grove-of-oak-trees-fr-id }
 
 ### Magie du bosquet de chêne
 
@@ -1828,7 +1828,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] [LEVEL n] "Grove of Oak Trees"`  
 
-[](){ #mal-diction-de-la-peste-id }
+[](){ #curse-of-pestilence-fr-id }
 
 ### Malédiction de la peste
 
@@ -1844,7 +1844,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Curse of Pestilence"`  
 
-[](){ #mal-diction-du-chaos-id }
+[](){ #chaos-curse-fr-id }
 
 ### Malédiction du Chaos
 
@@ -1861,7 +1861,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] "Chaos Curse" <unit-id>`  
 
-[](){ #mauvais-r-ves-id }
+[](){ #bad-dreams-fr-id }
 
 ### Mauvais rêves
 
@@ -1877,7 +1877,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [REGION x y] "Bad Dreams"`  
 
-[](){ #m-ditation-id }
+[](){ #meditate-fr-id }
 
 ### Méditation
 
@@ -1893,7 +1893,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST Meditate <unit-id> <Aura>`  
 
-[](){ #monstres-paisibles-id }
+[](){ #calm-monster-fr-id }
 
 ### Monstres paisibles
 
@@ -1911,7 +1911,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST "Calm Monster" <unit-id>`  
 
-[](){ #mort-mentale-id }
+[](){ #mental-death-fr-id }
 
 ### Mort mentale
 
@@ -1930,7 +1930,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] "Mental Death"`  
 
-[](){ #moulin-paroles-id }
+[](){ #blabbermouth-fr-id }
 
 ### Moulin à paroles
 
@@ -1947,7 +1947,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST Blabbermouth <unit-id>`  
 
-[](){ #mur-de-feu-id }
+[](){ #firewall-fr-id }
 
 ### Mur de feu
 
@@ -1964,7 +1964,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `CAST [LEVEL n] Firewall <direction>`  
 
-[](){ #murs-d-eternite-id }
+[](){ #eternal-walls-fr-id }
 
 ### Murs d'éternité
 
@@ -1983,7 +1983,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## N
 
-[](){ #nuage-de-la-mort-id }
+[](){ #death-cloud-fr-id }
 
 ### Nuage de la Mort
 
@@ -2002,7 +2002,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## O
 
-[](){ #onde-de-choc-id }
+[](){ #shockwave-fr-id }
 
 ### Onde de choc
 
@@ -2021,7 +2021,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 ## P
 
-[](){ #peau-d-corce-id }
+[](){ #barkskin-fr-id }
 
 ### Peau d'écorce
 
@@ -2038,7 +2038,7 @@ Et si vous avez tout fait pour leur plaire, ils enverront l'un des leurs pour im
 
 `COMBATSPELL [LEVEL n] "Barkskin"`  
 
-[](){ #pentagramme-id }
+[](){ #pentagram-fr-id }
 
 ### Pentagramme
 
@@ -2056,7 +2056,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [REGION x y] [LEVEL n] Pentagram ( REGION | UNIT <unit-id> [<unit-id> ...] | SHIP <ship-id> [<ship-id> ...] | CASTLE <building-id> [<building-id> ...] )`  
 
-[](){ #perturbation-de-l-astral-id }
+[](){ #astral-disruption-fr-id }
 
 ### Perturbation de l'Astral
 
@@ -2074,7 +2074,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Astral Disruption"`  
 
-[](){ #petit-sacrifice-de-sang-id }
+[](){ #lesser-sacrifice-fr-id }
 
 ### Petit sacrifice de sang
 
@@ -2093,7 +2093,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST "Lesser Sacrifice"`  
 
-[](){ #petites-mal-dictions-id }
+[](){ #minor-curses-fr-id }
 
 ### Petites malédictions
 
@@ -2112,7 +2112,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Minor Curses"`  
 
-[](){ #pierre-de-maison-id }
+[](){ #homestone-fr-id }
 
 ### Pierre de maison
 
@@ -2130,7 +2130,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST Homestone`  
 
-[](){ #pluie-de-rouille-id }
+[](){ #rain-of-rust-fr-id }
 
 ### Pluie de rouille
 
@@ -2151,7 +2151,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [REGION x y] [LEVEL n] "Rain of Rust" <unit-id> [<unit-id> ...]`  
 
-[](){ #portail-du-chaos-id }
+[](){ #chaos-gate-fr-id }
 
 ### Portail du Chaos
 
@@ -2168,7 +2168,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST "Chaos Gate"`  
 
-[](){ #portail-puissant-et-mur-robuste-id }
+[](){ #strong-wall-and-sturdy-gate-fr-id }
 
 ### Portail puissant et Mur robuste
 
@@ -2185,7 +2185,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `COMBATSPELL [LEVEL n] "Strong Wall And Sturdy Gate"`  
 
-[](){ #pouvoirs-des-morts-id }
+[](){ #animate-dead-fr-id }
 
 ### Pouvoirs des morts
 
@@ -2202,7 +2202,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [REGION x y] [LEVEL n] "Animate Dead"`  
 
-[](){ #pr-servation-du-butin-id }
+[](){ #save-spoils-fr-id }
 
 ### Préservation du butin
 
@@ -2219,7 +2219,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `COMBATSPELL [LEVEL n] "Save Spoils"`  
 
-[](){ #protection-contre-la-magie-id }
+[](){ #protection-from-magic-fr-id }
 
 ### Protection contre la magie
 
@@ -2238,7 +2238,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 ## R
 
-[](){ #racines-de-la-magie-id }
+[](){ #roots-of-magic-fr-id }
 
 ### Racines de la magie
 
@@ -2255,7 +2255,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [REGION x y] "Roots of Magic"`  
 
-[](){ #ralliement-des-foules-id }
+[](){ #mob-rule-fr-id }
 
 ### Ralliement des foules
 
@@ -2274,7 +2274,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Mob Rule"`  
 
-[](){ #regard-du-basilic-id }
+[](){ #gaze-of-the-basilisk-fr-id }
 
 ### Regard du Basilic
 
@@ -2291,7 +2291,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `COMBATSPELL [LEVEL n] "Gaze of the Basilisk"`  
 
-[](){ #repos-ternel-id }
+[](){ #eternal-rest-fr-id }
 
 ### Repos éternel
 
@@ -2309,7 +2309,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Eternal Rest"`  
 
-[](){ #spell-resistance-a-la-magie-id }
+[](){ #resist-magic-fr-id }
 
 ### Résistance à la magie
 
@@ -2327,7 +2327,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] Resist Magic <unit-id> [<unit-id> ...]`  
 
-[](){ #r-surrection-id }
+[](){ #resurrection-fr-id }
 
 ### Résurrection
 
@@ -2345,7 +2345,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `COMBATSPELL [LEVEL n] Resurrection`  
 
-[](){ #r-ve-de-magie-id }
+[](){ #dream-of-magic-fr-id }
 
 ### Rêve de magie
 
@@ -2361,7 +2361,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST "Dream of Magic" <unit-id> <Aura>`  
 
-[](){ #r-ve-id }
+[](){ #dream-fr-id }
 
 ### Rêve
 <!-- cspell:disable -->
@@ -2376,7 +2376,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] Dream <unit-id>`  
 
-[](){ #rite-d-acceptation-id }
+[](){ #rite-of-acceptance-fr-id }
 
 ### Rite d'acceptation
 
@@ -2397,7 +2397,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Rite of Acceptance" <unit-id>`  
 
-[](){ #roche-vivante-id }
+[](){ #living-rock-fr-id }
 
 ### Roche vivante
 
@@ -2416,7 +2416,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Living Rock" <building-id> <direction>`  
 
-[](){ #runes-de-protection-id }
+[](){ #protective-runes-fr-id }
 
 ### Runes de protection
 
@@ -2437,7 +2437,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 ## S
 
-[](){ #sacrifier-la-force-id }
+[](){ #sacrifice-strength-fr-id }
 
 ### Sacrifier la Force
 
@@ -2454,7 +2454,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST "Sacrifice Strength" <unit-id> <Aura>`  
 
-[](){ #soif-de-sang-id }
+[](){ #blood-frenzy-fr-id }
 
 ### Soif de sang
 
@@ -2471,7 +2471,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `COMBATSPELL [LEVEL n] "Blood Frenzy"`  
 
-[](){ #sortie-de-l-astral-id }
+[](){ #astral-exit-fr-id }
 
 ### Sortie de l'Astral
 
@@ -2491,7 +2491,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 ## T
 
-[](){ #terre-sacr-e-id }
+[](){ #sacred-ground-fr-id }
 
 ### Terre Sacrée
 
@@ -2508,7 +2508,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST "Sacred Ground"`  
 
-[](){ #tourbillon-id }
+[](){ #whirlwind-fr-id }
 
 ### Tourbillon
 
@@ -2525,7 +2525,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `COMBATSPELL [LEVEL n] Whirlwind`  
 
-[](){ #transfert-d-aura-id }
+[](){ #transfer-aura-fr-id }
 
 ### Transfert d'aura
 
@@ -2541,7 +2541,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST "Transfer aura" <unit-id> <Aura>`  
 
-[](){ #transfert-de-pouvoir-id }
+[](){ #transfer-power-fr-id }
 
 ### Transfert de pouvoir
 
@@ -2559,7 +2559,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 ## V
 
-[](){ #vents-de-rouille-id }
+[](){ #winds-of-rust-fr-id }
 
 ### Vents de rouille
 
@@ -2576,7 +2576,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `COMBATSPELL [LEVEL n] "Winds of Rust"`  
 
-[](){ #voie-de-l-astral-id }
+[](){ #astral-path-fr-id }
 
 ### Voie de l'Astral
 
@@ -2594,7 +2594,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Astral Path" <unit-id> [<unit-id> ...]`  
 
-[](){ #voie-des-arbres-id }
+[](){ #path-of-trees-fr-id }
 
 ### Voie des Arbres
 
@@ -2612,7 +2612,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [LEVEL n] "Path of Trees" <unit-id> [<unit-id> ...]`  
 
-[](){ #voie-magique-id }
+[](){ #magic-path-fr-id }
 
 ### Voie magique
 
@@ -2631,7 +2631,7 @@ Les messieurs l'aideront, mais sa réussite à résoudre le sort dépend uniquem
 
 `CAST [REGION x y] [LEVEL n] "Magic Path"`  
 
-[](){ #vol-d-aura-id }
+[](){ #steal-aura-fr-id }
 
 ### Vol d'aura
 

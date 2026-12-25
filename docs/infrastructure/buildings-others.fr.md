@@ -144,7 +144,7 @@ S'il ne reste que 7 pierres dans la région, les trolls ne peuvent produire que 
 
 Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 500 bois.  
 
-- Un Cercle de Pierres peut être béni grâce à [ce puissant sort][g-benediction-du-cercle-de-pierres-id]{title="Bless Stone Circle"} (Gwyrrd).
+- Un Cercle de Pierres peut être béni grâce à [ce puissant sort][g-bless-stone-circle-fr-id]{title="Bless Stone Circle"} (Gwyrrd).
   Cela développe alors des effets étranges.
   Entre autres choses, il semble attirer les chevaux elfiques extrêmement rares.
   De plus, les mages présents dans le bâtiment peuvent interrompre la connexion entre l'Astral et le monde réel.

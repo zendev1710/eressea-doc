@@ -3,11 +3,11 @@
 alias: discretion
 ---
 
-[](){ #discretion-id }
+[](){ #stealth-fr-id }
 
 # Discrétion
 
-La compétence de [discrétion][skill-discretion-id]{title="Stealth"} permet de se camoufler aux yeux des autres unités.  
+La compétence de [discrétion][skill-stealth-fr-id]{title="Stealth"} permet de se camoufler aux yeux des autres unités.  
 Une unité est toujours visible lorsqu'elle [garde][cmd-guard-fr-id] une région, se trouve sur un bateau ou dans un bâtiment.  
 
 ## Contre-mesures
@@ -24,8 +24,8 @@ Elles peuvent [divertir][cmd-entertain-fr-id], [collecter des impôts][cmd-tax-f
 
 ## Augmenter les chances de fuite
 
-La chance de fuite standard d'une unité en [combat][la-fuite] est de 25 % (50 % pour les [Halfelins][halfelins]).  
-À chaque niveau de [discrétion][skill-discretion-id]{title="Stealth"}, les chances de fuite de l'unité augmentent de 5 %.  
+La chance de fuite standard d'une unité en [combat][fleeing-fr-id] est de 25 % (50 % pour les [Halfelins][halfelins]).  
+À chaque niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"}, les chances de fuite de l'unité augmentent de 5 %.  
 Qu'une unité sache ou non monter à cheval, en posséder un augmente ses chances de fuite d'un de ses membres de 10 % **une seule fois**;
 5 chevaux n'apportent donc **PAS** +50 % à une personne, mais seulement +10 %.  
 Les chances de fuite maximales sont de 75 % (90 % pour les Halfelins).  
@@ -37,7 +37,7 @@ Ici aussi, la perception la plus élevée de la faction volée dans la région c
 Par niveau de différence de compétence, chaque personne qui vole vole 50 Silver.  
 Dans ce cas, le vol se fait **toujours** dans la totalité de la réserve d'argent de la faction dans la région.  
 La faction volée reçoit un message indiquant qu'elle a été volée, mais pas par qui.  
-Si le niveau de [discrétion][skill-discretion-id]{title="Stealth"} est seulement égal au niveau de [perception][skill-perception-fr-id]{title="Perception"}, le vol échoue et la faction volée reçoit un rapport anonyme sur la tentative.  
+Si le niveau de [discrétion][skill-stealth-fr-id]{title="Stealth"} est seulement égal au niveau de [perception][skill-perception-fr-id]{title="Perception"}, le vol échoue et la faction volée reçoit un rapport anonyme sur la tentative.  
 Si le niveau de discrétion{title="Stealth"} est trop bas, la faction qui devait être volée reçoit un message avec le nom des voleurs.  
 
 Les gobelins, s'ils ont appris la discrétion{title="Stealth"} jusqu'au niveau 4 au moins, volent toujours au moins 50 Silver, même si leur niveau de discrétion est inférieur à celui de perception.  
@@ -48,11 +48,11 @@ Si l'on s'attend à être volé avec succès, la seule solution est d'apporter d
 
 Le vol constitue de temps en temps un moyen efficace de faire tomber des espions qui sont eux-mêmes bien camouflés, car ils ont de grandes chances de s'échapper en cas d'attaque grâce à leur niveau de discrétion élevé.
 
-[](){ #espionnage-id }
+[](){ #espionage-fr-id }
 
 ## Espionnage
 
-Si une unité dotée de la compétence [Espionnage][skill-espionnage-id] donne l'ordre [`SPY`*`ID unité`*][cmd-spy-fr-id], sa compétence d'espionnage est comparée à la compétence de Discrétion de l'unité cible.  
+Si une unité dotée de la compétence [Espionnage][skill-espionage-fr-id] donne l'ordre [`SPY`*`ID unité`*][cmd-spy-fr-id], sa compétence d'espionnage est comparée à la compétence de Discrétion de l'unité cible.  
 La chance de base de réussir une tentative d'espionnage est de 10 %.  
 Pour chaque niveau d'Espionnage dépassant le niveau de Discrétion de la victime, le vol augmente de 5 %.  
 Un niveau élevé en Discrétion permet donc à l'unité de rendre les tentatives d'espionnage plus difficiles.  
@@ -69,6 +69,7 @@ Ensuite, que la tentative d'espionnage ait réussi ou non, on détermine la prob
 
 probabilité (en %) = 100 − E x 5 + P x 2
 
+<!-- bad anchor -->
 [](){ #stealth-remarques-id }
 
 ## Remarques

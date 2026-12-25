@@ -15,7 +15,7 @@
 
 Um in einer leer gepflückten oder verwüsteten Region wieder frisches Grün sprießen zu lassen oder die natürliche Baumvermehrung zu steuern, kann dieser Befehl verwendet werden.
 
-Für `PFLANZE KRÄUTER` braucht man mindestens [Kräuterkunde][skill-krauterkunde-id] 6.  
+Für `PFLANZE KRÄUTER` braucht man mindestens [Kräuterkunde][skill-herbalism-de-id] 6.  
 Die Einheit versucht die angegebene Anzahl an Kräutern zu pflanzen, maximal jedoch pro Talentstufe ein Kraut;  
 sie benötigt dazu die passende Anzahl Kräuter des entsprechenden Typs sowie eine Phiole [Wasser des Lebens][wasser-des-lebens] (für egal wie viele Kräuter).  
 Es können dadurch keine Kräutertypen gewechselt werden, es wird immer versucht, das in der Region heimische Kraut zu pflanzen.

@@ -110,7 +110,7 @@ Les armes de mêlée infligent autant de dégâts à pied qu'à cheval.
 |-------------------------------------------|:-----:|
 | [Mêlée][skill-melee-fr-id]{title="Melee"} | 1 lbs |
 
-Comme pour toutes les **armes et armures en laen**, la [résistance à la magie][war-table-resistance-a-la-magie-id] est augmentée de **30 %**.  
+Comme pour toutes les **armes et armures en laen**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **30 %**.  
 
 *Caractéristiques d'une **épée en laen** au combat.*  
 
@@ -348,7 +348,7 @@ Comme pour toutes les **armes et armures en laen**, la [résistance à la magie]
 |-----------------------------------------------------------------|:-----:|
 | [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} |  lbs  |
 
-Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-table-resistance-a-la-magie-id] est augmentée de **15 %**.  
+Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
 *Caractéristiques d'un **javelot en mallorn** au combat.*  
 
@@ -410,7 +410,7 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 |-----------------------------------------------------------------|:-----:|
 | [Combat à l'arme d'hast][combat-a-larme-dhast]{title="Polearm"} |  lbs  |
 
-Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-table-resistance-a-la-magie-id] est augmentée de **15 %**.  
+Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
 *Caractéristiques d'une **lance en mallorn** au combat.*  
 
@@ -480,7 +480,7 @@ Un tir d'arbalète **réduit de moitié la protection de l'armure** de l'adversa
 |-------------------------------------------------------|:-----:|
 | [Tir à l'arbalète][tir-a-larbalete]{title="Crossbow"} |  lbs  |
 
-Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-table-resistance-a-la-magie-id] est augmentée de **15 %**.  
+Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
 *Caractéristiques d'une **arbalète en mallorn** au combat.*  
 
@@ -574,7 +574,7 @@ Ce type d'arc ne peut être fabriqué que par les [elfes][elfes]{title="Elves"}.
 |----------------------------------------|:-----:|
 | [Tir à l'arc][tir-a-larc]{title="Bow"} |  lbs  |
 
-Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-table-resistance-a-la-magie-id] est augmentée de **15 %**.  
+Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tables-magic-resistance-fr-id] est augmentée de **15 %**.  
 
 *Caractéristiques d'un **arc en mallorn** au combat.*  
 

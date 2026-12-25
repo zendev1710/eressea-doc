@@ -3,7 +3,7 @@
 alias: bateaux
 ---
 
-[](){ #bateaux-id }
+[](){ #ships-fr-id }
 
 # Bateaux
 

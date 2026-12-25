@@ -71,7 +71,7 @@ Ist dies nicht der Fall, so kann das Schiff nicht segeln. Es wird allerdings auc
 Die Kapazitäten der Schiffe werden in der obigen Tabelle aufgeführt und sind immer im Report angezeigt.  
 Die Gewichte der Gegenstände sind im Abschnitt über [Waren][waren] zu finden, die der Personen der verschiedenen Rassen hier bei [Reisen][reisen].
 
-Es ist möglich, mehrere Schiffe zu einem [Konvoi][konvoi-id] zusammenzufassen.  
+Es ist möglich, mehrere Schiffe zu einem [Konvoi][convoy-de-id] zusammenzufassen.  
 Die Details hierzu sind im Kapitel über [Schiffe][schiff] beschrieben.
 
 Reguläre Personen, die sich auf einem Ozeanfeld befinden, können keine langen Befehle ausführen (Ausnahme sind die Meermenschen) - außer der Besitzereinheit natürlich, die das Schiff mit [NACH][cmd-move-de-id] oder [`ROUTE`][cmd-route-de-id] steuert.  

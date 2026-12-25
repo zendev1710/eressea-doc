@@ -13,13 +13,13 @@ alias: cmd-hide-fr
 **`HIDE`**` `*`<peuple>`*  
 
 Avec la première variante, vous pouvez ajuster l'intensité avec laquelle une unité essaie de se camoufler.
-Le `niveau` spécifié ne peut évidemment pas être supérieur au niveau de l'unité en [discrétion][skill-discretion-id]{title="Stealth"}.  
+Le `niveau` spécifié ne peut évidemment pas être supérieur au niveau de l'unité en [discrétion][skill-stealth-fr-id]{title="Stealth"}.  
 
 Si aucun paramètre n'est spécifié, le maximum est défini.  
 
 Avec l'ordre `HIDE FACTION`, vous pouvez essayer de cacher votre affiliation à une faction.
 L'affiliation à la faction est alors affichée en tant qu'affiliation **anonyme** aux autres joueurs.  
-Contrairement au mécanisme standard de détection en fonction des niveaux de furtivité versus perception, l'affiliation à une faction d'une telle unité ne peut être identifiée **qu'en utilisant l'[espionnage][espionnage-id]**.  
+Contrairement au mécanisme standard de détection en fonction des niveaux de furtivité versus perception, l'affiliation à une faction d'une telle unité ne peut être identifiée **qu'en utilisant l'[espionnage][espionage-fr-id]**.  
 
 Avec `HIDE FACTION NOT` cette anonymisation sera à nouveau annulée et les autres joueurs verront l'affiliation correcte de la faction - s'ils sont suffisamment "conscients" (en termes de perception) et voient l'unité dans leur rapport.  
 
@@ -53,8 +53,8 @@ Avec `HIDE <peuple>` les [Démons][demons-fr-id] peuvent se déguiser en un autr
 
 ## Voir aussi
 
-- [Espionnage][espionnage-id]{title="Espionage"}
-- [Discrétion][discretion-id]{title="Stealth"}
+- [Espionnage][espionage-fr-id]{title="Espionage"}
+- [Discrétion][stealth-fr-id]{title="Stealth"}
 - [Perception][skill-perception-fr-id]{title="Perception"}
 
 <!-- From [https://wiki.eressea.de/index.php?title=HIDE&oldid=15791] -->

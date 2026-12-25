@@ -3,7 +3,7 @@
 alias: tarnung
 ---
 
-[](){ #tarnung-id }
+[](){ #stealth-de-id }
 
 # Tarnung
 
@@ -47,11 +47,11 @@ Rechnet man damit, erfolgreich beklaut zu werden, hilft es nur, Silber in die be
 
 Diebstahl stellt hin und wieder eine effektive Möglichkeit dar, Spione zur Strecke zu bringen, die ihrerseits gut getarnt sind, da diese bei Angriffen durch ihre hohe Tarnung eine hohe Fluchtchance haben.
 
-[](){ #spionage-id }
+[](){ #espionage-de-id }
 
 ## Spionage
 
-Gibt eine Einheit mit dem Talent [Spionage][skill-spionage-id] den Befehl [`SPIONIERE`*`einheit-nr`*], wird ihr Spionagetalent mit dem Wert der Tarnung der Zieleinheit verglichen.  
+Gibt eine Einheit mit dem Talent [Spionage][skill-espionage-de-id] den Befehl [`SPIONIERE`*`einheit-nr`*], wird ihr Spionagetalent mit dem Wert der Tarnung der Zieleinheit verglichen.  
 Die Grundchance für einen erfolgreichen Spionageversuch ist 10&nbsp;%.  
 Für jede Talentstufe, die das Spionagetalent das Tarnungstalent des Opfers übersteigt, erhöht sich dieses um 5&nbsp;%.  
 Ein hohes Tarnungstalent hilft also der Einheit einen erfolgreichen Spionageversuch zu erschweren.  

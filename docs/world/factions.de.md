@@ -53,7 +53,7 @@ Zudem werden Besitz und, falls die Information verfügbar ist, Talente angezeigt
 
 Diese erste Einheit des Beispiels ist die Einheit der Partei, die diesen Report bekam.  
 Sie besteht aus einem Menschen der eigenen Partei (wird nicht angezeigt), hat 20 Silber und kann mit Hiebwaffen kämpfen: in diesem Talent hat die Einheit die Stufe 1.  
-Das Talent [Steuereintreiben][skill-steuereintreiben-id] beherrscht sie auf Stufe 2 (näheres im Kapitel [zu den Talenten][talente]).  
+Das Talent [Steuereintreiben][skill-taxation-de-id] beherrscht sie auf Stufe 2 (näheres im Kapitel [zu den Talenten][talente]).  
 Wie man sieht, hat Konrad Rabenhelm ein Schwert. "TREIBE" ist der so genannte [Defaultbefehl][cmd-default-de-id]. Bekommt diese Einheit keine neuen Befehle für die nächste Runde, so wird sie weiterhin Steuern eintreiben.  
 Im NR wird immer nur ein Defaultbefehl angezeigt, aber die Einheit kann unter Umständen mehrere haben, die nur im CR oder in der Zugvorlage sichtbar sind.  
 Das wird im Kapitel über [Befehle][befehl] weiter erklärt.

@@ -19,10 +19,10 @@ Le tour de tactique permet également une tentative de fuite supplémentaire.
 
 ## Bonus de tactique en fonction de la situation
 
-Un tacticien qui [combat][cmd-combat-fr-id] au premier rang reçoit un bonus de +1 à son niveau de compétence en [Tactique][tactique].  
+Un tacticien qui [combat][cmd-combat-fr-id] au premier rang reçoit un bonus de +1 à son niveau de compétence en [Tactique][tactics-fr-id].  
 S'il se trouve en 3e ou 4e ligne, sa compétence est réduite de 1.
 
-La compétence en [Tactique][tactique] bénéficie également de quelques bonus raciaux qui dépendent du terrain :
+La compétence en [Tactique][tactics-fr-id] bénéficie également de quelques bonus raciaux qui dépendent du terrain :
 
 <!-- TODO: vérifier dans les règles pour la dernière ligne (autres peuples ?) -->
 <!-- TODO: adapter la table pour pouvoir trier sur le type de terrain -->
@@ -80,6 +80,6 @@ On peut donc (aussi) remplacer le manque de niveau des tacticiens par la masse, 
 
 ## Voir aussi
 
-- [la guerre][tour-du-tacticien]
+- [la guerre][tactician-round-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Taktik/fr&oldid=13466] -->

@@ -11,7 +11,7 @@
 **`SPIONIERE`**` `*`einheit-nr`*  
 
 Mit Spionage kann man Einheiten einer anderen Partei ausspionieren.
-Dabei wird das Spionagetalent des Spions mit dem [Tarnungstalent][skill-tarnung-id] der Zieleinheit verglichen.
+Dabei wird das Spionagetalent des Spions mit dem [Tarnungstalent][skill-stealth-de-id] der Zieleinheit verglichen.
 
 Die Grundchance für einen erfolgreichen Spionage-Versuch ist 10&nbsp;%.
 Für jede Talentstufe, den das Spionagetalent das Tarnungstalent des Opfers übersteigt, erhöht sich dieses um 5&nbsp;%.

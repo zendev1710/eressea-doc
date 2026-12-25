@@ -79,7 +79,7 @@ L'unité s2 n'est enseignée qu'à moitié en endurance et n'apprend donc que 50
     Avec l'ordre [`LEARN-AUTO`][cmd-learn-auto-fr-id], le serveur tente d'automatiser l'apprentissage et l'enseignement dans une région.  
     Cependant, comme cela est dû à une simple heuristique, il n’est pas garanti qu’une chaîne d’apprentissage optimale (à long terme) soit créée.  
 
-[La magie][magie-fr-id], [l'alchimie][alchemy-fr-id]{title="Alchemy"}, [l'herboristerie][herboristerie]{title="Herbalism"}, [l'espionnage][skill-espionnage-id]{title="Espionage"} et [la tactique][tactique] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
+[La magie][magie-fr-id], [l'alchimie][alchemy-fr-id]{title="Alchemy"}, [l'herboristerie][herboristerie]{title="Herbalism"}, [l'espionnage][skill-espionage-fr-id]{title="Espionage"} et [la tactique][tactics-fr-id] sont des compétences particulièrement difficiles à acquérir et coûteuses.  
 Apprendre l'espionnage coûte 100 Silver par personne et par tour; 200 Silver par personne et par semaine pour l'alchimie, l'herboristerie et la tactique.  
 Apprendre la magie coûte facilement plusieurs milliers de Silver à des niveaux élevés (voir ce [tableau][magie]).  
 L'unité qui apprend une de ces compétences doit avoir en sa possession cette somme.  
@@ -160,13 +160,13 @@ Plus d'information :
 
 ### Compétences de gain d'argent
 
-Le [commerce][commerce]{title="Trade"}, la [taxation][skill-taxation-fr-id]{title="Taxation"}, et le [divertissement][skill-divertissement-id]{title="Entertainment"} permettent de gagner de l'argent (des silver).
+Le [commerce][commerce]{title="Trade"}, la [taxation][skill-taxation-fr-id]{title="Taxation"}, et le [divertissement][skill-entertainment-fr-id]{title="Entertainment"} permettent de gagner de l'argent (des silver).
 
 Plus d'information : [l'argent][argent].
 
 ### Dissimulation
 
-[espionnage][skill-espionnage-id]{title="Espionage"}, [discrétion][skill-discretion-id]{title="Stealth"} et [perception][skill-perception-fr-id]{title="Perception"} sont centrés sur la dissimulation.
+[espionnage][skill-espionage-fr-id]{title="Espionage"}, [discrétion][skill-stealth-fr-id]{title="Stealth"} et [perception][skill-perception-fr-id]{title="Perception"} sont centrés sur la dissimulation.
 
 Plus d'information: [la discrétion][discretion].
 
@@ -195,7 +195,7 @@ Les autres compétences essentielles au combat sont :
 
 - [endurance][skill-endurance-fr-id]{title="Endurance"}
 - [équitation][equitation]{title="Riding"}
-- [tactique][tactique]{title="Tactics"}
+- [tactique][tactics-fr-id]{title="Tactics"}
 
 Toutes ces compétences sont particulièrement importantes dans les [batailles][guerre], que ce soit contre d'autres factions ou des [monstres][monstres].
 

@@ -13,13 +13,13 @@ Hier die Liste aller Talente, die Einheiten in Eressea erlernen können. Dies is
 
 ## [Alchemie][alchemy-de-id]
 
-Herstellen von [Tränken][tranke-id] aus [Kräutern][herbs-de-id]. Lernen kostet 200 Silber Person. Pro Partei darf es maximal drei Alchemisten geben.
+Herstellen von [Tränken][potions-de-id] aus [Kräutern][herbs-de-id]. Lernen kostet 200 Silber Person. Pro Partei darf es maximal drei Alchemisten geben.
 
 ## Armbrustschießen
 
 Zusammen mit einer Armbrust: kämpfen. Mit Talent Steuereintreiben: Steuern eintreiben.
 
-[](){ #skill-ausdauer-id }
+[](){ #skill-endurance-de-id }
 
 ## Ausdauer
 
@@ -55,11 +55,11 @@ Bäume und Mallorn fällen (siehe [Rohstoffe][tief-im-wald]).
 
 Zusammen mit einem Katapult und Katapultmunition: kämpfen. Mit Katapulten kann man keine Steuern eintreiben.
 
-[](){ #skill-krauterkunde-id }
+[](){ #skill-herbalism-de-id }
 
 ## Kräuterkunde
 
-Finden von [Kräutern][herbs-de-id] zur Herstellung von [alchemistischen Tränken][tranke-id].  
+Finden von [Kräutern][herbs-de-id] zur Herstellung von [alchemistischen Tränken][potions-de-id].  
 Lernen kostet 200 Silber pro Runde und Person. Ab höheren Talentwerten ist auch [`FORSCHE KRÄUTER`][cmd-research-de-id], [`MACHE SAMEN`][cmd-make-de-id] (siehe [Produktion][production-de-id]) und [`PFLANZE`][cmd-plant-de-id] möglich.  
 Trotz hoher Talentwerte kann man durchaus wenige oder gar keine Kräuter finden.
 
@@ -93,7 +93,7 @@ Bau und Reparatur von Schiffen aus Holz (siehe [Schiffe][schiff]).
 Zusammen mit einem Schiff: ermöglicht Segeln.  
 Alle Personen auf dem Schiff mit dem Segeln Talent zählen als Matrosen.
 
-[](){ #skill-spionage-id }
+[](){ #skill-espionage-de-id }
 
 ## Spionage
 
@@ -112,7 +112,7 @@ Man beachte, dass die Vorkommen pro Stufe begrenzt sind (siehe [Rohstoffe][vom-b
 Man sieht immer nur, wie viele Steine auf der obersten Schicht liegen.  
 Wenn bis zu einer Tiefe von (Talentstufe Steinbau \* 2) keine Steine mehr vorkommen, sieht man kein eventuelles Steinvorkommen.
 
-[](){ #skill-steuereintreiben-id }
+[](){ #skill-taxation-de-id }
 
 ## Steuereintreiben
 
@@ -130,12 +130,12 @@ Bau von Straßen aus Steinen. Pro Person und Talentstufe kann ein Stein verbaut 
 
 Bei einem Kampf hat die Seite mit dem besten Taktiker einige Attacken frei (siehe [Musterung][die-musterung-der-einheiten]). Lernen kostet 200 Silber pro Person.
 
-[](){ #skill-tarnung-id }
+[](){ #skill-stealth-de-id }
 
 ## Tarnung
 
 Die Einheit ist immer getarnt und nur für Einheiten mit gleichem oder größeren Wahrnehmungstalent sichtbar.  
-Erfolgreich getarnte Einheiten können andere Einheiten [beklauen][tarnung-id] und [Bewachungen] umgehen.
+Erfolgreich getarnte Einheiten können andere Einheiten [beklauen][stealth-de-id] und [Bewachungen] umgehen.
 
 ## Unterhaltung
 
@@ -156,8 +156,8 @@ Bau von Wagen und Katapulten aus Holz. Pro Person und Talentstufe kann aus 5 Hol
 ## Wahrnehmung
 
 Die Einheit ist immer auf der Ausschau nach getarnten Einheiten.  
-Dadurch kann man z.B. Dieben "vorbeugen" (siehe [Wahrnehmung][tarnung-id]).
+Dadurch kann man z.B. Dieben "vorbeugen" (siehe [Wahrnehmung][stealth-de-id]).
 
-Weiterlesen: [Tarnung][tarnung-id].
+Weiterlesen: [Tarnung][stealth-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Liste\_der\_Talente&oldid=15200] -->

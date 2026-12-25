@@ -42,7 +42,7 @@ Seules les personnes protégées bénéficient du bonus qu'un château donne à 
 Plus d'informations :
 
 - [la guerre][guerre]
-- [bonus et malus][bonus-et-malus]
+- [bonus et malus][bonuses-and-mali-fr-id]
 
 Chaque unité de taille du château nécessite une pierre.  
 
@@ -92,7 +92,7 @@ Une fondation ne procure aucun avantage réel. Il est conseillé d'augmenter la 
 Château de taille 2 à 9.  
 Il faut être maçon T1 pour bâtir un poste de commerce.  
 
-Les [marchands][skill-commerce-id] peuvent pratiquer le [négoce][commerce-des-biens-de-luxe-id] dans la région.  
+Les [marchands][skill-trade-fr-id] peuvent pratiquer le [négoce][commerce-des-biens-de-luxe-id] dans la région.  
 Les marchands bénéficient d'une part de commerce de 6&nbsp;%.  
 
 [](){ #castles-fortification-fr-id }
@@ -199,7 +199,7 @@ Le tableau ci-dessous définit pour chaque type de château :
 
 - [Bâtiments spéciaux][batiments-speciaux]
 - [Bâtiments][buildings-fr-id]
-- [bonus et malus][bonus-et-malus]
+- [bonus et malus][bonuses-and-mali-fr-id]
 - [revenus][revenus]
 
 Poursuivre la lecture : [bâtiments spéciaux][batiments-speciaux].

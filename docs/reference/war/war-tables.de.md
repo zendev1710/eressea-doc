@@ -9,6 +9,7 @@ alias: kriegstabellen
 
 Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][war-de-id].
 
+<!-- bad anchor -->
 [](){ #tabelle-waffen-id }
 
 ## Waffeneigenschaften
@@ -58,11 +59,11 @@ Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][war-de-id].
 `OB`/`DB` sind Offensiv-/Defensivbonus. Der Schaden zu Pferd gilt nur mit dem [Pferdebonus][boni-und-mali].  
 Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = Hiebwaffen, S = Stangenwaffen.
 
-[](){ #table-ausdauer-id }
+[](){ #table-endurance-de-id }
 
 ## Ausdauer
 
-*HP-Bonus je [Ausdauer][skill-ausdauer-id]-Stufe. Formel und Rechner stehen unter [Krieg][war-de-id].*
+*HP-Bonus je [Ausdauer][skill-endurance-de-id]-Stufe. Formel und Rechner stehen unter [Krieg][war-de-id].*
 
 <div class="sortable" markdown="1">
 
@@ -83,6 +84,7 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 </div>
 
+<!-- bad anchor -->
 [](){ #tabelle-verwundungsstatus-id }
 
 ## Verwundungsstatus
@@ -99,6 +101,7 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 </div>
 
+<!-- bad anchor -->
 [](){ #tabelle-rustung-und-schield-id }
 
 ## Rüstungen und Schilde

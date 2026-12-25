@@ -68,6 +68,7 @@ Die Befehle müssen aber nicht zwingend in dieser Reihenfolge eingegeben werden.
 
 Die neue Einheit wird zuerst erschaffen, kämpft nicht mehr, erhält 300 Silber, rekrutiert 1 und lernt schlussendlich Holzfällen - obwohl das nicht der Reihenfolge entspricht, in der die Befehle eingegeben wurden.
 
+<!-- bad anchor -->
 [](){ #erlauterungen-id }
 
 ## Erläuterungen

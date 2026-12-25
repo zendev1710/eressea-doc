@@ -356,6 +356,7 @@ Caractéristiques d'un Loup.
 |:-----:|:----------:|:--------:|:----------:|:----------:|:---------:|:-------------------:|
 |  +0   |     +0     |    +0    |     +0     |     +2     |    +0     |         +0          |
 
+<!-- bad anchor -->
 [](){ #familiars-modificateurs-de-competences-id }
 
 ## Modificateurs de compétences

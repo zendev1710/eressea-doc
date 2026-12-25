@@ -13,7 +13,7 @@ alias: voile-solaire
 
 La **Voile Solaire** était le [cadeau de Noël][christmas-fr-id] des Éresséens en 2004.  
 
-À l'origine, elle permettait une accélération *unique et extrême* d'un [bateau][bateaux-id] (portée de +50 régions).  
+À l'origine, elle permettait une accélération *unique et extrême* d'un [bateau][ships-fr-id] (portée de +50 régions).  
 L'idée sous-jacente était de faciliter les contacts (pacifiques) entre différents peuples sur de grandes distances.  
 Même les « voyageurs du monde » parcourant la spirale cosmique en bateau dans les deux sens pouvaient en bénéficier.  
 

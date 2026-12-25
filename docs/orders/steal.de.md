@@ -11,7 +11,7 @@
 **`BEKLAUE`**` `*`einheit-nr`*  
 
 Mit diesem Befehl wird versucht, die angegebene Einheit zu beklauen.
-Ist das [Tarnungstalent][skill-tarnung-id] der Täter höher als die [Wahrnehmung][skill-tarnung-id] der Opfer (hierbei zählt das Wahrnehmungstalent der besten Einheit in der Region), merken die Opfer nur, dass sie beklaut worden sind, nicht von wem.
+Ist das [Tarnungstalent][skill-stealth-de-id] der Täter höher als die [Wahrnehmung][skill-stealth-de-id] der Opfer (hierbei zählt das Wahrnehmungstalent der besten Einheit in der Region), merken die Opfer nur, dass sie beklaut worden sind, nicht von wem.
 Die Täter klauen pro Person und Talentstufe Unterschied 50 Silber.
 
 Sind Wahrnehmung der Opfer und Tarnung der Täter gleich hoch, gelingt der Diebstahl nicht und die Opfer schöpfen Verdacht.
@@ -26,6 +26,6 @@ In den ersten Wochen ist deine Partei [immun][welpenschutz] gegen Diebstahl.
 ## Siehe auch
 
 - [Geld][geld]
-- [Tarnung und Wahrnehmung][tarnung-id]
+- [Tarnung und Wahrnehmung][stealth-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=BEKLAUE&oldid=16749] -->

@@ -182,7 +182,7 @@ Der Wert, der als "Stufe" angegeben wird, ist zunächst einmal das Mindesttalent
 
 Manche Zauber haben feste Wirkungen und Kosten.  
 Sie werden immer auf der Stufe des Zaubers gezaubert und sie kann nicht durch Parameter verändert werden.  
-Für Dinge wie [Magieresistenz][magic-magieresistenz-id] kann sie trotzdem wichtig sein.  
+Für Dinge wie [Magieresistenz][magic-resistance-de-id] kann sie trotzdem wichtig sein.  
 **Ring der Unsichtbarkeit** wird immer auf Stufe 6 gezaubert und produziert genau einen Ring.
 
 Sehr viele Zauber haben stufenabhängige Wirkungen und Kosten.  
@@ -325,7 +325,7 @@ Spezielle Effekte betreffen vor allem Gwyrrd (wütende Ents entstehen) und Draig
 
 [Kröte][toad-de-id].
 
-[](){ #magic-magieresistenz-id }
+[](){ #magic-resistance-de-id }
 
 ## Magieresistenz
 
@@ -344,7 +344,7 @@ Bei bestimmten direkten Verzauberungen wird sie zusätzlich von der Erfahrung de
 - 50&nbsp;% + 5&nbsp;% \* (Höchster Talentwert der verzauberten Einheit - Magietalent der zaubernden Einheit)
 - nie unter 2&nbsp;%, nie über 98&nbsp;%
 
-Gegen Kampfzauber wie Feuerbälle und als magisch geltende Waffen wirken stattdessen zusätzlich eventuelle Boni durch [Waffen oder Rüstungen][war-table-magieresistenz-id].  
+Gegen Kampfzauber wie Feuerbälle und als magisch geltende Waffen wirken stattdessen zusätzlich eventuelle Boni durch [Waffen oder Rüstungen][war-tables-magic-resistance-de-id].  
 Gegen magischen Schaden wirken sonst nur magischer Schutz und die natürliche Rüstung.
 
 Auch "unbelebte Materie", also Regionen, Schiffe, Gebäude usw. haben bisweilen eine Magieresistenz.  
@@ -356,8 +356,9 @@ Eine Einheit mit Bergbau 10 hat eine 50&nbsp;%-ige Chance, einem Zauber wie [Cha
 Ist das Magietalent 12, sinkt die Chance auf 40&nbsp;%.  
 Besteht die Zieleinheit aus Goblins, sinkt die Chance weiter auf 35&nbsp;%.
 
-Ein Feuerball, der zum Beispiel 50 Schaden verursachen würde (5d10 + 15), macht gegen einen Elf mit [Laenschwert][war-table-magieresistenz-id] nur (90&nbsp;% \* 70&nbsp;%) = 63&nbsp;% davon, also etwa 31 Schaden.
+Ein Feuerball, der zum Beispiel 50 Schaden verursachen würde (5d10 + 15), macht gegen einen Elf mit [Laenschwert][war-tables-magic-resistance-de-id] nur (90&nbsp;% \* 70&nbsp;%) = 63&nbsp;% davon, also etwa 31 Schaden.
 
+<!-- bad anchor -->
 [](){ #magic-magierturm-id }
 
 ## Magierturm

@@ -127,7 +127,7 @@ Les trois types de sorts de combat ne peuvent jamais être lancés en utilisant 
 Au lieu de cela, ils sont lancés lorsque l’unité est activement engagée dans un combat.  
 Les trois types peuvent être définis avec l'ordre [`COMBATSPELL LEVEL n "<sort>"`][cmd-combatspell-fr-id].  
 Vous pouvez supprimer un sort de combat spécifique avec l'ordre `COMBATSPELL "<sort>" NOT`, ou supprimer tous les sorts de combat définis, avec [`COMBATSPELL NOT`][cmd-combatspell-fr-id].  
-Les sorts de combat fonctionnent un peu comme les ordres [`COMBAT`][lignes-de-combat], c'est-à-dire qu'une fois définis, ils restent enregistrés.  
+Les sorts de combat fonctionnent un peu comme les ordres [`COMBAT`][combat-rows-fr-id], c'est-à-dire qu'une fois définis, ils restent enregistrés.  
 Une unité peut avoir au maximum un sort de pré-combat, un sort de combat et un sort de post-combat.  
 Par exemple, si l'unité possède déjà un sort de pré-combat et qu'elle lance un nouveau sort de pré-combat, l'ancien est remplacé par le nouveau.
 
@@ -193,8 +193,8 @@ La valeur spécifiée comme "niveau" est initialement le niveau minimum auquel l
 
 Certains sorts ont des effets et des coûts fixes.  
 Ils sont toujours lancés au niveau du sort et ne peuvent pas être modifiés par des paramètres.  
-Cela peut toujours être important pour des choses comme la [résistance à la magie][magic-resistance-a-la-magie-id].  
-Le sort **[Créer un anneau d'Invisibilité][creer-un-anneau-d-invisibilite-id]{title="Create A Ring of Invisibility"}** est toujours lancé au niveau 6 et produit exactement un anneau.  
+Cela peut toujours être important pour des choses comme la [résistance à la magie][magic-resistance-fr-id].  
+Le sort **[Créer un anneau d'Invisibilité][create-a-ring-of-invisibility-fr-id]{title="Create A Ring of Invisibility"}** est toujours lancé au niveau 6 et produit exactement un anneau.  
 
 De nombreux sorts ont des effets et des coûts qui dépendent du niveau.  
 Leur effet dépend du niveau auquel le sort a été lancé.  
@@ -366,7 +366,7 @@ Conséquences possibles (par ordre décroissant de fréquence) :
 
 Les effets spéciaux affectent principalement Gwyrrd (des Ents enragés sont créés) et Draig (des foules de paysans ou d'autres conséquences).
 
-[](){ #magic-resistance-a-la-magie-id }
+[](){ #magic-resistance-fr-id }
 
 ## Résistance à la magie
 
@@ -387,7 +387,7 @@ Pour certains enchantements directs, il est en outre influencé par l'expérienc
 - Jamais en dessous de 2 %, jamais au-dessus de 98 %
 
 <!-- TODO: clarify translation -->
-Au lieu de cela, les bonus supplémentaires des [armes ou armures][war-table-resistance-a-la-magie-id] fonctionnent contre les sorts de combat tels que les boules de feu et les armes considérées comme magiques.  
+Au lieu de cela, les bonus supplémentaires des [armes ou armures][war-tables-magic-resistance-fr-id] fonctionnent contre les sorts de combat tels que les boules de feu et les armes considérées comme magiques.  
 Sinon, seules la protection magique et l’armure naturelle fonctionnent contre les dégâts de magie.  
 
 Même la « matière inanimée » (c'est-à-dire les régions, les bateaux, les bâtiments...), a parfois une résistance magique.  
@@ -401,7 +401,7 @@ Une unité Mining 10 a 50 % de chances de résister à un sort comme [Malédicti
 Si le niveau en magie est T12, les chances tombent à 40 %.  
 Si l'unité cible est composée de gobelins, les chances diminuent encore à 35 %.  
 
-Par exemple, une boule de feu qui ferait 50 dégâts (5d10 + 15) ne fait que (90 % contre un elfe équipé d'une [épée en laen][war-table-resistance-a-la-magie-id] * 70 %) = 63 % de cela, soit environ 31 dégâts.  
+Par exemple, une boule de feu qui ferait 50 dégâts (5d10 + 15) ne fait que (90 % contre un elfe équipé d'une [épée en laen][war-tables-magic-resistance-fr-id] * 70 %) = 63 % de cela, soit environ 31 dégâts.  
 
 [](){ #magic-mage-tower-fr-id }
 
@@ -410,6 +410,7 @@ Par exemple, une boule de feu qui ferait 50 dégâts (5d10 + 15) ne fait que (90
 Une [Tour de Mage][buildings-mage-tower-fr-id]{title="Mage Tower"} augmente la régénération de l'aura de 75 % et augmente le niveau effectif de tout sort lancé en son sein de 1, le cas échéant, en plus d'un [anneau de Pouvoir][ring-of-power-fr-id]{title="Ring of Power"} sans augmenter le coût.  
 De plus, la probabilité d’un échec du sort est considérablement réduite.  
 
+<!-- bad anchor -->
 [](){ #magic-familiers-id }
 
 ## Familiers

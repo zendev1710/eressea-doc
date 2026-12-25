@@ -56,7 +56,7 @@ Valeurs agrégées uniquement. Les règles et formules sont dans [Guerre][guerre
 - Certains peuples (généralement les monstres et les familiers) peuvent apprendre la compétence **Combat à mains nues** et ne subissent alors aucun malus lorsqu'ils combattent sans arme
 
 *Légende :* `d` = dé (`1d11+1` = 2 à 12 dégâts). « Moy. » indique les dommages moyens.  
-OB et DB sont les bonus offensif et défensif ; les dégâts à cheval ne s'appliquent qu'avec le [bonus de monture][bonus-et-malus].
+OB et DB sont les bonus offensif et défensif ; les dégâts à cheval ne s'appliquent qu'avec le [bonus de monture][bonuses-and-mali-fr-id].
 
 [](){ #tableau-armures-et-boucliers-fr-id }
 

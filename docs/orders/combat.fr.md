@@ -15,7 +15,7 @@ alias: cmd-combat-fr
 **`COMBAT NOT`**  
 **`COMBAT REAR`**  
 
-Cet ordre détermine la réaction d'une unité en cas de bataille (voir aussi la section [Lignes de combat][lignes-de-combat] dans le chapitre [Guerre][guerre]).  
+Cet ordre détermine la réaction d'une unité en cas de bataille (voir aussi la section [Lignes de combat][combat-rows-fr-id] dans le chapitre [Guerre][guerre]).  
 
 Ensemble des statuts de combat, de la plus forte exposition au combat à la plus faible.  
 
@@ -61,7 +61,7 @@ Ceci est utilisé avec avantage pour les **mages**.
 
 ## `COMBAT FLEE`
 
-Si une unité avec ce statut est impliquée dans un combat, elle tentera de [fuir][la-fuite] avant chaque tour de combat.  
+Si une unité avec ce statut est impliquée dans un combat, elle tentera de [fuir][fleeing-fr-id] avant chaque tour de combat.  
 
 Ce statut de combat devrait être mis à profit par presque tous les « civils » (sans arme ni compétence de combat).  
 

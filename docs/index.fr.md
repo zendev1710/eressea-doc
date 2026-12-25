@@ -26,7 +26,7 @@ Ce site reprend les règles du jeu décrites dans le wiki, **entièrement tradui
 ## Liens utiles
 
 - [Séquence des ordres][orders-sequence-fr-id] : **la page la plus importante** des règles !
-- [Tactique][tactique] - Combien de tacticiens pour quels bonus
+- [Tactique][tactics-fr-id] - Combien de tacticiens pour quels bonus
 - [Familiers][familiars-fr-id] - Tout sur ces créatures magiques
 - [Développement][development-fr-id] d'outils et de scripts
 - [Xontormia Express] - La gazette et ses [numéros archivés]

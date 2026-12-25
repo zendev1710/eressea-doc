@@ -11,7 +11,7 @@ Les compétence s'acquièrent progressivement avec l'ordre [`LEARN`][cmd-learn-f
 
 Elles peuvent être acquises plus rapidement à l'aide d'un [maître enseignant][cmd-teach-fr-id]{title="TEACH"}.  
 
-Une unité peut apprendre une ou plusieurs des compétences décrites ci-dessous, à l'exception du [combat à mains nues][skill-combat-a-mains-nues-id]{title="Unarmed combat"}.
+Une unité peut apprendre une ou plusieurs des compétences décrites ci-dessous, à l'exception du [combat à mains nues][skill-unarmed-combat-fr-id]{title="Unarmed combat"}.
 
 [](){ #skill-alchemy-fr-id }
 
@@ -35,6 +35,8 @@ Plus d'information :
 - Chapitre dédié : [l'alchimie][alchemy-fr-id]
 - Ordre [`MAKE`][cmd-make-fr-id]
 - Ordre [`USE`][cmd-use-fr-id]
+
+[](){ #skill-taming-fr-id }
 
 ## Apprivoisement
 
@@ -63,7 +65,7 @@ Cette compétence permet de se battre avec une [arme d'hast][armes-dhast].
 
 Une unité ayant acquis cette compétence et équipée d'arme(s) d'hast peut [collecter les impôts][cmd-tax-fr-id], à condition d'avoir également acquis la compétence de [taxation][skill-taxation-fr-id].  
 
-[](){ #skill-combat-a-mains-nues-id }
+[](){ #skill-unarmed-combat-fr-id }
 
 ## Combat à mains nues
 
@@ -75,7 +77,7 @@ Cette compétence **ne peut être acquise par aucune unité jouée**.
 
 Seuls les monstres et autres peuples spéciaux ont cette compétence de combat à main nue (sans armes).
 
-[](){ #skill-commerce-id }
+[](){ #skill-trade-fr-id }
 
 ## Commerce
 
@@ -95,6 +97,8 @@ Plus d'information :
 - Ordre [`BUY`][cmd-buy-fr-id]
 - Ordre [`SELL`][cmd-sell-fr-id]
 
+[](){ #skill-roadwork-fr-id }
+
 ## Construction de routes
 
 <!-- cspell:disable -->
@@ -105,7 +109,7 @@ Cette compétence permet de construire des [routes][roads-fr-id] avec des [pierr
 
 Une pierre peut être posée par personne, par niveau de compétence et par tour.
 
-[](){ #skill-construction-navale-id }
+[](){ #skill-shipcraft-fr-id }
 
 ## Construction navale
 
@@ -113,9 +117,9 @@ Une pierre peut être posée par personne, par niveau de compétence et par tour
 *Shipcraft (EN), Schiffbau (DE)*.
 <!-- cspell:enable -->
 
-Cette compétence permet de construire et de réparer un [nateau][bateaux-id] en [bois][bois].
+Cette compétence permet de construire et de réparer un [nateau][ships-fr-id] en [bois][bois].
 
-[](){ #skill-discretion-id }
+[](){ #skill-stealth-fr-id }
 
 ## Discrétion
 
@@ -130,9 +134,9 @@ Elle n'est pas visible des autres unités.
 
 Une unité dissimulée grâce à sa discrétion peut aussi [voler][vol-de-silver] ou déjouer la [vigilance][cmd-guard-fr-id] des gardes de région.  
 
-Plus d'information :  [compétence de discrétion en détail][discretion-id].  
+Plus d'information :  [compétence de discrétion en détail][stealth-fr-id].  
 
-[](){ #skill-divertissement-id }
+[](){ #skill-entertainment-fr-id }
 
 ## Divertissement
 
@@ -158,6 +162,8 @@ Cette capacité permet à une unité d'encaisser plus de points de dégâts au c
 
 En pratique, une unité [bénéficie d'un bonus de PV][table-endurance-fr-id], dont la valeur est fonction de son **niveau en endurance** et de **son peuple**.  
 
+[](){ #skill-riding-fr-id }
+
 ## Équitation
 
 <!-- cspell:disable -->
@@ -178,7 +184,7 @@ Par personne et par niveau de compétence, il est possible :
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un cavalier.  
 
-[](){ #skill-espionnage-id }
+[](){ #skill-espionage-fr-id }
 
 ## Espionnage
 
@@ -191,6 +197,8 @@ Nécessaire pour utiliser l'ordre [`SPY`][cmd-spy-fr-id] et ainsi obtenir des in
 Apprendre l'espionnage coûte 100 Silver par personne pour chaque tentative d'apprentissage.  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un espion.  
+
+[](){ #skill-quarrying-fr-id }
 
 ## Extraction de pierres
 
@@ -208,6 +216,8 @@ Les gisements à exploiter sont limités par niveau (voir [ressources minières]
 S'il n'y a pas de pierres dans la couche (niveau de compétence X 2), on ne voit rien.  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un carrier mais aussi un tailleur de pierre.  
+
+[](){ #skill-mining-fr-id }
 
 ## Extraction minière
 
@@ -228,6 +238,8 @@ Pour la prospection, on ne voit pas plus que la couche (niveau en extraction min
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un mineur.  
 
+[](){ #skill-weaponsmithing-fr-id }
+
 ## Fabrication d'armes
 
 <!-- cspell:disable -->
@@ -238,6 +250,8 @@ Permet la [fabrication d'armes][production-d-armes-id] en [bois][bois] et en [m�
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un forgeron d'armes mais aussi un armurier.  
 
+[](){ #skill-armoursmithing-fr-id }
+
 ## Fabrication d'armures
 
 <!-- cspell:disable -->
@@ -247,6 +261,8 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un forgeron
 Permet la [fabrication d'armures][production-d-armures-id] en [fer][fer], en [laen][laen-fr-id]{title="Laen"} ou en [adamantium][adamantium-fr-id].  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un forgeron d'armures mais aussi un heaumier.  
+
+[](){ #skill-cartmaking-fr-id }
 
 ## Fabrication de chariots
 
@@ -280,6 +296,8 @@ Même avec un niveau élevé on peut ne trouver que peu ou pas de plantes.
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un herboriste.  
 
+[](){ #skill-masonry-fr-id }
+
 ## Maçonnerie
 
 <!-- cspell:disable -->
@@ -289,6 +307,8 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un herboris
 Permet de construire des [bâtiments spéciaux][batiments-speciaux] et des [châteaux][chateaux]{title="Castle"}.  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un maçon (ou bâtisseur).  
+
+[](){ #skill-magic-fr-id }
 
 ## [Magie][magie-fr-id]
 
@@ -322,11 +342,13 @@ Une unité ayant acquis cette compétence et équipée d'arme(s) de mêlée peut
 *Perception (EN), Wahrnehmung (DE)*.
 <!-- cspell:enable -->
 
-Capacité à détecter les unités [dissimulées][discretion-id].  
+Capacité à détecter les unités [dissimulées][stealth-fr-id].  
 
 Cette compétence permet également d'éviter le [vol][vol-de-silver].  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un guetteur.  
+
+[](){ #skill-forestry-fr-id }
 
 ## Sylviculture
 
@@ -341,7 +363,9 @@ Capacité à abattre des arbres et des mallorns pour faire du [bois][bois]{title
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un bûcheron.  
 
-## [Tactique][tactique]
+[](){ #skill-tactics-fr-id }
+
+## [Tactique][tactics-fr-id]
 
 <!-- cspell:disable -->
 *Tactics (EN), Taktik (DE)*.
@@ -349,7 +373,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un bûchero
 
 Cette compétence permet de former un [tacticien][tacticien].  
 
-Lors d'un combat, le camp avec le meilleur tacticien [bénéficie d'attaques supplémentaires][tour-du-tacticien].  
+Lors d'un combat, le camp avec le meilleur tacticien [bénéficie d'attaques supplémentaires][tactician-round-fr-id].  
 
 L'apprentissage de la tactique coûte 200 silver par tour et par personne.  
 
@@ -370,6 +394,8 @@ Une unité peut collecter 20 silver auprès des paysans, par niveau de compéten
 
 Cette compétence n'augmente pas en l'utilisant, pas plus que la compétence d'arme correspondante.  
 
+[](){ #skill-crossbow-fr-id }
+
 ## Tir à l'arbalète
 
 <!-- cspell:disable -->
@@ -380,6 +406,8 @@ Permet de combattre en deuxième ligne en tirant à l'arbalète.
 Avec en plus la compétence taxation : collecte les impôts (TAX).  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un arbalétrier.  
+
+[](){ #skill-bow-fr-id }
 
 ## Tir à l'arc
 
@@ -392,6 +420,8 @@ Avec en plus la compétence taxation : collecter les impôts (TAX).
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un archer.  
 
+[](){ #skill-catapult-fr-id }
+
 ## Tir à la catapulte
 
 <!-- cspell:disable -->
@@ -403,9 +433,9 @@ Permet de combattre en deuxième ligne en tirant à la catapulte (nécessite des
 Une personne (ou unité) ayant acquis cette compétence est appelée un artilleur.  
 
 <!-- TODO ->
-<!-- La maîtrise de cette compétence associée à une catapulte ne permet pas de [collecter les impôts][skillètaxation-fr-id]. -->
+<!-- La maîtrise de cette compétence associée à une catapulte ne permet pas de [collecter les impôts][skill-taxation-fr-id]. -->
 
-[](){ #skill-voile-id }
+[](){ #skill-sailing-fr-id }
 
 ## Voile
 

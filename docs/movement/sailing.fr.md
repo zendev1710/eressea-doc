@@ -5,7 +5,7 @@ alias: naviguer
 
 # Naviguer
 
-Seuls les [bateaux][bateaux-id] permettent de quitter son île et ainsi, par exemple, d'ouvrir de nouveaux marchés ou d'établir un contact direct avec d'autres factions.  
+Seuls les [bateaux][ships-fr-id] permettent de quitter son île et ainsi, par exemple, d'ouvrir de nouveaux marchés ou d'établir un contact direct avec d'autres factions.  
 Avec un bateau, on peut naviguer jusqu'à 7 régions, et même plus loin avec des capitaines aquariens ou de la magie.  
 
 Tous les bateaux plus grands qu'une [barque][barque]{title="Boat"} (et cela inclut les [chaloupes][longboat-fr-id]{title="Longboat"}) ne peuvent accoster que dans les plaines et les forêts.  
@@ -21,7 +21,7 @@ Cependant, si une région dispose d'un port, les bateaux du propriétaire du por
 En haute mer - cad des régions océaniques qui ne sont pas bordées par une région terrestre - les bateaux peuvent dériver vers une région voisine et subir des dommages à cause de tempêtes.  
 Cela ne s'applique pas aux bateaux qui ordonnent des [`FOLLOW`][cmd-follow-fr-id] ou [piraterie][piracy-fr-id].  
 
-Pour pouvoir naviguer sur un bateau, il faut un équipage formé, c'est-à-dire des unités qui ont appris la [voile][skill-voile-id]{title="Sailing"}.  
+Pour pouvoir naviguer sur un bateau, il faut un équipage formé, c'est-à-dire des unités qui ont appris la [voile][skill-sailing-fr-id]{title="Sailing"}.  
 Dans le tableau suivant, le niveau de compétence en voile{title="Sailing"} du capitaine (la première unité sur le bateau dans le rapport) est indiqué sous "Capitaine".  
 De plus, il faut un certain niveau global en voile pour piloter le bateau.  
 Pour cela, les niveaux de compétence en voile de toutes les personnes à bord sont additionnés, y compris ceux de l'unité du capitaine et des unités de factions "étrangères".  
@@ -75,7 +75,7 @@ Voir aussi :
 - [Poids et capactiés des personnes selon leur Peuple][deplacements]
 
 Il est possible de regrouper plusieurs bateaux en [convoi][convoi].  
-Les détails à ce sujet sont décrits dans le chapitre sur les [bateaux][bateaux-id].  
+Les détails à ce sujet sont décrits dans le chapitre sur les [bateaux][ships-fr-id].  
 
 Les unités qui se trouvent à bord d'un bateau ne sont peuvent exécuter d'ordres longs (à l'exception des aquariens).  
 Seul le capitaine d'un bateau peut donner des ordres de [`MOVE`][cmd-move-fr-id] ou [`ROUTE`][cmd-route-fr-id] pour faire naviguer le bateau.  
@@ -139,7 +139,7 @@ Les bateaux voyagent le long des côtes ou en pleine mer.
 ## Voir aussi
 
 - [Déplacements][deplacements]
-- [Bateaux][bateaux-id]
+- [Bateaux][ships-fr-id]
 
 Poursuivre la lecture : [production][production-fr-id].
 

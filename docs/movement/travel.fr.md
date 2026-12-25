@@ -112,7 +112,7 @@ Le poids des objets les plus courants est répertorié dans le [tableau récapit
 Si une unité a suffisamment de **chevaux** et qu'elle maîtrise l'[Équitation][equitation]{title="Riding"}, elle peut se déplacer **d'une région supplémentaire**.  
 Si les régions contiguës sont reliées par des [routes][roads-fr-id], les unités peuvent se déplacer jusqu'à **2 régions à pied** et **3 régions à cheval**.  
 
-[](){ #travel-routes-id }
+[](){ #travel-roads-fr-id }
 
 ### Routes
 
@@ -209,7 +209,7 @@ Voir aussi : [poids des marchandises][objets].
 
 ## Voir aussi
 
-- [Bateaux][bateaux-id]
+- [Bateaux][ships-fr-id]
 - [Routes][roads-fr-id]
 
 Poursuivre la lecture : [naviguer][naviguer].

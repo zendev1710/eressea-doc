@@ -10,7 +10,7 @@
 
 **`FORSCHE`**`KRÄUTER`
 
-Mit diesem Befehl versucht die Einheit herauszufinden, welches Kraut in einer Region wächst und wie viel davon ungefähr vorhanden ist. Dazu muss die Einheit mindestens [Kräuterkunde][skill-krauterkunde-id] 7 haben.
+Mit diesem Befehl versucht die Einheit herauszufinden, welches Kraut in einer Region wächst und wie viel davon ungefähr vorhanden ist. Dazu muss die Einheit mindestens [Kräuterkunde][skill-herbalism-de-id] 7 haben.
 
 ## Siehe auch
 

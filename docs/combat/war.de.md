@@ -196,9 +196,9 @@ wobei `v` der im Tableau lesbare Wert ist (`+15` oder `−15`).
 
 Manche Wesen oder Waffen sind auch in der Lage magischen Schaden zu verursachen.
 Gegen magischen Schaden ist eine normale Rüstung wirkungslos.
-Es zählt nur die [Magieresistenz][war-table-magieresistenz-id], welche sich durch bestimmte Ausrüstungsgegenstände und Zauber steigern lässt (siehe unten).
+Es zählt nur die [Magieresistenz][war-tables-magic-resistance-de-id], welche sich durch bestimmte Ausrüstungsgegenstände und Zauber steigern lässt (siehe unten).
 
-Außerdem gibt es noch das Talent Ausdauer, mit dem man seinen Körper stählt und so mehr Trefferpunkte erleiden kann, ohne daran zu sterben (siehe [diese Tabelle][table-ausdauer-id]). Der HP-Bonus ist:
+Außerdem gibt es noch das Talent Ausdauer, mit dem man seinen Körper stählt und so mehr Trefferpunkte erleiden kann, ohne daran zu sterben (siehe [diese Tabelle][table-endurance-de-id]). Der HP-Bonus ist:
 
 <!-- cspell:disable -->
 :   $$
@@ -214,7 +214,7 @@ Außerdem gibt es noch das Talent Ausdauer, mit dem man seinen Körper stählt u
         <p style="margin-top: 1em;">Bonus: <strong id="war-tables-compute-endurance-result">---</strong></p>
     </div>
 
-[](){ #war-table-magieresistenz-id }
+[](){ #war-tables-magic-resistance-de-id }
 
 ### Magieresistenz
 
@@ -270,47 +270,64 @@ Eine Armbrust kann demnach jede dritte Runde schießen, Bögen sogar jede Runde.
 
 ### Boni und Mali
 
-Verschiedene Faktoren können die Chance, jemanden zu treffen (Attacke) oder einen Treffer abzuwehren (Parade), modifizieren.
-Alle Boni und Mali wirken sich direkt auf das Talent aus und werden vor einer eventuellen Talent-Halbierung durch Fernkämpfer angerechnet.
-Die Schadenspunkte, die eine Person austeilt, werden durch die Boni und Mali nicht verändert, hier zählen die unmodifizierten Talentwerte.
+Verschiedene Faktoren können die Chance, jemanden zu treffen (Attacke) oder einen Treffer abzuwehren (Parade), modifizieren.  
+Alle Boni und Mali wirken sich direkt auf das Talent aus und werden vor einer eventuellen Talent-Halbierung durch Fernkämpfer angerechnet.  
+Die Schadenspunkte, die eine Person austeilt, werden durch die Boni und Mali nicht verändert, hier zählen die unmodifizierten Talentwerte.  
+
 Siehe verkürzt auch [diese Tabelle][kriegstabellen].
 
-Unbewaffnete  
-Als unbewaffnet gelten auch Personen, die kein passendes Waffentalent zu ihrer Waffe haben.
+[](){ #unarmed-persons-de-id }
 
-Unbewaffnete Personen kämpfen mit einem Talent von -2.
+#### Unbewaffnete
 
-Fernkämpfer, die in einen Nahkampf geraten und nicht auf eine Nahkampfwaffe (und ein entsprechendes Talent) zurückgreifen können, verteidigen sich mit einem Talent von -2. Sie können aber noch mit ihrer Fernkampfwaffe angreifen.
+:   Als unbewaffnet gelten auch Personen, die kein passendes Waffentalent zu ihrer Waffe haben.  
+    Unbewaffnete Personen kämpfen mit einem Talent von -2.  
+    Fernkämpfer, die in einen Nahkampf geraten und nicht auf eine Nahkampfwaffe (und ein entsprechendes Talent) zurückgreifen können, verteidigen sich mit einem Talent von -2. Sie können aber noch mit ihrer Fernkampfwaffe angreifen.  
 
-Goblins verteidigen sich mit +/-0.
+    Goblins verteidigen sich mit +/-0.  
 
-Das Talent, mit dem Orks in den unbewaffneten Kampf gehen, bestimmt sich aus der Stufe ihres besten Nahkampftalents -3.
+    Das Talent, mit dem Orks in den unbewaffneten Kampf gehen, bestimmt sich aus der Stufe ihres besten Nahkampftalents -3.  
 
-Manche Rassen (i.A. nur Vertraute) können das Talent Unbewaffneter Kampf lernen und haben dann keinen Abzug, wenn sie ohne Waffe kämpfen.
+    Manche Rassen (i.A. nur Vertraute) können das Talent Unbewaffneter Kampf lernen und haben dann keinen Abzug, wenn sie ohne Waffe kämpfen.  
 
-Burgenbonus  
-Personen in Burgen sind zusätzlich geschützt.
-Burginsassen erhalten je nach Größe der Burg einen Bonus bei der Parade, wenn sie zur verteidigenden Seite gehören und die Burg groß genug ist, um sie zu beherbergen.
-Dabei gibt eine Befestigung +1, ein Turm +2 usw. bis zur Zitadelle, die +5 gibt.
-Greifen die Burginsassen selber an, erhalten sie den Burgenbonus zur Parade nicht mehr. Der Burgenbonus gilt auch gegen Fernkämpfer!
+[](){ #castle-bonus-de-id }
 
-Pferdebonus  
-In Ebenen, Wüsten und Hochländern können Nahkämpfer in der ersten Reihe auf freiem Feld ein Pferd benutzen.
-Um ein Pferd in den Kampf zu reiten, braucht man ein Reiten Talent von mindestens 2. Reiter bekommen einen Bonus von +2 auf Attacke und Parade, weil sie schneller und wendiger sind.
-Keinen Pferdebonus erhalten Personen, die innerhalb einer Burg stehen, vom Burgenbonus profitieren und attackiert werden.
-Trolle können Pferde nicht im Kampf nutzen!
+#### Burgenbonus
 
-Lanzenbonus  
-Berittene Speer- und Lanzenträger erhalten einen weiteren Bonus von +1 zur Attacke.
+:   Personen in Burgen sind zusätzlich geschützt.  
+    Burginsassen erhalten je nach Größe der Burg einen Bonus bei der Parade, wenn sie zur verteidigenden Seite gehören und die Burg groß genug ist, um sie zu beherbergen.  
+    Dabei gibt eine Befestigung +1, ein Turm +2 usw. bis zur Zitadelle, die +5 gibt.  
+    Greifen die Burginsassen selber an, erhalten sie den Burgenbonus zur Parade nicht mehr. Der Burgenbonus gilt auch gegen Fernkämpfer!  
 
-Pikenbonus  
-Speer- und Hellebardenträger, die kein Pferd benutzen, erhalten gegen berittene Truppen einen Bonus von +1 zur Parade.
+[](){ #horse-bonus-de-id }
 
-Waffenmodifikatoren  
-Auch [Waffenmodifikatoren][waffeneigenschaften] gelten in diesem Sinne als Boni und Mali.
+#### Pferdebonus
 
-Eine Hellebarden-Einheit hat also (zusätzlich zu eventuellen anderen Boni oder Mali) +2 auf ihre Parade.
-Wenn sie selbst nicht reitet und gegen einen Reiter kämpft, wird ihr Paradewert für diesen Moment noch einmal um +1 erhöht.
+:   In Ebenen, Wüsten und Hochländern können Nahkämpfer in der ersten Reihe auf freiem Feld ein Pferd benutzen.  
+    Um ein Pferd in den Kampf zu reiten, braucht man ein Reiten Talent von mindestens 2. Reiter bekommen einen Bonus von +2 auf Attacke und Parade, weil sie schneller und wendiger sind.  
+    Keinen Pferdebonus erhalten Personen, die innerhalb einer Burg stehen, vom Burgenbonus profitieren und attackiert werden.  
+    Trolle können Pferde nicht im Kampf nutzen!  
+
+[](){ #lance-bonus-de-id }
+
+#### Lanzenbonus
+
+:   Berittene Speer- und Lanzenträger erhalten einen weiteren Bonus von +1 zur Attacke.
+
+[](){ #pike-bonus-de-id }
+
+#### Pikenbonus
+
+:   Speer- und Hellebardenträger, die kein Pferd benutzen, erhalten gegen berittene Truppen einen Bonus von +1 zur Parade.
+
+[](){ #weapon-modifiers-de-id }
+
+#### Waffenmodifikatoren
+
+:   Auch [Waffenmodifikatoren][waffeneigenschaften] gelten in diesem Sinne als Boni und Mali.  
+
+    Eine Hellebarden-Einheit hat also (zusätzlich zu eventuellen anderen Boni oder Mali) +2 auf ihre Parade.  
+    Wenn sie selbst nicht reitet und gegen einen Reiter kämpft, wird ihr Paradewert für diesen Moment noch einmal um +1 erhöht.  
 
 **Beispiele:**
 

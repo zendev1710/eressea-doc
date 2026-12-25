@@ -25,7 +25,7 @@ Weight, skill and raw material requirements.
 | Item                                 | Weight | Skill                                     | min. |         raw material |
 |--------------------------------------|-------:|-------------------------------------------|-----:|---------------------:|
 | [silver][money-id]                   |   0,01 | --                                        |   -- |                   -- |
-| [gem][gem-id]                           |      1 | [trade][skill-trade-id]                   |    1 |                   -- |
+| [gem][gem-id]                        |      1 | [trade][skill-trade-id]                   |    1 |                   -- |
 | [incense][incense]                   |      2 | [trade][skill-trade-id]                   |    1 |                   -- |
 | [balm][balm]                         |      2 | [trade][skill-trade-id]                   |    1 |                   -- |
 | [spice][spice]                       |      2 | [trade][skill-trade-id]                   |    1 |                   -- |

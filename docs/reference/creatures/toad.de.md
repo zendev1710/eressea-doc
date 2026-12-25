@@ -5,8 +5,6 @@ alias: kroete
 
 [](){ #toad-de-id }
 
-[](){ #krote-id }
-
 # Kröte
 
 Die Kröte ist eine der seltensten Rassen Eresseas.  

@@ -71,7 +71,7 @@ Hier solltest du also ggf. durch Umstrukturieren der Lehrer-Einheiten "klare Ver
 Beim Befehl [LERNE AUTO][cmd-learn-auto-de-id] versucht der Server, das Lernen und Lehren in einer Region zu automatisieren.  
 Da dies allerdings durch eine einfache Heuristik bewirkt wird, ist nicht garantiert, dass hier eine (dauerhaft) optimale Lernkette entsteht.  
 
-[Magie][magie-de-id], [Alchemie][skill-alchemy-de-id], [Kräuterkunde][skill-krauterkunde-id], [Spionage][skill-spionage-id] und [Taktik][skill-tactics-de-id] zu erlernen ist besonders schwer und aufwendig.  
+[Magie][magie-de-id], [Alchemie][skill-alchemy-de-id], [Kräuterkunde][skill-herbalism-de-id], [Spionage][skill-espionage-de-id] und [Taktik][skill-tactics-de-id] zu erlernen ist besonders schwer und aufwendig.  
 Spionage zu erlernen kostet 100 Silber pro Person und Runde, Alchemie, Kräuterkunde und Taktik sogar 200 Silber pro Person und Woche.  
 Das Erlernen von Magie kostet auf hohen Stufen leicht mehrere Tausend Silber (siehe [Tabelle][magie-de-id]).  
 Die Einheit, welche eines dieser Talente lernt, muss dieses Silber bei sich tragen.  
@@ -138,7 +138,7 @@ Mehr dazu im Kapitel über [Geld][geld].
 
 ### Heimlich & Co
 
-[Spionage][skill-spionage-id], [Tarnung][tarnung-id] und [Wahrnehmung][tarnung-id] drehen sich um Heimlichkeiten.  
+[Spionage][skill-espionage-de-id], [Tarnung][stealth-de-id] und [Wahrnehmung][stealth-de-id] drehen sich um Heimlichkeiten.  
 Sie haben ihre eigenen Kapitel.
 
 ### Fortbewegung

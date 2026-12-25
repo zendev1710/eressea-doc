@@ -37,7 +37,7 @@ L'avantage de maîtriser deux compétences réside aussi dans le fait qu'il est 
 
 ## De quoi ai-je absolument besoin au premier tour ?
 
-Peu importe le peuple et le besoin qui en découle en artistes ou collecteurs d'impôts par exemple, vous devez absolument former au moins une unité en [perception][skill-perception-fr-id]{title="Perception"} et peut-être une unité en [discrétion][skill-discretion-id]{title="Stealth"} dès le premier tour pour éviter d'être distancé, car les peuples particulièrement doués en camouflage exploitent souvent leur capacité à voler lorsqu'elles en ont l'occasion.  
+Peu importe le peuple et le besoin qui en découle en artistes ou collecteurs d'impôts par exemple, vous devez absolument former au moins une unité en [perception][skill-perception-fr-id]{title="Perception"} et peut-être une unité en [discrétion][skill-stealth-fr-id]{title="Stealth"} dès le premier tour pour éviter d'être distancé, car les peuples particulièrement doués en camouflage exploitent souvent leur capacité à voler lorsqu'elles en ont l'occasion.  
 
 ## Acheter de la marchandise
 

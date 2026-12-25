@@ -8,6 +8,7 @@
 
 *`SELL` is like [`BUY`][cmd-buy-id], a [pseudo-long order][short-and-long-orders-id][^1].*  
 
+<!-- TODO: correct the syntax of the optional SELL parameter examples. -->
 **`SELL`**[<sup>`(l)`</sup>]` `*`number`*` `*`Luxury item`*  
 **`SELL`**[<sup>`(l)`</sup>]` ALL `*`Luxury item`*  
 

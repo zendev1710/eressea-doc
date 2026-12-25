@@ -257,7 +257,7 @@ Together they walked through a little grove, when Selen said:
 Very hard on the insects, who can't breed in winter."
 — "Yes, mistress. But at least our sailors are relieved that the time of destructive autumn storms has gone and the sea turns safer again."
 — "You are right, Rahel. So there is something positive to be found in everything."
-Until late in the evenening, the guardians of the temple could see the two cats strolling through the garden, illuminated by magic...
+Until late in the evening, the guardians of the temple could see the two cats strolling through the garden, illuminated by magic...
 </div>
 
 Eressea's year is divided into [nine months][months-id] with three weeks in each.  

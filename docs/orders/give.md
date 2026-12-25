@@ -112,7 +112,7 @@ UNIT b; Faction Y
     END
 ```
 <!-- TODO clarify -->
-With `GIVE`*`unit-id`*`UNIT` the complete unit with all items is given to another faciton, i.e. it switches to the faction of the recipient unit and is not added to the recipient unit!  
+With `GIVE`*`unit-id`*`UNIT` the complete unit with all items is given to another faction, i.e. it switches to the faction of the recipient unit and is not added to the recipient unit!  
 The unit does not carry out any further orders during the turn!  
 
 ## Command transfer

@@ -97,6 +97,7 @@ stargates
 STATISTICS
 stonecircle
 Stonecircle
+stonecircles
 sunfire
 Toadslime
 tradepost

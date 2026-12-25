@@ -117,7 +117,7 @@ You don't need to be allied with trading partners.
 Use the [`CONTACT`][cmd-contact-id] command to exchange goods and silver with other factions without being allied.
 
 One of the most important tables in this guide is the [Orders sequence][orders-sequence-id], which shows the order in which orders are processed by the server.
-It illustrates, for example, that you can certainly give raw materials to a weaponsmith in the same week before he starts production ([`GIVE`][cmd-give-id] is at position 14, [`MAKE`][cmd-make-id] is at position 22), but you cannot give him potions and then use them immediately ([`USE`][cmd-use-id] is at position 7).
+It illustrates, for example, that you can give raw materials to a unit skilled in weaponsmithing in the same week before it starts production ([`GIVE`][cmd-give-id] is at position 14, [`MAKE`][cmd-make-id] is at position 22), but you cannot give it potions and then use them immediately ([`USE`][cmd-use-id] is at position 7).
 
 There are no winners in this game.
 The game lasts until you despair of yourselves or your enemies have wiped you out.

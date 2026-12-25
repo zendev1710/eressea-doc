@@ -10,16 +10,16 @@
 
 `DEFAULT` ändert den [Befehl][orders-de-id], den eine Einheit normalerweise *in der nächsten Woche* ausführen würde:
 
-## Zugvorlage und Defaultbefehle
+## Zugvorlage und Default-Befehle
 
 Nachdem ich meine Befehle eingeschickt habe und der Server die Auswertung erstellt hat, kommen für jede Einheit bestimmte Befehle zurück.
-Das sind die Defaultbefehle.
+Das sind die Default-Befehle.
 Sie werden in der nächsten Woche ausgeführt, falls du *für diese Einheit* keine Befehle einschickst.
-Die Defaultbefehle bekommst du mit dem Report als Textdatei (auch Zugvorlage oder Befehlsvorlage genannt) zugeschickt, falls du sie nicht mit [`ZUGVORLAGE NICHT`][cmd-option-de-id] abgeschaltet hast.
+Die Default-Befehle bekommst du mit dem Report als Textdatei (auch Zugvorlage oder Befehlsvorlage genannt) zugeschickt, falls du sie nicht mit [`ZUGVORLAGE NICHT`][cmd-option-de-id] abgeschaltet hast.
 Außerdem sind sie im Computerreport (CR) enthalten.
-Der Normalreport (NR) enthält immer nur den ersten langen Defaultbefehl. Man kann dort also nicht alle Defaultbefehle sehen.
+Der Normalreport (NR) enthält immer nur den ersten langen Default-Befehl. Man kann dort also nicht alle Default-Befehle sehen.
 
-In die Defaultbefehle einer Einheit werden normalerweise alle [langen Befehle][short-and-long-orders-de-id] übernommen.
+In die Default-Befehle einer Einheit werden normalerweise alle [langen Befehle][short-and-long-orders-de-id] übernommen.
 Ausgenommen davon sind `ATTACKIERE`, `FOLGE` und `NACH`.
 Außerdem werden alle [`//`][cmd-comment-with-slashes-de-id]-Kommentare und alle Befehle, die mit @ beginnen übernommen.
 Die Schreibweise wird dabei möglicherweise standardisiert.
@@ -37,7 +37,7 @@ GIB abc 100 Silber
 REKRUTIERE 1
 ```
 
-Defaultbefehle der nächsten Woche
+Default-Befehle der nächsten Woche
 
 ```text
 EINHEIT abc
@@ -47,12 +47,12 @@ VERKAUFE 100 Öl
 @GIB xyz ALLES Balsam ; Transporter
 ```
 
-Was passiert, wenn die Einheit illegalerweise mehrere lange Befehle bekommen hat (zum Beispiel LERNE und ARBEITE), ist übrigens nicht genau definiert.
+Was passiert, wenn eine Einheit mehrere lange Befehle erhalten hat, obwohl das nicht vorgesehen ist (zum Beispiel LERNE und ARBEITE), ist übrigens nicht genau definiert.
 Das Gleiche gilt für sonstige ungültige Befehle.
 
 ## Der Befehl DEFAULT
 
-Der Befehl DEFAULT ändert dieses Verhalten, indem die Defaultbefehle, die vom Server zurückkommen, verändert werden.
+Der Befehl DEFAULT ändert dieses Verhalten, indem die Default-Befehle, die vom Server zurückkommen, verändert werden.
 Wenn die Einheit einen `DEFAULT`-Befehl bekommen hat, werden ihre **langen** Befehle nicht in die Vorlage übernommen.
 [Lange Kommentare][cmd-comment-with-slashes-de-id] (mit `//`) und kurze `@`-Befehle werden dagegen übernommen.
 Die gegebenen Befehle werden dabei bis zu einem gewissen Grade validiert.
@@ -77,7 +77,7 @@ DEFAULT "LERNE Handel" ; löscht KAUFE und VERKAUFE
 DEFAULT "XXX" ; kein Befehl, wird nicht übernommen
 ```
 
-Defaultbefehle der nächsten Woche
+Default-Befehle der nächsten Woche
 
 ```text
 EINHEIT abc
@@ -87,7 +87,7 @@ LERNE Handel
 @GIB xyz ALLES Balsam ; Transporter
 ```
 
-Falls deine Defaultbefehle Anführungszeichen enthalten müssen, gibt es ein paar Wege, das derzeit zu erreichen:
+Falls deine Default-Befehle Anführungszeichen enthalten müssen, gibt es ein paar Wege, das derzeit zu erreichen:
 
 ```text
 DEFAULT "ZAUBERE 'Erschaffe einen Ring der Unsichtbarkeit'"
@@ -101,7 +101,7 @@ DEFAULT "MACHE 1 'Wasser des Lebens'"
 Der NACH-Befehl spielt eine besondere Rolle: Er wird nicht in die Vorlage übernommen.
 Stattdessen werden die langen Befehle übernommen, die die Einheit in der letzten Woche in der Vorlage hatte, allerdings nur lange Befehle.
 
-Defaultbefehle:
+Default-Befehle:
 
 ```text
 LERNE Reiten
@@ -115,7 +115,7 @@ Eingeschickte Befehle:
 NACH o
 ```
 
-Defaultbefehle der nächsten Woche:
+Default-Befehle der nächsten Woche:
 
 ```text
 LERNE Reiten
@@ -138,14 +138,14 @@ DEFAULT "LERNE Ausdauer"
 NACH w
 ```
 
-Defaultbefehle der nächsten Woche:
+Default-Befehle der nächsten Woche:
 
 ```text
 LERNE Ausdauer
 // nun lernen
 ```
 
-`DEFAULT` löscht also auch hier die *langen* Defaultbefehle (hier `ARBEITE`) und setzt sie neu.
+`DEFAULT` löscht also auch hier die *langen* Default-Befehle (hier `ARBEITE`) und setzt sie neu.
 
 Es ist möglich, NACH mit DEFAULT zu setzen.
 
@@ -164,14 +164,14 @@ ARBEITE
 @GIB 0 2 Silber
 ```
 
-Defaultbefehle der nächsten Woche:
+Default-Befehle der nächsten Woche:
 
 ```text
 NACH o
 @GIB 0 2 Silber
 ```
 
-Defaultbefehle der übernächsten Woche, wenn sonst keine Befehle für die Einheit eingeschickt werden:
+Default-Befehle der übernächsten Woche, wenn sonst keine Befehle für die Einheit eingeschickt werden:
 
 ```text
 @GIB 0 2 Silber
@@ -190,7 +190,7 @@ Spielererfahrung (Solthar):
 Ist es möglich, `DEFAULT`-Befehle zu schachteln, um für mehrere Wochen im Voraus Befehle zu machen?
 Nun, so etwas wie `DEFAULT "DEFAULT 'LERNE Ausdauer'"` funktioniert anscheinend, wie man es erwarten würde, aber die Spielleitung möchte lieber keine Garantien dafür abgeben.
 Bitte schicke keine Bugreports ein, falls so etwas nicht so klappt, wie du erwartet hast.
-Für solche Vorhaben sind Scriptsprachen wie [Vorlage][vorlage-de-id], [Extended-Commands-Plugin][extended-commands-de-id] oder [fftools][fftools-de-id] besser geeignet.
+Für solche Vorhaben sind Skriptsprachen wie [Vorlage][vorlage-de-id], [Extended-Commands-Plugin][extended-commands-de-id] oder [fftools][fftools-de-id] besser geeignet.
 
 ## Siehe auch
 

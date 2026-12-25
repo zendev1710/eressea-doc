@@ -459,3 +459,10 @@ zuviel
 Zwergenaxt
 Zwergenbonus
 zwergischen
+Dracoide
+Ducksteins
+Ghasten
+Ghoule
+Hirntöter
+Skelettherren
+Wyrmen

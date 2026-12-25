@@ -33,9 +33,9 @@ Ein guter Anlaufpunkt für Diskussionen ist die [E-Client Liste] und die Magella
 Bei automatisieren von Eressea-Parteien fallen immer wieder die gleichen Probleme auf.  
 Jeder hat natürlich eine etwas andere Herangehensweise, aber im Grunde sind die Problemgebiete die gleichen.  
 Damit man nicht immer wieder von vorn anfängt und sich vielleicht Anregungen holen kann, möchte ich hier gern eine Art Fundgrube für Automatisierungen gründen.  
-Solche Fragesellung sind ja unabhängig vom verwendeten Tool.  
+Solche Fragestellungen sind ja unabhängig vom verwendeten Tool.  
 
-Natürlich sind aber auch Links auf (toolspezifische) Skriptsammlungen hilfreich.  
+Natürlich sind auch Links auf Skriptsammlungen zu einzelnen Tools hilfreich.  
 
 ### Skriptsammlungen
 
@@ -53,9 +53,9 @@ Natürlich sind aber auch Links auf (toolspezifische) Skriptsammlungen hilfreich
 ### Optimierungsprobleme
 
 Die zentralen Fragestellungen lassen sich oft nur durch Lösen komplexer Optimierungsprobleme (nahezu) optimal lösen.  
-Dabei trifft man viele grundlegende Optimierungprobleme an.  
+Dabei trifft man viele grundlegende Optimierungsprobleme an.  
 
-Für (angehende) Informatiker genau das richtige sich in der Praxis mit Alorithmen zu beschäftigen, die solche Optimierungsprobleme in angemessener Zeit lösen.  
+Für (angehende) Informatiker genau das Richtige, sich in der Praxis mit Algorithmen zu beschäftigen, die solche Optimierungsprobleme in angemessener Zeit lösen.  
 
 - [Wegfindung / Routenberechnung][pathfinding-optimisation-de-id] ([A*-Algorithmus])
 - [Optimierung von Lernketten][learning-chain-optimisation-de-id] (A*-Algorithmus, [Rucksackproblem])

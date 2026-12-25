@@ -18,8 +18,8 @@ Es ist jedoch möglich, mehreren Einheiten [LERNE MAGIE "Magiegebiet"][cmd-learn
 Ein einmal gewähltes Magiegebiet kann nicht mehr geändert werden.
 Deshalb will diese Entscheidung wohl überlegt sein!
 
-Es darf maximal fünf Magiereinheiten pro Partei geben, lediglich Elfenparteien dürfen sechs Magier besitzen.
-Magiereinheiten dürfen immer nur aus einer Person bestehen.
+Es darf maximal fünf Magier-Einheiten pro Partei geben, lediglich Elfenparteien dürfen sechs Magier besitzen.
+Magier-Einheiten dürfen immer nur aus einer Person bestehen.
 Sie können keine Personen übergeben, auch nicht an leere TEMP-Einheiten.
 
 Das Talent Magie zu erlernen kostet (50 + 25 \* (1 + Stufe) \* Stufe) Silber pro Person und Runde.

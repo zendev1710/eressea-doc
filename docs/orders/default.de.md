@@ -19,7 +19,7 @@ Die Defaultbefehle bekommst du mit dem Report als Textdatei (auch Zugvorlage ode
 Außerdem sind sie im Computerreport (CR) enthalten.
 Der Normalreport (NR) enthält immer nur den ersten langen Defaultbefehl. Man kann dort also nicht alle Defaultbefehle sehen.
 
-In die Defaultbefehle einer Einheit werden normalerweise alle [langen Befehle][kurze-und-lange-befehle] übernommen.
+In die Defaultbefehle einer Einheit werden normalerweise alle [langen Befehle][short-and-long-orders-de-id] übernommen.
 Ausgenommen davon sind `ATTACKIERE`, `FOLGE` und `NACH`.
 Außerdem werden alle [`//`][cmd-comment-with-slashes-de-id]-Kommentare und alle Befehle, die mit @ beginnen übernommen.
 Die Schreibweise wird dabei möglicherweise standardisiert.

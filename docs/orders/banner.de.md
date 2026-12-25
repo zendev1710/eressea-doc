@@ -10,7 +10,7 @@
 
 Hiermit kann man eine Beschreibung setzen, die in der Adressliste von [`OPTION ADRESSE`][cmd-option-de-id] erscheint.
 Darin kann der Name des Spielers stehen, oder eine alternative eMail-Adresse für die Mitspieler.
-Ebenso wird hier vermerkt, wenn eine [Urlaubsvertretung][schummeln] spielt.
+Ebenso wird hier vermerkt, wenn eine [Urlaubsvertretung][cheating-de-id] spielt.
 
 **Beispiel**:
 

@@ -14,7 +14,7 @@
 **`KÄMPFE`**`FLIEHE`  
 **`KÄMPFE`**`HELFE [NICHT]`  
 
-Mit diesem Befehl wird die Reaktion einer Einheit im Falle eines Kampfes bestimmt (siehe im Kapitel [Vom Kriege][war-de-id] auch den Abschnitt [Kampfreihen][die-schlacht]).
+Mit diesem Befehl wird die Reaktion einer Einheit im Falle eines Kampfes bestimmt (siehe im Kapitel [Vom Kriege][war-de-id] auch den Abschnitt [Kampfreihen][battle-de-id]).
 
 ## `KÄMPFE AGGRESSIV`
 
@@ -48,7 +48,7 @@ Die Einheit versucht zu fliehen, wenn sie noch 90&nbsp;% ihrer Trefferpunkte hat
 ## `KÄMPFE FLIEHE`
 
 Wird eine fluchtbereite Einheit in einen Kampf verwickelt, versucht sie vor jeder Kampfrunde zu fliehen.
-Für weitere Informationen über das "Fluchtverhalten", siehe den Abschnitt [Flucht][die-flucht] im Kapitel Kampf.
+Für weitere Informationen über das "Fluchtverhalten", siehe den Abschnitt [Flucht][fleeing-de-id] im Kapitel Kampf.
 Diesen Kampfstatus setzt man mit Vorteil für fast alle "Zivilisten" ein.
 Flieht aus einer Einheit auch nur eine Person erfolgreich aus einem Kampf, verlässt diese automatisch Gebäude oder an Land liegende Schiffe, in denen sie sich befindet.
 Es gilt daher abzuwägen, ob dieser Status für Gebäudeinsassen sinnvoll ist.

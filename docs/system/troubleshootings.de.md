@@ -20,7 +20,9 @@ Es liegt alleine im Ermessen der Spielleitung, betroffenen Spielern Ersatz, z.B.
 Gerade kleinere Fehler betreffen oftmals viele Parteien, so dass es sich im Großen und Ganzen von alleine ausgleicht.
 
 Alle Spielenden sind angehalten, auftretende Fehler der Spielleitung zu melden, auch und besonders dann, wenn sie davon Vorteile haben.  
-Dazu eignet sich am best ein [Bugreport][bugreport] auf [Mantis] mit dem betreffenden Ausschnitt des Reports und einer Erklärung.  
+Dazu eignet sich am best ein [Bugreport][bug-report-de-id] auf [Mantis] mit dem betreffenden Ausschnitt des Reports und einer Erklärung.  
+
+[](){ #bug-report-de-id }
 
 ## Bugreport
 

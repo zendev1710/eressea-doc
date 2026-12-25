@@ -66,6 +66,8 @@ Pro Schicht gib es gerade mal ein Adamantium, so es überhaupt Adamantium in der
 Beim Abbau aller Rohstoffe ist zu beachten, dass bewachende Einheiten den Abbau verhindern, wenn die bewachende Partei weder ` `[`HELFE BEWACHE`][cmd-help-de-id] oder [`HELFE ALLES`][cmd-help-de-id] zur eigenen Partei gesetzt hat oder die abbauende Einheit oder Partei [kontaktiert].
 Dies gilt nicht, wenn die bewachende Einheit die Produzenten nicht sieht, beispielsweise weil diese [getarnt][stealth-de-id] sind.
 
+[](){ #about-mining-de-id }
+
 ### Vom Bergbau
 
 Eisen, Steine, Laen und in besonders alten Regionen gelegentlich sogar Adamantium, kann man im Gebirge, in Gletschern und manchmal auch in anderen Regionstypen gewinnen, wobei Laen und Adamantium ein Bergwerk und einen besonders hohen Talentwert Bergbau erfordert.
@@ -74,6 +76,8 @@ Dies ist im Report durch die Zahlenangabe nach dem Schrägstrich erkennbar.
 Steht im Report beispielsweise '20 Eisen/4', so bedeutet dieses, dass noch 20 Eisen mit der Talentstufe 4 abbaubar sind.
 Sind diese abgebaut, benötigen die Bergleute einen höheren Talentwert, um weiteres Eisen abzubauen.
 Im allgemeinen werden die abbaubaren Rohstoffmengen mit steigender Schwierigkeit des Abbaus größer.
+
+[](){ #deep-in-the-forest-de-id }
 
 ### Tief im Wald
 
@@ -91,10 +95,10 @@ Der Bestand an Mallornbäumen wird dabei um den gleichen Betrag reduziert, als w
 
 ### Und anderswo
 
-Die in einer Region wild lebenden Pferde können von Einheiten mit dem Talent [Pferdedressur][pferdedressur] mit dem Befehl [`MACHE Pferd`][cmd-make-de-id] gefangen werden.
+Die in einer Region wild lebenden Pferde können von Einheiten mit dem Talent [Pferdedressur][skill-taming-de-id] mit dem Befehl [`MACHE Pferd`][cmd-make-de-id] gefangen werden.
 Wildpferde vermehren sich jede Runde.
 Sie sind platz- und freiheitsliebend, und so wandern einige von ihnen in Nachbarregionen ab, wenn dort weniger Pferde leben.
-Bereits eingefangene Pferde vermehren sich nur, wenn eine Einheit mit dem Talent [Pferdedressur][pferdedressur] sie in einer [Pferdezucht][pferdezucht] mit dem Befehl [`ZÜCHTE PFERDE`][cmd-group-de-id] züchtet.
+Bereits eingefangene Pferde vermehren sich nur, wenn eine Einheit mit dem Talent [Pferdedressur][skill-taming-de-id] sie in einer [Pferdezucht][buildings-stable-de-id] mit dem Befehl [`ZÜCHTE PFERDE`][cmd-group-de-id] züchtet.
 
 Spielererfahrung (Solthar):
 
@@ -108,7 +112,7 @@ Bei 500 Pferden kommen 10 pro Runde hinzu.
 Ab 1&nbsp;000 Pferden tut sich nichts mehr.
 
 Weiterhin gibt es in jeder Region maximal eine Kräuterart.
-Zur Zuordnung siehe die [Kräuterliste][krauterliste].
+Zur Zuordnung siehe die [Kräuterliste][list-of-herbs-de-id].
 
 ## Siehe auch
 

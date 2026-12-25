@@ -9,6 +9,8 @@ alias: materialpool
 
 Besonders bei größeren Parteien verliert man als Spieler in einigen Regionen die Übersicht, zumal "Geldverteilen" eher eine langweilige Fleißarbeit ist und den Spielspaß wenig fördert.
 
+[](){ #the-silver-pool-de-id }
+
 ## Der Silberpool
 
 Der Silberpool übernimmt beim Spielen das Verteilen von Geld, so dass z.B. bei [`REKRUTIERE`][cmd-recruit-de-id] die Einheit automatisch genug Geld bekommt (sofern in der Region vorhanden) oder das Lernen teurer Talente versorgt wird.

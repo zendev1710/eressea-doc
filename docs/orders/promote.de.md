@@ -18,7 +18,7 @@ Darum lohnt sich die Beförderung von Einheiten mit Kampftalenten zum Helden.
     Helden greifen weder mit Magie, noch mit Armbrüsten oder Katapulten häufiger an.
 
 Wenn eine Einheit befördert werden soll, benötigt sie pro Person (Gesamt-Personen-Zahl der Partei) Silber.  
-Fehlendes Silber wird wie gewöhnlich aus dem [Silberpool][der-silberpool] genommen, wenn genug da ist.  
+Fehlendes Silber wird wie gewöhnlich aus dem [Silberpool][the-silver-pool-de-id] genommen, wenn genug da ist.  
 
 Die maximale Anzahl der Helden ist begrenzt, steigt aber mit der Parteigröße.  
 Die Formel dafür ist log10((Parteigröße-500)÷50)×20.  

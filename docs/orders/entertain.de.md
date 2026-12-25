@@ -21,7 +21,7 @@ Einheit A bekommt also ca. 1/5 und Einheit B ca. 4/5 des vorhandenen Geldes. Das
 
 Einheiten an Bord von Schiffen in bewachten Regionen können weder arbeiten noch unterhalten (siehe [`ARBEITE`][cmd-work-de-id], [`BEWACHE`][cmd-guard-de-id] und [HELFE][cmd-help-de-id]).
 
-Das Steuereintreibenlimit einer Region gibt jeweils an, wie viel Silber den Bauern insgesamt (ausgenommen [Handel][handel]) abgenommen werden kann, ohne dass diese abwandern.  
+Das Steuereintreibenlimit einer Region gibt jeweils an, wie viel Silber den Bauern insgesamt (ausgenommen [Handel][silver-trade-de-id]) abgenommen werden kann, ohne dass diese abwandern.  
 Es ist so hoch, wie die überschüssigen Einnahmen der Bauern.
 
 ## Siehe auch

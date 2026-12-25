@@ -3,6 +3,8 @@
 alias: beginner-tips
 ---
 
+[](){ #beginner-tips-id }
+
 # Beginner tips
 
 When entering orders, make sure you have used the correct faction number and unit numbers.

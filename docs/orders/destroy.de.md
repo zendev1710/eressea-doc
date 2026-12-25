@@ -6,7 +6,7 @@
 
 # `ZERSTÖRE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*  
+*[Langer Befehl][short-and-long-orders-de-id].*  
 
 **`ZERSTÖRE`**`[`*`stufen`*`]`  
 **`ZERSTÖRE`**`[`*`stufen`*`] STRASSE`*`richtung`*  

@@ -24,6 +24,8 @@ Dies hat zur Folge, dass unterhaltspflichtige Gebäude, die in nur einer Runde f
 Wenn das Silber knapp ist, oder man in einer Woche ein bestimmtes Gebäude nicht benutzt und den Unterhalt sparen möchte, kann die Einheit, die das Kommando über das Gebäude hat (siehe nächster Abschnitt), mit dem Befehl [`BEZAHLE NICHT`][cmd-pay-not-de-id] dafür sorgen, dass der Unterhalt in dieser Runde nicht bezahlt wird.  
 Das Gebäude hat dann in dieser Woche natürlich keine Funktion.
 
+[](){ #units-and-buildings-de-id }
+
 ## Einheiten und Gebäude
 
 Unter einem Gebäude sind die Einheiten eingerückt, die sich in dem betreffenden Gebäude befinden.  
@@ -50,7 +52,7 @@ Gebäude können mit dem Befehl [ZERSTÖRE][cmd-destroy-de-id] wieder abgerissen
 - [Burgen][burgen]
 - [Andere Gebäude][other-buildings-de-id]
 - [Produktion][production-de-id]
-- [Ausgaben][ausgaben]
+- [Ausgaben][expenses-de-id]
 - [Zerstöre][cmd-destroy-de-id]
 
 Weiterlesen: [Burgen][burgen].

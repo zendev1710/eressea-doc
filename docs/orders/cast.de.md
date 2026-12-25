@@ -6,7 +6,7 @@
 
 # `ZAUBERE`
 
-*[kurzer befehl][kurze-und-lange-befehle][^1]*.  
+*[kurzer befehl][short-and-long-orders-de-id][^1]*.  
 
 **`ZAUBERE`**` [REGION `*`x`*` `*`y`*`] [STUFE`*`nr`*`] "`*`Zauberspruch`*`" [`*`parameter`*`] ...`  
 
@@ -15,7 +15,7 @@ Mit diesem Befehl wird eine Magiereinheit versuchen, den genannten Zauberspruch 
 !!! warning "Achtung"
     Die Modifikatoren REGION und STUFE sind nicht für jeden Zauber zutreffend.
 
-REGION kann nur bei [Fernzaubern][fernzauber] verwendet werden und STUFE macht nur bei Zaubersprüchen mit variablen [Kosten][komponenten] Sinn.
+REGION kann nur bei [Fernzaubern][ranged-spells-de-id] verwendet werden und STUFE macht nur bei Zaubersprüchen mit variablen [Kosten][components-de-id] Sinn.
 Manche Zauber haben noch weitere Parameter.
 
 Die Anwendung der Zauber ist zum einen im Kapitel [Magie][magie-de-id] genauer erklärt, zum anderen ist sie bei der Zauberbeschreibung selbst zu finden.

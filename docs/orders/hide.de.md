@@ -44,12 +44,12 @@ Diese Tarnung bringt jedoch ein paar Besonderheiten mit sich, die hier in loser 
 [`GRUPPE`][cmd-group-de-id] hat allerdings auch die Nebenwirkung mit den mehreren Heeren.
 Auf diese Weise kann man also nicht sehen ob Einheiten sich als eine fremde Partei ausgeben oder ob der Betreffende nur mehrere Gruppen hat.
 
-Mit `TARNE rasse` können [Dämonen][damonen] sich als andere Rasse tarnen.
+Mit `TARNE rasse` können [Dämonen][demons-de-id] sich als andere Rasse tarnen.
 
 ## Siehe auch
 
 - [Spionage][espionage-de-id]
 - [Tarnung][stealth-de-id]
-- [Wahrnehmung][wahrnehmung]
+- [Wahrnehmung][skill-perception-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=TARNE&oldid=15791] -->

@@ -8,7 +8,7 @@ alias: burgen
 # Burgen
 
 Burgen erhöhen den Verdienst der Bauern, sie ermöglichen den Handel mit Luxusgütern und schließlich bieten sie ihren Insassen Schutz bei Angriffen.  
-Außerdem verringern sie die Wahrscheinlichkeit, dass [Pest][pest] auftritt.  
+Außerdem verringern sie die Wahrscheinlichkeit, dass [Pest][plague-de-id] auftritt.  
 
 Burgen werden mit dem Befehl [MACHE BURG][cmd-make-de-id] aus Steinen gebaut.  
 Ab welcher Größe eine Burg in eine neue Kategorie aufsteigt, steht in der Tabelle weiter unten.  
@@ -30,10 +30,10 @@ langen Brücke überspannt wird.
 ```
 
 Einheiten in Burgen werden von dieser geschützt, und zwar wird pro Größeneinheit der Burg eine Person geschützt.  
-Nur die geschützten Personen profitieren bei einem Überfall vom Bonus, den eine Burg den Insassen verleiht (weiteres hierzu siehe Kapitel [Krieg][war-de-id], insbesondere die Liste der [Boni und Mali][boni-und-mali]).  
+Nur die geschützten Personen profitieren bei einem Überfall vom Bonus, den eine Burg den Insassen verleiht (weiteres hierzu siehe Kapitel [Krieg][war-de-id], insbesondere die Liste der [Boni und Mali][bonuses-and-mali-de-id]).  
 Jeder Größenpunkt der Burg benötigt einen Stein.  
 
-Eine größere Burg verbessert die Versorgung der Bevölkerung: Alle Arbeiter und Bauern profitieren beim Arbeiten von einem Bonus, der davon abhängt, wie groß die größte Burg in einer Region ist (siehe auch [Übersichtstabelle][ubersicht]), außerdem bekommt die Besitzereinheit der größten Burg einen Anteil von den Erlösen der Verkäufe anderer Spieler.
+Eine größere Burg verbessert die Versorgung der Bevölkerung: Alle Arbeiter und Bauern profitieren beim Arbeiten von einem Bonus, der davon abhängt, wie groß die größte Burg in einer Region ist (siehe auch [Übersichtstabelle][castles-summary-table-de-id]), außerdem bekommt die Besitzereinheit der größten Burg einen Anteil von den Erlösen der Verkäufe anderer Spieler.
 
 ## Burgtypen
 
@@ -100,8 +100,8 @@ Burgenbau - Baumaterial, Mindesttalent, Bonus und Erlösanteil
 
 - [Andere Gebäude][other-buildings-de-id]
 - [Gebäude][buildings-de-id]
-- [Boni und Mali][boni-und-mali]
-- [Einnahmen][einnahmen]
+- [Boni und Mali][bonuses-and-mali-de-id]
+- [Einnahmen][income-de-id]
 
 Weiterlesen: [Andere Gebäude][other-buildings-de-id].
 

@@ -16,13 +16,13 @@ Diese Seite gibt die im Wiki beschriebenen Spielregeln wieder.
 ## Was es hier gibt
 
 - Die [Regeln][rules-de-id]
-- [Anmeldung zum Spiel][anmeldung]
+- [Anmeldung zum Spiel][registration-de-id]
 - [E-Announce] – Mailingliste Für Regeländerungen WICHTIG!
-- [Hilfsmittel][was-man-bei-der-eingabe-beachten-muss]
-- [Anfängertipps][anfangertipps-id]
+- [Hilfsmittel][what-you-need-to-consider-when-entering-data-de-id]
+- [Anfängertipps][beginner-tips-de-id]
 - Die [Geschichte von Eressea][geschichte-von-eressea]
 - Eressea stammt von [Atlantis][atlantis-de-id] ab
-- [Häufig gestellte Fragen][faq] an die Spielleitung.
+- [Häufig gestellte Fragen][faq-de-id] an die Spielleitung.
 
 ## Sehenswerte Seiten
 

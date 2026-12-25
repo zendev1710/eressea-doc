@@ -91,7 +91,7 @@ Dabei werden dann auch die [Talente][talente] vermischt, und man sollte die Gege
 den Bauern zufallen, wenn die Einheit keine Personen mehr hat.
 
 Spielererfahrung: Solthar Willst du einer Einheit einer anderen Partei Personen übergeben, reicht ein einfaches `HELFE GIB` nicht aus, sondern die Empfängereinheit muss die übergebende Einheit KONTAKTIEREN.
-Falls die Empfängereinheit eine [Migranteneinheit][menschen] ist, darf sie außerdem zum Zeitpunkt der Übergabe keine Personen haben.
+Falls die Empfängereinheit eine [Migranteneinheit][humans-de-id] ist, darf sie außerdem zum Zeitpunkt der Übergabe keine Personen haben.
 Am besten sollte sie also eine leere TEMP-Einheit sein.
 
 Beispiel:

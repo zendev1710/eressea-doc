@@ -15,11 +15,15 @@ Das Jahr beginnt mit einem Sommermonat.
 
 <!-- TODO -->
 
+[](){ #harvest-moon-de-id }
+
 ### Feldsegen
 
 <!-- cspell:disable -->
 *Harvest Moon (EN).*
 <!-- cspell:enable -->
+
+[](){ #impenetrable-fog-de-id }
 
 ### Nebeltage
 
@@ -27,11 +31,15 @@ Das Jahr beginnt mit einem Sommermonat.
 *Impenetrable Fog (EN).*
 <!-- cspell:enable -->
 
+[](){ #storm-moon-de-id }
+
 ### Sturmmond
 
 <!-- cspell:disable -->
 *Storm Moon (EN).*
 <!-- cspell:enable -->
+
+[](){ #hearth-fire-de-id }
 
 ### Herdfeuer
 
@@ -39,11 +47,15 @@ Das Jahr beginnt mit einem Sommermonat.
 *Hearth Fire (EN).*
 <!-- cspell:enable -->
 
+[](){ #icewind-de-id }
+
 ### Eiswind
 
 <!-- cspell:disable -->
 *Icewind (EN).*
 <!-- cspell:enable -->
+
+[](){ #snowbane-de-id }
 
 ### Schneebann
 
@@ -51,17 +63,23 @@ Das Jahr beginnt mit einem Sommermonat.
 *Snowbane (EN).*
 <!-- cspell:enable -->
 
+[](){ #flowerrain-de-id }
+
 ### Blütenregen
 
 <!-- cspell:disable -->
 *Flowerrain (EN).*
 <!-- cspell:enable -->
 
+[](){ #mild-winds-de-id }
+
 ### Mond der milden Winde
 
 <!-- cspell:disable -->
 *Mild Winds (EN).*
 <!-- cspell:enable -->
+
+[](){ #sunfire-de-id }
 
 ### Sonnenfeuer
 
@@ -77,16 +95,16 @@ Die Wahrscheinlichkeit, auf See auf einen Sturm zu stoßen, schwankt im Laufe de
 
 <div class="sortable" markdown="1">
 
-| Monat                                          | Jahreszeit | Sturmhäufigkeit |
-|------------------------------------------------|------------|----------------:|
-| [Feldsegen][feldsegen]                         | Sommer     |      0,5&nbsp;% |
-| [Nebeltage][nebeltage]                         | Herbst     |        3&nbsp;% |
-| [Sturmmond][sturmmond]                         | Herbst     |        4&nbsp;% |
-| [Herdfeuer][herdfeuer]                         | Winter     |      2,5&nbsp;% |
-| [Eiswind][eiswind]                             | Winter     |      1,5&nbsp;% |
-| [Schneebann][schneebann]                       | Winter     |        3&nbsp;% |
-| [Blütenregen][blutenregen]                     | Frühling   |        3&nbsp;% |
-| [Mond der milden Winde][mond-der-milden-winde] | Frühling   |      0,5&nbsp;% |
-| [Sonnenfeuer][sonnenfeuer]                     | Sommer     |        3&nbsp;% |
+| Monat                                     | Jahreszeit | Sturmhäufigkeit |
+|-------------------------------------------|------------|----------------:|
+| [Feldsegen][harvest-moon-de-id]           | Sommer     |      0,5&nbsp;% |
+| [Nebeltage][impenetrable-fog-de-id]       | Herbst     |        3&nbsp;% |
+| [Sturmmond][storm-moon-de-id]             | Herbst     |        4&nbsp;% |
+| [Herdfeuer][hearth-fire-de-id]            | Winter     |      2,5&nbsp;% |
+| [Eiswind][icewind-de-id]                  | Winter     |      1,5&nbsp;% |
+| [Schneebann][snowbane-de-id]              | Winter     |        3&nbsp;% |
+| [Blütenregen][flowerrain-de-id]           | Frühling   |        3&nbsp;% |
+| [Mond der milden Winde][mild-winds-de-id] | Frühling   |      0,5&nbsp;% |
+| [Sonnenfeuer][sunfire-de-id]              | Sommer     |        3&nbsp;% |
 
 </div>

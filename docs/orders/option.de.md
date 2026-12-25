@@ -34,7 +34,7 @@ Mit der Auswertung Nummer 559 wurden die Optionen Materialpool und Silberpool al
 
 `SILBERPOOL`: Normalerweise zahlen Einheiten anfallende Ausgaben "aus eigener Tasche". Mit dieser Option kann eingeschaltet werden, dass notwendiges Silber von allen Einheiten der Region gesammelt wird.
 
-`MATERIALPOOL`: ist der [Materialpool][materialpool] eingeschaltet, werden allen benötigten Gegenstände einer Einheit ähnlich wie Silber mit dem [Silberpool][der-silberpool] bei Bedarf zusammengesammelt.  
+`MATERIALPOOL`: ist der [Materialpool][materialpool] eingeschaltet, werden allen benötigten Gegenstände einer Einheit ähnlich wie Silber mit dem [Silberpool][the-silver-pool-de-id] bei Bedarf zusammengesammelt.  
 Einheiten können sich mit dem Befehl [`RESERVIERE`][cmd-reserve-de-id] Gegenstände sichern und so vermeiden, dass andere Einheiten sie von ihnen nehmen und verbrauchen.  
 Diese Option sollte wohlüberlegt benutzt werden, da man schnell unbedacht z.B. alles Holz einer Region verbaut, welches man für andere Zwecke verplant hatte, nur weil man ein `RESERVIERE` vergaß.
 

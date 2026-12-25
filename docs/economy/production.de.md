@@ -17,7 +17,7 @@ Bei Gegenständen mit hohen Mindesttalentwerten kann man auch nur wenige davon h
 In jedem Fall kann man pro Einheit und Runde nur eine Art von Gegenständen oder Rohstoffen herstellen und auch nur an einem Gebäude oder Schiff arbeiten.  
 
 Bis auf Laen und Adamantium, zwei besonders wertvolle und seltene Metalle, sowie Mallorn, ein magisches Holz, können alle Rohstoffe ab einem Talentwert von 1 produziert werden, ebenso Pferde und Kräuter.  
-Für die Gewinnung von Laen und Adamantium braucht man ein [Bergwerk][bergwerk] und ein Bergbautalent von 7 für Laen bzw. 8 für Adamantium, für Mallorn Holzfällen der Stufe 2.
+Für die Gewinnung von Laen und Adamantium braucht man ein [Bergwerk][buildings-mine-de-id] und ein Bergbautalent von 7 für Laen bzw. 8 für Adamantium, für Mallorn Holzfällen der Stufe 2.
 
 Für Gegenstände ebenso wie für Gebäude und Schiffe werden die Talentstufen aller Personen der Einheit zusammengezählt und durch das Mindestbautalent geteilt.  
 Pro so errechnetem Punkt kann ein Gebäude oder Schiff um einen Größenpunkt gebaut bzw. erweitert werden bzw. ein Gegenstand hergestellt werden.

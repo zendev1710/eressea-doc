@@ -60,6 +60,6 @@ Man kann also (auch) bei Taktikern fehlende Klasse durch Masse ersetzen, allerdi
 
 ## Siehe auch
 
-- [Vom Kriege][die-taktikerrunde]
+- [Vom Kriege][tactician-round-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Taktik&oldid=9946] -->

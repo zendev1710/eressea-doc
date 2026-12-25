@@ -8,7 +8,7 @@
 
 **`ARBEITE`**  
 
-Die Einheit arbeitet in der Landwirtschaft und verdient zwischen 10 und 15 Silber pro Person und Runde (s.a. [diese Tabelle][beispiele-zu-den-verdienstmoglichkeiten]).
+Die Einheit arbeitet in der Landwirtschaft und verdient zwischen 10 und 15 Silber pro Person und Runde (s.a. [diese Tabelle][examples-of-potential-income-de-id]).
 
 | Verdienst Burg | keine | Befestigung | Turm | Burg | Festung | Zitadelle |
 |----------------|-------|-------------|------|------|---------|-----------|

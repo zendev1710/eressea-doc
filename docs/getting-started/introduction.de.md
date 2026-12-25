@@ -10,12 +10,12 @@ alias: einleitung
 <!-- TODO: logo 180X180 - should be to the left or right part of the page -->
 ![Eressea logo](../assets/images/logo.png "Map view")
 
-In Eressea übernimmst du eine [Partei][factions-de-id] von Personen einer bestimmten [Rasse][races-de-id], die du dir bei der [Anmeldung][anmeldung] aussuchen kannst. Du wirst dann mit einigen anderen gemeinsam in der Welt von Eressea ausgesetzt und kannst von dort aus mit der Erforschung der Umgebung und der ganzen Welt beginnen.
+In Eressea übernimmst du eine [Partei][factions-de-id] von Personen einer bestimmten [Rasse][races-de-id], die du dir bei der [Anmeldung][registration-de-id] aussuchen kannst. Du wirst dann mit einigen anderen gemeinsam in der Welt von Eressea ausgesetzt und kannst von dort aus mit der Erforschung der Umgebung und der ganzen Welt beginnen.
 
 <!-- TODO: icons 160X160 - should be to the left or right part of the page -->
 ![Eressea icons](../assets/images/fantasy-symbols.png "Fantasy symbols")
 
-Eressea ist eine fantastische Welt. Wesen wie [Elfen][elfen] und [Zwerge][zwerge] bevölkern die Welt, und [Magie][magie-de-id] gehört zum täglichen Geschehen. Sogar [Drachen][drachen] wurden schon gesichtet, große, mächtige und vor allem gefährliche [Monster][monster], die zu bekämpfen einige Hundertschaften von Soldaten benötigt, ebenso Seeschlangen, Ents und andere seltsame Kreaturen.
+Eressea ist eine fantastische Welt. Wesen wie [Elfen][elves-de-id] und [Zwerge][dwarves-de-id] bevölkern die Welt, und [Magie][magie-de-id] gehört zum täglichen Geschehen. Sogar [Drachen][known-dragons-de-id] wurden schon gesichtet, große, mächtige und vor allem gefährliche [Monster][monster], die zu bekämpfen einige Hundertschaften von Soldaten benötigt, ebenso Seeschlangen, Ents und andere seltsame Kreaturen.
 
 Eressea ist eine große Welt. Hunderte von Völkern leben auf den Inseln Eresseas und viele von ihnen werden sich wohl niemals begegnen, denn es kann Jahre dauern, die Entfernungen zu überbrücken.
 

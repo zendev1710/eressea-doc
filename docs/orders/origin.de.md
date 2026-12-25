@@ -10,6 +10,6 @@
 
 Mit diesem Befehl kann eine Einheit das Koordinaten-System der Partei versetzen. Der Ursprung (0,0) wird an die angegebene Position des jetzigen Koordinatensystems gesetzt.
 
-Hinweis: Der Befehl gilt für die Ebene, in der sich die Partei befindet (siehe auch [Astralraum][der-astralraum]).
+Hinweis: Der Befehl gilt für die Ebene, in der sich die Partei befindet (siehe auch [Astralraum][the-astral-space-de-id]).
 
 <!-- From [https://wiki.eressea.de/index.php?title=URSPRUNG/fr&oldid=14966] -->

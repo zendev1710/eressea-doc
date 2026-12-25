@@ -13,10 +13,10 @@ Hiermit werden neue Personen aus den Bauern der Region angeheuert.
 Pro angeheuerter Person muss man je nach [Rasse][races-de-id] zwischen 40 und 150 Silber an [Rekrutierungskosten][talentmodifikatoren] ausgeben.  
 Die Einheit, welche neue Mitglieder rekrutiert, muss dieses Silber bei sich tragen.  
 Wird eine neue Einheit erschaffen, muss man der neuen Einheit das nötige Geld geben, damit sie rekrutieren kann.  
-Hat die Einheit nicht genug Silber, holt sie es sich aus dem [Silberpool][der-silberpool].
+Hat die Einheit nicht genug Silber, holt sie es sich aus dem [Silberpool][the-silver-pool-de-id].
 
 Man kann nur Personen der eigenen Parteirasse anwerben.  
-[Migranten][menschen]-Einheiten werben also keine weiteren Migranten an.  
+[Migranten][humans-de-id]-Einheiten werben also keine weiteren Migranten an.  
 Die Bauern einer Region haben keine Rasse.  
 Sie "entscheiden" sich erst bei der Rekrutierung, welcher Rasse sie angehören.  
 
@@ -39,12 +39,12 @@ Wie auch immer die Aufteilung ist, bekommt die zweite Einheit von Partei C keine
 Du solltest dich also nicht zu sehr auf die genaue Aufteilung verlassen und am besten immer mit anderen Parteien absprechen.  
 
 Heuert man weitere Mitglieder in einer bestehenden Einheit an, so verwässern sich die Talente in der Einheit, da die Neuen keine Talente haben.  
-Die angesammelten Talentstufen der alten Einheit werden einfach auf die neue Anzahl Mitglieder verteilt (siehe [Mischen von Talenten][mischen-von-talenten]).  
+Die angesammelten Talentstufen der alten Einheit werden einfach auf die neue Anzahl Mitglieder verteilt (siehe [Mischen von Talenten][mixing-skills-de-id]).  
 
 Nachdem man Leute rekrutiert hat, kann man durchaus noch andere Befehle ausführen.
 
 ## Siehe auch
 
-- [Geld][rekrutieren]
+- [Geld][recruiting-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=REKRUTIERE&oldid=15790] -->

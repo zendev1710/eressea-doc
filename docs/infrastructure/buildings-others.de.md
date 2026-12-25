@@ -20,24 +20,24 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 
 <div class="sortable" markdown="1">
 
-| Gebäude                                    | Baukosten |      |       |        | Talent |  Unterhalt |            | Max.  | Kapazität   |
-|--------------------------------------------|-----------|------|-------|--------|--------|-----------:|------------|-------|-------------|
-|                                            | Stein     | Holz | Eisen | Silber |        |     Silber | Ressourcen |       |             |
-| [Leuchtturm][leuchtturm]                   | 2         | 1    | 1     | 100    | 3      |        100 | --         | keins | 4 Einheiten |
-| [Bergwerk][bergwerk]                       | 5         | 10   | 1     | 250    | 4      |        500 | --         | keins | Größe       |
-| [Steinbruch][steinbruch]                   | 1         | 5    | 1     | 250    | 2      |        250 | --         | keins | Größe       |
-| [Sägewerk][sagewerk]                       | 5         | 5    | 3     | 200    | 3      |        250 | --         | keins | Größe       |
-| [Schmiede][schmiede]                       | 5         | 5    | 2     | 200    | 3      |        300 | 1 Holz     | keins | Größe       |
-| [Pferdezucht][pferdezucht]                 | 2         | 4    | 1     | 100    | 2      |        150 | --         | keins | Größe       |
-| [Hafen][hafen]                             | 5         | 5    | --    | 250    | 3      |        250 | --         | 25    | Größe       |
-| [Karawanserei][karawanserei]               | 1         | 5    | 1     | 500    | 2      | 3&nbsp;000 | 2 Pferde   | 10    | Größe       |
-| [Akademie][akademie]                       | 5         | 5    | 1     | 500    | 3      | 1&nbsp;000 | --         | 25    | Größe       |
-| [Magierturm][buildings-mage-tower-de-id]\* | 5         | 3    | 3     | 500    | 5      | 1&nbsp;000 | --         | 50    | 2 Personen  |
-| [Damm][damm]                               | 5         | 10   | 1     | 500    | 4      | 1&nbsp;000 | 3 Holz     | 50    | Größe       |
-| [Tunnel][buildings-tunnel-de-id]           | 10        | 5    | 1     | 300    | 6      |        100 | 2 Stein    | 100   | Größe       |
-| [Taverne][taverne]                         | 4         | 3    | 1     | 200    | 2      |   5\*Größe | --         | keins | Größe       |
-| [Monument][buildings-monument-de-id]       | 1         | 1    | 1     | 400    | 4      |         -- | --         | keins | Größe       |
-| [Steinkreis]                               | 5         | 5    | --    | --     | 2      |         -- | --         | 100   | 3 Personen  |
+| Gebäude                                      | Baukosten |      |       |        | Talent |  Unterhalt |            | Max.  | Kapazität   |
+|----------------------------------------------|-----------|------|-------|--------|--------|-----------:|------------|-------|-------------|
+|                                              | Stein     | Holz | Eisen | Silber |        |     Silber | Ressourcen |       |             |
+| [Leuchtturm][buildings-lighthouse-de-id]     | 2         | 1    | 1     | 100    | 3      |        100 | --         | keins | 4 Einheiten |
+| [Bergwerk][buildings-mine-de-id]             | 5         | 10   | 1     | 250    | 4      |        500 | --         | keins | Größe       |
+| [Steinbruch][buildings-quarry-de-id]         | 1         | 5    | 1     | 250    | 2      |        250 | --         | keins | Größe       |
+| [Sägewerk][buildings-sawmill-de-id]          | 5         | 5    | 3     | 200    | 3      |        250 | --         | keins | Größe       |
+| [Schmiede][buildings-smithy-de-id]           | 5         | 5    | 2     | 200    | 3      |        300 | 1 Holz     | keins | Größe       |
+| [Pferdezucht][buildings-stable-de-id]        | 2         | 4    | 1     | 100    | 2      |        150 | --         | keins | Größe       |
+| [Hafen][buildings-harbour-de-id]             | 5         | 5    | --    | 250    | 3      |        250 | --         | 25    | Größe       |
+| [Karawanserei][buildings-caravanserai-de-id] | 1         | 5    | 1     | 500    | 2      | 3&nbsp;000 | 2 Pferde   | 10    | Größe       |
+| [Akademie][buildings-academy-de-id]          | 5         | 5    | 1     | 500    | 3      | 1&nbsp;000 | --         | 25    | Größe       |
+| [Magierturm][buildings-mage-tower-de-id]\*   | 5         | 3    | 3     | 500    | 5      | 1&nbsp;000 | --         | 50    | 2 Personen  |
+| [Damm][buildings-dam-de-id]                  | 5         | 10   | 1     | 500    | 4      | 1&nbsp;000 | 3 Holz     | 50    | Größe       |
+| [Tunnel][buildings-tunnel-de-id]             | 10        | 5    | 1     | 300    | 6      |        100 | 2 Stein    | 100   | Größe       |
+| [Taverne][buildings-inn-de-id]               | 4         | 3    | 1     | 200    | 2      |   5\*Größe | --         | keins | Größe       |
+| [Monument][buildings-monument-de-id]         | 1         | 1    | 1     | 400    | 4      |         -- | --         | keins | Größe       |
+| [Steinkreis]                                 | 5         | 5    | --    | --     | 2      |         -- | --         | 100   | 3 Personen  |
 
 </div>
 
@@ -141,7 +141,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 | Kapazität:                 | Personen entsprechend Größe                     |
 
 - Ermöglicht Straßenbau in Wüsten. Wird die Karawanserei komplett zerstört, wird die Hälfte der Straße vernichtet. Eine fertige Straße bleibt bestehen, wenn der Gebäudeunterhalt nicht bezahlt wird.
-- Verdoppelt in Wüsten das dort mögliche Handelsvolumen. Der Besitzer erhält einen Erlösanteil vom Handel entsprechend den Burgen (siehe [Tabelle zu Burgen][ubersicht]).
+- Verdoppelt in Wüsten das dort mögliche Handelsvolumen. Der Besitzer erhält einen Erlösanteil vom Handel entsprechend den Burgen (siehe [Tabelle zu Burgen][castles-summary-table-de-id]).
 - Die Karawanserei funktioniert nur, wenn sie voll ausgebaut ist!
 
 [](){ #buildings-lighthouse-de-id }
@@ -246,7 +246,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 - Von Einheiten innerhalb des Sägewerks abgeholzte Bäume und Mallornbäume und Schösslinge werden nur zur Hälfte vom Regionsvorrat abgezogen.
 - Einheiten innerhalb eines Sägewerks fällen mit einem Talentbonus von +1.
 
-**Beispiel:** Mit [Wasser des Lebens][wasser-des-lebens] kann mit Hilfe eines Sägewerks Holz erzeugt werden: Mit [BENUTZE 1 Wasser des Lebens][cmd-use-de-id] werden unter Einsatz von 10 Holz 10 Schösslinge gepflanzt. Diese können dann abgeholzt werden, womit sich die Holzmenge auf 20 vergrößert hat.
+**Beispiel:** Mit [Wasser des Lebens][potions-water-of-life-de-id] kann mit Hilfe eines Sägewerks Holz erzeugt werden: Mit [BENUTZE 1 Wasser des Lebens][cmd-use-de-id] werden unter Einsatz von 10 Holz 10 Schösslinge gepflanzt. Diese können dann abgeholzt werden, womit sich die Holzmenge auf 20 vergrößert hat.
 
 [](){ #buildings-smithy-de-id }
 
@@ -297,7 +297,7 @@ Die Kapazität bezieht sich nur auf die Personen, die von dem Gebäude profitier
 | Größenbegrenzung:          | 100                  |
 | Kapazität:                 | 3 Personen           |
 
-- Ein Steinkreis kann durch einen mächtigen Zauber [gesegnet werden][segne-steinkreis]. Dieser entfaltet dann einige sonderbare Wirkungen. Unter anderem scheint er die überaus seltenen Elfenpferde anzulocken. Außerdem können Magier in dem Gebäude die Verbindung zwischen Astralraum und Realwelt unterbrechen.
+- Ein Steinkreis kann durch einen mächtigen Zauber [gesegnet werden][bless-stone-circle-de-id]. Dieser entfaltet dann einige sonderbare Wirkungen. Unter anderem scheint er die überaus seltenen Elfenpferde anzulocken. Außerdem können Magier in dem Gebäude die Verbindung zwischen Astralraum und Realwelt unterbrechen.
 - Ein Steinkreis funktioniert nur, wenn er voll ausgebaut und gesegnet ist!
 - In einem gesegneten Steinkreis regeneriert ein Magier 50&nbsp;% mehr Aura.
 - Die Stärke jedes Zaubers, der von einem gesegneten Steinkreis aus gesprochen wird, erhöht sich, als wäre der Zauber mit einer Stufe mehr gezaubert worden.

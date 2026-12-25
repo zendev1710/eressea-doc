@@ -42,7 +42,7 @@ Der Server nimmt die Sendezeit als Grundlage, um alte Befehle zu überschreiben,
 
 Dabei ist zu beachten: Die Züge müssen als normaler Text (text/plain) im Text der Mail stehen (Mail-Body).
 Alternativ können sie in einer .txt Datei im Anhang versendet werden, dann muss die Mail jedoch ansonsten leer sein (kein Text im Mail-Body).
-Sonst werden die Befehle vom Spielserver nicht erkannt und ignoriert! Es gibt diverse [Hilfsmittel][was-man-bei-der-eingabe-beachten-muss], die die Eingabe der Züge insbesondere bei größeren Parteien erleichtern.
+Sonst werden die Befehle vom Spielserver nicht erkannt und ignoriert! Es gibt diverse [Hilfsmittel][what-you-need-to-consider-when-entering-data-de-id], die die Eingabe der Züge insbesondere bei größeren Parteien erleichtern.
 Vorsicht bei der Benutzung von Weboberflächen wie bei GMX oder GMail! Diese haben sich in der Vergangenheit immer mal wieder als problematisch erwiesen, da Mails falsch formatiert wurden.
 Benutzer von [Magellan][magellan-de-id] können die [Befehle am bequemsten direkt aus dem Programm verschicken][befehle-von-magellan-verschicken], ohne den Umweg über Mailprogramme oder Webmailer.
 
@@ -102,6 +102,8 @@ Mails an Eressea
 |--------------------------------|--------------------------------------|
 | ERESSEA 2 BEFEHLE              | Enthält Befehle für Eressea im Text  |
 | ERESSEA 2 REPORT nr "passwort" | Fordert den Report für die Partei an |
+
+[](){ #what-you-need-to-consider-when-entering-data-de-id }
 
 ## Was man bei der Eingabe beachten muss
 

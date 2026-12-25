@@ -37,19 +37,19 @@ Gewichte und Kapazitäten
 
 <div class="sortable" markdown="1">
 
-|                                | Gewicht |   Kapazität |
-|--------------------------------|--------:|------------:|
-| Trolle                         |      20 |        10,8 |
-| Goblins                        |       6 |         4,4 |
-| alle anderen Spielerrassen     |      10 |         5,4 |
-| Pferd                          |      50 |          20 |
-| Wagen                          |      40 |         100 |
-| [Boot][boot]                   |      -- |          50 |
-| [Langboot][langboot]           |      -- |         500 |
-| [Drachenschiff][drachenschiff] |      -- |  1&nbsp;000 |
-| [Karavelle][karavelle]         |      -- |  3&nbsp;000 |
-| [Trireme][trireme-de-id]       |      -- |  2&nbsp;000 |
-| [Galeone][galeone]             |      -- | 20&nbsp;000 |
+|                                   | Gewicht |   Kapazität |
+|-----------------------------------|--------:|------------:|
+| Trolle                            |      20 |        10,8 |
+| Goblins                           |       6 |         4,4 |
+| alle anderen Spielerrassen        |      10 |         5,4 |
+| Pferd                             |      50 |          20 |
+| Wagen                             |      40 |         100 |
+| [Boot][boat-de-id]                |      -- |          50 |
+| [Langboot][longboat-de-id]        |      -- |         500 |
+| [Drachenschiff][dragonship-de-id] |      -- |  1&nbsp;000 |
+| [Karavelle][caravel-de-id]        |      -- |  3&nbsp;000 |
+| [Trireme][trireme-de-id]          |      -- |  2&nbsp;000 |
+| [Galeone][galleon-de-id]          |      -- | 20&nbsp;000 |
 
 </div>
 

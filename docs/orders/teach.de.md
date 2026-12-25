@@ -6,7 +6,7 @@
 
 # `LEHRE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*  
+*[Langer Befehl][short-and-long-orders-de-id].*  
 
 **`LEHRE`**` `*`einheit-nr`*`[`*`einheit-nr`*`]...`  
 

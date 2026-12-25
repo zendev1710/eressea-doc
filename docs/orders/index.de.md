@@ -81,6 +81,8 @@ Solltest du einmal keine Befehle einschicken, werden die Befehle der Zugvorlage 
 Auch wenn du nur für einen Teil deiner Einheiten Befehle einsendest, werden für die restlichen Einheiten die Befehle der Zugvorlage ausgeführt.  
 Sollte deine Auswertung keine Zugvorlage (mit der Endung `.txt`) enthalten, kannst du sie mit dem Befehl [`OPTION ZUGVORLAGE`][cmd-option-de-id] wieder einschalten.  
 
+[](){ #short-and-long-orders-de-id }
+
 ## Kurze und lange Befehle
 
 Es gibt in Eressea kurze und lange Befehle.

@@ -6,7 +6,7 @@
 
 # `PFLANZE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*  
+*[Langer Befehl][short-and-long-orders-de-id].*  
 
 **`PFLANZE`**`[`*`anzahl`*`] KRÄUTER`  
 **`PFLANZE`**`[`*`anzahl`*`] BÄUME`  
@@ -17,7 +17,7 @@ Um in einer leer gepflückten oder verwüsteten Region wieder frisches Grün spr
 
 Für `PFLANZE KRÄUTER` braucht man mindestens [Kräuterkunde][skill-herbalism-de-id] 6.  
 Die Einheit versucht die angegebene Anzahl an Kräutern zu pflanzen, maximal jedoch pro Talentstufe ein Kraut;  
-sie benötigt dazu die passende Anzahl Kräuter des entsprechenden Typs sowie eine Phiole [Wasser des Lebens][wasser-des-lebens] (für egal wie viele Kräuter).  
+sie benötigt dazu die passende Anzahl Kräuter des entsprechenden Typs sowie eine Phiole [Wasser des Lebens][potions-water-of-life-de-id] (für egal wie viele Kräuter).  
 Es können dadurch keine Kräutertypen gewechselt werden, es wird immer versucht, das in der Region heimische Kraut zu pflanzen.
 
 In der Region vermehren sich neu gepflanzten Kräuter dann sehr schnell (außer im Winter), wenn man sie einige Wochen in Ruhe lässt.  

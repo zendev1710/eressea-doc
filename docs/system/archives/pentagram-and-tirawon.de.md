@@ -15,7 +15,7 @@ Die Heere bestanden hauptsächlich aus Elfen, Zwergen und Halblingen (zusammen �
 Das größte Einzelheer bestehend aus 32554 Elfen stellten die Garan-Elfen die praktisch alle mit Elfenbögen bewaffnet waren, sicherlich ein entscheidender Faktor für den Sieg Tirawons.  
 Erwähnenswert sind auch die fast 6000 Dämonen, die auf der Seite Tirawons kämpften, kein einziger von ihnen fiel im Kampf.
 
-Einmalig ist wohl die Tatsache, dass sich [Igjarjuk][igjarjuk-de-id] persönlich -- als [Untoter Wyrm][drachen] auferstanden -- herabließ, das Pentagramm zu unterstützen.  
+Einmalig ist wohl die Tatsache, dass sich [Igjarjuk][igjarjuk-de-id] persönlich -- als [Untoter Wyrm][known-dragons-de-id] auferstanden -- herabließ, das Pentagramm zu unterstützen.  
 Die Ströme von Blut, die ihm dafür versprochen wurden, sind geflossen.  
 Vielleicht nicht ganz so, wie sich das Pentagramm das erhofft hatte.  
 Letzten Endes konnte aber selbst Igjarjuk das Blatt nicht wenden.  

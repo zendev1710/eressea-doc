@@ -6,7 +6,7 @@
 
 # `MACHE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*
+*[Langer Befehl][short-and-long-orders-de-id].*
 
 **`MACHE`**`[`*`anzahl`*`]`*`gegenstand`*  
 **`MACHE`**`[`*`anzahl`*`] KRÄUTER`  
@@ -69,7 +69,7 @@ Nach diesem Befehl werden die Befehle für die neue Einheit angegeben, bis der B
 Die neue Einheit muss allerdings noch Mitglieder bekommen, sonst wird sie stillschweigend am Ende der Runde wieder gelöscht! Sie muss also rekrutieren oder Personen übergeben bekommen.
 Wenn die neue Einheit Mitglieder neu rekrutieren soll, muss sie auch genug Geld dafür erhalten.
 Erhält sie das nicht, wird die Einheit niemanden rekrutieren können und am Ende der Woche stillschweigend entfernt werden.
-Bekommt die Einheit Geld, rekrutiert aber keine Mitglieder, löst sie sich ebenfalls auf und das Geld fällt [wieder einer Einheit der eigenen Partei zu][auflosung-von-einheiten].
+Bekommt die Einheit Geld, rekrutiert aber keine Mitglieder, löst sie sich ebenfalls auf und das Geld fällt [wieder einer Einheit der eigenen Partei zu][dissolving-units-de-id].
 
 ```text
 EINHEIT 17;       Kämpfer [15,700$]
@@ -114,8 +114,8 @@ Sowohl bei Gebäuden als auch bei Schiffen kannst du mit *stufen* angeben, wie v
 ## Straßen
 
 Um in einer Region das Durchreisen durch Straßen und Brücken zu erleichtern, verwendest du `MACHE STRASSE`*`richtung`*.
-Um [Straßen][roads-de-id] zu bauen, braucht die Einheit das Talent [Straßenbau][straenbau] und [Steine][stein].
-In Gletschern benötigt sie dazu vorher einen [Tunnel][buildings-tunnel-de-id], in Wüsten eine [Karawanserei][karawanserei] und in Sümpfen einen [Damm][damm].
+Um [Straßen][roads-de-id] zu bauen, braucht die Einheit das Talent [Straßenbau][skill-roadwork-de-id] und [Steine][stone-de-id].
+In Gletschern benötigt sie dazu vorher einen [Tunnel][buildings-tunnel-de-id], in Wüsten eine [Karawanserei][buildings-caravanserai-de-id] und in Sümpfen einen [Damm][buildings-dam-de-id].
 Pro Talentpunkt Straßenbau wird ein Stein verbaut.
 Für jede gewünschte Richtung werden zwischen 50 und 250 Steine benötigt, abhängig von den [Geländearten][terrain-types-de-id].
 Straßen funktionieren nur wenn sie vollständig sind.

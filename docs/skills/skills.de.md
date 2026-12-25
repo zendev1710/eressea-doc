@@ -21,6 +21,8 @@ Für die meisten Belange ist der Talentwert entscheidend, der im Report angezeig
 Er schließt Rassenboni, Regionsboni und Dinge wie Hunger oder Magie ein, die den Talentwert verändern.  
 Manchmal wird aber auch der "rohe" Talentwert ohne Boni benötigt, vor allem um die Lernkosten von Magie und die Lernzeiten zu berechnen.
 
+[](){ #learn-skills-de-id }
+
 ## Talente erlernen
 
 Eine weitere Talentstufe zu erreichen, wird von Stufe zu Stufe schwieriger.  
@@ -34,14 +36,14 @@ Diese Extremwerte kommen weniger häufig vor als die durchschnittliche Dauer.
 ## Fortschritt durch Anwendung
 
 **Beispiele:** Das Aufsteigen von Stufe 3 nach Stufe 4 dauert im Schnitt 4 Wochen, jedoch manchmal nur eine Woche und manchmal bis zu 7 Wochen.  
-Eine [Zwergeneinheit][zwerge] mit Bergbau 3 im Report hat "roh" eigentlich Stufe 1, da Zwerge auf Bergbau einen Modifikator von +2 haben.  
+Eine [Zwergeneinheit][dwarves-de-id] mit Bergbau 3 im Report hat "roh" eigentlich Stufe 1, da Zwerge auf Bergbau einen Modifikator von +2 haben.  
 Sie benötigt für den Aufstieg im Talent Bergbau von Stufe 3 nach Stufe 4 im Schnitt zwei Wochen.
 
 Um die Zeit herabzusetzen, die eine Einheit zum Erlernen eines Talentes benötigt, kann eine zweite Einheit, die besser ist, die erste Einheit das Talent [lehren][cmd-teach-de-id].  
 Diese lehrende Einheit muss eine Talentstufe haben, die um mindestens 2 größer ist als die Talentstufe der Schüler.  
 Damit lernt die gelehrte Einheit doppelt so schnell, als wenn sie versucht, ein Talent auf eigene Faust zu verbessern.  
 Die lehrende Einheit lernt jedoch gar nicht.  
-Ein Lernen in einer [Akademie][akademie] bringt einen weiteren Zeitvorteil.
+Ein Lernen in einer [Akademie][buildings-academy-de-id] bringt einen weiteren Zeitvorteil.
 
 Eine Lehrperson kann maximal 10 Schüler lehren.  
 Hat die "Schüler-Einheit" mehr Personen, als die Lehreinheit lehren kann, so wird dies trotzdem anteilig auf die Zeit, die neue Stufe zu erreichen, angerechnet.  
@@ -76,12 +78,14 @@ Spionage zu erlernen kostet 100 Silber pro Person und Runde, Alchemie, Kräuterk
 Das Erlernen von Magie kostet auf hohen Stufen leicht mehrere Tausend Silber (siehe [Tabelle][magie-de-id]).  
 Die Einheit, welche eines dieser Talente lernt, muss dieses Silber bei sich tragen.  
 Dabei ist es für die Kosten unerheblich, ob die Einheit gelehrt wird oder nicht.  
-Befindet sich die Einheit in einer [Akademie][akademie], verdoppeln sich die Lernkosten teurer Talente.  
+Befindet sich die Einheit in einer [Akademie][buildings-academy-de-id], verdoppeln sich die Lernkosten teurer Talente.  
 
 Wenn der lernenden Einheit zum Zeitpunkt des Bezahlens nicht der volle Betrag des Geldes zur Verfügung steht, lernt sie anteilig je nach vorhandener Geldmenge, das heißt, wenn sie beispielsweise nur 500 von 550 Silber hat, sinkt ihre Lerngeschwindigkeit um etwa 10&nbsp;%.
 
 In seltenen Fällen will eine Einheit ein Talent auch wieder loswerden.  
 Dies ist mit dem Befehl [`VERGISS`][cmd-forget-de-id] möglich.
+
+[](){ #mixing-skills-de-id }
 
 ## Mischen von Talenten
 
@@ -151,6 +155,8 @@ Reiten ist zudem auch im [Kampf][kriegstabellen] nützlich.
 ### Magie
 
 [Magie][magie-de-id] ist ein Talent mit besonders großen Auswirkungen und beansprucht ein Kapitel für sich.
+
+[](){ #combat-skills-de-id }
 
 ### Kampftalente
 

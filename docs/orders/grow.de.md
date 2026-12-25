@@ -6,13 +6,13 @@
 
 # `ZÜCHTE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*  
+*[Langer Befehl][short-and-long-orders-de-id].*  
 
 **`ZÜCHTE`**`PFERDE`  
 
-**`ZÜCHTE`** ist ein langer Befehl, mit dem Einheiten in einer [Pferdezucht][pferdezucht] Pferde züchten oder versuchen, in einer Region neue Kräuter zu pflanzen.
+**`ZÜCHTE`** ist ein langer Befehl, mit dem Einheiten in einer [Pferdezucht][buildings-stable-de-id] Pferde züchten oder versuchen, in einer Region neue Kräuter zu pflanzen.
 
-Mit `ZÜCHTE PFERDE` kann pro Person und Talentstufe [Pferdedressur][pferdedressur] ein Pferd mit einer Wahrscheinlichkeit von \[Pferdedressur\]&nbsp;% entstehen.
+Mit `ZÜCHTE PFERDE` kann pro Person und Talentstufe [Pferdedressur][skill-taming-de-id] ein Pferd mit einer Wahrscheinlichkeit von \[Pferdedressur\]&nbsp;% entstehen.
 3 Personen mit Pferdedressur 5 hätten also 3 x 5 = 15 Versuche zu je 5&nbsp;%, ein Pferd dazuzubekommen.
 
 Man braucht mindestens zwei Pferde in der Pferdezucht, um Pferde züchten zu können. Außerdem muss pro "Zuchtchance" jeweils ein Pferd vorhanden sein (in obigem Beispiel also 15 Pferde). Diese Pferde muss die Einheit selber haben, der Materialpool wird hier nicht genutzt.

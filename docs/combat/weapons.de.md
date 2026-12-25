@@ -8,7 +8,7 @@ alias: waffen
 # Waffen
 
 Auf dieser Seite sind die Eigenschaften einzelner Waffen aufgeführt.  
-Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in der [Waffentabelle][waffeneigenschaften].
+Die Berechnungsregeln stehen unter [Krieg][war-de-id], die aggregierten Werte in der [Waffentabelle][weapons-summary-table-de-id].
 
 [](){ #weapons-melee-de-id }
 

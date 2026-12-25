@@ -75,14 +75,14 @@ Schiffe - Reichweite, Kapazität, Talente
 
 <div class="sortable" markdown="1">
 
-| Typ                            | Reichweite |   Kapazität | Kapitän/Besatzung | Bautalent |    Bauholz |
-|--------------------------------|:----------:|------------:|------------------:|:---------:|-----------:|
-| [Boot][boot]                   |     2      |          50 |               1/2 |     1     |          5 |
-| [Langboot][langboot]           |     3      |         500 |              1/10 |     1     |         50 |
-| [Drachenschiff][drachenschiff] |   5[^1]    |  1&nbsp;000 |              2/50 |     2     |        100 |
-| [Karavelle][karavelle]         |     5      |  3&nbsp;000 |              3/30 |     3     |        250 |
-| [Trireme][trireme-de-id]       |     7      |  2&nbsp;000 |             4/120 |     4     |        200 |
-| [Galeone][galeone]             |     5      | 20&nbsp;000 |         5/250[^2] |     5     | 2&nbsp;000 |
+| Typ                               | Reichweite |   Kapazität | Kapitän/Besatzung | Bautalent |    Bauholz |
+|-----------------------------------|:----------:|------------:|------------------:|:---------:|-----------:|
+| [Boot][boat-de-id]                |     2      |          50 |               1/2 |     1     |          5 |
+| [Langboot][longboat-de-id]        |     3      |         500 |              1/10 |     1     |         50 |
+| [Drachenschiff][dragonship-de-id] |   5[^1]    |  1&nbsp;000 |              2/50 |     2     |        100 |
+| [Karavelle][caravel-de-id]        |     5      |  3&nbsp;000 |              3/30 |     3     |        250 |
+| [Trireme][trireme-de-id]          |     7      |  2&nbsp;000 |             4/120 |     4     |        200 |
+| [Galeone][galleon-de-id]          |     5      | 20&nbsp;000 |         5/250[^2] |     5     | 2&nbsp;000 |
 
 </div>
 

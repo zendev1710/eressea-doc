@@ -20,14 +20,14 @@ Diese Informationen sind jedoch oft nur vage und in der Regel musst du die Wirku
 Einige Gegenstände, die bisher im Parteipool abgelegt wurden:
 
 - [Adamantium][adamantium-de-id] (in Runde 574)
-- [Adamantiumrüstung][adamantiumrustung] (in Runde 574)
+- [Adamantiumrüstung][adamantium-plate-de-id] (in Runde 574)
 - [Geburtstagstorte][geburtstagstorte] (in Runde 487, 20. August 2006, 10 Jahre Eressea)
 - [Sonnensegel][sonnensegel] (in Runde 407, Weihnachten 2004)
 - [Sternenstaub][sternenstaub] (in Runde 454, Weihnachten 2005)
 - [Weihnachtsbaum][weihnachtsbaum] (in Runde 503, Weihnachten 2006)
 - [Muschel][muschel] (erhalten Völker, die erstmalig Muschelplateau erreichen, 11. Dezember 2005)
 
-Nicht zu verwechseln ist der Parteipool mit dem [Materialpool][materialpool] und dem [Silberpool][der-silberpool], die virtuell alle Einheitsgegenstände bzw. Silber einer Partei in einer Region enthalten.
+Nicht zu verwechseln ist der Parteipool mit dem [Materialpool][materialpool] und dem [Silberpool][the-silver-pool-de-id], die virtuell alle Einheitsgegenstände bzw. Silber einer Partei in einer Region enthalten.
 
 Weiterlesen: [Geld][geld].
 

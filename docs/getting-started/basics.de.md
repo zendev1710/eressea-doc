@@ -14,7 +14,7 @@ Die folgenden grundlegenden Dinge sollte jeder Spieler verstehen.
 
 Es gibt jede Woche zwei Reporte, in denen die selben Daten stehen.
 Der normale Report (NR) ist eine Textdatei die mit jedem Editor gelesen werden kann.
-Der Computerreport (CR) ist eine Datei, die von Tools wie [Magellan][magellan-id] und [CSMap][csmap-id] verstanden wird.
+Der Computerreport (CR) ist eine Datei, die von Tools wie [Magellan][magellan-de-id] und [CSMap][csmap-de-id] verstanden wird.
 
 Wir empfehlen Anfängern, ihre ersten Züge mit dem Normalreport und einem Texteditor zu machen.
 Die ersten Befehle sind selten mehr als ein Dutzend Zeilen, und man braucht kein Tool wie Magellan zur Erstellung.
@@ -22,7 +22,7 @@ Im Gegenteil, weil diese Tools für das Management großer Parteien mit hunderte
 
 ## Lange und Kurze Befehle
 
-Einheiten können nur eine lange [Aktion][kurze-und-lange-befehle] Aktion pro Woche ausführen, aber beliebig viele kurze.
+Einheiten können nur eine lange [Aktion][short-and-long-orders-de-id] Aktion pro Woche ausführen, aber beliebig viele kurze.
 
 !!! warning "Achtung"
     Kampf kann eine lange Aktion, selbst wenn man nicht selber attackiert hat.

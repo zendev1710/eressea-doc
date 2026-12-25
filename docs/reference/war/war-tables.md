@@ -9,6 +9,8 @@ alias: war-tables
 
 Aggregate combat values only. Rules and formulas are in [War][war-id].
 
+[](){ #weapons-summary-table-id }
+
 ## Weapons - Summary table
 
 <div class="sortable" markdown="1">
@@ -95,6 +97,8 @@ Aggregate combat values only. Rules and formulas are in [War][war-id].
 | Very strong      | > 200% HP |
 
 </div>
+
+[](){ #armour-summary-table-id }
 
 ## Armour - Summary table
 

@@ -242,9 +242,9 @@ alias: draigzauber
 :   Diese Elementarbeschwörung ruft einen Feuerteufel herbei, ein Wesen aus den tiefsten Niederungen der Flammenhöllen.  
     Der Feuerteufel wird sich begierig auf die Wälder der Region stürzen und sie in Flammen setzen.  
 
-|     Komponenten     | Stufe |  Art   | Rang | Schiff |            Fern.             |
-|:-------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
-| 50 aura, 1 [öl][ol] |  10   | Normal |  5   |        | :material-check:{ .success } |
+|        Komponenten         | Stufe |  Art   | Rang | Schiff |            Fern.             |
+|:--------------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
+| 50 aura, 1 [öl][oil-de-id] |   10  | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] Feuerteufel`  
 
@@ -264,7 +264,7 @@ alias: draigzauber
 
 ### Drachenruf
 
-:   Mit diesem dunklen Ritual erzeugt der Magier einen Köder, der für [Drachen][drachen] einfach unwiderstehlich riecht.  
+:   Mit diesem dunklen Ritual erzeugt der Magier einen Köder, der für [Drachen][known-dragons-de-id] einfach unwiderstehlich riecht.  
     Ob die Drachen aus der Umgebung oder aus der Sphäre des Chaos stammen, konnte noch nicht erforscht werden.  
     Es soll beides bereits vorgekommen sein.  
     Der Köder hält etwa 6 Wochen, muss aber in einem drachengenehmen Terrain platziert werden.  
@@ -306,9 +306,9 @@ alias: draigzauber
 :   'Und so reibe das Blut eines wilden Kämpfers in den Stahl der Klinge und beginne die Anrufung der Sphären des Chaos.  
     Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der ihren senden, das Schwert mit seiner Macht zu beseelen...'  
 
-|                                     Komponenten                                     | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:-----------------------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 100 aura, 1 [berserkerblut][berserkerblut], 1 [schwert][schwert], 1 permanente aura |  12   | Normal |  5   | :material-check:{ .success } |       |
+|                                               Komponenten                                                | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:--------------------------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 100 aura, 1 [berserkerblut][potions-berserkers-blood-de-id], 1 [schwert][sword-de-id], 1 permanente aura |   12  | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Flammenschwert'`  
 

@@ -5,6 +5,8 @@ alias: verhaltenskodex
 
 # Verhaltenskodex
 
+[](){ #registration-de-id }
+
 ## Anmeldung
 
 Unter dem folgenden [diesen Link] kann man sich wieder für Eressea anmelden, bzw. für kommende Partien Eressea vormerken lassen.
@@ -25,7 +27,7 @@ Es liegt alleine im Ermessen der Spielleitung, betroffenen Spielern Ersatz, z.B.
 Gerade kleinere Fehler betreffen oftmals viele Parteien, so dass es sich im Großen und Ganzen von alleine ausgleicht.
 
 Alle Spielenden sind angehalten, auftretende Fehler der Spielleitung zu melden, auch und besonders dann, wenn sie davon Vorteile haben.  
-Dazu eignet sich am best ein [Bugreport][bugreport] auf [Mantis] mit dem betreffenden Ausschnitt des Reports und einer Erklärung.
+Dazu eignet sich am best ein [Bugreport][bug-report-de-id] auf [Mantis] mit dem betreffenden Ausschnitt des Reports und einer Erklärung.
 
 ## Bugreport
 
@@ -56,6 +58,8 @@ Behobene Bugs werden in der Regel nicht mehr sofort in die aktuelle Serverversio
 Der neue Code wird zunächst getestet und dann einmal im Quartal nach vorheriger Ankündigung ausgerollt.  
 Dies dient der Stabilität der Auswertung.  
 Wenn ein Bug in Mantis also als "behoben" markiert wurde, bedeutet es *nicht* automatisch, dass der Fehler in der nächsten Auswertung nicht mehr vorkommt.
+
+[](){ #cheating-de-id }
 
 ## Schummeln
 
@@ -112,7 +116,7 @@ Seid nett zueinander.
 Auch euer ärgster Feind im Spiel ist sicherlich ein netter Mensch und verdient es nicht, mit Werbe-Mails, "Igitt-Bildern" und anderen Dingen bombardiert zu werden.  
 **Unsoziales Verhalten führt zum Ausschluss vom Spiel.**
 
-Weiterlesen: [Anfängertipps][anfangertipps-id].
+Weiterlesen: [Anfängertipps][beginner-tips-de-id].
 
 <!-- From [https://wiki.eressea.de/index.php?title=Hinweise&oldid=13366] -->
 

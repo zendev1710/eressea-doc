@@ -253,9 +253,9 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
     Und er wird gar sicherlich von seiner besten Fähigkeit einige Tage bis hin zu den Studien zweier Wochen vergessen haben.  
     Noch ein Wort der Warnung: dieses ist sehr aufwendig, und so Ihr noch weitere Zauber in der selben Woche wirken wollt, so werden sie Euch schwerer fallen.'  
 
-|                         Komponenten                          | Stufe |  Art   | Rang | Schiff | Fern. |
-|:------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
-| 28 aura, 3 [knotiger saugwurz][knotiger-saugwurz], 50 silber |   7   | Normal |  5   |        |       |
+|                           Komponenten                           | Stufe |  Art   | Rang | Schiff | Fern. |
+|:---------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
+| 28 aura, 3 [knotiger saugwurz][herbs-knotroot-de-id], 50 silber |   7   | Normal |  5   |        |       |
 
 `ZAUBERE 'Schaler Wein' <Einheit-Nr>`  
 

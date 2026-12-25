@@ -23,7 +23,7 @@ Zusammen mit einer Armbrust: kämpfen. Mit Talent Steuereintreiben: Steuern eint
 
 ## Ausdauer
 
-Mit Ausdauer kann eine Einheit im Kampf mehr Trefferpunkte einstecken (siehe [Tabelle][table-endurance-fr-id]).
+Mit Ausdauer kann eine Einheit im Kampf mehr Trefferpunkte einstecken (siehe [Tabelle][table-endurance-de-id]).
 
 ## Bergbau
 
@@ -39,9 +39,11 @@ Zusammen mit einem Bogen: kämpfen. Mit Talent Steuereintreiben: Steuern eintrei
 
 Mit diesem Talent können [Gebäude und Burgen][buildings-de-id] gebaut werden.
 
+[](){ #skill-trade-de-id }
+
 ## Handeln
 
-In Regionen mit einer Burg: Luxusgüter kaufen und verkaufen. Pro Person und Talentstufe können 10 Güter gehandelt werden (siehe [Handel][handel] und [`KAUFE`][cmd-buy-de-id]).
+In Regionen mit einer Burg: Luxusgüter kaufen und verkaufen. Pro Person und Talentstufe können 10 Güter gehandelt werden (siehe [Handel][silver-trade-de-id] und [`KAUFE`][cmd-buy-de-id]).
 
 ## Hiebwaffen
 
@@ -49,7 +51,7 @@ Zusammen mit einer Hiebwaffe: kämpfen. Mit Talent Steuereintreiben: Steuern ein
 
 ## Holzfällen
 
-Bäume und Mallorn fällen (siehe [Rohstoffe][tief-im-wald]).
+Bäume und Mallorn fällen (siehe [Rohstoffe][deep-in-the-forest-de-id]).
 
 ## Katapultbedienung
 
@@ -68,16 +70,18 @@ Trotz hoher Talentwerte kann man durchaus wenige oder gar keine Kräuter finden.
 Damit kann man Kampfzauber und andere Zaubersprüche verwenden.  
 Das Lernen von Magie kostet abhängig von der Stufe [Silber][magie-de-id].
 
+[](){ #skill-taming-de-id }
+
 ## Pferdedressur
 
-Das Talent wird benötigt um an [Pferde][pferd-und-wagen] zu gelangen. Man kann es auf zwei Arten anwenden:
+Das Talent wird benötigt um an [Pferde][horse-and-carriage-de-id] zu gelangen. Man kann es auf zwei Arten anwenden:
 
 - Mit [`MACHE`][cmd-make-de-id][`MACHE SAMEN`][cmd-make-de-id] `[`*`anzahl`*`] Pferd` fängt man Pferde aus der Region und zwar 1 Pferd pro Person und Talentstufe Pferdedressur. Natürlich maximal soviele Pferde wie in der Region sind.
-- Mit [`ZÜCHTE PFERDE`][cmd-group-de-id] kann man aus bestehenden Pferden neue züchten, dazu muss man sich jedoch in einer [Pferdezucht][pferdezucht] befinden.
+- Mit [`ZÜCHTE PFERDE`][cmd-group-de-id] kann man aus bestehenden Pferden neue züchten, dazu muss man sich jedoch in einer [Pferdezucht][buildings-stable-de-id] befinden.
 
 ## Reiten
 
-Zusammen mit einem [Pferd][pferd-und-wagen]: Ab Reiten 1 schnellere Bewegung, ab Reiten 2 Pferdebonus im Kampf.  
+Zusammen mit einem [Pferd][horse-and-carriage-de-id]: Ab Reiten 1 schnellere Bewegung, ab Reiten 2 Pferdebonus im Kampf.  
 Pro Person und Talentstufe vier Pferde (und ein weiteres pro Person) zu Fuß oder zwei Pferde reitend.
 
 ## Rüstungsbau
@@ -108,7 +112,7 @@ Zusammen mit einer Stangenwaffe: kämpfen. Mit Talent Steuereintreiben: Steuern 
 
 Steine und Katapultmunition (ab Talentstufe 3) produzieren. Pro Person und Talentstufe kann ein Stein gemacht werden.
 
-Man beachte, dass die Vorkommen pro Stufe begrenzt sind (siehe [Rohstoffe][vom-bergbau]).  
+Man beachte, dass die Vorkommen pro Stufe begrenzt sind (siehe [Rohstoffe][about-mining-de-id]).  
 Man sieht immer nur, wie viele Steine auf der obersten Schicht liegen.  
 Wenn bis zu einer Tiefe von (Talentstufe Steinbau \* 2) keine Steine mehr vorkommen, sieht man kein eventuelles Steinvorkommen.
 
@@ -120,6 +124,8 @@ Von den Bauern Steuern eintreiben. Pro Talentstufe und bewaffneter (und an diese
 
 Dieses Talent steigt nicht durch Anwendung, ebenso wenig das entsprechende Waffentalent.
 
+[](){ #skill-roadwork-de-id }
+
 ## Straßenbau
 
 Bau von Straßen aus Steinen. Pro Person und Talentstufe kann ein Stein verbaut werden (siehe [Straßen][roads-de-id]).
@@ -128,7 +134,7 @@ Bau von Straßen aus Steinen. Pro Person und Talentstufe kann ein Stein verbaut 
 
 ## [Taktik][tactics-de-id]
 
-Bei einem Kampf hat die Seite mit dem besten Taktiker einige Attacken frei (siehe [Musterung][die-musterung-der-einheiten]). Lernen kostet 200 Silber pro Person.
+Bei einem Kampf hat die Seite mit dem besten Taktiker einige Attacken frei (siehe [Musterung][to-arms-de-id]). Lernen kostet 200 Silber pro Person.
 
 [](){ #skill-stealth-de-id }
 
@@ -152,6 +158,8 @@ Spielerrassen können dieses Talent nicht lernen. Es ist nur für Monster und an
 ## Wagenbau
 
 Bau von Wagen und Katapulten aus Holz. Pro Person und Talentstufe kann aus 5 Holz ein Wagen gebaut werden, Katapulte benötigen Wagenbau 5 und 10 Holz.
+
+[](){ #skill-perception-de-id }
 
 ## Wahrnehmung
 

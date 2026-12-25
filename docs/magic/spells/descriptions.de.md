@@ -326,7 +326,7 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
 
 ### Drachenruf
 
-:   Mit diesem dunklen Ritual erzeugt der Magier einen Köder, der für [Drachen][drachen] einfach unwiderstehlich riecht.  
+:   Mit diesem dunklen Ritual erzeugt der Magier einen Köder, der für [Drachen][known-dragons-de-id] einfach unwiderstehlich riecht.  
     Ob die Drachen aus der Umgebung oder aus der Sphäre des Chaos stammen, konnte noch nicht erforscht werden.  
     Es soll beides bereits vorgekommen sein.  
     Der Köder hält etwa 6 Wochen, muss aber in einem drachengenehmen Terrain platziert werden.  
@@ -373,9 +373,9 @@ Auch kann sie nur das erzählen, was sie selber sehen könnte.
     Jeder Golem hat jede Runde eine Chance von 15 Prozent zu Staub zu zerfallen.  
     Gibt man den Golems den Befehl MACHE SCHWERT/BIHÄNDER oder MACHE SCHILD/KETTENHEMD/PLATTENPANZER, so werden pro Golem 4 Eisenbarren verbaut und der Golem löst sich auf.  
 
-| Mag. |                              Komponenten                               | Stufe |  Art   | Rang | Schiff | Fern. |
-|:----:|:----------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
-|  G   | 2 x T aura, T [eisen][eisen], 1 [wasser des lebens][wasser-des-lebens] |   2   | Normal |  4   |        |       |
+| Mag. |                                      Komponenten                                      | Stufe |  Art   | Rang | Schiff | Fern. |
+|:----:|:-------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
+|  G   | 2 x T aura, T [eisen][iron-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   2   | Normal |  4   |        |       |
 
 `ZAUBERE [STUFE n] 'Erschaffe Eisengolems'`  
 
@@ -392,9 +392,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
     Jeder Golem hat jede Runde eine Chance von 10 Prozent zu Staub zu zerfallen.  
     Gibt man den Golems die Befehle MACHE BURG oder MACHE STRASSE, so werden pro Golem 4 Steine verbaut und der Golem löst sich auf.  
 
-| Mag. |                               Komponenten                               | Stufe |  Art   | Rang | Schiff | Fern. |
-|:----:|:-----------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
-|  G   | 2 x T aura, T [steine][stein], 1 [wasser des lebens][wasser-des-lebens] |   1   | Normal |  4   |        |       |
+| Mag. |                                       Komponenten                                       | Stufe |  Art   | Rang | Schiff | Fern. |
+|:----:|:---------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
+|  G   | 2 x T aura, T [steine][stone-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   1   | Normal |  4   |        |       |
 
 `ZAUBERE [STUFE n] 'Erschaffe Steingolems'`  
 
@@ -421,9 +421,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der ihren senden, das Schwert mit seiner Macht zu beseelen..."
 </div>
 
-| Mag. |                                     Komponenten                                     | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:-----------------------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-|  D   | 100 aura, 1 [berserkerblut][berserkerblut], 1 [schwert][schwert], 1 permanente aura |  12   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                                               Komponenten                                                | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:--------------------------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+|  D   | 100 aura, 1 [berserkerblut][potions-berserkers-blood-de-id], 1 [schwert][sword-de-id], 1 permanente aura |   12  | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe ein Flammenschwert'`  
 
@@ -517,9 +517,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 :   Der Druide nehme etwas präpariertes Leder, welches er in einem großen Ritual der Reinigung von allen unreinen Geistern befreie, und binde dann einige kleine Geister der Luft und des Wassers in das Material.  
     Aus dem so vorbereiteten Leder fertige er nun ein kleines Beutelchen, welches in ihm aufbewahrte Kräuter besser zu konservieren vermag.  
 
-| Mag. |                             Komponenten                              | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:--------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-|  G   | 30 aura, 1 permanente aura, 1 [wasser des lebens][wasser-des-lebens] |   5   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                                  Komponenten                                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:------------------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+|  G   | 30 aura, 1 permanente aura, 1 [wasser des lebens][potions-water-of-life-de-id] |   5   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen magischen Kräuterbeutel'`  
 
@@ -558,9 +558,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 :   Diese Elementarbeschwörung ruft einen Feuerteufel herbei, ein Wesen aus den tiefsten Niederungen der Flammenhöllen.  
     Der Feuerteufel wird sich begierig auf die Wälder der Region stürzen und sie in Flammen setzen.  
 
-| Mag. |     Komponenten     | Stufe |  Art   | Rang | Schiff |            Fern.             |
-|:----:|:-------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
-|  D   | 50 aura, 1 [öl][ol] |  10   | Normal |  5   |        | :material-check:{ .success } |
+| Mag. |        Komponenten         | Stufe |  Art   | Rang | Schiff |            Fern.             |
+|:----:|:--------------------------:|:-----:|:------:|:----:|:------:|:----------------------------:|
+|  D   | 50 aura, 1 [öl][oil-de-id] |   10  | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] Feuerteufel`  
 
@@ -868,9 +868,9 @@ Und hast du alles zu ihrem Wohlgefallen getan, so werden sie einen niederen der 
 
 :   Wo sonst aus einem Stecken nur ein Baum sprießen konnte, so treibt nun jeder Ast Wurzeln.  
 
-| Mag. |                             Komponenten                              | Stufe |  Art   | Rang | Schiff | Fern.                        |
-|:----:|:--------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
-|  G   | 4 x T aura, T [holz][holz], 1 [wasser des lebens][wasser-des-lebens] |   2   | Normal |  5   |        | :material-check:{ .success } |
+| Mag. |                                     Komponenten                                      | Stufe |  Art   | Rang | Schiff | Fern.                        |
+|:----:|:------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
+|  G   | 4 x T aura, T [holz][wood-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   2   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] [STUFE n] Hainzauber`  
 
@@ -1084,9 +1084,9 @@ Aus 'Wanderungen' von Firudin dem Weisen.
     Damit kann dann auch Land überquert werden.  
     Für die Farbe der Runen muss eine spezielle Tinte aus einem Windbeutel und einem Schneekristall angerührt werden.  
 
-| Mag. |                       Komponenten                       | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:----:|:-------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:------|
-|  T   | 10 aura, 1 [gousse], 1 [schneekristall][schneekristall] |   6   | Normal |  5   | :material-check:{ .success } |       |
+| Mag. |                              Komponenten                               | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:----:|:----------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:------|
+|  T   | 10 aura, 1 [gousse], 1 [schneekristall][herbs-snowcrystal-petal-de-id] |   6   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE Luftschiff <Schiff-Nr>`  
 
@@ -1140,9 +1140,9 @@ Aus 'Wanderungen' von Firudin dem Weisen.
     Selbst Sümpfe und Gletscher können so verzaubert werden.  
     Je mehr Kraft der Magier in den Bann legt, desto länger bleibt die Straße bestehen.  
 
-| Mag. |               Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern.                        |
-|:----:|:----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----------------------------|
-|  G   | T aura, 1 [stein][stein], 1 [holz][holz] |   4   | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
+| Mag. |                     Komponenten                      | Stufe |  Art   | Rang |            Schiff            | Fern.                        |
+|:----:|:----------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----------------------------|
+|  G   | T aura, 1 [stein][stone-de-id], 1 [holz][wood-de-id] |   4   | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] [STUFE n] 'Magischer Pfad'`  
 
@@ -1420,9 +1420,9 @@ Aus 'Wanderungen' von Firudin dem Weisen.
     Und er wird gar sicherlich von seiner besten Fähigkeit einige Tage bis hin zu den Studien zweier Wochen vergessen haben.  
     Noch ein Wort der Warnung: dieses ist sehr aufwendig, und so Ihr noch weitere Zauber in der selben Woche wirken wollt, so werden sie Euch schwerer fallen.'  
 
-| Mag. |                         Komponenten                          | Stufe |  Art   | Rang | Schiff | Fern. |
-|:----:|:------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:------|
-|  C   | 28 aura, 3 [knotiger saugwurz][knotiger-saugwurz], 50 silber |   7   | Normal |  5   |        |       |
+| Mag. |                           Komponenten                           | Stufe |  Art   | Rang | Schiff | Fern. |
+|:----:|:---------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:------|
+|  C   | 28 aura, 3 [knotiger saugwurz][herbs-knotroot-de-id], 50 silber |   7   | Normal |  5   |        |       |
 
 `ZAUBERE 'Schaler Wein' <Einheit-Nr>`  
 
@@ -1577,9 +1577,9 @@ Aus 'Wanderungen' von Firudin dem Weisen.
     Je Stufe des Zaubers werden ungefähr 50 Seelen ihre Ruhe finden.  
     Der Zauber vermag nicht, bereits wieder auferstandene lebende Tote zu erlösen, da deren Bindung an diese Welt zu stark ist.  
 
-| Mag. |                     Komponenten                      | Stufe |  Art   | Rang | Schiff | Fern. |
-|:----:|:----------------------------------------------------:|:-----:|:------:|:----:|:------:|:------|
-|  I   | 3 x T aura, 1 [wasser des lebens][wasser-des-lebens] |   2   | Normal |  5   |        |       |
+| Mag. |                          Komponenten                           | Stufe |  Art   | Rang | Schiff | Fern. |
+|:----:|:--------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:------|
+|  I   | 3 x T aura, 1 [wasser des lebens][potions-water-of-life-de-id] |   2   | Normal |  5   |        |       |
 
 `ZAUBERE [STUFE n] Seelenfrieden`  
 
@@ -1603,9 +1603,9 @@ Aus 'Wanderungen' von Firudin dem Weisen.
 :   Diese Ritual verstärkt die Wirkung des magischen Trankes um ein vielfaches.  
     Wo sonst aus einem Stecken nur ein Baum sprießen konnte, so treibt nun jeder Ast Wurzeln.  
 
-| Mag. |                                    Komponenten                                    | Stufe |  Art   | Rang | Schiff | Fern.                        |
-|:----:|:---------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
-|  G   | 6 x T aura, T [mallorns][mallorn-de-id], 1 [wasser des lebens][wasser-des-lebens] |   4   | Normal |  5   |        | :material-check:{ .success } |
+| Mag. |                                         Komponenten                                         | Stufe |  Art   | Rang | Schiff | Fern.                        |
+|:----:|:-------------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
+|  G   | 6 x T aura, T [mallorns][mallorn-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   4   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] [STUFE n] 'Segne Mallornstecken'`  
 

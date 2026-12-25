@@ -9,12 +9,12 @@
 **`BEWACHE`**`[NICHT]`  
 
 Einheiten können ihre Region bewachen.  
-Dazu muss die Einheit mit mindestens einer [Waffe][waffeneigenschaften] [bewaffnet][bewaffnet] sein und das passende Waffentalent haben.  
+Dazu muss die Einheit mit mindestens einer [Waffe][weapons-summary-table-de-id] [bewaffnet][bewaffnet] sein und das passende Waffentalent haben.  
 Ozeanregionen können nicht bewacht werden.
 
 Wenn eine Partei eine Region bewacht, gelten für Einheiten, die mit ihr nicht [alliiert][allianz] sind ([`HELFE BEWACHE`][cmd-help-de-id] oder [`KONTAKTIERE`][cmd-contact-de-id]), folgende Einschränkungen:
 
-- Sie können in dieser Region keine Steuern mehr eintreiben, Rohstoffe abbauen, [handel][handel] oder Bauern rekrutieren.
+- Sie können in dieser Region keine Steuern mehr eintreiben, Rohstoffe abbauen, [handel][silver-trade-de-id] oder Bauern rekrutieren.
 - Sie werden auf der Durchreise mit einer gewissen Wahrscheinlichkeit gestoppt.
 - Befinden sie sich auf einem Schiff, so können sie nicht [`ARBEITE`][cmd-work-de-id], [`UNTERHALTE`][cmd-entertain-de-id], [`ATTACKIERE`][cmd-attack-de-id] oder sofort über Land weiterziehen.  
   Um die Aktionen in der Folgewoche ausführen zu können, müssen sie das Schiff erst [`VERLASSE`][cmd-leave-de-id] haben.
@@ -27,7 +27,7 @@ Allerdings ist es nicht möglich, wenn die Unterhalter Einheit an Bord eines Sch
 Geben mehrere Parteien gleichzeitig oder nacheinander den BEWACHE-Befehl, so bewachen sie alle die Region.  
 Nur für Parteien, die mit *allen* bewachenden Parteien alliiert sind, gelten dann die obigen Einschränkungen nicht.
 
-Parteien, die mit *mindestens einer* bewachenden Partei alliiert sind, können trotz Kämpfen noch lange Befehle (evtl. mit den obigen Ausnahmen) ausführen (siehe [Kampfende][das-ende]).
+Parteien, die mit *mindestens einer* bewachenden Partei alliiert sind, können trotz Kämpfen noch lange Befehle (evtl. mit den obigen Ausnahmen) ausführen (siehe [Kampfende][end-of-battle-de-id]).
 
 In der Runde, in der der `BEWACHE`-Befehl gegeben wurde, gelten all diese Beschränkungen allerdings noch nicht, denn die bewachende Einheit muss erst einmal herausfinden, wo fremde Einheiten überall Silber eintreiben könnten etc.  
 Die bewachende Einheit wird sofort für alle anderen Einheiten in der Region sichtbar, egal wie hoch ihr Tarnungstalent ist.

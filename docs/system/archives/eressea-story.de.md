@@ -171,6 +171,8 @@ Irgendwann
 "Wir schreiben Die erste Woche des Monats Feldsegen, im 1. Jahr des zweiten Zeitalters". (Runde 184)  
 Mit diesen Worten beginnt am 8. April. 2000 das zweite Zeitalter. Einhergehend damit ist eine große Menge an umwälzenden Regeländerungen, die unter dem Oberbegriff Magiereform zusammengefasst werden. Dabei handelt es sich jedoch nicht ausschließlich um Änderungen, welche die Magie betreffen. Der weitaus größere Teil umfasst Rassen und Kampfregeln.
 
+[](){ #start-of-the-6th-world-de-id }
+
 ### Start der 6. Welt
 
 - Die Starteinheit jeder Rasse bekommt nun ein Startgeschenk mit auf den Weg.

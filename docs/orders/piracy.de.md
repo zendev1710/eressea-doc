@@ -6,7 +6,7 @@
 
 # `PIRATERIE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*  
+*[Langer Befehl][short-and-long-orders-de-id].*  
 
 **`PIRATERIE`**`[`*`partei-nr`*`[`*`partei-nr`*`...]]`  
 

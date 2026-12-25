@@ -6,7 +6,7 @@
 
 # `SPIONIERE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*  
+*[Langer Befehl][short-and-long-orders-de-id].*  
 
 **`SPIONIERE`**` `*`einheit-nr`*  
 

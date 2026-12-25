@@ -9,8 +9,7 @@ alias: kriegstabellen
 
 Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][war-de-id].
 
-<!-- bad anchor -->
-[](){ #tabelle-waffen-id }
+[](){ #weapons-summary-table-de-id }
 
 ## Waffeneigenschaften
 
@@ -50,13 +49,13 @@ Nur aggregierte Kampfwerte. Regeln und Formeln stehen unter [Krieg][war-de-id].
 [^3]: Besonderheiten je nach Rasse:
 
 - [Goblins][goblins-de-id] haben unbewaffnet nicht den Abzug von -2 auf Defensive
-- [Trolle][trolle] machen unbewaffnet mehr Schaden, können aber nicht zu Pferd kämpfen
-- [Orks][orks] kämpfen mit bestem Nahkampftalent -3
-- [Katzen][katzen] bekommen ihren üblichen Bonus, haben also unbewaffnet -1 auf Defensive
+- [Trolle][trolls-de-id] machen unbewaffnet mehr Schaden, können aber nicht zu Pferd kämpfen
+- [Orks][orcs-de-id] kämpfen mit bestem Nahkampftalent -3
+- [Katzen][cats-de-id] bekommen ihren üblichen Bonus, haben also unbewaffnet -1 auf Defensive
 - Manche Rassen (i.A. nur Monster und [Vertraute][vertraute]) können das Talent *Unbewaffneter Kampf* lernen und haben dann keinen Abzug, wenn sie ohne Waffe kämpfen
 
 *Legende:* `d` = Würfel (`1d11+1` = 2 bis 12 Schadenspunkte). `⌀` ist der Durchschnittsschaden.  
-`OB`/`DB` sind Offensiv-/Defensivbonus. Der Schaden zu Pferd gilt nur mit dem [Pferdebonus][boni-und-mali].  
+`OB`/`DB` sind Offensiv-/Defensivbonus. Der Schaden zu Pferd gilt nur mit dem [Pferdebonus][bonuses-and-mali-de-id].  
 Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = Hiebwaffen, S = Stangenwaffen.
 
 [](){ #table-endurance-de-id }
@@ -67,25 +66,24 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 <div class="sortable" markdown="1">
 
-| Talent        |         0 |         1 |          2 |          3 |          4 |          5 |           6 |           7 |           8 |           9 |          10 |          15 |          20 |          25 |                 30 |                35 |                 40 |
-|---------------|----------:|----------:|-----------:|-----------:|-----------:|-----------:|------------:|------------:|------------:|------------:|------------:|------------:|------------:|------------:|-------------------:|------------------:|-------------------:|
-| Trefferpunkte | +0&nbsp;% | +7&nbsp;% | +20&nbsp;% | +37&nbsp;% | +57&nbsp;% | +79&nbsp;% | +104&nbsp;% | +131&nbsp;% | +160&nbsp;% | +191&nbsp;% | +224&nbsp;% | +410&nbsp;% | +632&nbsp;% | +883&nbsp;% | +1&nbsp;161&nbsp;% | +&nbsp;464&nbsp;% | +1&nbsp;788&nbsp;% |
-| Dämonen       |        50 |        53 |         60 |         68 |         78 |         89 |         101 |         115 |         130 |         145 |         161 |         255 |         366 |         491 |                630 |               782 |                944 |
-| Elfen         |        18 |        19 |         21 |         24 |         28 |         32 |          36 |          41 |          46 |          52 |          58 |          91 |         131 |         177 |                227 |               281 |                339 |
-| Goblins       |        16 |        17 |         19 |         21 |         25 |         28 |          32 |          36 |          41 |          46 |          51 |          81 |         117 |         157 |                201 |               250 |                302 |
-| Halblinge     |        18 |        19 |         21 |         24 |         28 |         32 |          36 |          41 |          46 |          52 |          58 |          91 |         131 |         177 |                227 |               281 |                339 |
-| Insekten      |        24 |        25 |         28 |         32 |         37 |         42 |          48 |          55 |          62 |          69 |          77 |         122 |         175 |         236 |                302 |               375 |                453 |
-| Katzen        |        20 |        21 |         24 |         27 |         31 |         35 |          40 |          46 |          52 |          58 |          64 |         102 |         146 |         196 |                252 |               312 |                377 |
-| Meermenschen  |        20 |        21 |         24 |         27 |         31 |         35 |          40 |          46 |          52 |          58 |          64 |         102 |         146 |         196 |                252 |               312 |                377 |
-| Menschen      |        20 |        21 |         24 |         27 |         31 |         35 |          40 |          46 |          52 |          58 |          64 |         102 |         146 |         196 |                252 |               312 |                377 |
-| [Orks][orks]  |        24 |        25 |         28 |         32 |         37 |         42 |          48 |          55 |          62 |          69 |          77 |         122 |         175 |         236 |                302 |               375 |                453 |
-| Trolle        |        30 |        32 |         36 |         41 |         46 |         53 |          61 |          69 |          78 |          87 |          97 |         153 |         219 |         295 |                378 |               469 |                566 |
-| Zwerge/       |        24 |        25 |         28 |         32 |         37 |         42 |          48 |          55 |          62 |          69 |          77 |         122 |         175 |         236 |                302 |               375 |                453 |
+| Talent             |         0 |         1 |          2 |          3 |          4 |          5 |           6 |           7 |           8 |           9 |          10 |          15 |          20 |          25 |                 30 |                35 |                 40 |
+|--------------------|----------:|----------:|-----------:|-----------:|-----------:|-----------:|------------:|------------:|------------:|------------:|------------:|------------:|------------:|------------:|-------------------:|------------------:|-------------------:|
+| Trefferpunkte      | +0&nbsp;% | +7&nbsp;% | +20&nbsp;% | +37&nbsp;% | +57&nbsp;% | +79&nbsp;% | +104&nbsp;% | +131&nbsp;% | +160&nbsp;% | +191&nbsp;% | +224&nbsp;% | +410&nbsp;% | +632&nbsp;% | +883&nbsp;% | +1&nbsp;161&nbsp;% | +&nbsp;464&nbsp;% | +1&nbsp;788&nbsp;% |
+| Dämonen            |        50 |        53 |         60 |         68 |         78 |         89 |         101 |         115 |         130 |         145 |         161 |         255 |         366 |         491 |                630 |               782 |                944 |
+| Elfen              |        18 |        19 |         21 |         24 |         28 |         32 |          36 |          41 |          46 |          52 |          58 |          91 |         131 |         177 |                227 |               281 |                339 |
+| Goblins            |        16 |        17 |         19 |         21 |         25 |         28 |          32 |          36 |          41 |          46 |          51 |          81 |         117 |         157 |                201 |               250 |                302 |
+| Halblinge          |        18 |        19 |         21 |         24 |         28 |         32 |          36 |          41 |          46 |          52 |          58 |          91 |         131 |         177 |                227 |               281 |                339 |
+| Insekten           |        24 |        25 |         28 |         32 |         37 |         42 |          48 |          55 |          62 |          69 |          77 |         122 |         175 |         236 |                302 |               375 |                453 |
+| Katzen             |        20 |        21 |         24 |         27 |         31 |         35 |          40 |          46 |          52 |          58 |          64 |         102 |         146 |         196 |                252 |               312 |                377 |
+| Meermenschen       |        20 |        21 |         24 |         27 |         31 |         35 |          40 |          46 |          52 |          58 |          64 |         102 |         146 |         196 |                252 |               312 |                377 |
+| Menschen           |        20 |        21 |         24 |         27 |         31 |         35 |          40 |          46 |          52 |          58 |          64 |         102 |         146 |         196 |                252 |               312 |                377 |
+| [Orks][orcs-de-id] |        24 |        25 |         28 |         32 |         37 |         42 |          48 |          55 |          62 |          69 |          77 |         122 |         175 |         236 |                302 |               375 |                453 |
+| Trolle             |        30 |        32 |         36 |         41 |         46 |         53 |          61 |          69 |          78 |          87 |          97 |         153 |         219 |         295 |                378 |               469 |                566 |
+| Zwerge/            |        24 |        25 |         28 |         32 |         37 |         42 |          48 |          55 |          62 |          69 |          77 |         122 |         175 |         236 |                302 |               375 |                453 |
 
 </div>
 
-<!-- bad anchor -->
-[](){ #tabelle-verwundungsstatus-id }
+[](){ #health-status-de-id }
 
 ## Verwundungsstatus
 
@@ -101,8 +99,7 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 </div>
 
-<!-- bad anchor -->
-[](){ #tabelle-rustung-und-schield-id }
+[](){ #armour-summary-table-de-id }
 
 ## Rüstungen und Schilde
 
@@ -124,25 +121,27 @@ Talente: K = Katapultbedienung, A = Armbrustschießen, B = Bogenschießen, H = H
 
 </div>
 
+[](){ #races-and-their-characteristics-de-id }
+
 ## Rasseneigenschaften
 
 *Natürliche Rüstung: Regeln stehen unter [Krieg][war-de-id].*
 
 <div class="sortable" markdown="1">
 
-| Rasse        | HP | R. | NR |
-|--------------|---:|---:|---:|
-| Menschen     | 20 |  0 |  0 |
-| Meermenschen | 20 |  0 |  0 |
-| Zwerge       | 24 |  5 |  0 |
-| [Orks][orks] | 24 | -5 |  0 |
-| Elfen        | 18 | 10 |  0 |
-| Halblinge    | 18 |  5 |  0 |
-| Goblins      | 16 | -5 |  0 |
-| Trolle       | 30 | 10 |  1 |
-| Dämonen      | 50 | 15 |  2 |
-| Insekten     | 24 |  5 |  2 |
-| Katzen       | 20 |  0 |  0 |
+| Rasse              | HP | R. | NR |
+|--------------------|---:|---:|---:|
+| Menschen           | 20 |  0 |  0 |
+| Meermenschen       | 20 |  0 |  0 |
+| Zwerge             | 24 |  5 |  0 |
+| [Orks][orcs-de-id] | 24 | -5 |  0 |
+| Elfen              | 18 | 10 |  0 |
+| Halblinge          | 18 |  5 |  0 |
+| Goblins            | 16 | -5 |  0 |
+| Trolle             | 30 | 10 |  1 |
+| Dämonen            | 50 | 15 |  2 |
+| Insekten           | 24 |  5 |  2 |
+| Katzen             | 20 |  0 |  0 |
 
 </div>
 

@@ -6,7 +6,7 @@
 
 # `BEKLAUE`
 
-*[Langer Befehl][kurze-und-lange-befehle].*
+*[Langer Befehl][short-and-long-orders-de-id].*
 
 **`BEKLAUE`**` `*`einheit-nr`*  
 
@@ -18,7 +18,7 @@ Sind Wahrnehmung der Opfer und Tarnung der Täter gleich hoch, gelingt der Diebs
 Ist die Wahrnehmung der Opfer sogar höher als die Tarnung der Täter, werden die Täter auf frischer Tat ertappt und identifiziert.
 
 !!! warning "Achtung"
-    Diebe klauen immer aus dem [Silberpool][der-silberpool].  
+    Diebe klauen immer aus dem [Silberpool][the-silver-pool-de-id].  
     Dadurch kann auch Silber von anderen Einheiten geklaut werden, die nicht direkt Ziel der Diebe waren.
 
 In den ersten Wochen ist deine Partei [immun][welpenschutz] gegen Diebstahl.

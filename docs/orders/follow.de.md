@@ -6,7 +6,7 @@
 
 # `FOLGE`
 
-*[Kurzer Befehl][kurze-und-lange-befehle].*  
+*[Kurzer Befehl][short-and-long-orders-de-id].*  
 
 **`FOLGE`**` EINHEIT `*`einheit-nr`*  
 **`FOLGE`**` SCHIFF `*`schiff-nr`*`[`*`Geschwindigkeit`*`]`  

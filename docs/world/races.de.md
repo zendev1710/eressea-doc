@@ -8,7 +8,7 @@ alias: rassen
 # Rassen
 
 Neben den Menschen gibt es in Eressea noch viele andere Rassen (Parteitypen), unter denen du wählen kannst.
-Jede Rasse hat gewisse Vor- und Nachteile, die sich durch [Boni bzw. Mali][boni-und-mali] in einigen Talenten äußern und manchmal gewisse andere spezielle Fähigkeiten; außerdem hat jede Rasse verschiedene [Rekrutierungskosten][talentmodifikatoren].
+Jede Rasse hat gewisse Vor- und Nachteile, die sich durch [Boni bzw. Mali][bonuses-and-mali-de-id] in einigen Talenten äußern und manchmal gewisse andere spezielle Fähigkeiten; außerdem hat jede Rasse verschiedene [Rekrutierungskosten][talentmodifikatoren].
 Eine Person wiegt in der Regel 10 Gewichtseinheit (GE) und kann 5,4 GE tragen.
 Ausnahmen sind Trolle, Goblins und verschiedene Monster.
 
@@ -17,6 +17,8 @@ Diese Rasse wird bei der Anmeldung angegeben und kann danach nicht mehr geänder
 Die Auswahl sollte also gut überdacht werden.
 
 Einen schnellen Überblick gibt es in der [Tabelle rassenspezifischer Vor- und Nachteile][talentmodifikatoren].
+
+[](){ #demons-de-id }
 
 ## Dämonen
 
@@ -28,11 +30,13 @@ Sie fressen die Bauern der Umgebung und überraschen immer wieder mit neuen Fäh
 
 - Alle Talente, in denen sie mindestens Talentstufe 1 haben (vor Rassenmalus), verschieben sich mit einer Wahrscheinlichkeit von 25&nbsp;% um bis zu 3 Lernwochen nach oben (mit 60&nbsp;% Chance) oder unten (mit 40&nbsp;% Chance; das Talent steigt oder sinkt also, nicht beides). Die Verschiebung erfolgt nach den langen Befehlen und der Bewegung. Negative Talentwerte entstehen dabei nicht; ein Talent kann nicht unter 0 fallen.
 - Dämonen fressen jede Runde Bauern. Ein Bauer ernährt zehn Dämonen, und Dämonen, die keine Nahrung bekommen, verlieren Trefferpunkte und unterliegen der Talenthalbierung nach der normalen [Hungerregel][starvation-de-id].
-- [Rekrutierte][rekrutieren] Dämonen werden nicht vom Bauernpool abgezogen. Aus spieltechnischen Gründen gilt aber trotzdem das Rekrutierungslimit.
+- [Rekrutierte][recruiting-de-id] Dämonen werden nicht vom Bauernpool abgezogen. Aus spieltechnischen Gründen gilt aber trotzdem das Rekrutierungslimit.
 - Gibt man Dämonen mit [`GIB 0`][cmd-give-de-id] an die Bauern, kehren diese in ihre Heimatsphäre zurück, sie werden nicht zu Bauern.
 - Dämonen können sich als eine andere Rasse [tarnen][cmd-hide-de-id].
 - Im Nahkampf bewirkt jeder Treffer eines Dämons bei einem Gegner eine "1-Personen-Panik": die betroffene Person hat -1 auf ihr Kampftalent.
 - Verwundete Dämonen regenerieren sich mit 7,5&nbsp;% ihrer Trefferpunkte.
+
+[](){ #elves-de-id }
 
 ## Elfen
 
@@ -43,7 +47,7 @@ Elfen sind ein geradezu magisches Volk. Schwere Arbeiten sind nicht unbedingt ih
 - Elfen dürfen sechs (statt fünf) [Magier][magie-de-id] besitzen.
 - Elfenmagier regenerieren Aura 25&nbsp;% schneller
 - Elfen machen mit Bögen einen Schadenspunkt mehr.
-- Nur Elfen können [Elfenbögen][waffeneigenschaften] bauen.
+- Nur Elfen können [Elfenbögen][weapons-summary-table-de-id] bauen.
 
 [](){ #goblins-de-id }
 
@@ -58,6 +62,8 @@ Bei ihnen gilt: "Masse statt Klasse."
 - Unbewaffnete Goblins haben nicht den üblichen Malus von -2 auf ihre Verteidigung.
 - Verwundete Goblins regenerieren sich mit 10&nbsp;% ihrer Trefferpunkte.
 
+[](){ #halflings-de-id }
+
 ## Halblinge
 
 Halblinge sind kleine Gesellen mit haarigen Füßen.
@@ -65,10 +71,12 @@ Sie sind gute Händler und verstehen es, die Bauern zu unterhalten.
 Sie sind gute Baumeister, Pferde und [Schiffe][schiff] überlassen sie aber lieber anderen.
 Der Umgang mit Waffen zählt nicht gerade zu ihren Stärken.
 
-- Halblinge, die in einem Kampf versuchen zu [fliehen][die-flucht], haben dabei eine Grundchance von 50&nbsp;% (alle anderen Rassen 25&nbsp;%).
+- Halblinge, die in einem Kampf versuchen zu [fliehen][fleeing-de-id], haben dabei eine Grundchance von 50&nbsp;% (alle anderen Rassen 25&nbsp;%).
   Die maximale Chance ist bei ihnen 90&nbsp;% (sonst 75&nbsp;%, siehe [`KÄMPFE FLIEHE`][cmd-combat-de-id]).
-- Halblinge haben einen Angriffs- und Schadens-Bonus von je +5 im Kampf gegen [Drachen][drachen].
+- Halblinge haben einen Angriffs- und Schadens-Bonus von je +5 im Kampf gegen [Drachen][known-dragons-de-id].
 - Halblinge nehmen durch Hungern mehr Schaden als andere Rassen. (Zwischen 8 und 17 Punkten (1d10+7) Schaden.)
+
+[](){ #insects-de-id }
 
 ## Insekten
 
@@ -79,9 +87,11 @@ Insekten sind nicht sehr geeignet für unerfahrene Eressea-Spieler!
 - Insekten mögen Wärme und Feuchtigkeit und hassen die Kälte: In Wüsten und Sümpfen haben sie +1 auf alle Talente, in denen sie wenigstens Talent 1 haben, in Gebirgen und Gletschern -1.
 - Insekten können Gletscher nicht betreten und dort auch nicht rekrutiert werden, es ist ihnen zu kalt. Insekten, welche trotzdem in einen Gletscher gelangen, verlieren Trefferpunkte und unterliegen der Talenthalbierung nach der normalen [Hungerregel][starvation-de-id].
 - Insekten können in den Wintermonaten Herdfeuer, Eiswind und Schneebann nur in Wüsten rekrutieren. Es kann allerdings durch [Alchemie][alchemy-de-id] ein [Trank][potions-de-id] (Nestwärme) hergestellt werden, der die Rekrutierung in anderem Terrain möglich macht.
-- Insekten sind automatisch durch ihren Chitinpanzer geschützt. Diese Rüstung wirkt zur Hälfte additiv zu einer Rüstung, die Insekten tragen (siehe [hier][rasseneigenschaften]).
+- Insekten sind automatisch durch ihren Chitinpanzer geschützt. Diese Rüstung wirkt zur Hälfte additiv zu einer Rüstung, die Insekten tragen (siehe [hier][races-and-their-characteristics-de-id]).
 - Insekten bekommen einen [Taktik][skill-tactics-de-id]-Bonus, wenn sie in Massen auftreten. Ein Insektentaktiker bekommt einen Bonus von (log<sub>10</sub> (Anzahl der Kämpfer in seinem Heer)) - 1 auf Taktik. Das kann bei sehr wenigen Kämpfern auch einen Malus ergeben! Außerdem sind Einheiten aus verschiedenen [Gruppen][cmd-group-de-id] in der Regel in verschiedenen Heeren!
-- Insekten können in Wüsten und Sümpfen auch ohne Burgen [handeln][handel].
+- Insekten können in Wüsten und Sümpfen auch ohne Burgen [handeln][silver-trade-de-id].
+
+[](){ #cats-de-id }
 
 ## Katzen
 
@@ -91,13 +101,17 @@ Die Katzen zählen kaum zu den Handwerkern. Ihre feinen Sinne und ihre Geschmeid
 - Katzen benutzen keine Plattenpanzer.
 - Ihre Gewandtheit verleiht Katzen einen Bonus von +1 auf Verteidigung
 
+[](){ #aquarians-de-id }
+
 ## Meermenschen
 
 Meermenschen sind im Wasser zu Hause, im Gebirge fühlen sie sich dagegen unwohl. Schiffe bauen und bedienen sie so leicht, als seien es Bauklötzchen, während ihnen andere Arbeiten nicht ganz so leicht fallen.
 
 - Alle Schiffe mit Meermenschen-Kapitän einer Meermenschen-Partei können sich ein Feld weiter [bewegen][reisen].
-- Meermenschen können auch auf Schiffen [lange Befehle][befehl] ausführen. Achtung, dies hat einige implizite Folgen: Meermenschen können sich z.B. von einer an eine Landregion angrenzende Ozeanregion auf die Landregion begeben, siehe [Anschwimmen][anschwimmen].
+- Meermenschen können auch auf Schiffen [lange Befehle][befehl] ausführen. Achtung, dies hat einige implizite Folgen: Meermenschen können sich z.B. von einer an eine Landregion angrenzende Ozeanregion auf die Landregion begeben, siehe [Anschwimmen][swimming-de-id].
 - Bis zu 100 Meermenschen pro Ozeanfeld können auf hoher See mit dem Befehl [`ARBEITE`][cmd-work-de-id] je 10 Silber verdienen.
+
+[](){ #humans-de-id }
 
 ## Menschen
 
@@ -131,6 +145,8 @@ Die folgende Tabelle enthält einige Beispiele:
         <p style="margin-top: 1em;">Anzahl der Migranten: <strong id="races-compute-migrants-result">---</strong></p>
     </div>
 
+[](){ #orcs-de-id }
+
 ## Orks
 
 Orks sind ein recht kämpferisches Volk; schon in der Kindergrube wissen sie mit einer Waffe umzugehen. Kontakte zu anderen Völkern haben sie am liebsten mit dreifacher Übermacht.
@@ -142,17 +158,21 @@ Orks sind ein recht kämpferisches Volk; schon in der Kindergrube wissen sie mit
 - Unbewaffnete Orks kämpfen im Nahkampf nicht wie andere Rassen mit -2, sondern mit (bestes Nahkampftalent - 3). Zum Steuereintreiben benötigen sie trotzdem Waffen.
 - Orks sind langsame Denker und lernen generell alle Nicht-Waffentalente etwas langsamer als andere Rassen.
 
+[](){ #trolls-de-id }
+
 ## Trolle
 
 Trolle stapfen wandelnden Felsbrocken gleich unübersehbar durch die Lande. Mit Steinen können sie mit ihren riesigen Kräften perfekt umgehen, dafür aber umso weniger mit Pferden, und auch das Schwimmen ist nicht ihre Meisterdisziplin.
 
 - Trolle sind stark und können doppelt soviel tragen wie andere (10,8 GE), wiegen aber auch doppelt soviel (20 GE).
 - Es gibt keine Troll-Kavallerie, d.h. Trolle erhalten keinen Pferdebonus. Auf den Warentransport und die Bewegungsgeschwindigkeit berittener Trolle hat das keine Auswirkungen.
-- Von Trollen [abgebaute Steine][vom-bergbau] werden nur zu 75&nbsp;% vom "Regionsvorrat" abgezogen. Dieser Effekt ist kumulativ zu einem [Steinbruch][steinbruch].
+- Von Trollen [abgebaute Steine][about-mining-de-id] werden nur zu 75&nbsp;% vom "Regionsvorrat" abgezogen. Dieser Effekt ist kumulativ zu einem [Steinbruch][buildings-quarry-de-id].
 - Gegen Trolle hat Kavallerie nur einen Bonus von +1.
 - Trolle sind als einzige Rasse dazu in der Lage, Wagen ohne Pferde zu benutzen. Je vier Trolle können einen Wagen ziehen, sich allerdings auch nur eine Region (ohne Straße) bewegen. Genauer wird das beim Befehl [`FAHRE`][cmd-ride-de-id] erklärt.
 - Unbewaffnete Trolle machen 2 bis 6 Trefferpunkte Schaden.
 - Verwundete Trolle regenerieren sich mit 7,5&nbsp;% ihrer Trefferpunkte.
+
+[](){ #dwarves-de-id }
 
 ## Zwerge
 
@@ -160,7 +180,7 @@ Zwerge leben in den Bergen.
 Ihre Schmiedekünste sind viel gerühmt, ihre Bauten weltbekannt.
 Magie ist ihnen ein Gräuel, Pferde nicht ganz geheuer und auch das Wasser ist nicht gerade ihr Element.
 
-- Von Zwergen abgebautes Eisen wird nur zu 60&nbsp;% vom "Regionsvorrat" abgezogen. Dieser Effekt ist kumulativ zu einem Bergwerk (siehe [hier][bergwerk] und [hier][vom-bergbau]).
+- Von Zwergen abgebautes Eisen wird nur zu 60&nbsp;% vom "Regionsvorrat" abgezogen. Dieser Effekt ist kumulativ zu einem Bergwerk (siehe [hier][buildings-mine-de-id] und [hier][about-mining-de-id]).
 - Zwerge haben im Gebirge in Gletschern und in Eisbergen +1 auf [Taktik][skill-tactics-de-id].
 - [Zwergenmagier][magie-de-id] regenerieren Aura 50&nbsp;% langsamer.
 

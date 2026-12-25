@@ -93,6 +93,8 @@ Draiocheans und Llyfrs Herzen schlugen schneller, und er ergriff zaghaft ihre Ha
 
 Hier findet man eine Liste aller [Gwyrrdzauber][gwyrrdzauber].
 
+[](){ #draig-de-id }
+
 ## Draig
 
 <div class="lore-dialogue">

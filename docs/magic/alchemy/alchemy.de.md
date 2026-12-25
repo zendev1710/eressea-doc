@@ -15,9 +15,9 @@ In Eressea ist Alchemie die Kunst, natürliche Substanzen (Kräuter) in Tränke 
 In der Welt von Eressea sind alchemistische Tränke nicht nur einfache Gebräue.  
 Sie sind mächtige Werkzeuge, die das Blatt wenden und das Schicksal eines Volkes stark beeinflussen können, zum Beispiel zur Unterstützung der Produktion, zur Stärkung der Truppen im Kampf oder um ein Volk besser gedeihen zu lassen.  
 
-Tränke werden mit Hilfe von [Kräutern][krauter] und anderen Zutaten gebraut und können dann von jeder Einheit benutzt werden. Um einen Trank herstellen zu können, braucht man das Talent [Alchemie][alchemy-de-id].  
+Tränke werden mit Hilfe von [Kräutern][herbs-de-id] und anderen Zutaten gebraut und können dann von jeder Einheit benutzt werden. Um einen Trank herstellen zu können, braucht man das Talent [Alchemie][alchemy-de-id].  
 
-Um die benötigten Kräuter finden zu können, braucht man das Talent [Kräuterkunde][krauterkunde].
+Um die benötigten Kräuter finden zu können, braucht man das Talent [Kräuterkunde][skill-herbalism-de-id].
 
 Tränke werden mit dem Befehl [`MACHE "<Trank>"`][cmd-make-de-id] hergestellt.  
 
@@ -67,8 +67,8 @@ Nachfolgend finden Sie die Liste der Tränke in aufsteigender Reihenfolge ihrer 
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Fjordwuchs][fjordwuchs]
-- [Gurgelkraut][gurgelkraut]
+- [Fjordwuchs][herbs-fjord-fungus-de-id]
+- [Gurgelkraut][herbs-bugleweed-de-id]
 
 [](){ #potions-seven-mile-tea-de-id }
 
@@ -81,8 +81,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Blauer Baumringel][blauer-baumringel]
-- [Windbeutel][windbeutel]
+- [Blauer Baumringel][herbs-cobalt-fungus-de-id]
+- [Windbeutel][herbs-windbag-de-id]
 
 [](){ #potions-potion-of-truth-de-id }
 
@@ -95,8 +95,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Fjordwuchs][fjordwuchs]
-- [Flachwurz][flachwurz]
+- [Fjordwuchs][herbs-fjord-fungus-de-id]
+- [Flachwurz][herbs-flatroot-de-id]
 
 [](){ #potions-water-of-life-de-id }
 
@@ -109,8 +109,8 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Elfenlieb][elfenlieb]
-- [Knotiger Saugwurz][knotiger-saugwurz]
+- [Elfenlieb][herbs-elvendear-de-id]
+- [Knotiger Saugwurz][herbs-knotroot-de-id]
 
 ### Stufe 2
 
@@ -126,9 +126,9 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 Zur Zubereitung dieses Tranks benötigen Sie folgende Zutaten:
 
 - Bauer
-- [Blauer Baumringel][blauer-baumringel]
-- [Fjordwuchs][fjordwuchs]
-- [Höhlenglimm][hohlenglimm]
+- [Blauer Baumringel][herbs-cobalt-fungus-de-id]
+- [Fjordwuchs][herbs-fjord-fungus-de-id]
+- [Höhlenglimm][herbs-cave-lichen-de-id]
 
 [](){ #potions-busybeer-de-id }
 
@@ -141,9 +141,9 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Zutaten:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Alraune][alraune]
-- [Spaltwachs][spaltwachs]
-- [Würziger Wagemut][wurziger-wagemut]
+- [Alraune][herbs-mandrake-de-id]
+- [Spaltwachs][herbs-gapgrowth-de-id]
+- [Würziger Wagemut][herbs-tangy-temerity-de-id]
 
 [](){ #potions-ointment-de-id }
 
@@ -156,9 +156,9 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Blauer Baumringel][blauer-baumringel]
-- [Weißer Wüterich][weier-wuterich]
-- [Würziger Wagemut][wurziger-wagemut]
+- [Blauer Baumringel][herbs-cobalt-fungus-de-id]
+- [Weißer Wüterich][herbs-white-hemlocks-de-id]
+- [Würziger Wagemut][herbs-tangy-temerity-de-id]
 
 ### Stufe 3
 
@@ -173,10 +173,10 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Alraune][alraune]
-- [Flachwurz][flachwurz]
-- [Sandfäule][sandfaule]
-- [Weißer Wüterich][weier-wuterich]
+- [Alraune][herbs-mandrake-de-id]
+- [Flachwurz][herbs-flatroot-de-id]
+- [Sandfäule][herbs-sand-reeker-de-id]
+- [Weißer Wüterich][herbs-white-hemlocks-de-id]
 
 [](){ #potions-duncebun-de-id }
 
@@ -189,10 +189,10 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Eulenauge][eulenauge]
-- [Fjordwuchs][fjordwuchs]
-- [Grüner Spinnerich][gruner-spinnerich]
-- [Höhlenglimm][hohlenglimm]
+- [Eulenauge][herbs-owlsgaze-de-id]
+- [Fjordwuchs][herbs-fjord-fungus-de-id]
+- [Grüner Spinnerich][herbs-spider-ivy-de-id]
+- [Höhlenglimm][herbs-cave-lichen-de-id]
 
 [](){ #potions-brain-wax-de-id }
 
@@ -205,26 +205,26 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Gurgelkraut][gurgelkraut]
-- [Steinbeißer][steinbeier]
-- [Wasserfinder][wasserfinder]
-- [Windbeutel][windbeutel]
+- [Gurgelkraut][herbs-bugleweed-de-id]
+- [Steinbeißer][herbs-snowcrystal-petal-de-id]
+- [Wasserfinder][herbs-waterfinder-de-id]
+- [Windbeutel][herbs-windbag-de-id]
 
 [](){ #potions-potion-of-nest-warmth-de-id }
 
 #### Nestwärme
 
-:   [Insekten][insekten] können auch im Winter rekrutieren.  
+:   [Insekten][insects-de-id] können auch im Winter rekrutieren.  
 
 *Stufe:* **3**.  
 *Wirkung:* **Region**.  
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Eisblume][eisblume]
-- [Grüner Spinnerich][gruner-spinnerich]
-- [Kakteenschwitz][kakteenschwitz]
-- [Spaltwachs][spaltwachs]
+- [Eisblume][herbs-ice-begonia-de-id]
+- [Grüner Spinnerich][herbs-spider-ivy-de-id]
+- [Kakteenschwitz][herbs-peyote-de-id]
+- [Spaltwachs][herbs-gapgrowth-de-id]
 
 [](){ #potions-horsepower-potion-de-id }
 
@@ -237,10 +237,10 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Blauer Baumringel][blauer-baumringel]
-- [Kakteenschwitz][kakteenschwitz]
-- [Knotiger Saugwurz][knotiger-saugwurz]
-- [Sandfäule][sandfaule]
+- [Blauer Baumringel][herbs-cobalt-fungus-de-id]
+- [Kakteenschwitz][herbs-peyote-de-id]
+- [Knotiger Saugwurz][herbs-knotroot-de-id]
+- [Sandfäule][herbs-sand-reeker-de-id]
 
 ### Stufe 4
 
@@ -255,11 +255,11 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Alraune][alraune]
-- [Blasenmorchel][blasenmorchel]
-- [Elfenlieb][elfenlieb]
-- [Schneekristall][schneekristall]
-- [Steinbeißer][steinbeier]
+- [Alraune][herbs-mandrake-de-id]
+- [Blasenmorchel][herbs-bubblemorel-de-id]
+- [Elfenlieb][herbs-elvendear-de-id]
+- [Schneekristall][herbs-snowcrystal-petal-de-id]
+- [Steinbeißer][herbs-snowcrystal-petal-de-id]
 
 [](){ #potions-elixir-of-power-de-id }
 
@@ -272,12 +272,12 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Blasenmorchel][blasenmorchel]
+- [Blasenmorchel][herbs-bubblemorel-de-id]
 - [Drachenblut][dragonblood-de-id]
-- [Elfenlieb][elfenlieb]
-- [Grüner Spinnerich][gruner-spinnerich]
-- [Wasserfinder][wasserfinder]
-- [Windbeutel][windbeutel]
+- [Elfenlieb][herbs-elvendear-de-id]
+- [Grüner Spinnerich][herbs-spider-ivy-de-id]
+- [Wasserfinder][herbs-waterfinder-de-id]
+- [Windbeutel][herbs-windbag-de-id]
 
 [](){ #potions-healing-potion-de-id }
 
@@ -290,33 +290,33 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
-- [Eisblume][eisblume]
-- [Elfenlieb][elfenlieb]
-- [Gurgelkraut][gurgelkraut]
-- [Spaltwachs][spaltwachs]
-- [Windbeutel][windbeutel]
+- [Eisblume][herbs-ice-begonia-de-id]
+- [Elfenlieb][herbs-elvendear-de-id]
+- [Gurgelkraut][herbs-bugleweed-de-id]
+- [Spaltwachs][herbs-gapgrowth-de-id]
+- [Windbeutel][herbs-windbag-de-id]
 
 ## Tränke – Übersichtstabelle
 
 <div class="sortable" markdown="1">
 
-| Name                                   | Stufe | Wirkung              |
-|----------------------------------------|:-----:|----------------------|
-| [Trank der Wahrheit]                   |   1   | Region               |
-| [Siebenmeilentee][siebenmeilentee]     |   1   | Einheit              |
-| [Goliathwasser][goliathwasser]         |   1   | Einheit              |
-| [wasser-des-lebens]                    |   1   | Region               |
-| [Bauernblut][bauernblut]               |   2   | Einheit[^1]          |
-| [Schaffenstrunk][schaffenstrunk]       |   2   | Einheit              |
-| [Wundsalbe][wundsalbe]                 |   2   | Einheit              |
-| [Berserkerblut][berserkerblut]         |   3   | Einheit              |
-| [Dumpfbackenbrot][dumpfbackenbrot]     |   3   | (fremde) Einheit[^2] |
-| [Gehirnschmalz][gehirnschmalz]         |   3   | Einheit              |
-| [Pferdeglück][pferdegluck]             |   3   | Region               |
-| [Nestwärme][nestwarme]                 |   3   | Region               |
-| [Bauernlieb][bauernlieb]               |   4   | Region               |
-| [Elixier der Macht][elixier-der-macht] |   4   | Einheit              |
-| [Heiltrank][heiltrank]                 |   4   | Einheit              |
+| Name                                               | Stufe | Wirkung              |
+|----------------------------------------------------|:-----:|----------------------|
+| [Trank der Wahrheit]                               |   1   | Region               |
+| [Siebenmeilentee][potions-seven-mile-tea-de-id]    |   1   | Einheit              |
+| [Goliathwasser][potions-goliath-water-de-id]       |   1   | Einheit              |
+| [wasser-des-lebens]                                |   1   | Region               |
+| [Bauernblut][potions-peasant-blood-de-id]          |   2   | Einheit[^1]          |
+| [Schaffenstrunk][potions-busybeer-de-id]           |   2   | Einheit              |
+| [Wundsalbe][potions-ointment-de-id]                |   2   | Einheit              |
+| [Berserkerblut][potions-berserkers-blood-de-id]    |   3   | Einheit              |
+| [Dumpfbackenbrot][potions-duncebun-de-id]          |   3   | (fremde) Einheit[^2] |
+| [Gehirnschmalz][potions-brain-wax-de-id]           |   3   | Einheit              |
+| [Pferdeglück][potions-horsepower-potion-de-id]     |   3   | Region               |
+| [Nestwärme][potions-potion-of-nest-warmth-de-id]   |   3   | Region               |
+| [Bauernlieb][potions-peasant-love-potion-de-id]    |   4   | Region               |
+| [Elixier der Macht][potions-elixir-of-power-de-id] |   4   | Einheit              |
+| [Heiltrank][potions-healing-potion-de-id]          |   4   | Einheit              |
 
 </div>
 
@@ -324,29 +324,29 @@ Zur Zubereitung dieses Tranks benötigen Sie folgende Kräuter:
 
 <div class="sortable" markdown="1">
 
-| Kraut                                  | [SM][siebenmeilentee]{title="Siebenmeilentee"} | [GW][goliathwasser]{title="Goliathwasser"} | [WL][wasser-des-lebens]{title="Wasser des Lebens"} | [BA][bauernblut]{title="Bauernblut"} | [ST][schaffenstrunk]{title="Schaffenstrunk"} | [WS][wundsalbe]{title="Wundsalbe"} | [BE][berserkerblut]{title="Berserkerblut"} | [DB][dumpfbackenbrot]{title="Dumpfbackenbrot"} | [GS][gehirnschmalz]{title="Gehirnschmalz"} | [PG][pferdegluck]{title="Pferdeglück"} | [NW][nestwarme]{title="Nestwärme"} | [BL][bauernlieb]{title="Bauernlieb"} | [EM][elixier-der-macht]{title="Elixier der Macht"} | [HT][heiltrank]{title="Heiltrank"} |
-|----------------------------------------|------------------------------------------------|--------------------------------------------|----------------------------------------------------|--------------------------------------|----------------------------------------------|------------------------------------|--------------------------------------------|------------------------------------------------|--------------------------------------------|----------------------------------------|------------------------------------|--------------------------------------|----------------------------------------------------|------------------------------------|
-| [Alraune][alraune]                     |                                                |                                            |                                                    |                                      | :material-check:                             |                                    | :material-check:                           |                                                |                                            |                                        |                                    | :material-check:                     |                                                    |                                    |
-| [Blasenmorchel][blasenmorchel]         |                                                |                                            |                                                    |                                      |                                              |                                    |                                            |                                                |                                            |                                        |                                    | :material-check:                     | :material-check:                                   |                                    |
-| [Blauer Baumringel][blauer-baumringel] | :material-check:                               |                                            |                                                    | :material-check:                     |                                              | :material-check:                   |                                            |                                                |                                            | :material-check:                       |                                    |                                      |                                                    |                                    |
-| [Eisblume][eisblume]                   |                                                |                                            |                                                    |                                      |                                              |                                    |                                            |                                                |                                            |                                        | :material-check:                   |                                      |                                                    | :material-check:                   |
-| [Elfenlieb][elfenlieb]                 |                                                |                                            | :material-check:                                   |                                      |                                              |                                    |                                            |                                                |                                            |                                        |                                    | :material-check:                     | :material-check:                                   | :material-check:                   |
-| [Eulenauge][eulenauge]                 |                                                |                                            |                                                    |                                      |                                              |                                    |                                            | :material-check:                               |                                            |                                        |                                    |                                      |                                                    |                                    |
-| [Fjordwuchs][fjordwuchs]               |                                                | :material-check:                           |                                                    | :material-check:                     |                                              |                                    |                                            | :material-check:                               |                                            |                                        |                                    |                                      |                                                    |                                    |
-| [Flachwurz][flachwurz]                 |                                                |                                            |                                                    |                                      |                                              |                                    | :material-check:                           |                                                |                                            |                                        |                                    |                                      |                                                    |                                    |
-| [Grüner Spinnerich][gruner-spinnerich] |                                                |                                            |                                                    |                                      |                                              |                                    |                                            | :material-check:                               |                                            |                                        | :material-check:                   |                                      | :material-check:                                   |                                    |
-| [Gurgelkraut][gurgelkraut]             |                                                | :material-check:                           |                                                    |                                      |                                              |                                    |                                            |                                                | :material-check:                           |                                        |                                    |                                      |                                                    | :material-check:                   |
-| [Höhlenglimm][hohlenglimm]             |                                                |                                            |                                                    | :material-check:                     |                                              |                                    |                                            | :material-check:                               |                                            |                                        |                                    |                                      |                                                    |                                    |
-| [Kakteenschwitz][kakteenschwitz]       |                                                |                                            |                                                    |                                      |                                              |                                    |                                            |                                                |                                            | :material-check:                       | :material-check:                   |                                      |                                                    |                                    |
-| [Knotiger Saugwurz][knotiger-saugwurz] |                                                |                                            | :material-check:                                   |                                      |                                              |                                    |                                            |                                                |                                            | :material-check:                       |                                    |                                      |                                                    |                                    |
-| [Sandfäule][sandfaule]                 |                                                |                                            |                                                    |                                      |                                              |                                    | :material-check:                           |                                                |                                            | :material-check:                       |                                    |                                      |                                                    |                                    |
-| [Schneekristall][schneekristall]       |                                                |                                            |                                                    |                                      |                                              |                                    |                                            |                                                |                                            |                                        |                                    | :material-check:                     |                                                    |                                    |
-| [Spaltwachs][spaltwachs]               |                                                |                                            |                                                    |                                      | :material-check:                             |                                    |                                            |                                                |                                            |                                        | :material-check:                   |                                      |                                                    | :material-check:                   |
-| [Wasserfinder][wasserfinder]           |                                                |                                            |                                                    |                                      |                                              |                                    |                                            |                                                | :material-check:                           |                                        |                                    |                                      | :material-check:                                   |                                    |
-| [Weißer Wüterich][weier-wuterich]      |                                                |                                            |                                                    |                                      |                                              | :material-check:                   | :material-check:                           |                                                |                                            |                                        |                                    |                                      |                                                    |                                    |
-| [Windbeutel][windbeutel]               | :material-check:                               |                                            |                                                    |                                      |                                              |                                    |                                            |                                                | :material-check:                           |                                        |                                    |                                      | :material-check:                                   | :material-check:                   |
-| [Würziger Wagemut][wurziger-wagemut]   |                                                |                                            |                                                    |                                      | :material-check:                             | :material-check:                   |                                            |                                                |                                            |                                        |                                    |                                      |                                                    |                                    |
-| [Steinbeißer][steinbeier]              |                                                |                                            |                                                    |                                      |                                              |                                    |                                            |                                                | :material-check:                           |                                        |                                    | :material-check:                     |                                                    |                                    |
+| Kraut                                           | [SM][potions-seven-mile-tea-de-id]{title="Siebenmeilentee"} | [GW][potions-goliath-water-de-id]{title="Goliathwasser"} | [WL][potions-water-of-life-de-id]{title="Wasser des Lebens"} | [BA][potions-peasant-blood-de-id]{title="Bauernblut"} | [ST][potions-busybeer-de-id]{title="Schaffenstrunk"} | [WS][potions-ointment-de-id]{title="Wundsalbe"} | [BE][potions-berserkers-blood-de-id]{title="Berserkerblut"} | [DB][potions-duncebun-de-id]{title="Dumpfbackenbrot"} | [GS][potions-brain-wax-de-id]{title="Gehirnschmalz"} | [PG][potions-horsepower-potion-de-id]{title="Pferdeglück"} | [NW][potions-potion-of-nest-warmth-de-id]{title="Nestwärme"} | [BL][potions-peasant-love-potion-de-id]{title="Bauernlieb"} | [EM][potions-elixir-of-power-de-id]{title="Elixier der Macht"} | [HT][potions-healing-potion-de-id]{title="Heiltrank"} |
+|-------------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------|--------------------------------------------------------------|-------------------------------------------------------|------------------------------------------------------|-------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------|------------------------------------------------------|------------------------------------------------------------|--------------------------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------------|-------------------------------------------------------|
+| [Alraune][herbs-mandrake-de-id]                 |                                                             |                                                          |                                                              |                                                       | :material-check:                                     |                                                 | :material-check:                                            |                                                       |                                                      |                                                            |                                                              | :material-check:                                            |                                                                |                                                       |
+| [Blasenmorchel][herbs-bubblemorel-de-id]        |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       |                                                      |                                                            |                                                              | :material-check:                                            | :material-check:                                               |                                                       |
+| [Blauer Baumringel][herbs-cobalt-fungus-de-id]  | :material-check:                                            |                                                          |                                                              | :material-check:                                      |                                                      | :material-check:                                |                                                             |                                                       |                                                      | :material-check:                                           |                                                              |                                                             |                                                                |                                                       |
+| [Eisblume][herbs-ice-begonia-de-id]             |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       |                                                      |                                                            | :material-check:                                             |                                                             |                                                                | :material-check:                                      |
+| [Elfenlieb][herbs-elvendear-de-id]              |                                                             |                                                          | :material-check:                                             |                                                       |                                                      |                                                 |                                                             |                                                       |                                                      |                                                            |                                                              | :material-check:                                            | :material-check:                                               | :material-check:                                      |
+| [Eulenauge][herbs-owlsgaze-de-id]               |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             | :material-check:                                      |                                                      |                                                            |                                                              |                                                             |                                                                |                                                       |
+| [Fjordwuchs][herbs-fjord-fungus-de-id]          |                                                             | :material-check:                                         |                                                              | :material-check:                                      |                                                      |                                                 |                                                             | :material-check:                                      |                                                      |                                                            |                                                              |                                                             |                                                                |                                                       |
+| [Flachwurz][herbs-flatroot-de-id]               |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 | :material-check:                                            |                                                       |                                                      |                                                            |                                                              |                                                             |                                                                |                                                       |
+| [Grüner Spinnerich][herbs-spider-ivy-de-id]     |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             | :material-check:                                      |                                                      |                                                            | :material-check:                                             |                                                             | :material-check:                                               |                                                       |
+| [Gurgelkraut][herbs-bugleweed-de-id]            |                                                             | :material-check:                                         |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       | :material-check:                                     |                                                            |                                                              |                                                             |                                                                | :material-check:                                      |
+| [Höhlenglimm][herbs-cave-lichen-de-id]          |                                                             |                                                          |                                                              | :material-check:                                      |                                                      |                                                 |                                                             | :material-check:                                      |                                                      |                                                            |                                                              |                                                             |                                                                |                                                       |
+| [Kakteenschwitz][herbs-peyote-de-id]            |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       |                                                      | :material-check:                                           | :material-check:                                             |                                                             |                                                                |                                                       |
+| [Knotiger Saugwurz][herbs-knotroot-de-id]       |                                                             |                                                          | :material-check:                                             |                                                       |                                                      |                                                 |                                                             |                                                       |                                                      | :material-check:                                           |                                                              |                                                             |                                                                |                                                       |
+| [Sandfäule][herbs-sand-reeker-de-id]            |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 | :material-check:                                            |                                                       |                                                      | :material-check:                                           |                                                              |                                                             |                                                                |                                                       |
+| [Schneekristall][herbs-snowcrystal-petal-de-id] |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       |                                                      |                                                            |                                                              | :material-check:                                            |                                                                |                                                       |
+| [Spaltwachs][herbs-gapgrowth-de-id]             |                                                             |                                                          |                                                              |                                                       | :material-check:                                     |                                                 |                                                             |                                                       |                                                      |                                                            | :material-check:                                             |                                                             |                                                                | :material-check:                                      |
+| [Wasserfinder][herbs-waterfinder-de-id]         |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       | :material-check:                                     |                                                            |                                                              |                                                             | :material-check:                                               |                                                       |
+| [Weißer Wüterich][herbs-white-hemlocks-de-id]   |                                                             |                                                          |                                                              |                                                       |                                                      | :material-check:                                | :material-check:                                            |                                                       |                                                      |                                                            |                                                              |                                                             |                                                                |                                                       |
+| [Windbeutel][herbs-windbag-de-id]               | :material-check:                                            |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       | :material-check:                                     |                                                            |                                                              |                                                             | :material-check:                                               | :material-check:                                      |
+| [Würziger Wagemut][herbs-tangy-temerity-de-id]  |                                                             |                                                          |                                                              |                                                       | :material-check:                                     | :material-check:                                |                                                             |                                                       |                                                      |                                                            |                                                              |                                                             |                                                                |                                                       |
+| [Steinbeißer][herbs-snowcrystal-petal-de-id]    |                                                             |                                                          |                                                              |                                                       |                                                      |                                                 |                                                             |                                                       | :material-check:                                     |                                                            |                                                              | :material-check:                                            |                                                                |                                                       |
 
 </div>
 
@@ -355,7 +355,7 @@ Weiterlesen: [Kräuter][herbs-de-id].
 [^1]: Wirkt auf die Einheit, aber alle Dämonen der Partei in der Region bedienen sich davon, wenn etwas übrig ist.  
     Es reicht also, eine Einheit (pro Region) damit zu bestücken, solange sie genug Bauernblut für alle Dämonen trinkt.
 [^2]: Der Trank wird auf eine andere Einheit mit dem Befehl `BENUTZE Dumpfbackenbrot <einheit-nr>` angewandt.  
-    Hierbei ist zu beachten: Ist das [Tarnungstalent][skill-stealth-de-id] des Anwenders kleiner oder gleich [Wahrnehmung][wahrnehmung] + 2 des Opfers, so geht die Anwendung fehl.  
-    Im Falle dass die Anwendung schief geht, bleibt das [Dumpfbackenbrot][dumpfbackenbrot] beim Anwender und er bekommt eine Fehlermeldung.
+    Hierbei ist zu beachten: Ist das [Tarnungstalent][skill-stealth-de-id] des Anwenders kleiner oder gleich [Wahrnehmung][skill-perception-de-id] + 2 des Opfers, so geht die Anwendung fehl.  
+    Im Falle dass die Anwendung schief geht, bleibt das [Dumpfbackenbrot][potions-duncebun-de-id] beim Anwender und er bekommt eine Fehlermeldung.
 
 <!-- From [https://kwiki.eressea.de/index.php?title=Tränke&oldid=16967] -->

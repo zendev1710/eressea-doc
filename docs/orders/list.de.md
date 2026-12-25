@@ -7,7 +7,7 @@ alias: kurzbeschreibung
 
 # Kurzbeschreibung
 
-Unter `K`/`L` ist vermerkt, ob der [befehl][befehl] ein [kurzer][kurze-und-lange-befehle] oder [langer][kurze-und-lange-befehle] Befehl ist.
+Unter `K`/`L` ist vermerkt, ob der [befehl][befehl] ein [kurzer][short-and-long-orders-de-id] oder [langer][short-and-long-orders-de-id] Befehl ist.
 Eine Einheit kann pro Runde nur einen langen Befehl ausführen, aber beliebig viele kurze.
 
 `PL` bezeichnet einen [pseudolangen Befehl][befehl], der einer Einheit mehrfach gegeben werden kann.
@@ -162,7 +162,7 @@ Kurzliste der Befehle.
 
 </div>
 
-[^1]: der Befehl ist nicht immer lang, siehe [Kampfende][das-ende]  
+[^1]: der Befehl ist nicht immer lang, siehe [Kampfende][end-of-battle-de-id]  
 [^2]: bewegt sich die verfolgte Einheit nicht, kann stattdessen ein anderer langer Befehl ausgeführt werden  
 [^3]: ein KAUFE- und mehrere VERKAUFE-Befehle können kombiniert werden  
 [^4]: eine Einheit kann mehrere Zauber ausführen  

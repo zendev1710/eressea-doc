@@ -44,7 +44,7 @@ Eine Einheit, die mit Magie 0 angezeigt wird, kann eigentlich auf T1 oder T2 sei
 Die Lernkosten steigen in letzterem Fall jedoch auf 350 Silber! Es gibt keinen Weg herauszufinden, was von beiden zutrifft.
 Also lieber etwas großzügiger planen.
 
-Lernen in einer [Akademie][akademie] kostet das Doppelte.
+Lernen in einer [Akademie][buildings-academy-de-id] kostet das Doppelte.
 Unterrichtet werden können nur Magier des gleichen Magiegebietes wie der Lehrer.
 Ein Draig-Magier kann also keinen Illaun-Magier lehren.
 
@@ -117,7 +117,7 @@ Die drei Arten von Kampfzaubern können niemals mit ZAUBERE gezaubert werden.
 Stattdessen werden sie gezaubert, wenn die Einheit aktiv in einen Kampf verwickelt wird.
 Alle drei Arten können mit dem Befehl [KAMPFZAUBER STUFE n "Zauber"][cmd-combatspell-de-id] gesetzt werden.
 Löschen kann man einen bestimmten Kampfzauber mit dem Befehl [KAMPFZAUBER "Zauber" NICHT][cmd-combatspell-de-id] oder alle gesetzten Kampfzauber mit [KAMPFZAUBER NICHT][cmd-combatspell-de-id].
-Kampfzauber wirken in etwa wie die [KÄMPFE-Befehle][kampfreihen], d. h. einmal gesetzt, bleiben sie gespeichert.
+Kampfzauber wirken in etwa wie die [KÄMPFE-Befehle][combat-rows-de-id], d. h. einmal gesetzt, bleiben sie gespeichert.
 Eine Einheit kann maximal je einen Präkampfzauber, einen Kampfzauber und einen Postkampfzauber haben.
 Hat die Einheit beispielsweise schon einen Präkampfzauber und setzt einen neuen Präkampfzauber, so wird der alte durch den neuen ersetzt.
 
@@ -140,7 +140,7 @@ Syntax:
 ```
 
 Hat eine Magiereinheit Kampfzauber gesetzt, zaubert sie automatisch, sobald sie an einem Kampf teilnimmt.
-Entweder indem sie selber ATTACKIERE befiehlt oder indem sie durch einen Angriff auf ihre Seite in den Kampf gezogen wurde (siehe [Die Seiten in einer Schlacht][die-seiten-in-einer-schlacht]).
+Entweder indem sie selber ATTACKIERE befiehlt oder indem sie durch einen Angriff auf ihre Seite in den Kampf gezogen wurde (siehe [Die Seiten in einer Schlacht][the-sides-in-a-battle-de-id]).
 Das kann also auch passieren, wenn sie auf KÄMPFE NICHT oder FLIEHE steht, falls sie explizit mit dem Befehl [`ATTACKIERE`][cmd-attack-de-id] angegriffen wird!
 
 Ein Prä- oder Postkampfzauber wird einmal vor Beginn bzw. nach Ende des Kampfes gezaubert.
@@ -174,7 +174,7 @@ Das ganze hat aber einen Haken: Die Aura-Kosten der Zauber erhöhen sich.
 Der erste Zauber, den die Einheit in einer Runde zaubert, kostet die normale, beim Zauber angegebene Aura.  
 Der zweite kostet das Doppelte, der dritte das Vierfache, der vierte das Achtfache usw.
 
-Kampfzauber werden davon gesondert behandelt, sie erhöhen die Kosten für normale Zauber oder andere Kampfzauber nicht und kosten immer nur die angegebene Aura. [Fernzauber][fernzauber] erhöhen ebenfalls die Zauberkosten.
+Kampfzauber werden davon gesondert behandelt, sie erhöhen die Kosten für normale Zauber oder andere Kampfzauber nicht und kosten immer nur die angegebene Aura. [Fernzauber][ranged-spells-de-id] erhöhen ebenfalls die Zauberkosten.
 
 ### Zauberstufe
 
@@ -193,11 +193,11 @@ Bei diesen variablen Zaubern kann eine Stufe angeben werden, auf der der Zauber 
 Diese muss gleich oder niedriger sein als das Magietalent der Einheit, sie kann aber über oder unter der normalen Stufe des Zaubers liegen.  
 So kann man den Zauber auf einer niedrigeren Stufe als sein eigenes Talent zaubern.
 
-Durch einen ,[Ring der Macht][ring-der-macht] [magierturm][magic-magierturm-id] oder [gesegneten Steinkreis][steinkreis] kann die Stärke zusätzlich um je einen Punkt erhöht werden.  
+Durch einen ,[Ring der Macht][ring-der-macht] [magierturm][mage-tower-de-id] oder [gesegneten Steinkreis][buildings-stonecircle-de-id] kann die Stärke zusätzlich um je einen Punkt erhöht werden.  
 Dieser Bonus wird zur angegebenen Stufe addiert.
 
 Wird die Stufe weggelassen, wird der Zauber auf der maximal möglichen Stufe, also dem Talentwert der Einheit gezaubert (Modifikationen wie Rassenboni oder Sonderboni wie der für Insekten in Wüsten eingerechnet).  
-Dies ist unter anderem deshalb nicht immer wünschenswert, weil die Stufe auch die [Wahrscheinlichkeit für Patzer][patzer] beeinflusst.
+Dies ist unter anderem deshalb nicht immer wünschenswert, weil die Stufe auch die [Wahrscheinlichkeit für Patzer][blunder-de-id] beeinflusst.
 
 Diese Modifikation funktioniert auch bei Kampfzaubern:
 
@@ -215,9 +215,13 @@ ZAUBERE STUFE 4 "Wunderdoktor"
 
 Dieser Zauber wird 4 Aura kosten und 200 Silber verdienen. Mit einem Ring der Macht kostet er immer noch 4 Aura, verdient aber 250 Silber.
 
+[](){ #components-de-id }
+
 ### Komponenten
 
 Steht dort einfach nur Anzahl Aura, so heißt das, dass die Kosten fix sind: *Ring der Unsichtbarkeit* kostet immer 50 Aura. Steht dort eine Angabe wie etwa `3 Aura * Stufe`, dann heißt das, dass für einmal Zaubern 3 Aura multipliziert mit der Stufe, auf welcher der Zauber gesprochen wird, an Aurakosten anfallen. *Wunderdoktor* kostet 1 Aura, wenn er auf Stufe 1 gezaubert wird und 30 Aura, wenn er auf Stufe 30 gezaubert wird. Erfordert der Spruch permanente Aura, so verringert sich die maximale Aura der Einheit für immer um diesen Wert. Weitere Komponenten können Kräuter, Rohstoffe, Silber, Tränke oder auch seltene Gegenstände und sogar Bauern sein.
+
+[](){ #ranged-spells-de-id }
 
 ### Fernzauber
 
@@ -299,6 +303,8 @@ Dann wird `Ceee` gezaubert, denn `Aaaa` und `Ceee` haben den selben Rang und `Ce
 `Ceee` ist der zweite Zauber, er kostet also 5 x 2^1 = 10 Aura. Nun kommt noch `Aaaa`.  
 `Aaaa` ist der dritte Zauber, er kostet also 10 x 2^2 = 40 Aura.  
 
+[](){ #blunder-de-id }
+
 ## Patzer
 
 Es gibt viel Nichtoffensichtliches im Magiesystem und in den Sprüchen.  
@@ -336,7 +342,7 @@ Die Magieresistenz einer Einheit ist:
 - plus 5&nbsp;% pro Magietalent
 - plus 10&nbsp;% \* Einhörner pro Person
 - evtl. Bonus oder Abzug durch [Zauber][zauberliste] auf der Einheit oder der Region
-- evtl. Bonus durch [Gebäude][steinkreis]
+- evtl. Bonus durch [Gebäude][buildings-stonecircle-de-id]
 - Diese Werte werden addiert, das Ergebnis kann aber nie höher als 90&nbsp;% sein.
 
 Bei bestimmten direkten Verzauberungen wird sie zusätzlich von der Erfahrung der Einheit beeinflusst:
@@ -352,14 +358,13 @@ Auch sie kann durch bestimmte Zauber verstärkt werden.
 
 **Beispiele:** Die Basischance ist 0&nbsp;% für Menschen, 10&nbsp;% für [Elfen][talentmodifikatoren], für [Goblins][talentmodifikatoren] ist sie nur -5&nbsp;%.
 
-Eine Einheit mit Bergbau 10 hat eine 50&nbsp;%-ige Chance, einem Zauber wie [Chaosfluch][chaosfluch] gezaubert von einer Einheit mit Magie 10 zu widerstehen.  
+Eine Einheit mit Bergbau 10 hat eine 50&nbsp;%-ige Chance, einem Zauber wie [Chaosfluch][chaos-curse-de-id] gezaubert von einer Einheit mit Magie 10 zu widerstehen.  
 Ist das Magietalent 12, sinkt die Chance auf 40&nbsp;%.  
 Besteht die Zieleinheit aus Goblins, sinkt die Chance weiter auf 35&nbsp;%.
 
 Ein Feuerball, der zum Beispiel 50 Schaden verursachen würde (5d10 + 15), macht gegen einen Elf mit [Laenschwert][war-tables-magic-resistance-de-id] nur (90&nbsp;% \* 70&nbsp;%) = 63&nbsp;% davon, also etwa 31 Schaden.
 
-<!-- bad anchor -->
-[](){ #magic-magierturm-id }
+[](){ #mage-tower-de-id }
 
 ## Magierturm
 
@@ -370,6 +375,8 @@ Außerdem wird die Wahrscheinlichkeit eines Zauberpatzers deutlich verringert.
 
 Erfahrenen Magiern wird irgendwann auf ihren Wanderungen ein ungewöhnliches Exemplar einer Gattung begegnen, welches sich ihnen anschließen wird.  
 Welcher Gattung dieses Wesen angehört, hängt vor allem von Magiegebiet und Rasse ab. Mehr Details zu diesen Vertrauten kann man im Kapitel über [Vertraute][vertraute] finden.
+
+[](){ #the-astral-space-de-id }
 
 ## Der Astralraum
 
@@ -412,7 +419,7 @@ Nur durch Magie kann die Wirklichkeit derart verändert werden, dass Lebewesen i
 Ferner kann man keine Steine, Pferde, Wagen oder Katapulte in die Welt der Geister mitnehmen.  
 Einzig *Elfenpferde* scheinen als magische Reittiere im Astralraum überleben zu können.
 
-Überhaupt sei jeder vor dem unbedachten Übertritt in den Astralraum gewarnt, wird dieser doch von schrecklichen [Wesen][hirntoter] bewohnt, welche durch gewöhnliche Waffen nicht zu besiegen sind, und die ihren Opfern unbarmherzig Willen und Gedächtnis rauben.  
+Überhaupt sei jeder vor dem unbedachten Übertritt in den Astralraum gewarnt, wird dieser doch von schrecklichen [Wesen][braineaters-de-id] bewohnt, welche durch gewöhnliche Waffen nicht zu besiegen sind, und die ihren Opfern unbarmherzig Willen und Gedächtnis rauben.  
 Nur wer mächtige magische Waffen oder Verbündete mit sich führt oder sich vor unfreundlichen Blicken außerordentlich gut zu verbergen mag, wird vor diesen Schrecken des Astralraums gefeit sein.
 
 ## Listen aller Zauber

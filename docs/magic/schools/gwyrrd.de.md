@@ -18,9 +18,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
     Jeder Golem hat jede Runde eine Chance von 10 Prozent zu Staub zu zerfallen.  
     Gibt man den Golems die Befehle MACHE BURG oder MACHE STRASSE, so werden pro Golem 4 Steine verbaut und der Golem löst sich auf.  
 
-|                               Komponenten                               | Stufe |  Art   | Rang | Schiff | Fern. |
-|:-----------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
-| 2 x T aura, T [steine][stein], 1 [wasser des lebens][wasser-des-lebens] |   1   | Normal |  4   |        |       |
+|                                       Komponenten                                       | Stufe |  Art   | Rang | Schiff | Fern. |
+|:---------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
+| 2 x T aura, T [steine][stone-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   1   | Normal |  4   |        |       |
 
 `ZAUBERE [STUFE n] 'Erschaffe Steingolems'`  
 
@@ -54,9 +54,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
     Jeder Golem hat jede Runde eine Chance von 15 Prozent zu Staub zu zerfallen.  
     Gibt man den Golems den Befehl MACHE SCHWERT/BIHÄNDER oder MACHE SCHILD/KETTENHEMD/PLATTENPANZER, so werden pro Golem 4 Eisenbarren verbaut und der Golem löst sich auf.  
 
-|                              Komponenten                               | Stufe |  Art   | Rang | Schiff | Fern. |
-|:----------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
-| 2 x T aura, T [eisen][eisen], 1 [wasser des lebens][wasser-des-lebens] |   2   | Normal |  4   |        |       |
+|                                      Komponenten                                      | Stufe |  Art   | Rang | Schiff | Fern. |
+|:-------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----:|
+| 2 x T aura, T [eisen][iron-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   2   | Normal |  4   |        |       |
 
 `ZAUBERE [STUFE n] 'Erschaffe Eisengolems'`  
 
@@ -64,9 +64,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 
 :   Wo sonst aus einem Stecken nur ein Baum sprießen konnte, so treibt nun jeder Ast Wurzeln.  
 
-|                             Komponenten                              | Stufe |  Art   | Rang | Schiff | Fern.                        |
-|:--------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
-| 4 x T aura, T [holz][holz], 1 [wasser des lebens][wasser-des-lebens] |   2   | Normal |  5   |        | :material-check:{ .success } |
+|                                     Komponenten                                      | Stufe |  Art   | Rang | Schiff | Fern.                        |
+|:------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
+| 4 x T aura, T [holz][wood-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   2   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] [STUFE n] Hainzauber`  
 
@@ -128,9 +128,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
     Selbst Sümpfe und Gletscher können so verzaubert werden.  
     Je mehr Kraft der Magier in den Bann legt, desto länger bleibt die Straße bestehen.  
 
-|               Komponenten                | Stufe |  Art   | Rang |            Schiff            | Fern.                        |
-|:----------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----------------------------|
-| T aura, 1 [stein][stein], 1 [holz][holz] |   4   | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
+|                     Komponenten                      | Stufe |  Art   | Rang |            Schiff            | Fern.                        |
+|:----------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----------------------------|
+| T aura, 1 [stein][stone-de-id], 1 [holz][wood-de-id] |   4   | Normal |  5   | :material-check:{ .success } | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] [STUFE n] 'Magischer Pfad'`  
 
@@ -139,9 +139,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 :   Diese Ritual verstärkt die Wirkung des magischen Trankes um ein vielfaches.  
     Wo sonst aus einem Stecken nur ein Baum sprießen konnte, so treibt nun jeder Ast Wurzeln.  
 
-|                                    Komponenten                                    | Stufe |  Art   | Rang | Schiff | Fern.                        |
-|:---------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
-| 6 x T aura, T [mallorns][mallorn-de-id], 1 [wasser des lebens][wasser-des-lebens] |   4   | Normal |  5   |        | :material-check:{ .success } |
+|                                         Komponenten                                         | Stufe |  Art   | Rang | Schiff | Fern.                        |
+|:-------------------------------------------------------------------------------------------:|:-----:|:------:|:----:|:------:|:-----------------------------|
+| 6 x T aura, T [mallorns][mallorn-de-id], 1 [wasser des lebens][potions-water-of-life-de-id] |   4   | Normal |  5   |        | :material-check:{ .success } |
 
 `ZAUBERE [REGION x y] [STUFE n] 'Segne Mallornstecken'`  
 
@@ -182,9 +182,9 @@ Sodann richte man seine Kraft auf die sich bildende feine Aura des Lebens und fo
 :   Der Druide nehme etwas präpariertes Leder, welches er in einem großen Ritual der Reinigung von allen unreinen Geistern befreie, und binde dann einige kleine Geister der Luft und des Wassers in das Material.  
     Aus dem so vorbereiteten Leder fertige er nun ein kleines Beutelchen, welches in ihm aufbewahrte Kräuter besser zu konservieren vermag.  
 
-|                             Komponenten                              | Stufe |  Art   | Rang |            Schiff            | Fern. |
-|:--------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
-| 30 aura, 1 permanente aura, 1 [wasser des lebens][wasser-des-lebens] |   5   | Normal |  5   | :material-check:{ .success } |       |
+|                                  Komponenten                                   | Stufe |  Art   | Rang |            Schiff            | Fern. |
+|:------------------------------------------------------------------------------:|:-----:|:------:|:----:|:----------------------------:|:-----:|
+| 30 aura, 1 permanente aura, 1 [wasser des lebens][potions-water-of-life-de-id] |   5   | Normal |  5   | :material-check:{ .success } |       |
 
 `ZAUBERE 'Erschaffe einen magischen Kräuterbeutel'`  
 

@@ -6,11 +6,11 @@
 
 # `KAUFE`
 
-*`KAUFE` ist wie [`VERKAUFE`][cmd-sell-de-id] ein ["pseudolanger" Befehl][kurze-und-lange-befehle].*
+*`KAUFE` ist wie [`VERKAUFE`][cmd-sell-de-id] ein ["pseudolanger" Befehl][short-and-long-orders-de-id].*
 
 **`KAUFE`**` `*`anzahl`*` `*`luxusgut`*  
 
-Wenn die Einheit das Talent [Handeln][handel] hat, wird sie versuchen, die genannte Anzahl Luxusgüter zu kaufen.
+Wenn die Einheit das Talent [Handeln][skill-trade-de-id] hat, wird sie versuchen, die genannte Anzahl Luxusgüter zu kaufen.
 Dies geht nur, wenn sich in der Region erstens ein Handelsposten oder ein größerer Burgtyp befindet, in dessen Nähe der Markt abgehalten werden kann, und zweitens das Produkt überhaupt in der Region produziert wird.
 Um etwas zu kaufen, ist kein Kontakt zum Burgherren notwendig; trotzdem ist es natürlich diplomatischer, vorher zu fragen...
 
@@ -39,7 +39,7 @@ Im Computerreport und der [Zugvorlage][befehl] sind alle `KAUFE`- und `VERKAUFE`
 
 ## Siehe auch
 
-- [Handel][handel]
+- [Handel][silver-trade-de-id]
 - [`VERKAUFE`][cmd-sell-de-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=KAUFE&oldid=16746] -->

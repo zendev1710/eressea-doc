@@ -6,7 +6,7 @@
 
 # `NACH`
 
-*[Langer Befehl][kurze-und-lange-befehle].*  
+*[Langer Befehl][short-and-long-orders-de-id].*  
 
 **`NACH`**` `*`himmelsrichtung`*`[`*`himmelsrichtung`*`]...`  
 

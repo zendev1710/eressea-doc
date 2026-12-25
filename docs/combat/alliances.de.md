@@ -35,10 +35,10 @@ Für das reine Bereitstellen von Unterhalt über HELFE SILBER ist kein HELFE GIB
 
 ## `HELFE BEWACHE`
 
-Hebt die behindernden Funktionen von [`BEWACHE`][cmd-guard-de-id] auf und dehnt die nützlichen Funktionen auf die Zielpartei aus: Normalerweise lassen bewachende Einheiten keine andere Partei [Steuern eintreiben][silver-steuereintreiben-id], [rekrutieren][rekrutieren] oder endliche [Rohstoffe][rohstoffe] abbauen und manchmal werden fremde Einheiten bei der [Durchreise aufgehalten][cmd-guard-de-id].
+Hebt die behindernden Funktionen von [`BEWACHE`][cmd-guard-de-id] auf und dehnt die nützlichen Funktionen auf die Zielpartei aus: Normalerweise lassen bewachende Einheiten keine andere Partei [Steuern eintreiben][collecting-taxes-de-id], [rekrutieren][recruiting-de-id] oder endliche [Rohstoffe][rohstoffe] abbauen und manchmal werden fremde Einheiten bei der [Durchreise aufgehalten][cmd-guard-de-id].
 Ist diese Hilfe gesetzt, wird den Einheiten der anderen Partei dieses gestattet und sie können ungehindert durchreisen, abbauen und rekrutieren.
 
-Außerdem dürfen alliierte Parteien eventuell nach langen Kämpfen noch lange Befehle ausführen (siehe [Kampfende][das-ende]).
+Außerdem dürfen alliierte Parteien eventuell nach langen Kämpfen noch lange Befehle ausführen (siehe [Kampfende][end-of-battle-de-id]).
 
 Schließlich wird hiermit alliierten Parteien erlaubt, eigene Burgen und Schiffe zu [betreten][cmd-enter-de-id].
 

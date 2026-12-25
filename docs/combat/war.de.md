@@ -9,9 +9,11 @@ alias: krieg
 
 Konflikte werden in Eressea nicht zu vermeiden sein. Es wird Streit um Silber, um Regionen, um Steuerrechte, um Handelsrouten und so weiter geben. Deswegen muss man sich immer nach Freunden und Alliierten umschauen, denn: "Freunde kommen und gehen, Feinde mehren sich."
 
+[](){ #the-sides-in-a-battle-de-id }
+
 ## Die Seiten in einer Schlacht
 
-Mit dem Befehl [`ATTACKIERE`][cmd-attack-de-id] startet man den Angriff gegen den Gegner. Die `ATTACKIERE`-Befehle werden in einer zufälligen Reihenfolge ausgeführt. Bei einer Attacke sammeln sich die Einheiten aller Seiten in der Region und kämpfen als Einzelpersonen gegeneinander. Eine Schlacht dauert maximal sechs Runden: fünf reguläre Kampfrunden und eventuell noch die Runde 0 (Null), die [Taktikerrunde][die-taktikerrunde].
+Mit dem Befehl [`ATTACKIERE`][cmd-attack-de-id] startet man den Angriff gegen den Gegner. Die `ATTACKIERE`-Befehle werden in einer zufälligen Reihenfolge ausgeführt. Bei einer Attacke sammeln sich die Einheiten aller Seiten in der Region und kämpfen als Einzelpersonen gegeneinander. Eine Schlacht dauert maximal sechs Runden: fünf reguläre Kampfrunden und eventuell noch die Runde 0 (Null), die [Taktikerrunde][tactician-round-de-id].
 
 Die angreifende Seite besteht aus allen Einheiten, welche `ATTACKIERE`-Befehle gegen eine oder mehrere Einheiten der verteidigenden Partei gegeben haben.
 
@@ -20,9 +22,9 @@ Die verteidigende Seite besteht aus den Einheiten der verteidigenden Partei, die
 Es gibt also unterschiedliche Gründe, warum eine Einheit am Kampf teilnimmt. Diese sind in der Reihenfolge ihrer Priorität:
 
 1. Die kampfbereite Einheit greift eine andere Einheit an. Dann nimmt sie in jedem Fall am Kampf teil.
-2. Die Einheit wird von einer anderen Einheit angegriffen. Dann gliedert sie sich entsprechend ihres Kampfstatus in die [Kampfreihen][die-schlacht] ein.
-3. Eine Einheit aus der eigenen Partei wird von jemandem attackiert. Dann nimmt die Einheit am Kampf teil, wenn sie weder `KÄMPFE NICHT` noch `KÄMPFE FLIEHE` gesetzt hat. In letzterem Fall kommt sie nicht auf die Idee, zu [flüchten][die-flucht], da sie ja nicht selbst bedroht ist.
-4. Eine Einheit aus einer verbündeten Partei (also einer Partei, der man `HELFE KÄMPFE` gesetzt hat) wird von jemandem attackiert. Dann nimmt die Einheit am Kampf teil, wenn sie nicht `KÄMPFE NICHT` oder `KÄMPFE FLIEHE` gesetzt hat. Wiederum wird eine Einheit mit `KÄMPFE FLIEHE` nicht [flüchten][die-flucht], da sie keiner direkten Bedrohung ausgesetzt ist.
+2. Die Einheit wird von einer anderen Einheit angegriffen. Dann gliedert sie sich entsprechend ihres Kampfstatus in die [Kampfreihen][battle-de-id] ein.
+3. Eine Einheit aus der eigenen Partei wird von jemandem attackiert. Dann nimmt die Einheit am Kampf teil, wenn sie weder `KÄMPFE NICHT` noch `KÄMPFE FLIEHE` gesetzt hat. In letzterem Fall kommt sie nicht auf die Idee, zu [flüchten][fleeing-de-id], da sie ja nicht selbst bedroht ist.
+4. Eine Einheit aus einer verbündeten Partei (also einer Partei, der man `HELFE KÄMPFE` gesetzt hat) wird von jemandem attackiert. Dann nimmt die Einheit am Kampf teil, wenn sie nicht `KÄMPFE NICHT` oder `KÄMPFE FLIEHE` gesetzt hat. Wiederum wird eine Einheit mit `KÄMPFE FLIEHE` nicht [flüchten][fleeing-de-id], da sie keiner direkten Bedrohung ausgesetzt ist.
 
 Alliierte helfen also automatisch nur Verteidigern und *nur dann, wenn der Verteidiger nicht selber attackiert hat*.  
 Angegriffene verteidigen sich mit dem Rest der Partei, wenn dieser sich nicht explizit aus dem Kampf heraushält.  
@@ -67,7 +69,7 @@ Eine Schlacht dauert fünf Kampfrunden zuzüglich einer eventuellen Taktikerrund
 In jeder Kampfrunde schlagen die Kämpfenden in einer zufälligen Reihenfolge zu.
 
 Man beachte, dass an einem Kampf teilnehmende Personen (das sind Personen, die im Kampfbericht aufgelistet werden) grundsätzlich keine weiteren langen Befehle ausführen können.
-Ausnahmen sind [Kämpfe auf See][kampf-auf-und-von-schiffen] und Kämpfe in Regionen, die *zu Kampfbeginn* von mindestens einer Einheit, die dem Kämpfer [`HELFE BEWACHE`][cmd-help-de-id] gesetzt hat, oder aus der eigenen Partei ist, bewacht wird.
+Ausnahmen sind [Kämpfe auf See][combat-on-and-with-ships-de-id] und Kämpfe in Regionen, die *zu Kampfbeginn* von mindestens einer Einheit, die dem Kämpfer [`HELFE BEWACHE`][cmd-help-de-id] gesetzt hat, oder aus der eigenen Partei ist, bewacht wird.
 In diesem Fall sind weitere lange Befehle möglich.
 
 [](){ #combat-rows-de-id }
@@ -82,11 +84,11 @@ Für weitere Informationen über die Kampfstati siehe [KÄMPFE][cmd-combat-de-id
 2. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE HINTEN`][cmd-combat-de-id] oder [`KÄMPFE DEFENSIV`][cmd-combat-de-id] gesetzt haben.
 3. Reihe: Hier stehen alle Einheiten, die [`KÄMPFE NICHT`][cmd-combat-de-id] gesetzt haben.
 4. Reihe: Hier stehen alle Einheiten, die gerade versuchen, zu fliehen.  
-   Also die, die [`KÄMPFE FLIEHE`][cmd-combat-de-id] gesetzt haben und solche, die entsprechend viele Trefferpunkte verloren haben (siehe auch [Flucht][die-flucht]).
+   Also die, die [`KÄMPFE FLIEHE`][cmd-combat-de-id] gesetzt haben und solche, die entsprechend viele Trefferpunkte verloren haben (siehe auch [Flucht][fleeing-de-id]).
 
 Nur die ersten beiden Kampfreihen nehmen aktiv am Kampf teil, können also zuschlagen, schießen und getroffen werden.
 Nicht kampfbereite Einheiten, die direkt angegriffen werden, nehmen erst am Kampf teil, wenn eine der vorderen Reihen überrannt wird.
-Fliehende Einheiten versuchen natürlich zu fliehen (siehe [hier][die-flucht]).
+Fliehende Einheiten versuchen natürlich zu fliehen (siehe [hier][fleeing-de-id]).
 
 Einheiten, die in der 2. Reihe kämpfen, können erst direkt im Nahkampf angegriffen werden, wenn sie an die Front kommen (das kann z.B. passieren, wenn die 1. Reihe überrannt wird, s.u.).
 Gegen Angriffe gegnerischer Fernkämpfer verteidigen sie sich mit dem besten Kampftalent.
@@ -115,7 +117,7 @@ Für die Verteidigung benötigen sie aber eine Waffe (und ein passendes Kampftal
 
 Während des Kampfes wird die Waffe nicht mehr gewechselt, es sei denn, es kann eine bessere Waffe von einer Person aus der gleichen Einheit übernommen werden, die bereits gestorben ist (die überlebenden Kämpfer benutzen jeweils die besten verfügbaren Waffensets).
 
-Ein Fernkämpfer, der plötzlich in der ersten Reihe angegriffen wird, muss zu einer Nahkampfwaffe greifen (sofern er eine besitzt und das entsprechende Talent zumindest auf Stufe 1 hat), sonst verteidigt er sich [ohne Waffe][boni-und-mali].
+Ein Fernkämpfer, der plötzlich in der ersten Reihe angegriffen wird, muss zu einer Nahkampfwaffe greifen (sofern er eine besitzt und das entsprechende Talent zumindest auf Stufe 1 hat), sonst verteidigt er sich [ohne Waffe][bonuses-and-mali-de-id].
 
 **Beispiele:** Eine Einheit mit 20 Personen hat 15 Schwerter, 10 Schilde und 5 Kettenhemden.
 Dann werden 5 Personen mit Schwert, Schild und Kettenhemd kämpfen, 5 weitere mit Schwert und Schild, 5 nur mit einem Schwert und die letzten 5 Kämpfer bleiben unbewaffnet.
@@ -168,16 +170,16 @@ Dabei wird folgendermaßen vorgegangen:
 Jede Person attackiert einmal pro Kampfrunde (außer [Helden][cmd-promote-de-id] und einigen Monstern).
 
 Gelingt einem Kämpfer ein Treffer, so fügt er dem Gegner Schaden zu.
-Dabei verursachen verschiedene Waffen auch verschieden starken Schaden (Schadenspunkte, siehe [Waffeneigenschaften][waffeneigenschaften]).
+Dabei verursachen verschiedene Waffen auch verschieden starken Schaden (Schadenspunkte, siehe [Waffeneigenschaften][weapons-summary-table-de-id]).
 Außerdem lohnt es sich, hohe Waffentalente zu haben: hat man mehr Talentstufen als der Gegner, so erhöht sich der Schaden bei einem Schlag um einen Punkt pro zwei Talentstufen Unterschied.
 Dabei werden reine Talentwerte gerechnet, Boni durch Pferde, Burgen usw.
 zählen nicht. Dies gilt für Fern- und Nahkampf gleichermaßen.
 Daneben gibt es noch eine gewisse vom Talentunterschied abhängige Chance, dass man einen kritischen Treffer landet, der bis zum fünffachen Waffenschaden verursachen kann.
 
-Hat eine Person mehr Schadenspunkte hinnehmen müssen, als sie "einstecken kann" (siehe [Rasseneigenschaften][rasseneigenschaften]; dabei addieren sich die verschiedenen Treffer im Kampf), so stirbt sie.
+Hat eine Person mehr Schadenspunkte hinnehmen müssen, als sie "einstecken kann" (siehe [Rasseneigenschaften][races-and-their-characteristics-de-id]; dabei addieren sich die verschiedenen Treffer im Kampf), so stirbt sie.
 
 Trägt ein Kämpfer eine Rüstung, so kann diese einen Teil (oder gar alle) der Schadenspunkte auffangen.
-Allerdings wird man durch Rüstung unbeweglicher, und im Gegenzug **erhöht** sich die Chance, überhaupt getroffen zu werden; ein Schild **verringert** sie (siehe [diese Tabelle][tabelle-rustung-und-schield-id]).
+Allerdings wird man durch Rüstung unbeweglicher, und im Gegenzug **erhöht** sich die Chance, überhaupt getroffen zu werden; ein Schild **verringert** sie (siehe [diese Tabelle][armour-summary-table-de-id]).
 Gegen Armbrüste wirkt eine Rüstung nur zur Hälfte (abgerundet).
 
 Es kann jeweils nur eine Rüstung und ein Schild benutzt werden, mehrere Rüstungen schützen nicht mehrfach.
@@ -247,7 +249,7 @@ Katapulte schießen immer in der ersten Runde (das kann die Taktikrunde oder Run
 Gegen Fernkampfwaffen parieren angegriffene Personen nur mit ihrem halben Talent.
 Einheiten in der ersten Reihe verteidigen sich aber mit ihrem vollem Talentwert, wenn die Fernkämpfereinheit auch in der ersten Reihe steht.
 
-**Achtung!** Wenn ein Fernkämpfer in die erste Reihe gerät (z.B. weil diese [überrannt][die-schlacht] wurde), muss er sich mit einer Nahkampfwaffe verteidigen.
+**Achtung!** Wenn ein Fernkämpfer in die erste Reihe gerät (z.B. weil diese [überrannt][battle-de-id] wurde), muss er sich mit einer Nahkampfwaffe verteidigen.
 Wenn er diese nicht hat oder nicht damit umgehen kann (also sein entsprechendes Talent kleiner als 1 ist), verteidigt er sich [unbewaffnet]!
 
 Katapulte benötigen Munition.
@@ -324,7 +326,7 @@ Siehe verkürzt auch [diese Tabelle][kriegstabellen].
 
 #### Waffenmodifikatoren
 
-:   Auch [Waffenmodifikatoren][waffeneigenschaften] gelten in diesem Sinne als Boni und Mali.  
+:   Auch [Waffenmodifikatoren][weapons-summary-table-de-id] gelten in diesem Sinne als Boni und Mali.  
 
     Eine Hellebarden-Einheit hat also (zusätzlich zu eventuellen anderen Boni oder Mali) +2 auf ihre Parade.  
     Wenn sie selbst nicht reitet und gegen einen Reiter kämpft, wird ihr Paradewert für diesen Moment noch einmal um +1 erhöht.  
@@ -413,6 +415,8 @@ Weiterhin können diese Einheiten keine Regionen bewachen.
 Eine durchgeführte Bewachung wird automatisch aufgelöst, wenn die Einheit den Status FLIEHE einnimmt.
 Dies geschieht zu Beginn der Runde, womit alle Effekte von [`BEWACHE`][cmd-guard-de-id] sofort aufgelöst werden.
 
+[](){ #combat-on-and-with-ships-de-id }
+
 ## Kampf auf und von Schiffen
 
 Seeschlachten werden wie Schlachten zu Land ausgefochten: Die [Schiffe][schiff] entern sich gegenseitig und die Einheiten fallen übereinander her.
@@ -425,7 +429,7 @@ Die [Taktikrunde][skill-tactics-de-id] und die erste Runde wird nicht mitgezähl
 Zu größeren Schäden kann es kommen, wenn Seeschlangen in den Kampf verwickelt sind.
 Diese Monster haben, wie auch einige Vertraute, einen Angriff der jede Kampfrunde Strukturschaden an Schiffen verursachen kann.
 
-Ist das Schiff nach der Schlacht unterbesetzt oder leer, treibt es ohne Kontrolle im Ozean und nimmt weiteren [Schaden][schiffsschaden].
+Ist das Schiff nach der Schlacht unterbesetzt oder leer, treibt es ohne Kontrolle im Ozean und nimmt weiteren [Schaden][damage-to-ships-de-id].
 
 Will man mit einem Schiff Truppen in einer feindlich [bewachten][cmd-guard-de-id] Region anlanden, so müssen diese erst das Schiff [`VERLASSE`][cmd-leave-de-id] und können erst in der folgenden Runde den Angriff starten oder sich bewegen.
 Dadurch hat der Gegner die Möglichkeit, entsprechend zu reagieren.

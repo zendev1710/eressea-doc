@@ -10,7 +10,7 @@
 **`BETRETE`**` SCHIFF `*`schiff-nr`*  
 
 Betritt das angegebene [Gebäude][buildings-de-id] oder [Schiff][schiff].  
-Die Einheit mit dem [Kommando][einheiten-und-gebaude] über das Gebäude oder Schiff muss den Zutritt erlauben.  
+Die Einheit mit dem [Kommando][units-and-buildings-de-id] über das Gebäude oder Schiff muss den Zutritt erlauben.  
 Das tut sie, wenn sie zur eigenen Partei gehört, [`HELFE BEWACHE`][cmd-help-de-id] für die eigene Partei gesetzt hat oder in dieser Runde den [`KONTAKTIERE`][cmd-contact-de-id] Befehl für die Einheit gibt.  
 Anderenfalls wird der Zutritt verweigert.
 

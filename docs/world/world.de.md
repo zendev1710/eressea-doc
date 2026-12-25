@@ -272,9 +272,9 @@ Wenngleich der Einfluss der Jahreszeiten im allgemeinen nicht überaus stark her
 
 Hier eine kurze Übersicht:
 
-- Völker der Rasse [Insekt][insekten] können im Winter kaum rekrutieren
+- Völker der Rasse [Insekt][insects-de-id] können im Winter kaum rekrutieren
 - Stürme auf [See][reisen] sind im Herbst weitaus häufiger
-- Die einzelnen Phasen des [Waldwachstums][tief-im-wald] sind an bestimmte Jahreszeiten gekoppelt
+- Die einzelnen Phasen des [Waldwachstums][deep-in-the-forest-de-id] sind an bestimmte Jahreszeiten gekoppelt
 - Im Winter kommt das Wachstum der [Kräuter][herbs-de-id] zum Erliegen
 
 ## Siehe auch

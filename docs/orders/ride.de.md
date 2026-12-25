@@ -6,7 +6,7 @@
 
 # `FAHRE`
 
-*`FAHRE` ist ein [langer Befehl][kurze-und-lange-befehle].*  
+*`FAHRE` ist ein [langer Befehl][short-and-long-orders-de-id].*  
 *`TRANSPORTIERE` ist kurz, aber ergibt natürlich nur Sinn, wenn die Einheit einen (langen) Bewegungsbefehl ausführt.*  
 
 **`FAHRE`**` `*`einheit-nr`*  
@@ -31,8 +31,8 @@ Partei 300:
         KONTAKTIERE 311
 ```
 
-- [Meermenschen][meermenschen] können beim [Anschwimmen][anschwimmen] keine anderen Rassen transportieren und auch keine Pferde oder Wagen mitnehmen.
-- [Insekten][insekten] können auch mittels `TRANSPORTIERE` nicht in oder durch einen Gletscher gebracht werden.
+- [Meermenschen][aquarians-de-id] können beim [Anschwimmen][swimming-de-id] keine anderen Rassen transportieren und auch keine Pferde oder Wagen mitnehmen.
+- [Insekten][insects-de-id] können auch mittels `TRANSPORTIERE` nicht in oder durch einen Gletscher gebracht werden.
 
 ## Siehe auch
 

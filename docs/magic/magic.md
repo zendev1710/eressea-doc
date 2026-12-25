@@ -386,6 +386,8 @@ If the magic skill is 12, the chance drops to 40%. If the target unit consists o
 <!-- TODO : check original -->
 For example, a fireball that would do 50 damage (5d10 + 15) only does 90% against an elf with [laen sword][war-tables-magic-resistance-id].*70% = 63% of that, so about 31 damage.
 
+[](){ #mage-tower-id }
+
 ## Mage Tower
 
 A [Mage Tower][buildings-mage-tower-id] increases aura regeneration by 75% and increases the effective level of any spell cast within them by 1, if applicable, in addition to a Ring of Power without increasing the cost.  

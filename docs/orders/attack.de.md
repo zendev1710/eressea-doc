@@ -22,9 +22,9 @@ In den ersten Wochen ist deine Partei [immun][welpenschutz] gegen Angriffe.
 - [Krieg][war-de-id]
 - [`KÄMPFE`][cmd-combat-de-id]
 
-[^1]: Der `ATTACKIERE`-Befehl ist ein [pseudolanger Befehl][kurze-und-lange-befehle].
+[^1]: Der `ATTACKIERE`-Befehl ist ein [pseudolanger Befehl][short-and-long-orders-de-id].
 Er ist kurz in der Hinsicht, dass man mehrere `ATTACKIERE`-Befehle geben kann.
 Er ist lang, da er weitere lange Befehle ausschließt, falls es tatsächlich zum "langen" Kampf kommen sollte.
-Wann ein "langer" Kampf gegeben ist, wird unter [Kampfende][das-ende] erläutert.
+Wann ein "langer" Kampf gegeben ist, wird unter [Kampfende][end-of-battle-de-id] erläutert.
 
 <!-- From [https://wiki.eressea.de/index.php?title=ATTACKIERE&oldid=16719] -->

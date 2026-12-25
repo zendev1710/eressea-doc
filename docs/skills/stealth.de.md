@@ -24,7 +24,7 @@ Sie können somit Steuern eintreiben, Ressourcen abbauen, Straßen zerstören un
 
 ## Fluchtchance erhöhen
 
-Die Standardfluchtchance einer Einheit im [Kampf][die-flucht] beträgt 25&nbsp;% (Halblinge 50&nbsp;%).  
+Die Standardfluchtchance einer Einheit im [Kampf][fleeing-de-id] beträgt 25&nbsp;% (Halblinge 50&nbsp;%).  
 Mit jeder Stufe Tarnung steigt die Fluchtchance der Einheit um 5&nbsp;%.  
 Ein Pferd steigert die Fluchtchance einer Person einmalig um 10&nbsp;% (5 Pferde bringen einer Person also NICHT +50&nbsp;% sondern nur +10), dabei ist es nicht relevant ob die Einheit reiten kann.  
 Die maximale Fluchtchance beträgt 75&nbsp;% (Halblinge 90&nbsp;%).
@@ -75,7 +75,7 @@ Neben diesen passiven Anwendungen von Tarnung kann man natürlich mit gut ausgeb
 ## Siehe auch
 
 - [`BEWACHE`][cmd-guard-de-id]
-- [Einnahmen][diebstahl-der-unehrliche-weg]
+- [Einnahmen][stealing-the-dishonest-way-de-id]
 
 Weiterlesen: [Reisen][reisen].
 

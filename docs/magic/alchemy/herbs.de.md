@@ -88,13 +88,15 @@ sehr viele = Ab 90
 
 ## Sandfäule
 
+[](){ #herbs-snowcrystal-petal-de-id }
+
 ## Schneekristall
 
 [](){ #herbs-gapgrowth-de-id }
 
 ## Spaltwachs
 
-[](){ #herbs-snowcrystal-petal-de-id }
+[](){ #herbs-rock-weed-de-id }
 
 ## Steinbeißer
 
@@ -114,22 +116,24 @@ sehr viele = Ab 90
 
 ## Würziger Wagemut
 
+[](){ #list-of-herbs-de-id }
+
 ## Kräuterliste
 
 Liste der Kräuter und ihrer Verbreitung inkl. engl. Bezeichnung
 
 <div class="sortable" markdown="1">
 
-| Verbreitung            | Kräuter                                                                                                                                                                                      |
-|------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [Berge][berge]         | [Steinbeißer][steinbeier], [Spaltwachs][spaltwachs], [Höhlenglimm][hohlenglimm]                                                                                                              |
-| [Ebene][ebene]         | [Flachwurz][flachwurz], [Würziger Wagemut][wurziger-wagemut], [Eulenauge][eulenauge], [Grüner Spinnerich][gruner-spinnerich], [Blauer Baumringel][blauer-baumringel], [Elfenlieb][elfenlieb] |
-| [Gletscher][gletscher] | [Eisblume][eisblume], [Weißer Wüterich][weier-wuterich], [Schneekristall][schneekristall]                                                                                                    |
-| [Hochland][hochland]   | [Windbeutel][windbeutel], [Fjordwuchs][fjordwuchs], [Alraune][alraune]                                                                                                                       |
-| [Sumpf][sumpf]         | [Gurgelkraut][gurgelkraut], [Knotiger Saugwurz][knotiger-saugwurz], [Blasenmorchel][blasenmorchel]                                                                                           |
-| [Vulkan][vulkan]       | --                                                                                                                                                                                           |
-| [Wald][wald]           | [Flachwurz][flachwurz], [Würziger Wagemut][wurziger-wagemut], [Eulenauge][eulenauge], [Grüner Spinnerich][gruner-spinnerich], [Blauer Baumringel][blauer-baumringel], [Elfenlieb][elfenlieb] |
-| [Wüste][wuste]         | [Wasserfinder][wasserfinder], [Kakteenschwitz][kakteenschwitz], [Sandfäule][sandfaule]                                                                                                       |
+| Verbreitung                 | Kräuter                                                                                                                                                                                                                                               |
+|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Berge][mountain-de-id]     | [Steinbeißer][herbs-snowcrystal-petal-de-id], [Spaltwachs][herbs-gapgrowth-de-id], [Höhlenglimm][herbs-cave-lichen-de-id]                                                                                                                             |
+| [Ebene][plain-de-id]        | [Flachwurz][herbs-flatroot-de-id], [Würziger Wagemut][herbs-tangy-temerity-de-id], [Eulenauge][herbs-owlsgaze-de-id], [Grüner Spinnerich][herbs-spider-ivy-de-id], [Blauer Baumringel][herbs-cobalt-fungus-de-id], [Elfenlieb][herbs-elvendear-de-id] |
+| [Gletscher][glacier-de-id]  | [Eisblume][herbs-ice-begonia-de-id], [Weißer Wüterich][herbs-white-hemlocks-de-id], [Schneekristall][herbs-snowcrystal-petal-de-id]                                                                                                                   |
+| [Hochland][highlands-de-id] | [Windbeutel][herbs-windbag-de-id], [Fjordwuchs][herbs-fjord-fungus-de-id], [Alraune][herbs-mandrake-de-id]                                                                                                                                            |
+| [Sumpf][swamp-de-id]        | [Gurgelkraut][herbs-bugleweed-de-id], [Knotiger Saugwurz][herbs-knotroot-de-id], [Blasenmorchel][herbs-bubblemorel-de-id]                                                                                                                             |
+| [Vulkan][volcano-de-id]     | --                                                                                                                                                                                                                                                    |
+| [Wald][forest-de-id]        | [Flachwurz][herbs-flatroot-de-id], [Würziger Wagemut][herbs-tangy-temerity-de-id], [Eulenauge][herbs-owlsgaze-de-id], [Grüner Spinnerich][herbs-spider-ivy-de-id], [Blauer Baumringel][herbs-cobalt-fungus-de-id], [Elfenlieb][herbs-elvendear-de-id] |
+| [Wüste][desert-de-id]       | [Wasserfinder][herbs-waterfinder-de-id], [Kakteenschwitz][herbs-peyote-de-id], [Sandfäule][herbs-sand-reeker-de-id]                                                                                                                                   |
 
 </div>
 

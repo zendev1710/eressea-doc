@@ -3,8 +3,7 @@
 alias: anfangertipps
 ---
 
-<!-- bad anchor -->
-[](){ #anfangertipps-id }
+[](){ #beginner-tips-de-id }
 
 # Anfängertipps
 
@@ -38,14 +37,14 @@ Erschafft weitere Einheiten und lernt ein paar Talente, die ihr in den nächsten
 
 Hier ist vor allem [Unterhaltung][cmd-entertain-de-id] essenziell, um Geld zu verdienen.
 Ohne entsprechendes Silber wird eure Partei nicht wachsen können.
-Auch [Steuereintreiber][silver-steuereintreiben-id] sind eine gute Einnahmequelle;
-hierfür braucht man z.B. Metalle ([vom-bergbau]) oder Holz ([Holzfällen][tief-im-wald]), um Waffen wie Schwerter oder Speere zu bauen;
-und natürlich brauchen die Steuereintreiber ein entsprechendes Waffentalent ([Steuereintreiben][silver-steuereintreiben-id], [Waffentalente][kampftalente]).
+Auch [Steuereintreiber][collecting-taxes-de-id] sind eine gute Einnahmequelle;
+hierfür braucht man z.B. Metalle ([vom-bergbau]) oder Holz ([Holzfällen][deep-in-the-forest-de-id]), um Waffen wie Schwerter oder Speere zu bauen;
+und natürlich brauchen die Steuereintreiber ein entsprechendes Waffentalent ([Steuereintreiben][collecting-taxes-de-id], [Waffentalente][combat-skills-de-id]).
 
 [Wahrnehmung][stealth-de-id] ist ein sehr wichtiges Talent, das von Anfängern häufig unterschätzt wird.
-Nur Wahrnehmer sind in der Lage, getarnte Einheiten zu sehen und diese an einem [Diebstahl][diebstahl-der-unehrliche-weg] zu hindern! Es lohnt sich also, gleich zu Anfang zumindest für die Heimatregion(en) je einen Wahrnehmer zu rekrutieren und durchlernen zu lassen.
-Ratsam ist auch das frühe Bauen von [Burgen][burgen], zumindest auf Stufe 2, "Handelsposten", (benötigte Talente: [Steinbau][vom-bergbau] für die Steine und [Burgenbau][buildings-de-id] zum Bau der Burg), damit [Handel][handel] getrieben werden kann.
-Natürlich die Ausbildung der nötigen Händler und Transporteure (in der Regel Reiter) sowie deren Ausstattung ([Pferde und ggf. Wägen][pferd-und-wagen]).
+Nur Wahrnehmer sind in der Lage, getarnte Einheiten zu sehen und diese an einem [Diebstahl][stealing-the-dishonest-way-de-id] zu hindern! Es lohnt sich also, gleich zu Anfang zumindest für die Heimatregion(en) je einen Wahrnehmer zu rekrutieren und durchlernen zu lassen.
+Ratsam ist auch das frühe Bauen von [Burgen][burgen], zumindest auf Stufe 2, "Handelsposten", (benötigte Talente: [Steinbau][about-mining-de-id] für die Steine und [Burgenbau][buildings-de-id] zum Bau der Burg), damit [Handel][silver-trade-de-id] getrieben werden kann.
+Natürlich die Ausbildung der nötigen Händler und Transporteure (in der Regel Reiter) sowie deren Ausstattung ([Pferde und ggf. Wägen][horse-and-carriage-de-id]).
 Handel zu verstehen ist für Anfänger nicht ganz leicht, aber es lohnt sich.
 
 Einheiten mit teuren Talenten wie [Taktiker][skill-tactics-de-id], [Alchemisten][skill-alchemy-de-id] usw. sollte man erst später ausbilden, da ihre Ausbildung sehr viel Silber verschlingt (200 Silber pro Runde).
@@ -85,7 +84,7 @@ Dabei sollte man Einheiten, die die Region verlassen, nicht vergessen!
 
 In den ersten Runden kann man noch vom Startkapital leben, aber bald braucht man aber ein ständiges Einkommen.
 Dieser Schatz ist im Allgemeinen nach vier bis sechs Runden aufgebraucht.
-Einnahmen erwirtschaftet man am schnellsten mit Steuereintreibern und Unterhaltern, und der [Handel][handel] mit Luxusgütern verspricht langfristig große Gewinne.
+Einnahmen erwirtschaftet man am schnellsten mit Steuereintreibern und Unterhaltern, und der [Handel][silver-trade-de-id] mit Luxusgütern verspricht langfristig große Gewinne.
 
 Plant die ersten Wochen vollständig durch.
 Man kann genau ausrechnen, wieviele Unterhalter, Steuereintreiber, Waffenbauer, Holzfäller ect., man ausheben kann und braucht.

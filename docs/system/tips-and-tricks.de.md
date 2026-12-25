@@ -8,7 +8,7 @@ alias: tipps-und-tricks
 ## Man muss nicht immer reiten können
 
 Schon früh im Spiel lohnt sich Handel und Transport.  
-Auch wenn man nicht reiten kann, kann man pro Person ein Pferd mit sich führen - was dann die Kapazität der Einheit von 5,4 auf 25,4 GE pusht (4 [Trolle][trolle] können sogar noch einen Wagen mitnehmen und kommen mit 4 Pferden auf eine Kapazität von 223,2 GE).  
+Auch wenn man nicht reiten kann, kann man pro Person ein Pferd mit sich führen - was dann die Kapazität der Einheit von 5,4 auf 25,4 GE pusht (4 [Trolle][trolls-de-id] können sogar noch einen Wagen mitnehmen und kommen mit 4 Pferden auf eine Kapazität von 223,2 GE).  
 So kann man mit ein paar wenigen Leuten schon Steine, Handelsgüter und anderes schweres Zeug herumtragen.
 
 ## Wie rüste ich meine Truppen aus?
@@ -55,7 +55,7 @@ Voraussetzung ist natürlich, dass man in der Region, in der man rekrutieren wil
 
 ## Bauern als Kundschafter
 
-[Umherwandernde Bauern][bauernwanderung] bringen aufschlußreiche Informationen aus Nachbarregionen mit.  
+[Umherwandernde Bauern][peasants-hike-de-id] bringen aufschlußreiche Informationen aus Nachbarregionen mit.  
 Erhöht sich die Zahl der Bauern einer Region plötzlich deutlich schneller als dies durch die natürliche [Bauernvermehrung][population-growth-de-id] erklärbar ist, dann sind aus Nachbarregionen zugewanderte Bauern die Ursache.  
 Häufig sind dafür Monster verantwortlich, die sich in der Nachbarschaft eingenistet haben und dort Bauern verscheuchen.  
 Die zweite Alternative sind Bauern, die in ihrer Heimat keine Arbeit finden.

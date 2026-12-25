@@ -9,8 +9,8 @@ Nur mit [Schiffen][schiff] kann man seine Insel verlassen und so z.B. neue Märk
 Mit einem Schiff kann man bis zu 7 Regionen weit segeln, unter Einsatz von Meermenschen oder Magie sogar noch weiter.
 
 Alle Schiffe größer als ein Boot (das schließt Langboote ein) können nur in Ebenen und Wäldern anlegen.  
-Alle anderen Regionstypen (z.B. Berge, Hochländer, Sümpfe) brauchen einen [**Hafen**][hafen], damit dort Schiffe anlegen können.  
-Wenn ein Schiff versucht, in einer ungeeigneten Region anzulegen, nimmt es [Schaden][schiffsschaden].  
+Alle anderen Regionstypen (z.B. Berge, Hochländer, Sümpfe) brauchen einen [**Hafen**][buildings-harbour-de-id], damit dort Schiffe anlegen können.  
+Wenn ein Schiff versucht, in einer ungeeigneten Region anzulegen, nimmt es [Schaden][damage-to-ships-de-id].  
 Ablegen können Schiffe überall, man kann also Schiffe in allen Küstenregionen bauen und dann zu Wasser lassen.
 
 Schiffe können aber nicht direkt - ohne über eine Ozeanregion zu segeln - von einer Küste in die benachbarte Küstenregion gelangen.  
@@ -40,14 +40,14 @@ Schiffe - Reichweite, Kapazität, Talente
 
 <div class="sortable" markdown="1">
 
-| Typ      b                     | Reichweite |   Kapazität | Kapitän/Besatzung | Bautalent |    Bauholz |
-|--------------------------------|:----------:|------------:|-------------------|:---------:|-----------:|
-| [Boot][boot]                   |     2      |          50 | 1/2               |     1     |          5 |
-| [Langboot][langboot]           |     3      |         500 | 1/10              |     1     |         50 |
-| [Drachenschiff][drachenschiff] |    5\*     |  1&nbsp;000 | 2/50              |     2     |        100 |
-| [Karavelle][karavelle]         |     5      |  3&nbsp;000 | 3/30              |     3     |        250 |
-| [Trireme][trireme-de-id]       |     7      |  2&nbsp;000 | 4/120             |     4     |        200 |
-| [Galeone][galeone]             |     5      | 2&nbsp;0000 | 5/250\*\*         |     5     | 2&nbsp;000 |
+| Typ      b                        | Reichweite |   Kapazität | Kapitän/Besatzung | Bautalent |    Bauholz |
+|-----------------------------------|:----------:|------------:|-------------------|:---------:|-----------:|
+| [Boot][boat-de-id]                |     2      |          50 | 1/2               |     1     |          5 |
+| [Langboot][longboat-de-id]        |     3      |         500 | 1/10              |     1     |         50 |
+| [Drachenschiff][dragonship-de-id] |    5\*     |  1&nbsp;000 | 2/50              |     2     |        100 |
+| [Karavelle][caravel-de-id]        |     5      |  3&nbsp;000 | 3/30              |     3     |        250 |
+| [Trireme][trireme-de-id]          |     7      |  2&nbsp;000 | 4/120             |     4     |        200 |
+| [Galeone][galleon-de-id]          |     5      | 2&nbsp;0000 | 5/250\*\*         |     5     | 2&nbsp;000 |
 
 </div>
 
@@ -64,7 +64,7 @@ Drachenschiffgeschwindigkeit
 
 Ist ein Schiff nicht mit genug Crew ausgerüstet, kann es nicht ablegen.  
 Passiert dies auf See (z.B. durch einen Kampf oder Einheiten verhungerten wegen Silbermangel), treibt es steuerlos umher, bis es an eine Küstenregion trifft.  
-Dabei nimmt es ständig [Schaden][schiffsschaden], so dass es nach kurzer Zeit versinken wird.
+Dabei nimmt es ständig [Schaden][damage-to-ships-de-id], so dass es nach kurzer Zeit versinken wird.
 
 Das Gesamtgewicht aller Einheiten auf einem Schiff, einschließlich des Gewichtes von Pferden, Wagen, Leuten und natürlich aller Waren und Silber der Einheiten, muss vom Schiff getragen werden können.  
 Ist dies nicht der Fall, so kann das Schiff nicht segeln. Es wird allerdings auch nicht sofort untergehen, sondern kann ebenfalls abtreiben.  
@@ -86,14 +86,18 @@ Wollen Einheiten ein Schiff verlassen, so müssen sie dies erst mit [`VERLASSE`]
 Sofern die Region nicht von einer nicht-alliierten Partei bewacht wird, können die Einheiten sich dann mit NACH sofort bewegen, ansonsten erst in der kommenden Runde.  
 Dies gilt natürlich genauso für [`FAHRE`][cmd-ride-de-id] und [`TRANSPORTIERE`][cmd-carry-de-id].
 
+[](){ #swimming-de-id }
+
 ## Anschwimmen
 
-[Meermenschen][meermenschen] können von einem Schiff, welches sich in einer Ozean-Regionen direkt neben Land-Regionen befindet, an Land schwimmen, nicht aber umgekehrt.  
+[Meermenschen][aquarians-de-id] können von einem Schiff, welches sich in einer Ozean-Regionen direkt neben Land-Regionen befindet, an Land schwimmen, nicht aber umgekehrt.  
 Dies funktioniert wie die normale Bewegung mit [NACH][cmd-move-de-id] und nur dann, wenn die Einheit nicht überladen ist.  
 Dabei können sie zwar Gegenstände mitnehmen, aber keine Pferde, selbst wenn die anschwimmende Einheit diese normalerweise tragen könnte.  
 Auch [Transportieren][cmd-carry-de-id] von Personen anderer Rassen ist so nicht möglich, Meermenschen können sich aber gegenseitig transportieren.  
 Diese Bewegung findet vor der Bewegung von Schiffen statt, ein Schiff kann also Einheiten absetzen und dann weiterfahren.  
 [`VERLASSE`][cmd-leave-de-id] ist beim Anschwimmen nicht notwendig, beziehungsweise sogar ein Fehler.
+
+[](){ #damage-to-ships-de-id }
 
 ## Schiffsschaden
 
@@ -112,7 +116,7 @@ Nimmt ein Schiff 100&nbsp;% Schaden, so sinkt es mit Mann und Maus.
 
 Bei folgenden Ereignissen nimmt ein Schiff Schaden:
 
-- das Schiff ist in einen Kampf verwickelt 0&nbsp;%-20&nbsp;% (siehe [Kampf auf Schiffen][kampf-auf-und-von-schiffen])
+- das Schiff ist in einen Kampf verwickelt 0&nbsp;%-20&nbsp;% (siehe [Kampf auf Schiffen][combat-on-and-with-ships-de-id])
 - das Schiff wird durch einen mächtigen Zauber beschädigt (bis 90&nbsp;%)
 - das Schiff nimmt durch Flutwellen Schäden (50&nbsp;%)
 - wenn das Schiff auf Klippen aufläuft, nimmt es 10&nbsp;% Schaden

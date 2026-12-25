@@ -11,7 +11,7 @@ alias: geld
     In Eressea ist die Grundeinheit des Währungssystems **Silber**.
 
 Geld regiert die Welt - das ist auch in Eressea der Fall.  
-Es gibt verschiedene Möglichkeiten, an Geld heranzukommen: [Arbeiten][cmd-work-de-id], [Unterhalten][cmd-entertain-de-id], [Steuern eintreiben][skill-taxation-de-id] oder [handel][handel] treiben.
+Es gibt verschiedene Möglichkeiten, an Geld heranzukommen: [Arbeiten][cmd-work-de-id], [Unterhalten][cmd-entertain-de-id], [Steuern eintreiben][skill-taxation-de-id] oder [handel][silver-trade-de-id] treiben.
 
 Während Arbeiten eher eine Notlösung ist, kann mit Unterhaltung und dem Eintreiben von Steuern schon recht viel Geld verdient werden.  
 Der Handel kann in Eressea, Regionen mit entsprechenden Luxusgütern vorausgesetzt, besonders am Anfang die größte Einnahmequelle sein.
@@ -22,7 +22,11 @@ Bei der Berechnung des Gewichtes wird nicht gerundet - allein ein Silberstück k
 Da Personen (der meisten [Rassen][races-de-id] 5,4 GE tragen können, können sie bis zu 540 Silber mit sich führen; bei 541 Silber sind sie überladen.  
 Ein Boot (50 GE Tragekapazität) kann z.B. eine Person (10 GE bei den meisten [Rassen][races-de-id]) mit 4&nbsp;000 Silber tragen; schon 4&nbsp;001 Silber wären zu viel.
 
+[](){ #expenses-de-id }
+
 ## Ausgaben
+
+[](){ #recruiting-de-id }
 
 ### Rekrutieren
 
@@ -58,9 +62,9 @@ Eine hungernde Einheit kann keine Personen an andere Einheiten abgeben. Zudem fa
 
 Im Laufe der Zeit erholen sich verwundete Einheiten wieder. Dabei regenerieren Einheiten normalerweise 5&nbsp;% (einige Rassen mehr) ihrer maximalen Trefferpunkte pro Runde hinzu, mindestens aber je einen Punkt pro Person in der Einheit. Untote Einheiten regenerieren nicht.
 
-Das Talent Segeln wird bei hungernden Einheiten nur um eine Stufe reduziert. Dennoch ist Hunger auf See eine kritische Situation. Zum einen kann dort niemand außer [Meermenschen][meermenschen] arbeiten, die Besatzung ist also auf Silber von außen angewiesen. Zum anderen kann es geschehen, dass auf Grund der Talentreduzierung nicht mehr genügend Segeltalent zum Manövrieren des Schiffes vorhanden ist, wodurch das Schiff [Schaden][schiff] nimmt und abtreiben kann.
+Das Talent Segeln wird bei hungernden Einheiten nur um eine Stufe reduziert. Dennoch ist Hunger auf See eine kritische Situation. Zum einen kann dort niemand außer [Meermenschen][aquarians-de-id] arbeiten, die Besatzung ist also auf Silber von außen angewiesen. Zum anderen kann es geschehen, dass auf Grund der Talentreduzierung nicht mehr genügend Segeltalent zum Manövrieren des Schiffes vorhanden ist, wodurch das Schiff [Schaden][schiff] nimmt und abtreiben kann.
 
-Nahezu tödlich ist Hunger bei Feindkontakt, hervorgerufen z.B. durch Diebstahl oder wegen Fehlplanung. Einheiten verlieren Trefferpunkte und kämpfen in einem eventuell folgenden Kampf deutlich schwächer. Sollten sie so einen Kampf trotzdem überleben, besteht noch die Gefahr, dass sie weiter hungern, weil sie wegen des Kampfes nicht arbeiten konnten (siehe [Kampfende][das-ende]).
+Nahezu tödlich ist Hunger bei Feindkontakt, hervorgerufen z.B. durch Diebstahl oder wegen Fehlplanung. Einheiten verlieren Trefferpunkte und kämpfen in einem eventuell folgenden Kampf deutlich schwächer. Sollten sie so einen Kampf trotzdem überleben, besteht noch die Gefahr, dass sie weiter hungern, weil sie wegen des Kampfes nicht arbeiten konnten (siehe [Kampfende][end-of-battle-de-id]).
 
 Beherrscht sie das [Ausdauertalent][skill-endurance-de-id] auf hohem Niveau, so kann es nach dem Hungern zu dem seltsamen Effekt kommen, dass eine Einheit laut Bericht "sehr stark" ist (d.h. sie hat mehr Trefferpunkte als sie normalerweise haben dürfte).
 
@@ -73,7 +77,9 @@ Auch Bauern benötigen Unterhalt, den sie normalerweise selbst verdienen und dem
 - Die Bauern verdienen zwar genug Silber, aber Spieler-Einheiten [treiben][cmd-tax-de-id] dieses Silber ein, bevor sich die Bauern damit selbst versorgen können.
 - Des weiteren gibt es Gerüchte über besondere Ereignisse, die zeitweilig oder dauerhaft die Fruchtbarkeit einer Region verschlechtern können, wodurch die Bauern nicht mehr ihren eigenen Unterhalt erarbeiten können.
 
-Verhungerte Bauern können später als [Untote][untote] wiederauferstehen.
+Verhungerte Bauern können später als [Untote][known-undead-de-id] wiederauferstehen.
+
+[](){ #income-de-id }
 
 ## Einnahmen
 
@@ -84,15 +90,14 @@ Je größer allerdings die Wälder in einer Region sind, um so weniger bebaubare
 Wie viele Personen maximal, d.h. ohne jeglichen Wald, in einer Region arbeiten (nicht wohnen) können, hängt vom Terrain ab (siehe die Tabelle beim Befehl [`ARBEITE`][cmd-work-de-id]).  
 
 Ein Bauer verdient normalerweise 11 Silber pro Runde.  
-Dieser Lohn kann sich durch den Bonus einer Zitadelle bis auf 16 Silber pro Bauer und Runde erhöhen (s.a. die [Burgen-Tabelle][ubersicht]). Wird z.B. eine Zitadelle in einer Ebene errichtet und ist der Wald abgeholzt, können 10&nbsp;000 Bauern in einer Runde sich selber ernähren und weitere 60&nbsp;000 Silber werden dem Regionssilber hinzugefügt.  
+Dieser Lohn kann sich durch den Bonus einer Zitadelle bis auf 16 Silber pro Bauer und Runde erhöhen (s.a. die [Burgen-Tabelle][castles-summary-table-de-id]). Wird z.B. eine Zitadelle in einer Ebene errichtet und ist der Wald abgeholzt, können 10&nbsp;000 Bauern in einer Runde sich selber ernähren und weitere 60&nbsp;000 Silber werden dem Regionssilber hinzugefügt.  
 
 Arbeitende Einheiten von Spielern verdienen jedoch weniger - schließlich sind sie nur Hilfsarbeiter.  
 Wie viel sie verdienen können (meist 1 Silber weniger als Bauern), ist zum einen im Report angegeben, zum anderen kann man das in der Tabelle beim Befehl [`ARBEITE`][cmd-work-de-id] nachlesen.
 
 Arbeiten wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
-<!-- bad anchor -->
-[](){ #silver-steuereintreiben-id }
+[](){ #collecting-taxes-de-id }
 
 ### Steuereintreiben
 
@@ -111,6 +116,8 @@ Das Geld, das den Bauern nach den Steuern noch übrig bleibt, ist das Regionssil
 Von diesem Silber sind 5&nbsp;% durch Unterhaltung zu erwirtschaften.  
 In der Statistik der Region ist dieser Betrag auch angegeben.  
 Jede Person kann pro Runde und Talentstufe Unterhaltung mit dem Befehl [`UNTERHALTE`][cmd-entertain-de-id] bis zu 20 Silber verdienen, falls die Bauern genügend Geld zur Verfügung haben.
+
+[](){ #examples-of-potential-income-de-id }
 
 ### Beispiele zu den Verdienstmöglichkeiten
 
@@ -135,6 +142,8 @@ Nicht berücksichtigt wurde, dass die Bauern meist eine Rücklage haben, von den
 
 Unterhalten wird durch Bewachung nur für Einheiten auf Schiffen verhindert.
 
+[](){ #stealing-the-dishonest-way-de-id }
+
 ### Diebstahl: der unehrliche Weg
 
 Neben den ehrlichen Wegen, Geld zu verdienen (und auch auszugeben) gibt es die unehrliche Variante: Diebstahl.  
@@ -143,6 +152,8 @@ Einheiten, die sich getarnt haben, können versuchen, mit dem Befehl [Tarnung][s
 Ist das [Tarnungstalent][skill-stealth-de-id] der klauenden Einheit höher als die [Wahrnehmung][stealth-de-id] der besten Einheit der bestohlenen Partei in der Region, so klaut sie pro Talentstufe Unterschied 50 Silber.
 
 Es lohnt sich, zu diesem Thema auch das Kapitel über [Tarnung][stealth-de-id] durchzulesen.
+
+[](){ #silver-trade-de-id }
 
 ## Handel
 

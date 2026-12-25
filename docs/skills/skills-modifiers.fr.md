@@ -1,6 +1,4 @@
----
-# cSpell:locale fr
----
+<!-- cSpell:locale fr -->
 
 [](){ #skills-modifiers-fr-id }
 

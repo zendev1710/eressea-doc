@@ -1,6 +1,4 @@
----
-# cSpell:locale en-GB
----
+<!-- cSpell:locale en-GB -->
 
 [](){ #belt-of-troll-strength-id }
 

@@ -1,6 +1,4 @@
----
-# cSpell:locale fr
----
+<!-- cSpell:locale fr -->
 
 [](){ #items-pool-fr-id }
 

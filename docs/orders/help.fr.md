@@ -1,6 +1,4 @@
----
-# cSpell:locale fr
----
+<!-- cSpell:locale fr -->
 
 [](){ #cmd-help-fr-id }
 

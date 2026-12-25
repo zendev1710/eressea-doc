@@ -1,6 +1,4 @@
----
-# cSpell:locale fr
----
+<!-- cSpell:locale fr -->
 
 [](){ #sending-orders-from-magellan-fr-id }
 

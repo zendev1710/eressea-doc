@@ -1,6 +1,4 @@
----
-# cSpell:locale de
----
+<!-- cSpell:locale de -->
 
 [](){ #cmd-work-de-id }
 

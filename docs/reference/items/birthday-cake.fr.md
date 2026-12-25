@@ -1,6 +1,4 @@
----
-# cSpell:locale fr
----
+<!-- cSpell:locale fr -->
 
 [](){ #birthday-cake-fr-id }
 

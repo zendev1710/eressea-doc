@@ -1,6 +1,4 @@
----
-# cSpell:locale en-GB
----
+<!-- cSpell:locale en-GB -->
 
 [](){ #tips-and-tricks-id }
 

@@ -1,6 +1,4 @@
----
-# cSpell:locale de
----
+<!-- cSpell:locale de -->
 
 [](){ #automation-of-learning-chains-de-id }
 

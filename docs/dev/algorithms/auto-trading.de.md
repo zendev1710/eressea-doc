@@ -1,6 +1,4 @@
----
-# cSpell:locale de
----
+<!-- cSpell:locale de -->
 
 [](){ #trading-automation-de-id }
 

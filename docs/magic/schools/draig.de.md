@@ -1,6 +1,4 @@
----
-# cSpell:locale de
----
+<!-- cSpell:locale de -->
 
 [](){ #draig-spells-de-id }
 

@@ -1,6 +1,4 @@
----
-# cSpell:locale de
----
+<!-- cSpell:locale de -->
 
 [](){ #the-third-age-de-id }
 

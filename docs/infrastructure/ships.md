@@ -1,6 +1,4 @@
----
-# cSpell:locale en-GB
----
+<!-- cSpell:locale en-GB -->
 
 <!-- markdownlint-disable MD025 -->
 [](){ #ships-id }

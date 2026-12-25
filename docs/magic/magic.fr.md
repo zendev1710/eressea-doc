@@ -1,6 +1,4 @@
----
-# cSpell:locale fr
----
+<!-- cSpell:locale fr -->
 
 <!-- markdownlint-disable MD025 -->
 [](){ #magie-fr-id }

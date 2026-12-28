@@ -179,7 +179,7 @@ Le coût **total** d'un Cercle de Pierres (de taille 100) est de 500 pierres, 50
 | 2 pierres, 4 bois, 1 fer, 100 silver |      T2       |      150 silver      |     --      | *taille du bâtiment*     |
 
 - Les unités à l'intérieur d'un haras peuvent reproduire des chevaux en utilisant l'ordre [`GROW HORSES`][cmd-grow-fr-id].
-  Pour cela l'unité doit maîtriser l'[apprivoisement][skill-taming-fr-id]{title="Taming"} et d'au moins 2 chevaux (en sa possession).
+  Pour cela l'unité doit maîtriser l'[apprivoisement][skill-taming-fr-id]{title="Taming"} et avoir au moins 2 chevaux.
 - La chance d'élever des chevaux correspond à la compétence de l'unité.
   De plus, l'unité dispose d'un nombre de tentatives égal à son niveau.
   Si une unité est T5, il dispose de 5 tentatives à 5 % chacune pour élever un cheval.

@@ -21,11 +21,12 @@ Concrètement, les points suivants, entre autres, sont considérés comme des te
 
 ### Jeu multiple
 
-Celui qui joue plus d'une faction ("jeu multiple") s'arroge ainsi un avantage sur les autres joueurs n'ayant qu'une seule faction.
-C'est pourquoi le "jeu multiple" est en principe interdit.
+Celui qui joue plus d'une faction (jeu multiple) s'arroge ainsi un avantage sur les autres joueurs n'ayant qu'une seule faction.  
+C'est pourquoi le jeu multiple est en principe interdit.  
+
 Jouer plusieurs factions annule les restrictions telles que la limite d'unités, la limite supérieure pour les mages et les alchimistes, ainsi que les compétences raciales.
 
-Le passé a montré qu'une telle interdiction ne suffit pas à elle seule et que, pour diverses raisons, il y a quand même du "Jeu multiple".
+Le passé a montré qu'une telle interdiction ne suffit pas à elle seule et que, pour diverses raisons, il y a quand même du "Jeu multiple".  
 Quelle qu'en soit la raison, sans accord préalable du maître de jeu, cela sera un motif d'exclusion.
 
 Une autre raison est souvent que la disparition d'une faction entraînerait un changement important dans l'équilibre des forces.
@@ -42,7 +43,7 @@ Il est interdit de transmettre ou d'obtenir les mots de passe d'autres joueurs e
 
 ### Deuxième faction
 
-Seule exception à l'interdiction générale de diriger plusieurs factions : Celui qui n'est vraiment pas assez occupé avec une faction peut en lancer une **deuxième**, si sa première faction a au moins 150 tours.
+Seule exception à l'interdiction générale de diriger plusieurs factions : celui qui n'est vraiment pas assez occupé avec une faction peut en lancer une **deuxième**, si sa première faction a au moins 150 tours.
 
 Par souci d'équité, il doit cependant toujours être évident que deux factions ne sont pas gérées indépendamment, et chaque fois que deux factions reçoivent leurs ordres du même joueur, elles doivent utiliser la même adresse électronique.
 L'adresse enregistrée doit exister et le joueur doit répondre dans les 14 jours aux e-mails envoyés par l'administrateur du jeu à son adresse s'il y a des doutes sur son authenticité.

@@ -50,7 +50,7 @@ Value  = 80 * 50 + 7 * 1200 = 12400
 
 The way there leads, for example, via greedy search, i.e. searching through all states.  
 In this case, 0 to 8 stones and 0 to 100 jewels (sometimes less) means around 900 conditions that would have to be checked.  
-If you now imagine a 3rd or 4th product, it quickly becomes clear that we won't get the result.  
+If you now imagine a 3^rd^ or 4^th^ product, it quickly becomes clear that we won't get the result.  
 
 Normally the quickest way to reach the goal is through so-called Pareto-optimal intermediate states.  
 What such intermediate states are can be more easily explained the other way round.  

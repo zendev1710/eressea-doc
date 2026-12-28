@@ -19,14 +19,14 @@ If you have your own or know one that is still missing here, please just add it.
 
 ### Active players
 
-- [Inter-dimensional Tea and Trading Company GmbH] 1st World
-- [Dwarves of Brogar's Clan] 4th World
+- [Inter-dimensional Tea and Trading Company GmbH] 1^st^ World
+- [Dwarves of Brogar's Clan] 4^th^ World
 
 ### Former players and alliances
 
-- [Imperium Romanum] Western 6th World
+- [Imperium Romanum] Western 6^th^ World
 - [KBC]
-- [Transoceanic League] Southern 8th World. destroyed.
+- [Transoceanic League] Southern 8^th^ World. destroyed.
 
 <!-- From [https://wiki.eressea.de/index.php?title=Spielerseiten&oldid=17009] -->
 

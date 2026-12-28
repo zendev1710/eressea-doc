@@ -7,19 +7,21 @@
 ## Tacticien
 
 Avant la bataille, le meilleur tacticien de toutes les unités participantes est désigné.  
-Le camp ayant le meilleur tacticien gagne ce que l'on appelle le "tour du tacticien" : par une manœuvre habile, il attire l'ennemi dans une embuscade et ses alliés peuvent frapper par surprise avant le premier tour de combat avec une certaine chance, sans que l'ennemi puisse aussi attaquer pendant ce tour.  
+Le camp ayant le meilleur tacticien gagne [le tour de tacticien][tactician-round-fr-id] :
+par une manœuvre habile, il attire l'ennemi dans une embuscade et ses alliés peuvent frapper par surprise avant le premier tour de combat avec une certaine chance, sans que l'ennemi puisse aussi attaquer pendant ce tour.  
+
 Si deux tacticiens ou plus de différents camps sont aussi bons l'un que l'autre, ils peuvent tous frapper lors du tour de tacticien.  
 La chance de porter ce coup est de 10 % pour chaque point de compétence entre le meilleur tacticien de son camp et le meilleur tacticien du camp adverse, bonus ou malus inclus.  
-A partir d'une différence de compétence de 10, tous les alliés frappent une fois.  
-Pour le rechargement, le tour du tacticien compte également, une arbalète qui a tiré pendant le tour du tacticien tire donc une deuxième fois au tour 3 au lieu du tour 4.  
+À partir d'une différence de compétence de 10, tous les alliés frappent une fois.  
+Pour le rechargement, le tour du tacticien compte également, une arbalète qui a tiré pendant le tour du tacticien tire donc une 2^e^ fois au tour 3 au lieu du tour 4.  
 Le tour de tactique permet également une tentative de fuite supplémentaire.  
 
 ## Bonus de tactique en fonction de la situation
 
-Un tacticien qui [combat][cmd-combat-fr-id] au premier rang reçoit un bonus de +1 à son niveau de compétence en [Tactique][tactics-fr-id].  
-S'il se trouve en 3e ou 4e ligne, sa compétence est réduite de 1.
+Un tacticien qui [combat][cmd-combat-fr-id] en 1^re^ ligne reçoit un bonus de +1 à son niveau de compétence en [Tactique][tactics-fr-id].  
+S'il se trouve en 3^e^ ou 4^e^ ligne, sa compétence est réduite de 1.  
 
-La compétence en [Tactique][tactics-fr-id] bénéficie également de quelques bonus raciaux qui dépendent du terrain :
+La compétence en [Tactique][tactics-fr-id] bénéficie également de quelques bonus raciaux qui dépendent du terrain.  
 
 <!-- TODO: vérifier dans les règles pour la dernière ligne (autres peuples ?) -->
 <!-- TODO: adapter la table pour pouvoir trier sur le type de terrain -->
@@ -37,15 +39,15 @@ La compétence en [Tactique][tactics-fr-id] bénéficie également de quelques b
 
 Les insectes reçoivent également un bonus supplémentaire à la Tactique lorsqu'ils apparaissent en masse.  
 Un tacticien insecte reçoit un bonus de log10(nombre de combattants dans son armée)-1 pour la Tactique.  
-Cela peut aussi donner un malus si le nombre de combattants est très faible !
+Cela peut aussi donner un malus si le nombre de combattants est très faible !  
 
 Important : seuls les combattants de l'armée comptent réellement.  
 Il faut donc éviter de faire des groupes différents.  
 Les troupes des alliés ne comptent pas.  
 
-| Nombre de combattants | 1-9 | 10-99 | 100-999 | 1&nbsp;000-9&nbsp;999 | 10&nbsp;000-99&nbsp;999 | 100&nbsp;000-999&nbsp;999 |
-|-----------------------|:---:|:-----:|:-------:|:---------------------:|:-----------------------:|:-------------------------:|
-| Bonus                 | -1  |   -   |   +1    |          +2           |           +3            |            +4             |
+| Nombre d'insectes combattants | 1-9 | 10-99 | 100-999 | 1&nbsp;000-9&nbsp;999 | 10&nbsp;000-99&nbsp;999 | 100&nbsp;000-999&nbsp;999 |
+|-------------------------------|:---:|:-----:|:-------:|:---------------------:|:-----------------------:|:-------------------------:|
+| +/-TactiUE                    | -1  |   -   |   +1    |          +2           |           +3            |            +4             |
 
 <!-- TODO :formule -->
 
@@ -77,6 +79,6 @@ On peut donc (aussi) remplacer le manque de niveau des tacticiens par la masse, 
 
 ## Voir aussi
 
-- [la guerre][tactician-round-fr-id]
+- [La guerre][tactician-round-fr-id]
 
 <!-- From [https://wiki.eressea.de/index.php?title=Taktik/fr&oldid=13466] -->

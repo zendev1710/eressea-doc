@@ -41,7 +41,7 @@ S’il est déjà Magie T5, il doit payer 1&nbsp;100 silver par tour d’apprent
 !!! warning "Attention"
     Le coût d'apprentissage fait toujours référence au niveau appris avant que les bonus ou pénalités raciales ne soient appliqués.  
     Ainsi un elfe paie 100 et non 200 silver pour sa première tentative d'apprentissage qui l'amène à T2.  
-    Un gobelin avec son -1 paie 200 silver pour la deuxième tentative d'apprentissage même s'il est encore au niveau 0 (le système l'évalue comme T1 -1 = 0).  
+    Un gobelin avec son -1 paie 200 silver pour la 2^e^ tentative d'apprentissage même s'il est encore au niveau 0 (le système l'évalue comme T1 -1 = 0).  
 
 !!! info "message à destination des Nains"
     Les nains ont un malus de **-2** en **magie**.  
@@ -177,8 +177,8 @@ Il s’agit généralement de sorts ou d’artefacts magiques très puissants qu
 [`CAST`][cmd-cast-fr-id] est un ordre pseudo-long comparable à [`ATTACK`][cmd-attack-fr-id].  
 Une unité peut donc lancer des sorts plusieurs fois par tour, mais ne peut exécuter aucun autre ordre long.  
 Mais il y a un hic : les coûts d’aura des sorts augmentent.  
-Le premier sort lancé par l'unité au cours d'un round coûte l'aura normale spécifiée dans le sort.  
-Le deuxième coûte deux fois plus cher, le troisième quatre fois plus, le quatrième huit fois, etc.
+Le 1^er^ sort lancé par l'unité au cours d'un round coûte l'aura normale spécifiée dans le sort.  
+Le 2^e^ coûte deux fois plus cher, le 3^e^ quatre fois plus, le 4^e^ huit fois, etc.
 
 Les sorts de combat sont traités séparément; ils n'augmentent pas le coût des sorts normaux ou d'autres sorts de combat et ne coûtent toujours que l'aura spécifiée.  
 Les [sorts à distance][ranged-spells-fr-id] augmentent également le coût de lancement.  
@@ -272,9 +272,9 @@ Les sorts à distance et les sorts multiples combinés peuvent également augmen
 
 | Distance région (a) | 0      | 1      |       2 |       3 | 4       |
 |---------------------|--------|--------|--------:|--------:|---------|
-| 1er sort            | CA x 1 | CA x 2 |  CA x 4 |  CA x 8 | CA x 16 |
-| 2ème sort           | CA x 2 | CA x 4 |  CA x 8 | CA x 16 | CA x 32 |
-| 3ème sort           | CA x 4 | CA x 8 | CA x 16 | CA x 32 | CA x 64 |
+| 1^er^ sort          | CA x 1 | CA x 2 |  CA x 4 |  CA x 8 | CA x 16 |
+| 2^e^ sort           | CA x 2 | CA x 4 |  CA x 8 | CA x 16 | CA x 32 |
+| 3^e^ sort           | CA x 4 | CA x 8 | CA x 16 | CA x 32 | CA x 64 |
 
 Les deux modificateurs peuvent également être liés :
 
@@ -333,10 +333,10 @@ CAST "Aaaa"
 ```
 
 `Beee` est lancé en premier, car le sort est de rang 2.  
-C'est le premier sort de l'unité pour le tour, il coûte donc 20 aura.  
+C'est le 1^er^ sort de l'unité pour le tour, il coûte donc 20 aura.  
 Ensuite, `Ceee` est lancé, car `Aaaa` et `Ceee` ont le même rang et `Ceee` vient avant `Aaaa`.  
-`Ceee` est le deuxième sort, il coûte donc 5 X 2^1 = 10 aura. Vient ensuite `Aaaa`.  
-`Aaaa` est le troisième sort, il coûte donc  10 X 2^2 = 40 aura.
+`Ceee` est le 2^e^ sort, il coûte donc 5 X 2^1 = 10 aura. Vient ensuite `Aaaa`.  
+`Aaaa` est le 3^e^ sort, il coûte donc  10 X 2^2 = 40 aura.
 
 [](){ #blunder-fr-id }
 

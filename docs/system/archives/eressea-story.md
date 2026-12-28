@@ -171,14 +171,14 @@ Sometime
 
 “We write The First Week of the Month of Field Blessings, in the First Year of the Second Age.” (lap 184)  
 
-With these words begins on April 8th. 2000 the Second Age.  
+With these words begins on April 8^th^ 2000 the Second Age.  
 This is accompanied by a large number of revolutionary rule changes, which are summarized under the umbrella term magic reform.  
 However, these are not just changes that affect magic.  
 The vast majority includes races and combat rules.  
 
 [](){ #start-of-the-6th-world-id }
 
-### Start of the 6th World
+### Start of the 6^th^ World
 
 <!--- TODO: clarify RdU -->
 - The starting unit of each race now receives a starting gift
@@ -273,7 +273,7 @@ March 2002 - BRAVO Screenfun
 The BRAVO Screenfun has a two-page article, which temporarily caused a rush of very young players.  
 In the first and third weeks after the release, 100 additional players register, and 200 in the second week.  
 This brings the number of players to its record high of over 2,000.  
-However, most of the new players, disparagingly referred to as BRAVO kiddies by the experienced players, only stay in the 10th world for a few weeks.  
+However, most of the new players, disparagingly referred to as BRAVO kiddies by the experienced players, only stay in the 10^th^ World for a few weeks.  
 
 05.05.2002
 
@@ -290,8 +290,8 @@ However, most of the new players, disparagingly referred to as BRAVO kiddies by 
 - Catapults now only have 6 attacks instead of the previous 10.
   In addition, her skill penalty is now 4 instead of 1.
   Its weight is reduced from 120 to 100 lbs.
-- Catapult ammunition can be produced (the change on June 2nd, 2002).
-  Until the evaluation on June 2nd, all catapults still fire without ammunition, with the evaluation on June 2nd, catapults must be supplied with ammunition!
+- Catapult ammunition can be produced (the change on June 2^nd^, 2002).
+  Until the evaluation on June 2^nd^, all catapults still fire without ammunition, with the evaluation on June 2^nd^, catapults must be supplied with ammunition!
 - Crossbows and bows have so far been little differentiated; their effect is mathematically almost identical.  
   For this reason, there is a change in crossbows: reloading will now take two rounds, but the opponent's armour protection will be halved and rounded down when a crossbow hit. The only exception to this is magical armour protection.
 
@@ -329,7 +329,8 @@ October 2003 - Registration closed
 - The effects of skill differences are halved (hit chance +-5% instead of +-10%, +1 damage point instead of +2)
 - The cost of some powerful weapons will be increased. Elven bows now cost 2 mallorn instead of 1, halberds 2 wood and 1 iron instead of 1 wood and 1 iron
 - Demons now starve like other races (skill reduction and life points)
-- The 1st row becomes easier to overrun in combat. This now happens at a ratio of 3:1 (instead of the previous 10:1)
+- The 1^st^ row becomes easier to overrun in combat.  
+  This now happens at a ratio of 3:1 (instead of the previous 10:1)
 - The regeneration of life points is slowed down
 - Swimming Aquarians can no longer transport other races
 - Heroes are introduced.
@@ -367,7 +368,7 @@ October 2003 - Registration closed
 
 - Battles on oceans are always short
 - Battles in other regions are short if a friendly unit is guarding the region
-- Ships receive damage from the 2nd round of combat if at least one person on the ship takes damage
+- Ships receive damage from the 2^nd^ round of combat if at least one person on the ship takes damage
 - Fleeing units remain in the region and do not lose any items
 - Units with `COMBAT FLEE` can still move
 - Before, the rule was: a fight was long if it lasted more than one round. Fleeing units threw away almost all items and fled to a random neighbouring region
@@ -407,7 +408,7 @@ December 2008 - Registration (finally) closed
 02.12.2017 - Waiting list is being processed again for the first time
 
 - New players will be suspended starting December 24, 2017 (last week of the month of Storm moon in Year 33 of the Second Age -1056)
-- The 18th world emerges
+- The 18^th^ World emerges
 
 ## Eressea the Third Age
 
@@ -429,7 +430,7 @@ June 24, 2009 is the first planned start date, but this cannot be met for severa
 Above all other, mostly private, reasons, the number of new registrations is crucial.  
 The hope was for more than 50 players, the dream was around 100.  
 However, three days before the registration deadline, almost 400 players had already registered.  
-At least the basic features of the suspension algorithm were completed in time for June 24th. World building can begin.  
+At least the basic features of the suspension algorithm were completed in time for June 24^th^. World building can begin.  
 
 No one believes that Eressea The Third Age, E3 for short, can do without a lot of reprogramming.  
 The list of small and large changes is long, and the to-do list of things that urgently need to be done after the launch is even longer.  

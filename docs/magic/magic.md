@@ -257,11 +257,11 @@ This does not apply to other components; they are only increased by long-distanc
 
 Distance spells and multiple spells can also increase the aura costs in combination:  
 
-| Distance regions (a)  |     0       |     1       |     2        |     3        |     4        |
-|-----------------------|-------------|-------------|--------------|--------------|--------------|
-| Aura cost (1st spell) | Aura cost*1 | Aura cost*2 | Aura cost*4  | Aura cost*8  | Aura cost*16 |
-| Aura cost (2nd spell) | Aura cost*2 | Aura cost*4 | Aura cost*8  | Aura cost*16 | Aura cost*32 |
-| Aura Cost (3rd Spell) | Aura cost*4 | Aura cost*8 | Aura cost*16 | Aura cost*32 | Aura cost*64 |
+| Distance regions (a)    | 0           | 1           | 2            | 3            | 4            |
+|-------------------------|-------------|-------------|--------------|--------------|--------------|
+| Aura cost (1^st^ spell) | Aura cost*1 | Aura cost*2 | Aura cost*4  | Aura cost*8  | Aura cost*16 |
+| Aura cost (2^nd^ spell) | Aura cost*2 | Aura cost*4 | Aura cost*8  | Aura cost*16 | Aura cost*32 |
+| Aura Cost (3^rd^ Spell) | Aura cost*4 | Aura cost*8 | Aura cost*16 | Aura cost*32 | Aura cost*64 |
 
 The two modifiers can also be linked:
 

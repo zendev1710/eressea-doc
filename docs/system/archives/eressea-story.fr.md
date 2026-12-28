@@ -172,7 +172,7 @@ Un jour
 
 « Nous écrivons la première semaine du mois des bénédictions des champs, dans la première année du Deuxième Âge. » (tour 184)  
 
-Avec ces mots commence le 8 avril. 2000 le Deuxième Âge.  
+Avec ces mots commence le 8 avril 2000 le Deuxième Âge.  
 Cela s’accompagne d’un grand nombre de changements de règles révolutionnaires, résumés sous le terme générique de réforme magique.  
 Cependant, ce ne sont pas seulement des changements qui affectent la magie.  
 La grande majorité de ces changements concerne les peuples et les règles de combat.  
@@ -209,7 +209,7 @@ La grande majorité de ces changements concerne les peuples et les règles de co
 - Les dégâts des armes normales sont augmentés d'environ 25 %.
   Les armes à plusieurs composants et celles fabriquées à partir de matières premières rares augmentent davantage les dégâts
 - Les effets d'armure sont également augmentés d'environ 25 %
-- Les combattants à distance ont une probabilité de 33 % de trouver une cible dans les première et deuxième lignes, et une probabilité de 67 % de trouver uniquement une cible dans la première rangée. Autrefois, seul la première ligne était attaquée
+- Les combattants à distance ont une probabilité de 33 % de trouver une cible dans les 1^re^ et 2^e^ lignes, et une probabilité de 67 % de trouver uniquement une cible dans la première rangée. Autrefois, seul la première ligne était attaquée
 - Les monstres peuvent avoir plusieurs attaques par tour de combat, c'est-à-dire qu'ils peuvent lancer des sorts plusieurs fois ou attaquer de manière conventionnelle plusieurs fois
 - En plus des sorts, les monstres peuvent également avoir d'autres attaques spéciales
 - Le souffle du dragon ne peut plus être arrêté par des sorts d'antimagie, car les dragons ne représentent autrement que peu de menace
@@ -273,7 +273,7 @@ Cependant, de nombreux autres changements, plus ou moins importants, ont prouvé
 Mars 2002 - BRAVO Screenfun
 
 Le BRAVO Screenfun comporte un article de deux pages, qui a momentanément provoqué une ruée de très jeunes joueurs.  
-Dans les première et troisième semaines suivant la sortie, 100 joueurs supplémentaires s'inscrivent, et 200 la deuxième semaine.  
+Dans les 1^re^ et 3^e^ semaines suivant la sortie, 100 joueurs supplémentaires s'inscrivent, et 200 la 2^e^ semaine.  
 Cela porte le nombre de joueurs à un niveau record de plus de 2 000.  
 Cependant, la plupart des nouveaux joueurs, qualifiés de manière désobligeante de "BRAVO les enfants" par les joueurs expérimentés, ne restent dans le 10ème monde que quelques semaines.  
 
@@ -373,7 +373,7 @@ Peu de temps après, les inscriptions seront à nouveau possibles contre un don 
 
 - Les batailles sur les océans sont toujours courtes
 - Les batailles dans d'autres régions sont courtes si une unité amie garde la région
-- Les bateaux subissent des dégâts dès le 2ème tour de combat si au moins une personne à bord subit des dégâts
+- Les bateaux subissent des dégâts dès le 2^e^ tour de combat si au moins une personne à bord subit des dégâts
 - Les unités en fuite restent dans la région et ne perdent aucun objet
 - Les unités avec `COMBAT FLEE` peuvent encore bouger
 - Avant, les règles étaient : un combat était long s’il durait plus d’un tour (de combat).
@@ -415,8 +415,8 @@ Décembre 2008 - Inscriptions (enfin) clôturées
 
 02.12.2017 - La liste d'attente est à nouveau traitée pour la première fois
 
-- L'inscription de nouveaux joueurs est suspendue à partir du 24 décembre 2017 (dernière semaine du mois de Tempête lune en An 33 du Deuxième Âge - 1056)
-- Le 18ème monde émerge
+- L'inscription de nouveaux joueurs est suspendue à partir du 24 décembre 2017 (dernière semaine du mois de Tempête lune en l'An 33 du Deuxième Âge - 1056)
+- Le 18^e^ monde émerge
 
 ## Eressea Le Troisième Àge
 
@@ -444,7 +444,7 @@ La construction du monde a pu alors commencer.
 Personne ne croit qu'Eressea Le Troisième Âge, E3 en abrégé, puisse se passer de beaucoup de reprogrammation.  
 La liste des petits et grands changements est longue, et la liste des choses à faire de toute urgence après le lancement est encore plus longue.  
 Par exemple, de nombreux sorts, dont certains sont déjà de niveau 2, n’ont pas encore été entièrement revus.  
-Comme ceux-ci ne peuvent être évoqués qu'au plus tôt au deuxième tour du jeu, il reste encore beaucoup de temps pour ces petites choses et d'autres...  
+Comme ceux-ci ne peuvent être évoqués qu'au plus tôt au 2^e^ tour du jeu, il reste encore beaucoup de temps pour ces petites choses et d'autres...  
 
 <!-- From [https://wiki.eressea.de/index.php?title=Geschichte\_von\_Eressea&oldid=7324] -->
 

@@ -20,12 +20,12 @@ Ensemble des statuts de combat, de la plus forte exposition au combat à la plus
 
 | Statut                            | Ligne | Tentative de fuite | Adapté pour                        |
 |:----------------------------------|:------|:-------------------|:-----------------------------------|
-| [`AGGRESSIVE`][combat-aggressive] | 1ère  | Jamais             | Les combattants les moins précieux |
-| [`FRONT`][combat-front]           | 1ère  | Dégâts >= 80 %     | Les bons épéistes                  |
-| [`REAR`][combat-rear]             | 2ème  | Dégâts >= 80 %     | Les tireurs                        |
-| [`DEFENSIVE`][combat-defensive]   | 2ème  | Dégâts >= 10 %     | Les mages                          |
-| [`NOT`][combat-not]               | ---   | Dégâts >= 10 %     | Les occupants d'un bâtiment        |
-| [`FLEE`][combat-flee]             | ---   | Toujours           | Les civils                         |
+| [`AGGRESSIVE`][combat-aggressive] | 1^re^ | Jamais             | Les combattants les moins précieux |
+| [`FRONT`][combat-front]           | 1^re^ | Dégâts >= 80 %     | Les bons épéistes                  |
+| [`REAR`][combat-rear]             | 2^e^  | Dégâts >= 80 %     | Les tireurs                        |
+| [`DEFENSIVE`][combat-defensive]   | 2^e^  | Dégâts >= 10 %     | Les mages                          |
+| [`NOT`][combat-not]               | -     | Dégâts >= 10 %     | Les occupants d'un bâtiment        |
+| [`FLEE`][combat-flee]             | -     | Toujours           | Les civils                         |
 
 </div>
 
@@ -50,8 +50,8 @@ Ceci est utilisé à son avantage lorsque la dernière puissance offensive compt
 
 ## `COMBAT DEFENSIVE`
 
-Avec cet ordre, l'unité combat en deuxième ligne.  
-Si le front est anéanti, ces unités seront toujours entraînées dans la mêlée (en première ligne) !  
+Avec cet ordre, l'unité combat en 2^e^ ligne.  
+Si le front est anéanti, ces unités seront toujours entraînées dans la mêlée (en 1^re^ ligne) !  
 L'unité fuira **dès qu'elle aura perdu 10 %** de ses points de vie (à la différence de `COMBAT REAR`, où l'unité fuit à 80 % de dégâts).  
 
 Ceci est utilisé avec avantage pour les **mages**.  
@@ -93,8 +93,8 @@ Ceci est utilisé avantageusement pour les unités qui restent hors du combat ma
 
 ## `COMBAT REAR`
 
-Avec cet ordre, l'unité combat en deuxième ligne.  
-Si le front est anéanti, ces unités seront toujours entraînées dans la mêlée (en première ligne) !  
+Avec cet ordre, l'unité combat en 2^e^ ligne.  
+Si le front est anéanti, ces unités seront toujours entraînées dans la mêlée (en 1^re^ ligne) !  
 
 L'unité tentera de fuir dès qu'elle aura perdu 80 % de ses points de vie.  
 

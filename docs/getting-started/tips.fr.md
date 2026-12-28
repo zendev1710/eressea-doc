@@ -105,7 +105,7 @@ Utilisez l'ordre [`MESSAGE REGION`][cmd-message-fr-id] pour signaler votre prés
 
 Pour atteindre vos objectifs, ne lésinez pas sur les dépenses.  
 Le capital de départ est destiné à l'investissement.  
-Le premier mineur produit du fer à grande échelle, le deuxième forge des épées et le troisième entraîne des guerriers.  
+Le 1^er^ mineur produit du fer à grande échelle, le 2^e^ forge des épées et le 3^e^ entraîne des guerriers.  
 De plus, vous pouvez entreprendre diverses autres tâches : cartographier, former des mages, construire des bateaux, bâtir un château, fonder une guilde de voleurs, créer une petite caravane commerciale avec des chevaux et des chariots...  
 Pour ces tâches, vous pouvez créer de nouvelles unités.  
 

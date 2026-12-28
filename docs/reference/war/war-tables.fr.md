@@ -41,7 +41,7 @@ Valeurs agrégées uniquement. Les règles et formules sont dans [Guerre][war-fr
 
 </div>
 
-[^1]: les arbalètes ne tirent qu'aux 1er et 4e tours de combat. Un tir d'arbalète réduit de moitié la protection de l'armure de l'adversaire.
+[^1]: les arbalètes ne tirent qu'aux 1^er^ et 4^e^ tours de combat. Un tir d'arbalète réduit de moitié la protection de l'armure de l'adversaire.
 [^2]: les catapultes ne tirent que lors du premier tour de combat, mais **atteignent 6 cibles**.
 [^3]: [arme d'hast][weapons-polearms-fr-id]
 [^4]: particularités selon le peuple :

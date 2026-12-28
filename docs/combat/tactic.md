@@ -5,14 +5,21 @@
 # Tactics
 
 Before the battle, the best tactician of all participating units is determined.  
-The side with the best tactician wins the so-called "tactician round": in a skilful manoeuvre, he lures the enemy into an ambush and his allies can strike unexpectedly with a certain chance before the first round of battle, without the enemy being able to attack in this round. If two or more tacticians from different sides are equally good, all of them can strike in the tactician round. The chance of making this strike is 10% for every skill point difference between your best tactician and the best tactician on the other side, including bonuses or penalties.  
-From a skill difference of 10, all allies strike once. The tactician round also counts for reloading, so a crossbow that has fired in the tactician round shoots a second time in round 3 instead of round 4. The tactician round also allows an additional escape attempt.
+The side with the best tactician wins the so-called [tactician round][tactician-round-id]:
+in a skilful manoeuvre, he lures the enemy into an ambush and his allies can strike unexpectedly with a certain chance before the first round of battle, without the enemy being able to attack in this round.  
+
+If two or more tacticians from different sides are equally good, all of them can strike in the tactician round.  
+The chance of making this strike is 10% for every skill point difference between your best tactician and the best tactician on the other side, including bonuses or penalties.  
+From a skill difference of 10, all allies strike once.  
+The tactician round also counts for reloading, so a crossbow that has fired in the tactician round shoots a 2^nd^ time in round 3 instead of round 4.  
+The tactician round also allows an additional escape attempt.  
 
 ## Tactical bonuses depending on the situation
 
-A Tactician who is [fighting][cmd-combat-id] in the first row receives a +1 bonus to his Tactics skill. If he is in the 3rd or 4th row, his skill is reduced by 1.
+A Tactician who is [fighting][cmd-combat-id] in the 1^st^ row receives a +1 bonus to his Tactics skill.  
+If he is in the 3^rd^ or 4^th^ row, his skill is reduced by 1.  
 
-There are also some racial bonuses to the Tactics skill that depend on the terrain:
+There are also some racial bonuses to the Tactics skill that depend on the terrain.  
 
 <div class="sortable" markdown="1">
 
@@ -25,7 +32,13 @@ There are also some racial bonuses to the Tactics skill that depend on the terra
 
 </div>
 
-Insects also receive an additional bonus to the Tactics skill when they appear en masse. An insect tactician receives a bonus of log10(number of fighters in his army)-1 to Tactics. This can also result in a penalty if there are very few fighters! Important: Only the fighters in your army really count. Different groups should therefore be avoided and the troops of alliance partners do not count either.
+Insects also receive an additional bonus to the Tactics skill when they appear en masse.  
+An insect tactician receives a bonus of log10(number of fighters in his army)-1 to Tactics.  
+This can also result in a penalty if there are very few fighters!  
+
+Important: Only the fighters in your army really count.  
+Different groups should therefore be avoided.  
+The troops of alliance partners do not count either.  
 
 <div class="sortable" markdown="1">
 

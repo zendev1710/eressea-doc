@@ -15,13 +15,13 @@ Les ordres qui sont dans une même séquence sont exécutés en même temps ou l
 4. [`BANNER`][cmd-banner-fr-id], [`EMAIL`][cmd-email-fr-id], [`OPTION`][cmd-option-fr-id], [`PASSWORD`][cmd-password-fr-id]
 5. [`CONTACT`][cmd-contact-fr-id]
 6. [`MESSAGE`][cmd-message-fr-id]
-7. [`ENTER`][cmd-enter-fr-id]; 1er essai
+7. [`ENTER`][cmd-enter-fr-id]; 1^er^ essai
 8. [`USE`][cmd-use-fr-id]
 9. [`LEAVE`][cmd-leave-fr-id]
-10. [`ENTER`][cmd-enter-fr-id]; 2ème essai
+10. [`ENTER`][cmd-enter-fr-id]; 2^e^ essai
 11. [`ATTACK`][cmd-attack-fr-id]
 12. [`RESERVE`][cmd-reserve-fr-id], [`CLAIM`][cmd-claim-fr-id]
-13. [`ENTER`][cmd-enter-fr-id]; 3ème essai
+13. [`ENTER`][cmd-enter-fr-id]; 3^e^ essai
 14. [`GIVE CONTROL`][cmd-give-fr-id]
 15. [`FORGET`][cmd-forget-fr-id]
 16. [`GIVE`][cmd-give-fr-id]
@@ -83,9 +83,9 @@ Le comportement exact n'est pas garanti ! Par conséquent, en cas de doute, vou
 Pour les ordres dont le résultat a une limite supérieure, par exemple la quantité maximale d'arbres dans la région pour `MAKE wood`, le nombre maximal de recrues pour `recruter` ou l'argent de la région pour `ENTERTAIN` et `TAX`, il peut arriver que plusieurs unités soient en concurrence.  
 Dans ce cas, on essaie de répartir le bien rare au prorata de la quantité que chaque unité pourrait produire s'il était illimité.  
 Dans ce cas, il peut y avoir des écarts et une unité peut éventuellement se retrouver sans rien.  
-Les ordres `SELL`, `BUY` et `WORK` sont également concernés.
+Les ordres `SELL`, `BUY` et `WORK` sont également concernés.  
 
-ENTER - 1er / 2ème / 3ème / 4ème essai  
+ENTER - 1^er^ / 2^e^ / 3^e^ / 4^e^ essai  
 Cela signifie qu'il est encore possible d'entrer dans un château avant une attaque.  
 Après le combat, on peut réessayer, car les anciens propriétaires peuvent être morts entre-temps ou avoir pris la fuite.
 

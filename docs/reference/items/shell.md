@@ -4,7 +4,7 @@
 
 # Shell
 
-Shell Plateau was founded as an ambassadorial region of the "Council of Podina" in the north of the 10th world.  
+Shell Plateau was founded as an ambassadorial region of the "Council of Podina" in the north of the 10^th^ World.  
 Later, when the "Alliance of the Islands" was formed, the members stipulated that this region would also be the ambassador region of the AdI.  
 
 The peoples of the AdI, especially the Talinster and Woda'narod, collected ambassadors from different peoples on their travels and brought them to Shell Plateau.  

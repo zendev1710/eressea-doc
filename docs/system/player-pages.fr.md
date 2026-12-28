@@ -20,8 +20,8 @@ Si vous avez le vôtre ou si vous en connaissez un qui manque encore ici, veuill
 ### Joueurs actifs
 
 <!-- cspell:disable -->
-- [Inter-dimensional Tea and Trading Company GmbH] 1er Monde
-- [Dwarves of Brogar's Clan] 4ème Monde
+- [Inter-dimensional Tea and Trading Company GmbH] 1^er^ Monde
+- [Dwarves of Brogar's Clan] 4^e^ Monde
 <!-- cspell:enable -->
 
 ### Anciens joueurs et alliances

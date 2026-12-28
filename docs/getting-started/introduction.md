@@ -41,7 +41,7 @@ And sometimes the [Xontormia Express], a newspaper that contains posts from play
 
 If no move is received by the game master, this results in a so-called NMR (no move received).  
 If there are 4 NMRs in a row, the faction is automatically removed from the game.  
-This means that the faction is deleted on the 5th NMR.
+This means that the faction is deleted on the 5^th^ NMR.
 
 Continue reading: [World][world-id].
 

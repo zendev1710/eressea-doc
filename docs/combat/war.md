@@ -126,7 +126,7 @@ Only the first two combat rows actively take part in the battle, i.e. they can s
 Units that are not combat ready and are directly attacked only really take part in the battle when one of the front rows is overrun.  
 Fleeing units naturally try to escape (see [fleeing][fleeing-id]).
 
-Units fighting in the 2nd row can only be attacked directly in close combat when they reach the 1st row (this can happen, for example, when the 1st row is overrun, see below).  
+Units fighting in the 2^nd^ row can only be attacked directly in close combat when they reach the 1^st^ row (this can happen, for example, when the 1^st^ row is overrun, see below).  
 Against opposing ranged attacks, they defend with their best combat skill.
 
 Mages' combat spells can be cast from behind and from the front line; apart from that, they will arm themselves and fight like everyone else.
@@ -135,10 +135,10 @@ Mages' combat spells can be cast from behind and from the front line; apart from
 
 ### Overrun
 
-If a faction and its allies have more than three times as many persons in the front row as their opponents, the 1st row is overrun.  
-All opposing 2nd row units must move up to the first row.  
-The 3rd row then moves up to the 2nd row and takes part in the fight.  
-If there are still not enough people in the 1st row, the following rows move up until there are enough people in the 1st row.  
+If a faction and its allies have more than three times as many persons in the front row as their opponents, the 1^st^ row is overrun.  
+All opposing 2^nd^ row units must move up to the first row.  
+The 3^rd^ row then moves up to the 2^nd^ row and takes part in the fight.  
+If there are still not enough people in the 1^st^ row, the following rows move up until there are enough people in the 1^st^ row.  
 This distribution is checked before each combat round.
 
 [](){ #to-arms-id }
@@ -169,8 +169,8 @@ A unit of 10 people with 10 swords and 10 axes will fight with swords, because t
 ## Tactician's round
 
 Before the battle, the best [Tactician][tactics-id] of all participating units is chosen.  
-A tactician fighting in the 1st row receives a +1 bonus to his "tactics" skill.  
-If he is in the 3rd or 4th row, his level is reduced by 1.  
+A tactician fighting in the 1^st^ row receives a +1 bonus to his "tactics" skill.  
+If he is in the 3^rd^ or 4^th^ row, his level is reduced by 1.  
 In order to leave an element of "form of the day" and luck, each tactician also receives a random bonus which starts at 0 and which, in pure theory, can become very significant, the probability being lower and lower as the bonus increases.
 
 The side with the best tactician can attack on turn 0 (called the "tactician's turn") without the enemy being able to react.  
@@ -398,12 +398,12 @@ Attacker with horse bonus -> attack +2 -> hit chance = 35%
 
 The attacker has a hit chance of 35%.
 
-- A bowman with skill 9 attacks from the 2nd row against a lance rider with riding 3 and polearms 9.
+- A bowman with skill 9 attacks from the 2^nd^ row against a lance rider with riding 3 and polearms 9.
   He attacks with 7 (a -2 penalty from the bow) against a parry of 5 (skill halved and rounded down: skill 9, +2 horse bonus -> (9+2) / 2 = 5).  
 
 The attacker has a resulting hit chance of (7 - 5) \* 5% + 30% = 40%
 
-- A lance rider with riding 3 and polearms 9 attacks a bowman with skill 9 in the 1st row.
+- A lance rider with riding 3 and polearms 9 attacks a bowman with skill 9 in the 1^st^ row.
   - She attacks with 12 (skill 9, +2 horse bonus, +1 lance bonus) against a parade of -2 (ranged fighter without close combat weapon).  
 
 The attacker has a hit chance of 100%, so she will always hit. Ouch ...

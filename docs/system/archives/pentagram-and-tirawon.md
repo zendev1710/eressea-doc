@@ -4,11 +4,11 @@
 
 # Pentagram and Tirawon
 
-The alliances **"The Pentagram"** and **"Eternal Fire of Tirawon /Green Hand of Salassar"** were two of the most powerful alliances in the 6th world and each ruled over several hundred regions.  
+The alliances **"The Pentagram"** and **"Eternal Fire of Tirawon /Green Hand of Salassar"** were two of the most powerful alliances in the 6^th^ World and each ruled over several hundred regions.  
 In round 381 (the last week of the month of Storm moon in Year 8 of the Second Age), theirs met...  
 
 The battle between the Pentagram and Tirawon is considered one of the greatest ever fought in Eressea.  
-A total of 182,686 people met in the Astral plane above the 6th world, 82,398 from the Pentagram and 100,288 from Tirawon.  
+A total of 182,686 people met in the Astral plane above the 6^th^ World, 82,398 from the Pentagram and 100,288 from Tirawon.  
 That was almost 2% of the total population of Eressea at the time.  
 The armies consisted mainly of elves, dwarves and halflings (together over 80%).  
 The largest single army consisting of 32,554 elves were the Garan elves, practically all of whom were armed with elven bows, certainly a decisive factor in Tirawon's victory.  

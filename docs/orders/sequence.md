@@ -12,13 +12,13 @@ Eressea's orders are evaluated in a fixed sequence. Orders with the same number 
 4. [`BANNER`][cmd-banner-id], [`EMAIL`][cmd-email-id], [`OPTION`][cmd-option-id], [`PASSWORD`][cmd-password-id]
 5. [`CONTACT`][cmd-contact-id]
 6. [`MESSAGE`][cmd-message-id]
-7. [`ENTER`][cmd-enter-id]; 1st attempt
+7. [`ENTER`][cmd-enter-id]; 1^st^ attempt
 8. [`USE`][cmd-use-id]
 9. [`LEAVE`][cmd-leave-id]
-10. [`ENTER`][cmd-enter-id]; 2nd attempt
+10. [`ENTER`][cmd-enter-id]; 2^nd^ attempt
 11. [`ATTACK`][cmd-attack-id]
 12. [`RESERVE`][cmd-reserve-id], [`CLAIM`][cmd-claim-id]
-13. [`ENTER`][cmd-enter-id]; 3rd attempt
+13. [`ENTER`][cmd-enter-id]; 3^rd^ attempt
 14. [`GIVE CONTROL`][cmd-give-id]
 15. [`FORGET`][cmd-forget-id]
 16. [`GIVE`][cmd-give-id]
@@ -41,7 +41,7 @@ Eressea's orders are evaluated in a fixed sequence. Orders with the same number 
 33. [`SELL`][cmd-sell-id][^1]
 34. [`STEAL`][cmd-steal-id][^1]
 35. ships with insufficient crew suffer damage
-36. ENTER; 4th attempt
+36. ENTER; 4^th^ attempt
 37. [`MOVE`][cmd-move-id] and [`ROUTE`][cmd-promote-id], including [`RIDE`][cmd-ride-id] and [`CARRY`][cmd-carry-id] are executed, and units ordered to FOLLOW other units do so
 38. [`GUARD`][cmd-guard-id]; this only works if the unit has not moved.
 39. ships drift on the high seas
@@ -84,7 +84,7 @@ In this case, we try to distribute the scarce good in proportion to the quantity
 In this case, there may be gaps and a unit may end up with nothing.  
 The `SELL`, `BUY` and `WORK` orders are also affected.  
 
-About `ENTER` 1st/2nd/3rd/4th attempt  
+About `ENTER` 1^st^/2^nd^/3^rd^/4^th^ attempt  
 This means that you can still enter a castle before an attack.  
 After the fight, a unit may try to enter again, as the former owner might be dead or has fled in the meantime.  
 

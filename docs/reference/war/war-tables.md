@@ -42,7 +42,7 @@ Aggregate combat values only. Rules and formulas are in [War][war-id].
 </div>
 
 [^1]: catapults only fire in the first round of the battle, but **hit 6 targets** there.
-[^2]: crossbows only fire in the 1st and 4th rounds. A crossbow hit halves the opponent's armour protection.
+[^2]: crossbows only fire in the 1^st^ and 4^th^ rounds. A crossbow hit halves the opponent's armour protection.
 [^3]: specific features depending on the race:
 
 - [Goblins][goblins-id] do not have the -2 penalty to defence when unarmed

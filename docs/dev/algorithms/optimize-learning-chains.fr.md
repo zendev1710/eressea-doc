@@ -150,8 +150,8 @@ Certaines chaînes typiques enseignant-élève sont présentées et discutées c
 En contrepartie, un enseignant enseigne toujours 2 unités et dispose ainsi de 10 fois plus d'élèves.
   Ce système peut être échelonné sur plusieurs niveaux.
   Le niveau supérieur comporte idéalement 6 logements de même taille.
-  Le deuxième niveau comporte 3 unités de 5 fois la taille, le troisième niveau comporte 3 unités de 25 fois la taille.
-  Une unité enseigne chacun des niveaux intermédiaires et deux sont enseignées.
+  Le 2^e^ niveau comporte 3 unités de 5 fois la taille, le 3^e^ niveau comporte 3 unités de 25 fois la taille.
+  Une unité enseigne chacun des niveaux intermédiaires et 2 sont enseignées.
   Au niveau supérieur, une personne enseigne et les 5 autres unités apprennent sans professeur, mais avec la puissance cérébrale et/ou une académie.
 - **Apprendre de deux compétences** --Les unités de combat (S) apprennent généralement deux compétences, leur compétence d'arme et leur [endurance][skill-endurance-fr-id]{title="Endurance"}.
   Il s'avère également utile à divers enseignants (L_K, L_A).
@@ -279,8 +279,8 @@ C'est légèrement plus lent, mais finalement plus rapide car chaque niveau a en
 Un à deux niveaux intermédiaires supplémentaires sont possibles, chacun multipliant par cinq le nombre d'étudiants possibles.  
 
 Si vous commencez avec deux unités au sommet, elles rempliront la moitié d’une académie – mais elles nécessitent également beaucoup de puissance cérébrale.  
-Le premier niveau intermédiaire comprend alors 3 unités de 10 personnes chacune, le deuxième comporte 3 unités de 50 personnes chacune.  
-Le troisième et sans doute dernier niveau intermédiaire compte 250 personnes par unité et peut donc former 2&nbsp;500 personnes d'un coup -à 200 %, c'est à dire que les étudiants rattrapent leur retard.  
+Le 1^er^ niveau intermédiaire comprend alors 3 unités de 10 personnes chacune, le 2^e^ comporte 3 unités de 50 personnes chacune.  
+Le 3^e^ et sans doute dernier niveau intermédiaire compte 250 personnes par unité et peut donc former 2&nbsp;500 personnes d'un coup, à 200 %, c'est à dire que les étudiants rattrapent leur retard.  
 Sinon, il y en aurait 3&nbsp;750 qui pourraient être enseignés jusqu'à 133 %.  
 c'est-à-dire qu'après avoir déduit quelques pourcentages pour les différences de niveaux, 4&nbsp;000 étudiants devraient être possibles.  
 

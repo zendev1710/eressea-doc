@@ -43,7 +43,7 @@ Since there were some rules changes in 2000, it is known as "The Second Age", or
 
 ### E3 (discontinued)
 
-On June 24th, 2009 the Third Age of Eressea started.  
+On June 24^th^, 2009 the Third Age of Eressea started.  
 [The Third Age][the-third-age-id] is a new world with a lot of rules changes.  
 Less micro management and a clearer profile for races where the main design goals.  
 The game ended on August 11, 2019 after 517 turns.  

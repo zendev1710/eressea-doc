@@ -60,7 +60,7 @@ Elle regarda brièvement le reste du public.
 Qu’est-ce qui a pu amener cet homme lourdement armé et blindé si loin vers le sud ?
 L'elfe, qui appartenait à une tribu qualifiée de sauvage et de barbare, était assis là paisiblement et écoutait pensivement la voix du barde.
 
-À une table plus loin était assis un vieil homme, un humain vêtu d'une veste d'uniforme en lambeaux de la 13e Légion.
+À une table plus loin était assis un vieil homme, un humain vêtu d'une veste d'uniforme en lambeaux de la 13^e^ Légion.
 Il n'avait pas l'air bien; L’âge l’avait visiblement marqué.
 Son bras droit était raide, apparemment à cause d'une blessure de guerre.
 Le côté droit de son visage était marqué d'une profonde cicatrice, résultat d'un coup de hache de guerre, comme le soupçonnait Niolamel.

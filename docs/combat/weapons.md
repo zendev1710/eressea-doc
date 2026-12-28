@@ -295,7 +295,7 @@ They hit **6** targets.
 
 A crossbow requires having learned the [bow skill][skill-crossbow-id].  
 
-Crossbows only fire in the 1st and 4th rounds of combat.  
+Crossbows only fire in the 1^st^ and 4^th^ rounds of combat.  
 
 A crossbow hit **halves the armour protection** of the opponent.  
 

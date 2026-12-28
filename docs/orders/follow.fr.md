@@ -42,7 +42,7 @@ Avec le `@` les deux ordres sont conservés pour les tours suivants.
 
 Expérience de jeu (Solthar) :  
 
-Il est possible d’utiliser une unité A pour suivre une unité B, qui à son tour suit une troisième unité C.  
+Il est possible d’utiliser une unité A pour suivre une unité B, qui à son tour suit une 3^e^ unité C.  
 Cependant, cela signifie que A n'exécute plus d'ordre long, car à ce stade, le serveur suppose que l'unité B se déplace également, que l'unité C se déplace ou non.
 
 Il n'est pas possible d'émettre explicitement plusieurs ordres `FOLLOW`.  

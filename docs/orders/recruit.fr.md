@@ -34,7 +34,7 @@ Il y a 1 1/3 de recrues par faction.
 La faction B en veut juste un et l’obtient.  
 Les factions A et C se battent pour les 3 recrues restantes.  
 L'un ne reçoit qu'une seule recrue, l'autre reçoit 2 recrues.  
-Quelle que soit la division, la deuxième unité de la Faction C ne reçoit aucune recrue car la première a déjà besoin de toutes.  
+Quelle que soit la division, la deuxième unité de la faction C ne reçoit aucune recrue car la première a déjà besoin de toutes.  
 Il ne faut donc pas trop se fier à la division exacte et il est préférable de toujours en discuter avec d'autres factions.  
 
 Si vous embauchez des membres supplémentaires dans une unité existante, **les compétences de l'unité sont diluées** car les nouveaux n'ont aucune compétence.  

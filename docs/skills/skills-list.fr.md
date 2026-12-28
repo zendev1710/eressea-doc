@@ -401,7 +401,7 @@ Cette compétence n'augmente pas en l'utilisant, pas plus que la compétence d'a
 *Crossbow (EN), Armbrustschießen (DE)*.
 <!-- cspell:enable -->
 
-Permet de combattre en deuxième ligne en tirant à l'arbalète.  
+Permet de combattre en 2^e^ ligne en tirant à l'arbalète.  
 Avec en plus la compétence taxation : collecte les impôts (TAX).  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un arbalétrier.  
@@ -414,7 +414,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un arbalét
 *Bow (EN), Bogenschießen (DE)*.
 <!-- cspell:enable -->
 
-Permet de combattre en deuxième ligne en tirant à l'arc.  
+Permet de combattre en 2^e^ ligne en tirant à l'arc.  
 Avec en plus la compétence taxation : collecter les impôts (TAX).  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un archer.  
@@ -427,7 +427,7 @@ Une personne (ou unité) ayant acquis cette compétence est appelée un archer.
 *Catapult (EN), Katapultbedienung (DE)*.
 <!-- cspell:enable -->
 
-Permet de combattre en deuxième ligne en tirant à la catapulte (nécessite des munitions).  
+Permet de combattre en 2^e^ ligne en tirant à la catapulte (nécessite des munitions).  
 
 Une personne (ou unité) ayant acquis cette compétence est appelée un artilleur.  
 

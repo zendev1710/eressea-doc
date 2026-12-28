@@ -93,7 +93,7 @@ Poursuivre la lecture : [les règles][rules-fr-id].
 [Xontormia Express]: https://wiki.eressea.de/index.php?title=Xontormia_Express "Xontormia Express"
 [numéros archivés]: https://wiki.eressea.de/Kategorie:Xontormia_Express "Kategorie:Xontormia Express (wiki)"
 [annonces]: https://wiki.eressea.de/Ankündigungen "Ankündigungen (wiki)"
-[Aperçu de nos réflexions concernant les peuples]: https://wiki.eressea.de/Rassen_im_dritten_Zeitalter "Les peuples au Troisième Âge (wiki)"
+[Aperçu de nos réflexions concernant les peuples]: https://wiki.eressea.de/Rassen_im_dritten_Zeitalter "Les peuples du Troisième Âge (wiki)"
 [Annonces E3]: https://wiki.eressea.de/Ankündigungen_(E3) "Annonces E3 (wiki)"
 [Patreon-Förderer]: https://www.patreon.com/enno
 [Discussion sur le forum]: https://web.archive.org/web/20210121232151/https://www.pbem-spiele.de/forum/viewtopic.php?f=16&t=4170

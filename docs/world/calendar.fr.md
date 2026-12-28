@@ -20,7 +20,7 @@ L'année débute par un mois d'été.
 *Harvest Moon (EN), Feldsegen (DE).*
 <!-- cspell:enable -->
 
-Premier mois d'été.
+1^er^ mois d'été.
 
 [](){ #impenetrable-fog-fr-id }
 
@@ -30,7 +30,7 @@ Premier mois d'été.
 *Impenetrable Fog (EN), Nebeltage (DE).*
 <!-- cspell:enable -->
 
-Premier mois d'automne.
+1^er^ mois d'automne.
 
 [](){ #storm-moon-fr-id }
 
@@ -40,7 +40,7 @@ Premier mois d'automne.
 *Storm Moon (EN), Sturmmond (DE).*
 <!-- cspell:enable -->
 
-Second mois d'automne.  
+2^d^ mois d'automne.  
 
 Durant ce mois, les tempêtes sont les plus fréquentes.  
 
@@ -52,7 +52,7 @@ Durant ce mois, les tempêtes sont les plus fréquentes.
 *Hearth Fire (EN), Herdfeuer (DE).*
 <!-- cspell:enable -->
 
-Premier mois de l'hiver, qui en compte trois.
+1^er^ mois de l'hiver, qui en compte trois.
 
 Les [plantes][herbs-fr-id]{title="Herbs"} cessent de croître, jusqu'au retour du printemps.  
 
@@ -64,7 +64,7 @@ Les [plantes][herbs-fr-id]{title="Herbs"} cessent de croître, jusqu'au retour d
 *Icewind (EN), Eiswind (DE).*
 <!-- cspell:enable -->
 
-Deuxième mois d'hiver.
+2^e^ mois d'hiver.
 
 [](){ #snowbane-fr-id }
 
@@ -74,7 +74,7 @@ Deuxième mois d'hiver.
 *Snowbane (EN), Schneebann (DE).*
 <!-- cspell:enable -->
 
-Troisième mois d'hiver.
+3^e^ mois d'hiver.
 
 [](){ #flowerrain-fr-id }
 
@@ -84,7 +84,7 @@ Troisième mois d'hiver.
 *Flowerrain (EN), Blütenregen (DE).*
 <!-- cspell:enable -->
 
-Premier mois du printemps.
+1^er^ mois du printemps.
 
 [](){ #mild-winds-fr-id }
 
@@ -94,7 +94,7 @@ Premier mois du printemps.
 *Mild Winds (EN), Mond der milden Winde (DE).*
 <!-- cspell:enable -->
 
-Second mois du printemps.
+2^d^ mois du printemps.
 
 [](){ #sunfire-fr-id }
 
@@ -104,7 +104,7 @@ Second mois du printemps.
 *Sunfire (EN), Sonnenfeuer (DE).*
 <!-- cspell:enable -->
 
-Second mois d'été.
+2^d^ mois d'été.
 
 [](){ #storm-frequency-fr-id }
 

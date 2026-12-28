@@ -443,7 +443,7 @@ Comme pour toutes les **armes en mallorn**, la [résistance à la magie][war-tab
 |------------------------------------------------------------|:-----:|
 | [Tir à l'arbalète][skill-crossbow-fr-id]{title="Crossbow"} |  lbs  |
 
-Les arbalètes ne tirent qu'aux 1er et 4ème tours de combat.  
+Les arbalètes ne tirent qu'aux 1^er^ et 4^e^ tours de combat.  
 
 Un tir d'arbalète **réduit de moitié la protection de l'armure** de l'adversaire.  
 

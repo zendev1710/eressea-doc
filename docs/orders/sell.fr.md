@@ -10,7 +10,7 @@
 **`SELL`**` ALL `*`produit de luxe`*  
 
 L'unité compétente en [commerce][skill-trade-fr-id]{title="Trade"} peut utiliser cet ordre pour vendre aux paysans les produits de luxe qu'elle possède.  
-Cela n'est possible que si, premièrement, il y a un comptoir commercial ou un [château de plus grande taille][castles-fr-id]{title="Castle"} dans la région à proximité duquel le marché peut avoir lieu, et deuxièmement, s'il existe une demande pour le produit.  
+Cela n'est possible que si, d'une part, un comptoir commercial ou un [château de plus grande taille][castles-fr-id]{title="Castle"} est bâti dans la région à proximité duquel le marché peut avoir lieu, et s'il existe une demande pour le produit d'autre part,.  
 Pour vendre quelque chose, aucun contact avec le seigneur du château n'est nécessaire;  
 Néanmoins, il est bien sûr plus diplomatique de demander au préalable...  
 

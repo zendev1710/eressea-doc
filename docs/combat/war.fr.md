@@ -109,21 +109,21 @@ Dans ce cas, d'autres ordres longs sont possibles.
 
 ### Lignes de combat
 
-Durant la bataille, il y a quatre lignes de combat.  
+Durant la bataille, il existe 4 lignes de combat.  
 Celles-ci ne sont composées que des unités qui participent réellement au combat (voir ci-dessus).  
 Pour plus d'informations sur les statuts de combat, voir [`COMBAT`][cmd-combat-fr-id].
 
-1. ligne: Ici se trouvent toutes les unités qui ont mis [`COMBAT`][cmd-combat-fr-id] ou [`COMBAT AGGRESSIVE`][cmd-combat-fr-id].
-2. ligne : Ici se trouvent toutes les unités qui ont mis [`COMBAT REAR`][cmd-combat-fr-id] ou [`COMBAT DEFENSIVE`][cmd-combat-fr-id].
-3. ligne : Ici se trouvent toutes les unités qui ont mis [`COMBAT NOT`][cmd-combat-fr-id].
-4. ligne : C'est ici que se trouvent toutes les unités qui cherchent simplement à s'échapper.
-   Donc celles qui ont mis [`COMBAT FLEE`][cmd-combat-fr-id] et celles qui ont perdu un nombre approprié de Points de Vie (voir aussi [la fuite][fleeing-fr-id]).
+- 1^re^ ligne : ici se trouvent toutes les unités qui ont mis [`COMBAT`][cmd-combat-fr-id] ou [`COMBAT AGGRESSIVE`][cmd-combat-fr-id]
+- 2^e^ ligne : ici se trouvent toutes les unités qui ont mis [`COMBAT REAR`][cmd-combat-fr-id] ou [`COMBAT DEFENSIVE`][cmd-combat-fr-id] 
+- 3^e^ ligne : ici se trouvent toutes les unités qui ont mis [`COMBAT NOT`][cmd-combat-fr-id]
+- 4^e^ ligne : c'est ici que se trouvent toutes les unités qui cherchent simplement à s'échapper :
+  celles qui ont mis [`COMBAT FLEE`][cmd-combat-fr-id] et celles qui ont perdu un nombre approprié de Points de Vie (voir aussi [la fuite][fleeing-fr-id]).
 
 Seules les deux premières lignes de combat participent activement au combat, c'est-à-dire qu'elles peuvent frapper, tirer et être touchées.  
 Les unités qui ne sont pas combattantes et qui sont directement attaquées ne participent au combat que si la première ligne est débordée.  
 Les unités en fuite tentent naturellement de [s'échapper][fleeing-fr-id].  
 
-Les unités qui combattent en 2eme ligne ne peuvent être attaquées directement au corps à corps que lorsqu'elles arrivent en première ligne (cela peut arriver par exemple lorsque la 1re ligne est débordée, voir ci-dessous).  
+Les unités qui combattent en 2^e^ ligne ne peuvent être attaquées directement au corps à corps que lorsqu'elles arrivent en première ligne (cela peut arriver par exemple lorsque la 1re ligne est débordée, voir ci-dessous).  
 Contre les attaques à distance adverses, elles se défendent avec leur meilleure compétence de combat.
 
 Les sorts de combat des mages peuvent être lancés de l'arrière et de la ligne de front ; cela mis à part, ils s'armeront et se battront comme tout le monde.
@@ -132,10 +132,10 @@ Les sorts de combat des mages peuvent être lancés de l'arrière et de la ligne
 
 ### Débordement
 
-Si une faction et ses alliés ont plus de trois fois plus de personnes en première ligne que leurs adversaires, la 1ère rangée est débordée.  
-Toutes les unités adverses de 2e ligne sont obligées de monter en première ligne.  
-La 3e ligne remonte alors en 2e ligne et participe au combat.  
-S'il n'y a toujours pas assez de personnes en 1ère ligne, les lignes suivantes remontent jusqu'à ce qu'il y ait suffisamment de personnes en 1ère ligne.  
+Si une faction et ses alliés ont plus de trois fois plus de personnes en 1^re^ ligne que leurs adversaires, la 1^re^ rangée est débordée.  
+Toutes les unités adverses de 2^e^ ligne sont obligées de monter en 1^re^ ligne.  
+La 3^e^ ligne remonte alors en 2^e^ ligne et participe au combat.  
+S'il n'y a toujours pas assez de personnes en 1^re^ ligne, les lignes suivantes remontent jusqu'à ce qu'il y ait suffisamment de personnes en 1^re^ ligne.  
 Cette répartition est vérifiée avant chaque tour de combat.
 
 [](){ #to-arms-fr-id }
@@ -166,7 +166,7 @@ Une unité de 10 personnes avec 10 épées et 10 haches de guerre se battra avec
 
 Avant la bataille, le meilleur [Tacticien][tactics-fr-id] de toutes les unités participantes est désigné.  
 Un tacticien qui se bat en première ligne reçoit un bonus de +1 à son niveau de compétence [Tactique][tactics-fr-id].  
-S'il se trouve en 3e ou 4e ligne, son niveau est réduit de 1.  
+S'il se trouve en 3^e^ ou 4^e^ ligne, son niveau est réduit de 1.  
 Afin de laisser une part de "forme du jour" et de chance, chaque tacticien reçoit également un bonus aléatoire qui commence à 0 et qui, en théorie pure, peut devenir très important, la probabilité étant de plus en plus faible à mesure que le bonus augmente.  
 
 Le camp avec la meilleure valeur de tactique peut attaquer au tour 0 (appelé "tour du tacticien") sans que l'ennemi ne puisse attaquer.  
@@ -174,8 +174,8 @@ Le nombre de coups portés dépend de la différence entre la meilleure valeur d
 
 **Exemple :**
 
-Le camp A a une personne avec Tactique 4 en première ligne.  
-Le camp B a 10 personnes avec Tactique 4 en troisième ligne.  
+Le camp A a une personne avec Tactique 4 en 1^re^ ligne.  
+Le camp B a 10 personnes avec Tactique 4 en 3^e^ ligne.  
 Donc, le camp A a effectivement 5 et le camp B 3.  
 Sans le bonus aléatoire, chaque personne du camp A aurait 20 % de chances d'attaquer lors du tour du tacticien.  
 Si la personne du camp A obtient un 0 en bonus, il faut qu'au moins une personne du camp B obtienne un 2.  
@@ -208,7 +208,7 @@ Dans chaque bataille, les armées s'affrontent personne par personne, quel que s
 - Les probabilités de base de toucher (BT) d'un attaquant sont de 30 %.
 - Soustraire les valeurs les unes des autres : Pour chaque point de différence entre l'attaque de l'attaquant et la parade du défenseur, le BT est maintenant augmenté ou diminué de 5 %.
   La probabilité réelle de toucher se calcule donc comme suit : (Attaque(attaquant)-Parade(défenseur)) x 5 % +30 %.
-- Chance du débutant : si l'attaque échoue, l'attaquant a en plus 10 % de chances de transformer son attaque : Il peut frapper une deuxième fois, avec une chance de toucher augmentée de 90 à 99 % (hasard).
+- Chance du débutant : si l'attaque échoue, l'attaquant a en plus 10 % de chances de transformer son attaque : Il peut frapper une 2^e^ fois, avec une chance de toucher augmentée de 90 à 99 % (hasard).
   Les combattants fortement désavantagés ont ainsi la possibilité d'obtenir au moins quelques coups aléatoires.
 
 Chaque personne attaque une fois par tour de combat (sauf les [Héros][heroes-fr-id] et certains monstres).
@@ -277,11 +277,11 @@ Un elfe avec une épée en laen et une armure complète en laen (bouclier et cot
 
 ### Combat à distance
 
-Les armes à distance et les catapultes peuvent être utilisées efficacement en deuxième ligne.  
-Là, elles seront protégées des combattants au corps à corps de l'adversaire par votre première ligne.
+Les armes à distance et les catapultes peuvent être utilisées efficacement en 2^e^ ligne.  
+Là, elles seront protégées des combattants au corps à corps de l'adversaire par votre 1^re^ ligne.
 
-Les combattants à distance peuvent également tirer dans la deuxième ligne adverse.  
-Ils choisissent une cible au hasard parmi tous les ennemis en première ou deuxième ligne.
+Les combattants à distance peuvent également tirer dans la 2^e^ ligne adverse.  
+Ils choisissent une cible au hasard parmi tous les ennemis en première ou 2^e^ ligne.
 
 Les arbalètes peuvent également transpercer les armures : Contre un tir d'arbalète, l'armure ne fait effet que pour moitié (arrondi inférieur).
 
@@ -388,7 +388,7 @@ Chance de base de l'attaquant -> BC = 30 %.
 Attaquant avec compétence 3, compétence défenseur 4 -> chance de toucher = 25 %.  
 Défenseur dans une citadelle -> parade +5 -> chance de toucher = 0 %.  
 
-Ainsi, l'attaquant n'a qu'une chance de 10 % (« chance du débutant ») d'obtenir un deuxième essai, pour lequel il a 90 à 99 % de chances de réussir à toucher.  
+Ainsi, l'attaquant n'a qu'une chance de 10 % (« chance du débutant ») d'obtenir un 2^e^ essai, pour lequel il a 90 à 99 % de chances de réussir à toucher.  
 Au total, il y a 9 à 9,9 % de chances de toucher le défenseur.  
 
 Après tout, l'attaquant se trouve dans une très mauvaise situation car le défenseur est dans une citadelle.
@@ -410,7 +410,7 @@ L'attaquant a une chance de toucher de 35 %.
 
 **Exemple 4 :**
 
-Un archer T9 attaque depuis la 2ème ligne contre un cavalier avec lance avec équitation T3 et combat à l'arme d'hast T9.  
+Un archer T9 attaque depuis la 2^e^ ligne contre un cavalier avec lance avec équitation T3 et combat à l'arme d'hast T9.  
 Il attaque avec 7 (malus de -2 à l'arc) contre une parade de 5 (compétence divisée par deux et arrondie à l'inférieur : compétence 9, +2 bonus cheval -> (9+2) /2 = 5).  
 
 L'attaquant a une chance de toucher de (7 -5) * 5 % +30 % = 40 %  
